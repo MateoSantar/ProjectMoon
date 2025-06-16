@@ -9,9 +9,15 @@ La magia que obtuviste fue inmensa… pero limitada. Cada vez que tu reserva se 
 La entidad cree que vas por el mundo alimentando tu poder como un adicto con hambre infinita, sabiendo que el último trabajo podría ser el que te consuma.
 El objetivo de la entidad es librarse de Scorp utilizandote.
 
-Pero tu objetivo no aolo es obtener poder si no conocimiento toda tu vida fuiste un curioso de la tecnología y quieres saber como porque y cual es el objetico de retener a esta entidad en un código secreto y si hay mas entidad como esa en el...
+Pero tu objetivo no solo es obtener poder si no conocimiento toda tu vida fuiste un curioso de la tecnología y quieres saber como porque y cual es el objetico de retener a esta entidad en un código secreto y si hay mas entidad como esa en el...
 Su I.A es [[Angela]]
 
+
+## Misiones de "A"
+
+- ### ~~Averiguar el origen de [[Brotes Dorados]]~~
+- ### ~~Convertir en libros a los miembros de [[S Corp]]~~
+- ### ~~Entregarte para ser un libro de la [[Librería de Ruina]]~~
 
 *E.G.O:*
 

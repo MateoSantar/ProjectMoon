@@ -4,31 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "8204462b185ab399",
+        "id": "54535d4b190b2d6e",
         "type": "tabs",
         "children": [
           {
-            "id": "74056369a4a94dc6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Singularidades/Preservadores de Alma.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Preservadores de Alma"
-            }
-          }
-        ]
-      },
-      {
-        "id": "e89381b1ea7d740a",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "c2caf6cd7d306de2",
+            "id": "36cf055484c8d2bb",
             "type": "leaf",
             "state": {
               "type": "graph",
@@ -182,34 +162,36 @@
       "command-palette:Abrir paleta de comandos": false
     }
   },
-  "active": "74056369a4a94dc6",
+  "active": "36cf055484c8d2bb",
   "lastOpenFiles": [
-    "Personajes/Enemigos/Kimi Morgunson-Conquest.md",
+    "Personajes/Enemigos/Genericos/Wild Hunt/Acechador del Eco.md",
+    "Personajes/Enemigos/Genericos/Wild Hunt/Cruzado Temporal.md",
+    "Personajes/Enemigos/Genericos/Wild Hunt/Esquirlado de la Caza.md",
+    "Conceptos/Wild Hunt.md",
     "Singularidades/Preservadores de Alma.md",
-    "Corps/The Soul.md",
+    "Anormalidades/WhiteNight.md",
+    "Sectores/Sector 12.md",
+    "Personajes/Enemigos/Genericos/Wild Hunt",
+    "Sin nombre",
+    "Personajes/Enemigos/Kimi Morgunson-Conquest.md",
+    "Personajes/Jugadores/Kimi Morgunson.md",
+    "^wild-hunt.md",
+    "Acción Legendaria - Viaje.md",
+    "Personajes/Enemigos/Barbara Doppelseitig.md",
+    "Anormalidades/Mountain of Smiling Bodies.md",
+    "Anormalidades/Happy Teddy Bear.md",
+    "Corps/Black Judge.md",
     "Corps/The Mind.md",
     "Corps/The Hand.md",
-    "Anormalidades/One Sin and Hundreds of Good Deeds.md",
-    "Singularidades/Cronos.md",
-    "Singularidades/Lucky Patcher.md",
-    "Personajes/Enemigos/Barbara Doppelseitig.md",
-    "Personajes/Jugadores/Lilith.md",
-    "Corps/S Corp.md",
-    "Lugares/La Ciudad.md",
-    "Lugares/Chel'Zaroth.md",
-    "Personajes/Jugadores/Kael.md",
-    "Personajes/Jugadores/Dante.md",
-    "Personajes/Jugadores/Kimi Morgunson.md",
-    "Personajes/Jugadores/Varek Ankonam.md",
-    "Personajes/Otros/The Bar.md",
-    "Anormalidades/The Queen of Hatred.md",
+    "Corps/Black Knives.md",
     "Personajes/Jugadores/Traugrim.md",
+    "Personajes/Jugadores/Volker.md",
+    "Anormalidades/Nothing There.md",
+    "Corps/S Corp.md",
+    "Personajes/Jugadores/Kael.md",
     "Personajes/Fixers/Roland.md",
-    "Personajes/NPC/Angela.md",
-    "Personajes/Otros/Pianista.md",
-    "Anormalidades/Red Shoes.md",
-    "Anormalidades/The Singing Machine.md",
-    "Conceptos/Anormalidad.md",
+    "Personajes/Jugadores/Dante.md",
+    "Personajes/Enemigos/Genericos/Inquisidor Fanático.md",
     "Personajes/Enemigos/Lore",
     "Singularidades",
     "Anormalidades",
@@ -220,8 +202,6 @@
     "Sesiones",
     "Personajes/Otros",
     "Personajes/Fixers",
-    "Personajes/Enemigos",
-    "Enemig",
     "WhatsApp Image 2025-05-29 at 8.44.47 PM.jpeg"
   ]
 }

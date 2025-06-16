@@ -12,6 +12,11 @@
 Ubicación Actual: [[Librería de Ruina]] junto con [[Angela]]
 
 ---
+### Objetivo
+
+Ahora mismo se encuentra investigando y recopilando información de los miembros de [[S Corp]] para [[Angela]], sobre todo considerando que ella es el "patrón de pacto" de Kael. Le pidió que vaya informando de sus avances.
+
+---
 
 ### **🧠 Concepto**
 

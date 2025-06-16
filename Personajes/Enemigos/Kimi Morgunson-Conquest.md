@@ -1,6 +1,15 @@
 #Enemigo 
 
-Ubicación: Cazando Kimis en el subterráneo del Sector 3 ([[The Mind]]), utiliza una [[Brotes Dorados]] para obtener energia y sobrecargar su Crono-Fracturador.
+Ubicación: Cazando Kimis en el subterráneo del Sector 3 ([[The Mind]]), utiliza una [[Brotes Dorados]] para obtener energia y sobrecargar su Crono-Fracturador para avanzar al siguiente mundo espejo, (ver [Viaje](#Acción&Legendaria&Viaje)). 
+
+Comanda la [Wild Hunt](#Wild&Hunt).
+
+## Objetivo
+
+Buscar un mundo espejo donde pueda reemplazar al Kimi de ese mundo y poder vivir junto con "su mujer". 
+
+---
+
 ## 🧠 CONCEPTO GENERAL
 
 **Kimi Morgunson-Conquest** es una versión corrompida de [[Kimi Morgunson]], que busca el conseguir el mayor potencial temporal posible, para ello asesina a otros Kimis. Es poderoso, impredecible y obsesionado con controlar el tiempo **como arma**. Su diseño está pensado para que:
@@ -155,7 +164,16 @@ Diseñadas para:
 
 ---
 
+## Acción Legendaria Viaje
 
-## Acción Legendaria - Viaje
+Conquest sobrecarga su Crono-Fracturador, generando una batalla que va variando de escenario, son de partidas nuestras, por ejemplo apareciendo en frente de Rachael de Cinnamon o con los penitentes. También esta la partida de magos. Son llamados mundos-espejo.
 
-Conquest sobrecarga su Crono-Fracturador, generando una batalla que va variando de escenario, son de partidas nuestras, por ejemplo apareciendo en frente de Rachael de Cinnamon o con los penitentes. Tambien esta la partida de magos. Son llamados mundos-espejo
+---
+
+## Wild Hunt
+
+Conforme Conquest ha ido recorriendo decenas de mundos espejo, ha estado asesinando a su respectivos Kimi, causándoles distintas distorsiones debido a la extracción forzada de sus Crono-Fracturadores.
+
+Ver [[Wild Hunt]].
+
+---
