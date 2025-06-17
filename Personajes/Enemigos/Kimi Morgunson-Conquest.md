@@ -4,9 +4,17 @@ Ubicación: Cazando Kimis en el subterráneo del Sector 3 ([[The Mind]]), utiliz
 
 Comanda la [Wild Hunt](#Wild&Hunt).
 
+---
+
 ## Objetivo
 
 Buscar un mundo espejo donde pueda reemplazar al Kimi de ese mundo y poder vivir junto con "[su mujer](#Catherine)". 
+
+---
+
+## Encuentro
+
+
 
 ---
 
