@@ -19,6 +19,12 @@ Posee el E.G.O [^1]Crono-Fracturador, que le permite utilizar su magia.
 
 ---
 
+## Pasado Pre-Fuga
+
+Su familia tenía una armería _MoreGunSon_. Él no trabajaba ahí, su madre fue voleteada por unos pungas, su padre murió justo antes de La Fuga. 
+
+---
+
 
 _E.G.O_ :
 
@@ -42,3 +48,13 @@ Al parecer, al convocar a tus variantes, ocurrió algún error (quien lo diría)
 
 
 [^1]: Es literalmente un reloj de mano, pero no se lo puede sacar, [[Dante]] tiene intención de en algún momento robárselo.
+
+
+
+
+## Lista de cosas que sabe
+
+1. Singularidades
+2. Brotes dorados
+3. Anormalidad
+4. Departamentos de Entropy Corp.

@@ -6,7 +6,7 @@ Comanda la [Wild Hunt](#Wild&Hunt).
 
 ## Objetivo
 
-Buscar un mundo espejo donde pueda reemplazar al Kimi de ese mundo y poder vivir junto con "su mujer". 
+Buscar un mundo espejo donde pueda reemplazar al Kimi de ese mundo y poder vivir junto con "[su mujer](#Catherine)". 
 
 ---
 
@@ -177,3 +177,10 @@ Conforme Conquest ha ido recorriendo decenas de mundos espejo, ha estado asesina
 Ver [[Wild Hunt]].
 
 ---
+
+## Catherine
+
+Mujer humana de 29 años, pelo castaño y de belleza visible.
+Fue parte de la nobleza de Wuthering City. 
+
+En el mundo original de Conquest fue la esposa de él. Sin embargo, debido a experimentos con su Crono-Fracturador fue eliminada de esa realidad. Conquest se volvió demente por ello y empezó _La Wild Hunt_.

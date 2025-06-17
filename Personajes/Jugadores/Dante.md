@@ -16,6 +16,11 @@ Lore: Bueno, Dante es un fixer LV 9 que tiene una cleptomanía bastante grave pe
 
 ---
 
+Huérfano criado en las calles
+
+---
+
+
 Contexto de portales portalosos:
 
 En uno de los encargos fuiste enviado a una de los centros de entretenimiento (casino) del [[Sector 8]], lograste ingresar como un crupier e infiltrarte en uno de los almacenes subterráneos, estabas a metros de conseguir la información que tu cliente necesitaba, pero viste algo brillante, muy brillante y por ende robable, tenía forma esférica y estaba  atada por varias cuerdas reforzadas. Entre esto y aquello conseguiste liberarla y al momento de tomarla con ambas manos un flujo de información y, supones, "poder" entró en tu cuerpo, dotándote de una habilidad de transporte que te ayudaría en tus misiones y, por ende, en robar.

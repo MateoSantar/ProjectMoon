@@ -11,10 +11,34 @@
             "id": "36cf055484c8d2bb",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Vista gráfica"
+              "type": "markdown",
+              "state": {
+                "file": "Corps/Entropy Corp.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Entropy Corp"
+            }
+          }
+        ]
+      },
+      {
+        "id": "59cbd035e3ee02f2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d856093f065afa8f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Personajes/Jugadores/Kimi Morgunson.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Kimi Morgunson"
             }
           }
         ]
@@ -164,6 +188,15 @@
   },
   "active": "36cf055484c8d2bb",
   "lastOpenFiles": [
+    "Lugares/Librería de Ruina.md",
+    "Personajes/NPC/Angela.md",
+    "Lugares/La Ciudad.md",
+    "Corps/Entropy Corp.md",
+    "Conceptos/Brotes Dorados.md",
+    "Personajes/Jugadores/Kimi Morgunson.md",
+    "Conceptos/Anormalidad.md",
+    "Conceptos/Singularidad.md",
+    "Conceptos/E.G.O.md",
     "Personajes/Enemigos/Genericos/Wild Hunt/Acechador del Eco.md",
     "Personajes/Enemigos/Genericos/Wild Hunt/Cruzado Temporal.md",
     "Personajes/Enemigos/Genericos/Wild Hunt/Esquirlado de la Caza.md",
@@ -174,7 +207,6 @@
     "Personajes/Enemigos/Genericos/Wild Hunt",
     "Sin nombre",
     "Personajes/Enemigos/Kimi Morgunson-Conquest.md",
-    "Personajes/Jugadores/Kimi Morgunson.md",
     "^wild-hunt.md",
     "Acción Legendaria - Viaje.md",
     "Personajes/Enemigos/Barbara Doppelseitig.md",
@@ -184,14 +216,6 @@
     "Corps/The Mind.md",
     "Corps/The Hand.md",
     "Corps/Black Knives.md",
-    "Personajes/Jugadores/Traugrim.md",
-    "Personajes/Jugadores/Volker.md",
-    "Anormalidades/Nothing There.md",
-    "Corps/S Corp.md",
-    "Personajes/Jugadores/Kael.md",
-    "Personajes/Fixers/Roland.md",
-    "Personajes/Jugadores/Dante.md",
-    "Personajes/Enemigos/Genericos/Inquisidor Fanático.md",
     "Personajes/Enemigos/Lore",
     "Singularidades",
     "Anormalidades",

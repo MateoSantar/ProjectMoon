@@ -1,0 +1,175 @@
+{
+  "main": {
+    "id": "b0cb340bd015ab30",
+    "type": "split",
+    "children": [
+      {
+        "id": "f105fac5b2a1d373",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4574bcc382333967",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Personajes/Jugadores/Kimi Morgunson.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Kimi Morgunson"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "cea38d84cd7b7cd0",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "002a4d3c4180fa11",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical",
+            "autoReveal": false
+          },
+          "icon": "lucide-folder-closed",
+          "title": "Explorador de archivos"
+        }
+      },
+      {
+        "id": "841e29e7d2a6b0a9",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical"
+          },
+          "icon": "lucide-search",
+          "title": "Search"
+        }
+      },
+      {
+        "id": "ff28e1d23ad5a9a9",
+        "type": "leaf",
+        "state": {
+          "type": "tag",
+          "state": {
+            "sortOrder": "frequency",
+            "useHierarchy": true,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-tags",
+          "title": "Tags"
+        }
+      },
+      {
+        "id": "b24e30fbbe680f2a",
+        "type": "leaf",
+        "state": {
+          "type": "bookmarks",
+          "state": {},
+          "icon": "lucide-bookmark",
+          "title": "Bookmarks"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "right": {
+    "id": "c9eb4facb5fbd4ba",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "f538f97da2e50730",
+        "type": "leaf",
+        "state": {
+          "type": "backlink",
+          "state": {
+            "file": "Sectores/Sector 12.md",
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical",
+            "showSearch": false,
+            "searchQuery": "",
+            "backlinkCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-coming-in",
+          "title": "Enlaces entrantes"
+        }
+      },
+      {
+        "id": "247b547e18c2642e",
+        "type": "leaf",
+        "state": {
+          "type": "outgoing-link",
+          "state": {
+            "linksCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-going-out",
+          "title": "Outgoing links"
+        }
+      },
+      {
+        "id": "baf974f9f024cb9d",
+        "type": "leaf",
+        "state": {
+          "type": "outline",
+          "state": {
+            "followCursor": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-list",
+          "title": "Outline"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false
+    }
+  },
+  "active": "4574bcc382333967",
+  "lastOpenFiles": [
+    "Personajes/Jugadores/Varek Ankonam.md",
+    "Personajes/Jugadores/Kimi Morgunson.md",
+    "Personajes/Jugadores/Dante.md",
+    "Personajes/Jugadores/Lilith.md",
+    "Personajes/Jugadores/Kael.md",
+    "Personajes/Jugadores/Nous.md",
+    "Corps/Transhumanism & Upgrade.md",
+    "Corps/Lobotomy Corp.md",
+    "Sectores/Sector 12.md",
+    "Corps/Green.md",
+    "Corps/Nails & Hammer.md",
+    "Anormalidades/WhiteNight.md",
+    "Personajes/Enemigos/Kimi Morgunson-Conquest.md",
+    "().md",
+    "Conceptos/Wild Hunt.md",
+    "Personajes/Enemigos/Genericos/Wild Hunt/Acechador del Eco.md",
+    "Personajes/Enemigos/Genericos/Wild Hunt/Esquirlado de la Caza.md",
+    "Lugares/Chel'Zaroth.md"
+  ]
+}
