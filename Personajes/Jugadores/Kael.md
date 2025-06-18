@@ -15,7 +15,7 @@ Su I.A es [[Angela]]
 
 ## Misiones de "A"
 
-- ### ~~Averiguar el origen de [[Brotes Dorados]]~~
+- ### ~~Asesinar a [[Kimi Morgunson]]~~
 - ### ~~Convertir en libros a los miembros de [[S Corp]]~~
 - ### ~~Entregarte para ser un libro de la [[Librería de Ruina]]~~
 
