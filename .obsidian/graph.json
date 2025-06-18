@@ -85,11 +85,11 @@
       }
     }
   ],
-  "collapse-display": true,
+  "collapse-display": false,
   "showArrow": false,
   "textFadeMultiplier": -2.4,
   "nodeSizeMultiplier": 1.55794611479891,
-  "lineSizeMultiplier": 0.866355672672887,
+  "lineSizeMultiplier": 1.50107340012267,
   "collapse-forces": true,
   "centerStrength": 0.439000071219999,
   "repelStrength": 11.9706573605869,
