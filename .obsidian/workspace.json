@@ -4,24 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "fc4b8d55a0485de3",
+        "id": "889da48fab6230cd",
         "type": "tabs",
         "children": [
           {
-            "id": "791d30054228860f",
+            "id": "998e6fef401a7bb1",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Corps/Azarex.md",
+                "file": "Anormalidades/Knight of Despair.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Azarex"
+              "title": "Knight of Despair"
+            }
+          },
+          {
+            "id": "3431d560ed939476",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Anormalidades/The Queen of Hatred.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "The Queen of Hatred"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -41,7 +56,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": true
+                "autoReveal": false
               },
               "icon": "lucide-folder-closed",
               "title": "Explorador de archivos"
@@ -166,36 +181,36 @@
       "command-palette:Abrir paleta de comandos": false
     }
   },
-  "active": "791d30054228860f",
+  "active": "1ca0ceac7ed198b0",
   "lastOpenFiles": [
-    "[YOASOBI「アイドル」.md",
-    "Corps/Azarex.md",
+    "Sin título.md",
     "Anormalidades/The Queen of Hatred.md",
-    "Personajes/NPC/Luana.md",
-    "Personajes/Jugadores/Kael.md",
-    "Personajes/NPC/La Bruja Gris.md",
-    "Personajes/Jugadores/Calem.md",
+    "Anormalidades/Red Shoes.md",
+    "Anormalidades/The Singing Machine.md",
+    "Anormalidades/Red Hood Mercenary.md",
+    "Anormalidades/Knight of Despair.md",
+    "Anormalidades/Happy Teddy Bear.md",
+    "Anormalidades/Laetitia.md",
     "Personajes/Enemigos/Genericos/Nails & Hammer/Inquisidor Corroido.md",
+    "Corps/Nails & Hammer.md",
+    "Personajes/Enemigos/Genericos/The Mind/Mayordomo Pícaro.md",
+    "Personajes/Enemigos/Genericos/The Mind/Mayordomo Mago.md",
+    "Personajes/Enemigos/Genericos/The Mind/Mayordomo Guerrero.md",
+    "Personajes/Enemigos/Genericos/The Mind/Mayordomo Brujo.md",
+    "Personajes/Enemigos/Genericos/The Mind/Mayordomo Brawler.md",
+    "Lugares/MoreGunSon.md",
     "Personajes/Enemigos/Genericos/Nails & Hammer/Inquisidor Flagelante.md",
-    "Personajes/Enemigos/Genericos/The Mind",
-    "Personajes/Enemigos/Genericos/Nails & Hammer/Inquisidor Fanático.md",
     "Personajes/Enemigos/Genericos/The Mind/Guardia de The Mind.md",
-    "Personajes/Enemigos/Genericos/Nails & Hammer",
-    "Singularidades/Lucky Patcher.md",
-    "Personajes/Enemigos/Barbara Doppelseitig.md",
-    "Lugares/Biblioteca de Ruina.md",
-    "Lugares/Librería de Ruina.md",
-    "Personajes/Fixers/Roland.md",
-    "Sectores/Sector 3.md",
-    "Personajes/Jugadores/Kimi Morgunson.md",
-    "Corps/The Mind.md",
     "Personajes/Enemigos/Kimi Morgunson-Conquest.md",
-    "Conceptos/Wild Hunt.md",
+    "Personajes/Jugadores/Kimi Morgunson.md",
+    "Corps/Lobotomy Corp.md",
+    "Corps/S Corp.md",
+    "Corps/The Soul.md",
+    "Corps/Transhumanism & Upgrade.md",
+    "Corps/The Body.md",
     "Corps/Entropy Corp.md",
-    "Personajes/NPC/Angela.md",
-    "Lugares/La Ciudad.md",
-    "Conceptos/Brotes Dorados.md",
-    "Conceptos/Anormalidad.md",
+    "Personajes/Enemigos/Genericos/The Mind",
+    "Personajes/Enemigos/Genericos/Nails & Hammer",
     "Personajes/Enemigos/Genericos/Wild Hunt",
     "Sin nombre",
     "Personajes/Enemigos/Lore",

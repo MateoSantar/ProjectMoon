@@ -14,6 +14,7 @@ Buscar un mundo espejo donde pueda reemplazar al Kimi de ese mundo y poder vivir
 
 ## Encuentro
 
+Mediante un remanente de un portal generado por el brote dorado, los pecadores entran a una fractura temporal donde la tienda de armas _MoreGunSon_ es en realidad una mansión y su "familia" es una aristocrática. Ver [[MoreGunSon]].
 
 
 ---
