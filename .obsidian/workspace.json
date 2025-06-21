@@ -4,39 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "889da48fab6230cd",
+        "id": "a15045e56ee5412e",
         "type": "tabs",
         "children": [
           {
-            "id": "998e6fef401a7bb1",
+            "id": "8611a02f3517f545",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Anormalidades/Knight of Despair.md",
+                "file": "Personajes/Enemigos/Nornerius Tenebrae.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Knight of Despair"
-            }
-          },
-          {
-            "id": "3431d560ed939476",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Personajes/Enemigos/La Bruja Gris.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "La Bruja Gris"
+              "title": "Nornerius Tenebrae"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -181,38 +166,38 @@
       "command-palette:Abrir paleta de comandos": false
     }
   },
-  "active": "1ca0ceac7ed198b0",
+  "active": "8611a02f3517f545",
   "lastOpenFiles": [
-    "Anormalidades/The Queen of Hatred.md",
-    "Sin título.md",
-    "Anormalidades/Red Shoes.md",
-    "Anormalidades/The Singing Machine.md",
-    "Anormalidades/Red Hood Mercenary.md",
-    "Anormalidades/Knight of Despair.md",
-    "Anormalidades/Happy Teddy Bear.md",
-    "Anormalidades/Laetitia.md",
-    "Personajes/Enemigos/Genericos/Nails & Hammer/Inquisidor Corroido.md",
-    "Corps/Nails & Hammer.md",
-    "Personajes/Enemigos/Genericos/The Mind/Mayordomo Pícaro.md",
-    "Personajes/Enemigos/Genericos/The Mind/Mayordomo Mago.md",
-    "Personajes/Enemigos/Genericos/The Mind/Mayordomo Guerrero.md",
-    "Personajes/Enemigos/Genericos/The Mind/Mayordomo Brujo.md",
-    "Personajes/Enemigos/Genericos/The Mind/Mayordomo Brawler.md",
-    "Lugares/MoreGunSon.md",
-    "Personajes/Enemigos/Genericos/Nails & Hammer/Inquisidor Flagelante.md",
-    "Personajes/Enemigos/Genericos/The Mind/Guardia de The Mind.md",
-    "Personajes/Enemigos/Kimi Morgunson-Conquest.md",
-    "Personajes/Jugadores/Kimi Morgunson.md",
-    "Corps/Lobotomy Corp.md",
-    "Corps/S Corp.md",
+    "Personajes/Enemigos/Miranda.md",
+    "Personajes/Enemigos/Gareth Bellator.md",
+    "Personajes/Enemigos/Barbara Doppelseitig.md",
+    "Museo Guertena.md",
     "Corps/The Soul.md",
-    "Corps/Transhumanism & Upgrade.md",
+    "Sectores/Sector 5.md",
+    "Personajes/Jugadores/Lilith.md",
+    "Lugares/Chel'Zaroth.md",
+    "Corps/Third Eye.md",
+    "Corps/The Hand.md",
     "Corps/The Body.md",
-    "Corps/Entropy Corp.md",
+    "Corps/S Corp.md",
+    "Corps/Nails & Hammer.md",
+    "Personajes/Fixers/Jest.md",
+    "Personajes/Fixers/Lukas Trowmen.md",
+    "Personajes/Enemigos/Kimi Morgunson-Conquest.md",
+    "Conceptos/Wild Hunt.md",
+    "Anormalidades/Knight of Despair.md",
+    "Conceptos/Fixer.md",
+    "Personajes/Fixers/Fen Shuffler.md",
+    "Personajes/Fixers/Roland.md",
+    "Personajes/Fixers/Vergilius.md",
+    "Singularidades/Cogito.md",
+    "Archivos de Loland/1ro_Pecadores.md",
+    "Sin título.md",
+    "Personajes/Enemigos/La Bruja Gris.md",
+    "Archivos de Loland",
     "Personajes/Enemigos/Genericos/The Mind",
     "Personajes/Enemigos/Genericos/Nails & Hammer",
     "Personajes/Enemigos/Genericos/Wild Hunt",
-    "Sin nombre",
     "Personajes/Enemigos/Lore",
     "Singularidades",
     "Anormalidades",

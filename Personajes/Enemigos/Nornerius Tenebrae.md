@@ -68,6 +68,24 @@
 
 * **Indomable:** 1 vez por descanso largo, repite una tirada de salvación fallida
 
+
+---
+
+### **Acción Legendaria: Reclamar sus Huesos**
+
+Nornerius Tenebrae puede usar 3 Acciones Legendarias por ronda, gastando los puntos indicados por cada acción elegida. Solo puede usar una Acción Legendaria a la vez y solo al final del turno de otra criatura. Nornerius recupera todas las Acciones Legendarias gastadas al principio de su turno.
+
+**Costo:** 2 Acciones Legendarias **Requisito:** Nornerius debe haber recibido daño de un ataque cuerpo a cuerpo o a distancia de una criatura hostil desde el final de su último turno.
+
+Nornerius, imbuido del espíritu de sacrificio y venganza, responde al ataque recibido con una contraofensiva devastadora.
+
+**Efecto:**
+
+- Nornerius puede usar inmediatamente su reacción para realizar un ataque cuerpo a cuerpo con su Katana de Juicio contra la criatura que lo dañó. Este ataque tiene ventaja.
+- Si el ataque impacta, inflige su daño normal más **2d10 de daño necrótico adicional**.
+- Además, el objetivo debe realizar una **tirada de salvación de Constitución CD 15**. Si falla, queda **Paralizado** hasta el final de su siguiente turno. Si tiene éxito, queda **Ralentizado** (velocidad reducida a la mitad, no puede tomar reacciones, y solo puede realizar una acción o una acción extra en su turno, no ambas) hasta el final de su siguiente turno.
+- Si este ataque reduce al objetivo a 0 puntos de golpe, Nornerius recupera 1 punto de Acción Legendaria.
+
 ---
 
 ## **🧠 Habilidades**
@@ -144,16 +162,3 @@ Si el objetivo del duelo es **Varek Ankonam**, el siguiente efecto se añade:
 
 * Este duelo es matar o morir.  
 * Si Norberius esta a punto de morir,
-
----
-
-## **🎒 Equipo**
-
-* Katana de Juicio (arma mágica, canal para el E.G.O.)
-
-* Armadura ceremonial oscura (media, personalizada)
-
-* Cinturón de meditación con amuletos rotos (pertenecían a su maestro)
-
-* Cristal E.G.O. de comando (conecta con Miranda y Landamea)
-
