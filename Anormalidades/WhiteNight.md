@@ -6,3 +6,6 @@
 **Peligro:** Extremo.  
 **Símbolo:** Fanatismo, dogma, falsa redención.  
 **Notas:** Puede causar una cadena de conversiones masivas que arruinan la instalación.
+
+
+[[The Hand]] tiene como objetivo despertarlo y limpiar [[La Nueva Ciudad]]
