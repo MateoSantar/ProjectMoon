@@ -1,5 +1,5 @@
 #Fixer 
-# 🎨 Jest, el Pintor de Batallas
+# 🎨 Enrico, el Pintor de Batallas
 **Jefe – Humano Cambiado por la Magia del Color**  
 **Nivel de Desafío:** 8  
 
@@ -38,7 +38,7 @@
 ---
 
 ## 🎨 Habilidad Especial: Paleta Viviente
-El pincel de Jest cambia de color durante el combate.  
+El pincel de Enrico cambia de color durante el combate.  
 Puede cambiar de color **como acción adicional una vez por turno.**
 
 | Color | Efecto | Tipo de Daño |
@@ -47,19 +47,19 @@ Puede cambiar de color **como acción adicional una vez por turno.**
 | Azul Profundo | Inflige +1d8 de daño de frío. Reduce la velocidad del objetivo a la mitad hasta el final de su próximo turno. | Frío |
 | Verde Ácido | Inflige +1d8 de daño ácido. El arma deja una marca que provoca desventaja en la siguiente tirada de ataque del objetivo. | Ácido |
 | Amarillo Brillante | Inflige +1d8 de daño relámpago. El objetivo debe superar una salvación de Constitución DC 15 o quedar **aturdido** hasta el final de su próximo turno. | Relámpago |
-| Negro Opaco | Inflige +1d8 de daño necrótico. El objetivo no puede recuperar puntos de golpe hasta el final del siguiente turno de Jest. | Necrótico |
+| Negro Opaco | Inflige +1d8 de daño necrótico. El objetivo no puede recuperar puntos de golpe hasta el final del siguiente turno de Enrico. | Necrótico |
 
 ---
 
 ## 🎭 Acciones
-- **Ataque Múltiple:** Jest realiza **tres ataques** con su Pincel-Lanza.
+- **Ataque Múltiple:** Enrico realiza **tres ataques** con su Pincel-Lanza.
 
 - **Pincel-Lanza:**  
   +7 al ataque, alcance 10 pies, un objetivo.  
   Daño: 1d8 + 4 perforante + efecto del color activo.
 
 - **Proyección de Color (Recarga 5-6):**  
-  Jest traza una línea de 30 pies de largo y 5 pies de ancho.  
+  Enrico traza una línea de 30 pies de largo y 5 pies de ancho.  
   Cada criatura en la línea debe realizar una salvación de Destreza DC 15, recibiendo 5d8 del daño asociado al color o la mitad si tiene éxito.
 
 ---
@@ -73,13 +73,13 @@ Puede cambiar de color **como acción adicional una vez por turno.**
 ---
 
 ## 🖌️ Habilidad Pasiva: Lienzo del Campo de Batalla
-Jest puede crear manchas, trazos y alteraciones visuales en el terreno.  
+Enrico puede crear manchas, trazos y alteraciones visuales en el terreno.  
 Estas zonas pueden causar terreno difícil, trampas ilusorias o penalizaciones narrativas. El DM puede usarlas para modificar el flujo del combate de manera creativa.
 
 ---
 
 ## 🩸 E.G.O: El Cuadro Incompleto (Fase Final)
-Cuando Jest cae a 0 puntos de golpe:
+Cuando Enrico cae a 0 puntos de golpe:
 - Permanece con **1 punto de golpe.**
 - Puede usar **dos colores simultáneamente.**
 - Realiza **cuatro ataques por turno.**
@@ -92,5 +92,5 @@ Si no es derrotado al final de la tercera ronda, explota en una ola de tinta:
 ---
 
 ## 💬 Personalidad
-Jest es un artista obsesionado que ve el combate como la máxima expresión artística.  
+Enrico es un artista obsesionado que ve el combate como la máxima expresión artística.  
 No lucha por odio, sino porque considera que la muerte y la batalla son los colores finales de su obra maestra.

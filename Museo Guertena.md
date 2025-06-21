@@ -4,7 +4,7 @@ Ubicado en el Nido de [[The Soul]]
 
 Personajes importantes:
 - [[Barbara Doppelseitig]]
-- [[Jest]]
+- [[Enrico Danoval (Leonardo Da Vinci)]]
 
-Pinturas de [[Jest]]:
+Pinturas de [[Enrico Danoval (Leonardo Da Vinci)]]:
 
