@@ -2,7 +2,7 @@
 
 En la realidad es la tienda de armas de la familia de Kimi Morgunson, pero en la fractura temporal es lo único que se puede observar como habitable en esa dimensión (como en Coraline). 
 
-El camino a la entrada de la mansion esta rodeadad por la [[Wild Hunt]].
+El camino a la entrada de la mansión esta rodeada por la [[Wild Hunt]].
 
 Posee 3 pisos, cada uno representa una clase en especifico:
 

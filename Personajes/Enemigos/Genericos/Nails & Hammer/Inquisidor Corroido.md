@@ -1,4 +1,4 @@
-#Enemigo 
+///-#Enemigo 
 Corp = [[Nails & Hammer]]
 *Abominación corroída – amenaza tética (TETH‑03)*
 

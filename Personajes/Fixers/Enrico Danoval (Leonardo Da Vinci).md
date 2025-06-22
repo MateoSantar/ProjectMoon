@@ -9,7 +9,7 @@
 
 ## Ubicación
 
-> Cuidando el [[Museo Guertena]]
+> Cuidando el [[Museo Guertena 1]]
 
 
 ---

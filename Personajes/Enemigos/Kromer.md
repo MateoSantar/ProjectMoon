@@ -11,7 +11,8 @@
 
 * **Clase de armadura:** 17 (Armadura pesada de inquisidora)
 
-* **Puntos de golpe:** 136 (16d8 \+ 64\)
+
+* **Puntos de golpe:** 136 (16d8 \+ 64\) 119
 
 * **Velocidad:** 30 pies
 
@@ -24,17 +25,11 @@
 | Sabiduría | 14 | \+2 |
 | Carisma | 18 | \+4 |
 
-*   
-  **Tiradas de salvación:** Constitución \+8, Sabiduría \+6
-
+* **Tiradas de salvación:** Constitución \+8, Sabiduría \+6
 * **Habilidades:** Intimidación \+8, Religión \+7, Persuasión \+8
-
 * **Resistencias al daño:** Psíquico; daño de armas no mágicas
-
 * **Inmunidades a condiciones:** Encantado, Asustado
-
 * **Sentidos:** Visión en la oscuridad 60 pies, Percepción pasiva 12
-
 * **Idiomas:** Común, Celestial, Infernal
 
 ---
@@ -64,11 +59,11 @@
 
 ### **🔄 Fase 2: Kromer, la Soñadora de la Integridad Humana**
 
-Al activarse **Resistencia Inquebrantable**, Kromer se transforma, mostrando una apariencia distorsionada y más poderosa.
+Al activarse **Resistencia Inquebrantable**, Kromer se transforma, mostrando una apariencia distorsionada y más poderosa, brazo derecho es un clavo y el izquierdo en un martillo.
 
 * **Clase de armadura:** 19
 
-* **Puntos de golpe:** 68 (mitad de su total original)
+* **Puntos de golpe:** 68 (mitad de su total original) []
 
 * **Velocidad:** 40 pies
 

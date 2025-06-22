@@ -1,5 +1,3 @@
-
-
 # **⚔️ Nornerius Tenebrae – El Espadachín Traicionado**
 #Enemigo
 **Raza:** Elfo Oscuro  
