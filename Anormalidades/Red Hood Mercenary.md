@@ -1,12 +1,13 @@
 #Anormalidad 
 
+Registro de E Corp = [[F-01-57]]
 
 ---
 
 ## Estadísticas
 
-- **Clase de Armadura:** 17 (chaqueta reforzada)  
-- **Puntos de Golpe:** 136 (16d8 + 64)  
+- **Clase de Armadura:** 19 (chaqueta reforzada)  
+- **Puntos de Golpe:** 320  
 - **Velocidad:** 40 ft (50 ft en furia)
 
 | Atributo      | Valor | Modificador |
@@ -46,7 +47,7 @@
 
 ## Rasgos Especiales
 
-**Cazadora de Monstruos.** Prioriza atacar anormalidades, tiene ventaja y hace +1d8 daño extra contra ellas.
+**Cazadora de Monstruos.** Prioriza atacar anormalidades, tiene ventaja y hace +2d8 daño extra contra ellas.
 
 **Movilidad Implacable.** No provoca ataques de oportunidad al moverse cerca de anormalidades.
 
@@ -64,7 +65,7 @@
 **Ataques Múltiples.** Hace dos ataques con su rifle o cuchillo.
 
 **Red Hood’s Rifle.**  
-- Ataque: +9 al ataque, alcance 120 ft  
+- Ataque: +10 al ataque, alcance 120 ft  
 - Daño: 2d10 + 5 perforante (+1d8 contra anormalidades)
 
 **Munición Explosiva (Recarga 5-6).**  
@@ -73,11 +74,11 @@
 
 **Cuchillo de Combate.**  
 - Ataque: +8 al ataque, alcance 5 ft  
-- Daño: 1d8 + 5 cortante (+1d8 contra anormalidades)
+- Daño: 2d8 + 5 cortante (+2d8 contra anormalidades)
 
 **Granada Fragmentaria (Recarga 4-6).**  
 - Alcance 60 ft, explosión de 10 ft de radio  
-- Daño: 3d6 explosivo (TS Destreza CD 15 para mitad)
+- Daño: 3d6 explosivo (TS Destreza CD 16 para mitad)
 
 ---
 
