@@ -83,6 +83,13 @@
         "a": 1,
         "rgb": 0
       }
+    },
+    {
+      "query": "tag:#Registro_De_Entropy  ",
+      "color": {
+        "a": 1,
+        "rgb": 65331
+      }
     }
   ],
   "collapse-display": true,
@@ -95,6 +102,6 @@
   "repelStrength": 15.1472081218274,
   "linkStrength": 0.372510737992972,
   "linkDistance": 30,
-  "scale": 0.25194468638030854,
+  "scale": 0.11197541270511877,
   "close": true
 }

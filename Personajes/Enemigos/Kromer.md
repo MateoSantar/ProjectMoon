@@ -5,6 +5,8 @@
  **Trasfondo:** Inquisidora de N Corp  
  **Alineamiento:** Legal Maligna
 
+# MUERTA
+
 ---
 
 ### **📊 Estadísticas**
