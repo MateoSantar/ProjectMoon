@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "ecc289e9c3b1091e",
+        "id": "b7d7fab652bc4fc2",
         "type": "tabs",
         "children": [
           {
-            "id": "d20812d643e7b537",
+            "id": "ac16bd9b46e13488",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Vista gráfica"
+              "type": "markdown",
+              "state": {
+                "file": "Anormalidades/WhiteNight.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "WhiteNight"
             }
           }
         ]
@@ -162,8 +166,15 @@
       "command-palette:Abrir paleta de comandos": false
     }
   },
-  "active": "d20812d643e7b537",
+  "active": "ac16bd9b46e13488",
   "lastOpenFiles": [
+    "Anormalidades/Apostol de WhiteNight.md",
+    "Anormalidades/WhiteNight.md",
+    "Apostol de WhiteNight.md",
+    "Corps/The Mind.md",
+    "Personajes/Jugadores/Kimi Morgunson.md",
+    "Personajes/Jugadores/Kael.md",
+    "Imagenes/WhiteNight.png",
     "Personajes/Enemigos/Kromer.md",
     "Archivos de Loland/1ro_Pecadores.md",
     "Personajes/Fixers/Enrico Danoval (Leonardo Da Vinci).md",
@@ -179,20 +190,13 @@
     "Anormalidades/Laetitia.md",
     "Anormalidades/Nothing There.md",
     "Anormalidades/Mountain of Smiling Bodies.md",
-    "Anormalidades/WhiteNight.md",
     "Sesiones/3.md",
     "Personajes/Enemigos/Kimi Morgunson-Conquest.md",
     "Conceptos/Wild Hunt.md",
     "Lugares/MoreGunSon.md",
     "Lugares/Museo Guertena.md",
     "Lugares/Museo Guertena 1.md",
-    "Lo que Sabe Kimi Morgunson.md",
-    "Personajes/Fixers/Roland.md",
-    "Personajes/Enemigos/Hein.md",
-    "Personajes/Jugadores/Kimi Morgunson.md",
-    "Personajes/Jugadores/Varek Ankonam.md",
     "Imagenes/Angela Y Carmen.png",
-    "Imagenes/WhiteNight.png",
     "Imagenes/20250621_1514_Dos Mujeres Adultas_remix_01jy9v1ywgfqebr027dpz6prj7.png",
     "Imagenes",
     "Nueva carpeta",

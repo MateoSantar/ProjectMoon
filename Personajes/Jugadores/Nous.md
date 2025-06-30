@@ -5,6 +5,7 @@ Nacimiento: [[Sector 9]] - Suburbios
 Raza: Forjado y Mejorado por [[Transhumanism & Upgrade]]
 Ocupación actual: Sinner de [[S Corp]]
 
+Buscado por: [[Maverick 02]] 
 
 
 ---

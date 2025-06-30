@@ -21,6 +21,8 @@ En efecto, canta [Idol](https://www.youtube.com/watch?v=ZRtdQ81jPUQ&ab_channel=A
 
 TEMA DE BATALLA: [【アイドル】Idol (HQ Instrumental) - YOASOBI - YouTube](https://www.youtube.com/watch?v=mNcHa1Mig9s&ab_channel=fulltimehololivestan) o [[アイドル] IDOL - YOASOBI | EPIC ORCHESTRAL COVER - YouTube](https://www.youtube.com/watch?v=toH7eTXOKug&ab_channel=DavidMakesMusic)
 
+INVITACION AL CONCIERTO = [[Invitacion al Concierto de Luana.png]]
+
 ---
 
 ## Singularidad

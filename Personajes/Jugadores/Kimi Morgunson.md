@@ -36,6 +36,8 @@ Genera 1 punto de sobrecarga.
 Dura 2 rondas.
 Fracturas el tiempo, tira 1d4/2, el resultado es la cantidad de fallas temporales que generas, de cada una aparece un Kimi Morgunson de una línea temporal, este posee tus estadísticas y conjuros gastados actuales. Su HP es la tuya total / 2, ellos accionan después de vos, y los controlas.
 
+Ver [Lista de Clones](#Lista&de&Clones)
+
 ~~Sobrecarga de E.G.O~~ :
 
 *Everything in Its Right Place* : 
@@ -58,3 +60,69 @@ Al parecer, al convocar a tus variantes, ocurrió algún error (quien lo diría)
 2. Brotes dorados
 3. Anormalidad
 4. Departamentos de Entropy Corp.
+
+
+---
+
+## Lista de Clones
+
+
+## 🎸 Kimi “Gene” Morgunson, el Rockero Infernal
+**Descripción:** Maquillaje demoníaco, lengua larguísima y un bajo que escupe fuego.  
+**Habilidad:** `Solo Infernal` – Riff endemoniado que inflige 1d6 de daño de fuego en un cono de 15 pies y empuja 5 pies si fallan salvación de Destreza (CD 14).
+
+---
+
+## ✨ Kimi Popgunson, el Ídolo K-Pop
+**Descripción:** Brilla con luces de neón, coreografías imposibles y carisma sobrenatural.  
+**Habilidad:** `Baile Hipnótico` – Una vez por descanso corto, puede lanzar *hipnotizar* bailando.
+
+---
+
+## 🤠 Kimi Tex Morgunson, el Vaquero Espacial
+**Descripción:** Pistolas láser, sombrero brillante y frases de vaquero galáctico.  
+**Habilidad:** `Disparo Galáctico` – Dispara un rayo que atraviesa hasta 3 enemigos en línea (salvación de Constitución CD 13 o 2d6 de daño radiante).
+
+---
+
+## 🍳 Kimi Chef Morgunson, el Cocinero Dimensional
+**Descripción:** Capa de chef, especias arcanas y cuchillos que levitan.  
+**Habilidad:** `Sartén Explosiva` – Lanza una sartén encantada que explota e inflige 1d8 de daño de fuego en un radio de 10 pies.
+
+---
+
+## 🤡 Kimi Jester Morgunson, el Payaso del Abismo
+**Descripción:** Maquillaje caótico, risa perturbadora y globos con vida propia.  
+**Habilidad:** `Risa Abisal` – Enemigos en 10 pies deben hacer salvación de Sabiduría (CD 14) o quedan *asustados* por 1 turno.
+
+---
+
+## 🖤 Kimi Emo Morgunson, el Nigromante Existencial
+**Descripción:** Ropa negra, frases depresivas y mirada perdida en el vacío.  
+**Habilidad:** `Verso Funesto` – Una vez por día, recita un poema tan sombrío que aturde a enemigos en 30 pies (salvación de Sabiduría CD 15).
+
+---
+
+## 🎧 Kimi DJ Morgunson, el Chamán Techno
+**Descripción:** Beats místicos, tatuajes que brillan al ritmo y un aura de rave eterna.  
+**Habilidad:** `Bass Drop` – Una vez por descanso largo, lanza un *trueno atronador* (área de 15 pies) como drop explosivo.
+
+---
+
+## 👶 Kimi Baby Morgunson, el Bebé Gigante
+**Descripción:** Tres metros de altura, pañal de mithril y balbuceos mágicos.  
+**Habilidad:** `Llanto Dimensional` – Grita tan fuerte que enemigos cercanos pierden su reacción hasta el próximo turno (salvación de Constitución CD 12).
+
+---
+
+## 📲 Kimi Meme Morgunson, el Señor de los Memes
+**Descripción:** Habla solo con frases de internet; cada gesto es un gif viviente.  
+**Habilidad:** `Reacción Viral` – Tras lanzar un hechizo, permite que un aliado lance un truco como reacción.
+
+---
+
+## 🧛‍♂️ Kimi Vamp Morgunson, el Vampiro Vegetariano
+**Descripción:** Colmillos afilados, capa elegante, pero solo bebe batidos de frutos rojos.  
+**Habilidad:** `Mordisco Nutritivo` – Muerde a un aliado (consensuado) para curarlo 1d4 HP y darle ventaja en su siguiente ataque.
+
+---
