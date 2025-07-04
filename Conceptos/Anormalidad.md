@@ -7,6 +7,25 @@ Las anormalidades no pueden morir y solo se pueden suprimir temporalmente. Despu
 
 En [[Entropy Corp]], las anormalidades se clasifican en niveles que representan su **riesgo, dificultad de manejo y letalidad**.
 
+A su vez poseen un "**Código**" que representa su origen, forma y orden, con el siguiente formato:
+
+$XX-YY-ZZ$
+
+Siendo:
+
+* XX = Origen:
+	* *F* : _Cuento_ --> Historia de ficción.
+	* T : _Trauma_ --> Experiencia traumática, fobia o emociones intensas.
+	* O : _Original_ --> Naturales o manufacturadas por humanos.
+* YY = Forma:
+	* 01 : _Humanoide_ --> También con características antropomórficas.
+	* 02 : _Animalística_
+	* 03 : _Alienígena_ / _Religiosa_
+	* 04 : _Objeto inanimado_
+	* 05 : _Maquina_ / _Artefacto_ --> A diferencia de los tipo _04_, poseen autonomía o accionan independientemente.
+	* 06 : _Abstracto_ --> No existen en una realidad física.
+* ZZ = Orden de extracción / adquisición.
+
 ---
 
 ## 🌑 ZAYIN
