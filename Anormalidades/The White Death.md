@@ -8,7 +8,7 @@
 **Descripción:** Ropa de camuflaje blanca como la nieve autónoma.  
 **Comportamiento:** Si se utiliza como soldado se vuelve obediente..  
 **Peligro:** Alto.  
-**Símbolo:** Trastorno de Estres Post-Traumatico, Memento Mori.  
+**Símbolo:** Trastorno de Estrés Post-Traumático, Memento Mori.  
 **Notas:** Puede tomar como objetivo a aquel que considere más peligroso.
 
 Registro de E Corp = [[T-01-07]]

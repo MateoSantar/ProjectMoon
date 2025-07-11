@@ -1,4 +1,4 @@
-///-#Enemigo 
+#Enemigo 
 Corp = [[Nails & Hammer]]
 *Abominación corroída – amenaza tética (TETH‑03)*
 
@@ -9,14 +9,14 @@ Corp = [[Nails & Hammer]]
 - **Velocidad:** 30 pies
 
 ### Atributos
-| Atributo     | Valor  |
-|--------------|--------|
-| Fuerza       | 16 (+3)|
-| Destreza     | 12 (+1)|
-| Constitución | 14 (+2)|
-| Inteligencia | 10 (+0)|
-| Sabiduría    | 12 (+1)|
-| Carisma      | 8 (−1) |
+| Atributo     | Valor   |
+| ------------ | ------- |
+| Fuerza       | 16 (+3) |
+| Destreza     | 12 (+1) |
+| Constitución | 14 (+2) |
+| Inteligencia | 10 (+0) |
+| Sabiduría    | 12 (+1) |
+| Carisma      | 8 (−1)  |
 
 ### Resistencias
 - **Daño reducido:** contundente, perforante, cortante (mitad de daño)
@@ -48,7 +48,7 @@ Corp = [[Nails & Hammer]]
 - Ataque: +5 al ataque.
 - Daño: 1d6 + 3 del tipo de daño copiado.
 
-### Ajuste de Concha
+### Ajuste de Armadura
 - Ataque cuerpo a cuerpo: +5 al ataque.
 - Daño: 1d6 + 3 perforante.
 - Efecto: Cura 5 PG y gana +1 Instinto.

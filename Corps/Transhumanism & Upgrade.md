@@ -9,3 +9,7 @@ Creada a partir de una pre-fuga compañía militar, su objetivo es la mejora de 
 Personajes importantes:
 
 - [[Nous]]
+- [[Maverick 02]]
+
+
+Tienen la Automaton Cadence March como canción
