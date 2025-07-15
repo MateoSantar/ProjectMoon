@@ -5,6 +5,9 @@
  **Afiliación:** Corporación Juicio Negro  
  **Nivel de personaje:** 9  
  **Tipo:** Miembro de élite – Duelo, liderazgo, venganza
+ Ahora mismo es el **Pájaro Rojo** de [[El Clan Shiroi Tori]]
+ 
+![[Norberius Tenebrae.png|304x455]]
 
 ---
 
@@ -44,6 +47,7 @@
 
 * Si usa "Ataque preciso" (ver más abajo), puede añadir ventaja con estilo samurái
 
+
 ---
 
 ## **🌀 Habilidades del Guerrero / Samurái**
@@ -66,12 +70,19 @@
 
 * **Indomable:** 1 vez por descanso largo, repite una tirada de salvación fallida
 
+- **Guantes del Pájaro Rojo:** Posee ventaja en ataques si utiliza **Propulsión Cortante**.
+
+- Para activar _Reclamar sus Huesos_, Nornerius debe ponerse en una posición desprotegida, otorgando ventaja al primero que lo intente atacar.
 
 ---
 
-### **Acción Legendaria: Reclamar sus Huesos**
+# Acciones Legendarias
 
-Nornerius Tenebrae puede usar 3 Acciones Legendarias por ronda, gastando los puntos indicados por cada acción elegida. Solo puede usar una Acción Legendaria a la vez y solo al final del turno de otra criatura. Nornerius recupera todas las Acciones Legendarias gastadas al principio de su turno.
+## Cantidad: 3
+
+Nornerius recupera todas las Acciones Legendarias gastadas al principio de su turno.
+
+### Reclamar sus Huesos
 
 **Costo:** 2 Acciones Legendarias **Requisito:** Nornerius debe haber recibido daño de un ataque cuerpo a cuerpo o a distancia de una criatura hostil desde el final de su último turno.
 
@@ -79,10 +90,19 @@ Nornerius, imbuido del espíritu de sacrificio y venganza, responde al ataque re
 
 **Efecto:**
 
+- Son 3 cortes, Nornerius puede cambiar de objetivo por corte.
 - Nornerius puede usar inmediatamente su reacción para realizar un ataque cuerpo a cuerpo con su Katana de Juicio contra la criatura que lo dañó. Este ataque tiene ventaja.
 - Si el ataque impacta, inflige su daño normal más **2d10 de daño necrótico adicional**.
 - Además, el objetivo debe realizar una **tirada de salvación de Constitución CD 15**. Si falla, queda **Paralizado** hasta el final de su siguiente turno. Si tiene éxito, queda **Ralentizado** (velocidad reducida a la mitad, no puede tomar reacciones, y solo puede realizar una acción o una acción extra en su turno, no ambas) hasta el final de su siguiente turno.
 - Si este ataque reduce al objetivo a 0 puntos de golpe, Nornerius recupera 1 punto de Acción Legendaria.
+
+
+### Propulsión Cortante
+
+**Solo activable al fallar una tirada de probabilidad de ataque**.
+
+Nornerius activa sus guantes propulsores, otorgándole ventaja y 2d4+1 de daño adicional a sus ataques en su siguiente turno. Además de que, al ataque que desencadeno _Propulsión Cortante_, le agrega 1d4 de probabilidad.
+
 
 ---
 
@@ -118,7 +138,7 @@ Nornerius lleva en su espíritu la herida emocional de la traición. Contra cual
 
 * \+1 CA
 
-* Resistencia al daño psíquico
+* Resistencia al daño cortante.
 
 * Ventaja en pruebas de concentración o contra efectos de miedo
 
@@ -159,4 +179,5 @@ Si el objetivo del duelo es **Varek Ankonam**, el siguiente efecto se añade:
   * Varek es capaz de activar su E.G.O sin riesgo de una Sobrecarga.
 
 * Este duelo es matar o morir.  
-* Si Norberius esta a punto de morir,
+
+* Si Norberius esta a punto de morir, activa [Reclamar Sus Huesos](#Reclamar&sus&Huesos)

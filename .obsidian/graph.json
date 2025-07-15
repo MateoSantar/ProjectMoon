@@ -5,7 +5,7 @@
   "showAttachments": true,
   "hideUnresolved": false,
   "showOrphans": true,
-  "collapse-color-groups": false,
+  "collapse-color-groups": true,
   "colorGroups": [
     {
       "query": "tag:#Jugador  ",
@@ -99,12 +99,12 @@
       }
     }
   ],
-  "collapse-display": false,
+  "collapse-display": true,
   "showArrow": false,
   "textFadeMultiplier": -3,
   "nodeSizeMultiplier": 2.9049199531433,
   "lineSizeMultiplier": 0.406895743850059,
-  "collapse-forces": false,
+  "collapse-forces": true,
   "centerStrength": 0.307536118703631,
   "repelStrength": 15.1472081218274,
   "linkStrength": 0.372510737992972,
