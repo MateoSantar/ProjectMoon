@@ -4,7 +4,7 @@ Tal como su nombre (_Pájaro Blanco_), el clan _Shiroi Tori_ tiene un origen asi
 
 Esta ubicado en los suburbios [[Sector 3]] y sus territorios están divididos en 3 partes o "visiones":
 
-- [Visión Roja](#Visión&Roja)
+- [Visión Roja](#Visión&Roja) -> [[Guerrero Rojo]]
 - [Visión Azul](#Visión&Azul) -> [[Guerrero Azul]]
 - [Visión Blanca](#Visión&Blanca) -> [[Guerrero Blanco]]
 
