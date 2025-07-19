@@ -1,1 +1,3 @@
 #Sector
+
+Corp = [[Black Judge]]

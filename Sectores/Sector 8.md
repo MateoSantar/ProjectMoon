@@ -1,4 +1,3 @@
 #Sector
 
-
-Descripcion
+Corp = [[Azarex]]

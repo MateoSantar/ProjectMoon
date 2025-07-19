@@ -1,4 +1,4 @@
-# Guerrero Azul
+#Enemigo 
 
 **Clase de Armadura** 14  
 **Puntos de Golpe** 24  

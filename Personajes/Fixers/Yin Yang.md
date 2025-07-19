@@ -4,7 +4,6 @@
 
 
 ## Yin‑Yang, Lamento Solemne  
-*Mediano humanoide, caótico neutral* – **CR 9 (5,000 PX)**
 
 ---
 
@@ -22,14 +21,14 @@
 **Inmunidades** veneno, enfermedad, encantado  
 **Condiciones inmunes** asustado, envenenado  
 **Sentidos** visión en la oscuridad 60 pies, Percepción pasiva 17  
-**Idiomas** común, susurros  
+**Idiomas** común  
 **Competencia** +4  
 
 ---
 
 ### Rasgos Especiales
 
-**Munición Vital/Departada.** Yin-Yang cuenta con 20 puntos que representan su carga espiritual dividida entre *The Living* y *The Departed*. Cada ronda, reparte automáticamente los puntos restantes entre ambas, ganando efectos variables según la proporción. Cuando *The Departed* supera a *The Living*, sus ataques causan daño psíquico adicional (+1d6).
+**Munición Vital/Letal.** Yin-Yang cuenta con 20 puntos que representan su carga espiritual dividida entre *The Living* y *The Lethal*. Cada ronda, reparte automáticamente los puntos restantes entre ambas, ganando efectos variables según la proporción. Cuando *The Lethal* supera a *The Living*, sus ataques causan daño psíquico adicional (+1d6).
 
 **Butterfly & Sinking.** Cuando impacta un ataque o es impactado, gana una carga de *Mariposa*. Al alcanzar 3 cargas, su siguiente ataque inflige **Sinking**, lo que obliga al objetivo a hacer una salvación de Constitución CD 15 o quedar aturdido hasta el final de su siguiente turno.
 

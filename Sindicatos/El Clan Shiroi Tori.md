@@ -14,12 +14,11 @@ Esta ubicado en los suburbios [[Sector 3]] y sus territorios están divididos en
 
 
 
-
 ## Trinidad Familiar
 
 - # [[Retlaw Shiro]] (Walter White)
 - # [[Aoi Tori]] (Pájaro Azul)
-- # Akai Tori(Pájaro Rojo) = [[Nornerius Tenebrae]]
+- # Akai Tori (Pájaro Rojo) = [[Nornerius Tenebrae]]
 
 
 
@@ -36,8 +35,6 @@ Consumir **Shiroi Shigeki** produce un subidón de energía y un placer extremo 
 
 
 
-
-
 ## Aoi Shizukesa (Azul Calma) --> [[Aoi Tori]]
 
 ![[Shiroi Tori - Azul.png|271x271]]
@@ -46,7 +43,7 @@ Consumir **Aoi Shizukesa** produce una calma absoluta y llega a parecerse al fen
 
 
 
-## Akai Bakuhatsu (Rojo Explosión) --> [[Akai Tori]]
+## Akai Bakuhatsu (Rojo Explosión) --> [[Nornerius Tenebrae]]
 
 ![[Shiroi Tori - Rojo.png|271x271]]
 

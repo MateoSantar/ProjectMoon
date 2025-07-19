@@ -1,1 +1,5 @@
 #Sector
+
+
+
+Corp = [[The Hand]]

@@ -1,4 +1,4 @@
-
+#Enemigo 
 **Clase de Armadura** 16 
 **Puntos de Golpe** 95  
 **Velocidad** 35
