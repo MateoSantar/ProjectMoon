@@ -25,7 +25,7 @@
 
 * **Carisma:** 14 (+2)
 
-* **Puntos de Golpe:** 95 (9d10 \+ 27\)
+* **Puntos de Golpe:** 120 (9d10 \+ 27\) 
 
 * **CA:** 18 (armadura media \+ Destreza \+ E.G.O pasiva)
 

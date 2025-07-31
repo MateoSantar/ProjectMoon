@@ -2,10 +2,10 @@
   "promptDelete": false,
   "alwaysUpdateLinks": true,
   "pdfExportSettings": {
-    "includeName": true,
-    "pageSize": "A4",
+    "includeName": false,
+    "pageSize": "Tabloid",
     "landscape": false,
-    "margin": "0",
+    "margin": "2",
     "downscalePercent": 100
   }
 }

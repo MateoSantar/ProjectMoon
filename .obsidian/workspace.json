@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "72df604e10a42378",
+        "id": "dcf65e3599f96064",
         "type": "tabs",
         "children": [
           {
-            "id": "bc338cdc1933994b",
+            "id": "8098e264070cb8cd",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Sesiones/Sesion_4.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Sesion_4"
+              "title": "Nueva pestaña"
             }
           }
         ]
@@ -166,11 +162,24 @@
       "command-palette:Abrir paleta de comandos": false
     }
   },
-  "active": "bc338cdc1933994b",
+  "active": "1ca0ceac7ed198b0",
   "lastOpenFiles": [
-    "Anormalidades/The Queen of Hatred.md",
-    "Sesiones/Sesion_4.md",
+    "To Claim Their Bones.md",
+    "Sesiones/Sesion_5.md",
+    "Singularidades/Cronos.md",
+    "Corps/The Mind.md",
+    "Personajes/Enemigos/Nornerius Tenebrae.md",
+    "Personajes/Enemigos/Clan Shiroi Tori/Guerrero Rojo.md",
+    "Sindicatos/El Clan Shiroi Tori.md",
+    "Personajes/Enemigos/Clan Shiroi Tori/Guerrero Azul.md",
+    "Singularidades/Lucky Patcher.md",
+    "Sectores/Sector 5.md",
+    "Sectores/Sector 4.md",
+    "Personajes/Fixers/Yin Yang.md",
+    "Personajes/Jugadores/Calem.md",
     "Sectores/Sector 3.md",
+    "Sesiones/Sesion_4.md",
+    "Anormalidades/The Queen of Hatred.md",
     "Personajes/Fixers/Lukas Trowmen.md",
     "Sesiones/Sesion_3.md",
     "Sectores/Sector 2.md",
@@ -180,26 +189,13 @@
     "Imagenes/Yin Yang.png",
     "Imagenes/WhiteNight.png",
     "Imagenes/The White Death.png",
-    "Corps/The Mind.md",
     "Singularidades/Preservadores de Alma.md",
     "Corps/The Soul.md",
     "Corps/Third Eye.md",
     "Corps/The Hand.md",
     "Corps/The Body.md",
     "Corps/Nails & Hammer.md",
-    "Corps/Black Knives.md",
-    "Corps/Entropy Corp.md",
-    "Corps/Green.md",
-    "Corps/Lobotomy Corp.md",
-    "Corps/S Corp.md",
-    "Corps/Azarex.md",
-    "Corps/Black Judge.md",
     "Imagenes/Invitacion al Concierto de Luana.png",
-    "Sindicatos/El Clan Shiroi Tori.md",
-    "Personajes/Jugadores/Kimi Morgunson.md",
-    "Personajes/Enemigos/Clan Shiroi Tori/Guerrero Blanco.md",
-    "Sectores/Sector 4.md",
-    "Sesiones/Sesion_2.md",
     "Imagenes/Dnd Skill Mod Chart.jpg",
     "Imagenes/Shiroi Tori - Azul.png",
     "Imagenes/Shiroi Tori - Rojo.png",

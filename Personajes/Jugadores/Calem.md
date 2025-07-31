@@ -1,4 +1,4 @@
-#Jugador 
+0#Jugador 
 Jugador: Balta
 Clase: Bardo
 Nacimiento: [[Sector 10]]
