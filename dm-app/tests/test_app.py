@@ -289,6 +289,72 @@ def test_al_combate_desde_carpeta(page):
     expect(page.locator(".cb", has_text="Dadinho").locator(".hpnum")).to_have_text("230 / 230")
 
 
+# ------------------------------------------------------------------ grafo
+
+def wait_graph_still(page):
+    page.wait_for_function("() => window.dmGraph && window.dmGraph.alpha() === 0", timeout=15000)
+
+
+def test_grafo_global(page):
+    page.goto("/#/grafo")
+    expect(page.locator("#tabs button.on")).to_have_text("Grafo")
+    wait_graph_still(page)
+    c = page.evaluate("dmGraph.count()")
+    assert c["nodes"] >= 120 and c["links"] >= 150, c
+    expect(page.locator("#gStats")).to_contain_text(f"{c['nodes']} notas · {c['links']} enlaces")
+    # el canvas tiene algo dibujado
+    painted = page.evaluate("""() => { const c = document.getElementById('gCanvas');
+        const d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data;
+        let n = 0; for (let i = 3; i < d.length; i += 16) if (d[i] > 0) n++; return n; }""")
+    assert painted > 2000, painted
+    shot(page, "13-grafo-global")
+
+    # hover: tooltip con datos de la ficha
+    p = page.evaluate("dmGraph.screen('Nornerius Tenebrae')")
+    page.mouse.move(p["x"], p["y"])
+    expect(page.locator("#gTip")).to_contain_text("Nornerius Tenebrae")
+    expect(page.locator("#gTip")).to_contain_text("CA 18")
+    shot(page, "14-grafo-hover")
+
+    # resaltar por búsqueda
+    page.fill("#gSearch", "sector")
+    expect(page.locator("#gStats")).to_contain_text("coinciden")
+
+    # clic en un nodo abre la ficha
+    page.fill("#gSearch", "")
+    page.mouse.click(p["x"], p["y"])
+    expect(page.locator("#content .hero h1")).to_have_text("Nornerius Tenebrae")
+
+
+def test_grafo_filtros(page):
+    page.goto("/#/grafo")
+    wait_graph_still(page)
+    total = page.evaluate("dmGraph.count().nodes")
+    page.uncheck("#gOrphans")
+    sin_huerfanas = page.evaluate("dmGraph.count().nodes")
+    assert sin_huerfanas < total
+    page.locator("#gLegend button", has_text="Lugares").click()
+    expect(page.locator("#gLegend button", has_text="Lugares")).to_have_class(re.compile("off"))
+    assert page.evaluate("dmGraph.count().nodes") < sin_huerfanas
+    page.reload()  # los filtros se recuerdan
+    expect(page.locator("#gLegend button", has_text="Lugares")).to_have_class(re.compile("off"))
+    expect(page.locator("#gOrphans")).not_to_be_checked()
+
+
+def test_grafo_local_desde_ficha(page):
+    open_note(page, "Personajes/Enemigos/Nornerius Tenebrae.md")
+    page.click("[data-act=graph]")
+    expect(page.locator("#gTitle")).to_contain_text("Nornerius Tenebrae")
+    wait_graph_still(page)
+    n1 = page.evaluate("dmGraph.count().nodes")
+    assert 2 <= n1 < 30, n1
+    shot(page, "15-grafo-local")
+    page.fill("#gDepth", "2")
+    page.wait_for_function(f"() => dmGraph.count().nodes > {n1}")
+    page.click("#gGlobal")
+    expect(page.locator("#gTitle")).to_have_text("Grafo")
+
+
 # ------------------------------------------------------------------ visual
 
 @pytest.mark.parametrize("hash,name", [
@@ -297,6 +363,7 @@ def test_al_combate_desde_carpeta(page):
     ("#/nuevo/jugador", "crear"),
     ("#/notas/ideas", "notas"),
     ("#/mesa", "mesa"),
+    ("#/grafo", "grafo"),
 ])
 def test_movil_sin_scroll_horizontal(browser, base_url, hash, name):
     ctx = browser.new_context(viewport={"width": 390, "height": 844}, base_url=base_url, is_mobile=True)
@@ -307,7 +374,10 @@ def test_movil_sin_scroll_horizontal(browser, base_url, hash, name):
     pg.screenshot(path=str(__import__("conftest").SHOTS / f"12-movil-{name}.png"))
     overflow = horizontal_overflow(pg)
     tree_visible = pg.locator("#tree").is_visible()
+    legend_visible = pg.locator("#gLegend").is_visible()
     ctx.close()
     assert overflow <= 1, f"{name}: {overflow}px de scroll horizontal"
     if name in ("ficha", "crear"):
         assert not tree_visible, "en móvil el árbol no debería tapar la ficha"
+    if name == "grafo":
+        assert not legend_visible, "en móvil los filtros del grafo arrancan plegados"

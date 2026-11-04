@@ -275,6 +275,7 @@ function afterLoad() {
   if (r.head === "e" || r.head === "nuevo") return; // no pisar lo que se está escribiendo
   if (r.head === "notas") { renderNtList(); renderNtSide(); ntExternalCheck(); return; }
   if (r.head === "mesa") { if (mesaCur) mesaOpen(mesaCur, false); loadSession(); return; }
+  if (r.head === "grafo") { rebuild(true); return; }
   render();
 }
 const sessionNumbers = () =>
@@ -421,6 +422,7 @@ function noteHTML(n, opts = {}) {
       ? `<div class="note-actions"><span class="crumbs">${crumbs(n.folder)}</span><span class="sp"></span>${fight}<button data-act="edit">Editar</button><button class="ghost" data-act="raw">${raw ? "Ver ficha" : "Texto original"}</button></div>`
       : `<div class="note-actions"><button class="ghost" data-act="back">← Volver</button><span class="sp"></span>${fight}
           <button data-act="edit">Editar</button>
+          <button data-act="graph">Grafo local</button>
           <button data-act="portrait">${s.portrait ? "Cambiar retrato" : "Agregar retrato"}</button>
           <button class="ghost" data-act="raw">${raw ? "Ver ficha" : "Texto original"}</button>
           <button class="ghost" data-act="obsidian">Obsidian ↗</button>
@@ -459,6 +461,7 @@ function bindNoteContainer(el, ctx) {
       case "portrait": { const f = await pickFile(); if (f) await setPortrait(n, f); break; }
       case "fight": addCreature(n.title, 1); break;
       case "edit": go(`#/e/${enc(n.path)}`); break;
+      case "graph": go(`#/grafo/${enc(n.path)}`); break;
       case "raw": ctx.toggleRaw(); break;
       case "back": if (history.length > 1) history.back(); else go("#/inicio"); break;
       case "obsidian": location.href = `obsidian://open?path=${enc(n.abs)}`; break;
@@ -518,18 +521,19 @@ async function onRoute() {
   await ntFlush(); // si veníamos escribiendo una anotación, se guarda antes de cambiar
   const r = parseHash();
   document.body.dataset.route = r.head;
-  setMode(r.head === "mesa" ? "mesa" : r.head === "notas" ? "notas" : "carpeta");
+  setMode(["mesa", "notas", "grafo"].includes(r.head) ? r.head : "carpeta");
   if (mode === "carpeta") { state.lastCarpeta = location.hash || "#/inicio"; save(); }
   $("#search").value = "";
   render();
 }
 function setMode(m) {
   mode = m;
-  for (const id of ["carpeta", "notas", "mesa"]) $(`#${id}`).hidden = id !== m;
+  for (const id of ["carpeta", "notas", "grafo", "mesa"]) $(`#${id}`).hidden = id !== m;
   $$("#tabs button").forEach((b) => b.classList.toggle("on", b.dataset.tab === m));
   $("#hints").innerHTML = {
     carpeta: `<span class="kbd">/</span> buscar · <span class="kbd">Ctrl V</span> pega un retrato en la ficha abierta`,
     notas: `<span class="kbd">/</span> idea rápida · se guarda solo`,
+    grafo: `rueda: zoom · arrastrá para mover · clic abre la ficha · doble clic: encuadrar`,
     mesa: `<span class="kbd">/</span> buscar · <span class="kbd">N</span> siguiente turno · <span class="kbd">R</span> d20`,
   }[m];
 }
@@ -544,6 +548,7 @@ function render() {
     case "nuevo": renderCreator(r.parts[0], r.parts[1] || ""); break;
     case "notas": renderNotas(r.parts[0]); break;
     case "mesa": renderMesa(); break;
+    case "grafo": renderGraph(r.parts[0]); break;
     default: renderHome();
   }
   if (mode === "carpeta") renderTree();
@@ -554,6 +559,7 @@ $("#tabs").addEventListener("click", (e) => {
   if (b.dataset.tab === "carpeta") go(state.lastCarpeta || "#/inicio");
   if (b.dataset.tab === "notas") go(`#/notas${state.notasKey ? `/${enc(state.notasKey)}` : ""}`);
   if (b.dataset.tab === "mesa") go("#/mesa");
+  if (b.dataset.tab === "grafo") go("#/grafo");
 });
 
 // =====================================================================
@@ -1558,7 +1564,7 @@ document.addEventListener("keydown", (e) => {
   if (e.target.matches("input, textarea, select") || e.ctrlKey || e.metaKey || e.altKey) return;
   if (e.key === "/") {
     e.preventDefault();
-    const target = mode === "mesa" ? $("#mesaSearch") : mode === "notas" ? $("#ntCapture") : $("#search");
+    const target = { mesa: $("#mesaSearch"), notas: $("#ntCapture"), grafo: $("#gSearch") }[mode] || $("#search");
     target?.focus();
   } else if (mode === "mesa" && (e.key === "n" || e.key === "N")) step(1);
   else if (mode === "mesa" && (e.key === "r" || e.key === "R")) rollExpr("1d20");

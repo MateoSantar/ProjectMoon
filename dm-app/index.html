@@ -16,6 +16,7 @@
   <nav class="tabs" id="tabs">
     <button data-tab="carpeta">Carpeta</button>
     <button data-tab="notas">Notas</button>
+    <button data-tab="grafo">Grafo</button>
     <button data-tab="mesa">Mesa</button>
   </nav>
   <span class="meta" id="sessionMeta">Cargando vault…</span>
@@ -46,6 +47,22 @@
     <div class="nt-body" id="ntBody"></div>
   </section>
   <aside class="nt-side" id="ntSide"></aside>
+</main>
+
+<!-- ======================= GRAFO ======================= -->
+<main id="grafo" class="view" hidden>
+  <canvas id="gCanvas" aria-label="Grafo de notas y enlaces"></canvas>
+  <div class="g-panel collapsed" id="gPanel">
+    <div class="g-head"><span class="g-title" id="gTitle">Grafo</span><button class="ghost" id="gGlobal" hidden>Ver global</button><button class="ghost" id="gToggle" aria-expanded="false">Filtros</button></div>
+    <input id="gSearch" placeholder="Resaltar…  ( / )" autocomplete="off">
+    <label class="g-row" id="gOrphansRow"><input type="checkbox" id="gOrphans"> Notas sin enlaces</label>
+    <label class="g-row"><input type="checkbox" id="gSessions"> Sesiones y anotaciones</label>
+    <label class="g-row" id="gDepthRow" hidden>Profundidad <input type="range" id="gDepth" min="1" max="3"> <b id="gDepthVal">1</b></label>
+    <div class="g-legend" id="gLegend"></div>
+    <div class="g-stats" id="gStats"></div>
+  </div>
+  <div class="g-zoom"><button id="gIn" title="Acercar">+</button><button id="gOut" title="Alejar">−</button><button id="gFit" title="Encuadrar todo">⤢</button></div>
+  <div class="g-tip" id="gTip" hidden></div>
 </main>
 
 <!-- ======================= MESA ======================= -->
@@ -117,6 +134,7 @@
 <datalist id="condList"></datalist>
 <input type="file" id="filePick" accept="image/png,image/jpeg,image/webp,image/gif" hidden>
 <div class="toast" id="toast"></div>
+<script src="graph.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

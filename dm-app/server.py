@@ -23,7 +23,7 @@ TRASH_DIR = os.path.join(VAULT, ".trash")  # misma papelera que usa Obsidian
 PORT = int(os.environ.get("DM_PORT", "8787"))
 SKIP_DIRS = {"dm-app", "Templates"}
 IMAGE_EXT = {".png", ".jpg", ".jpeg", ".webp", ".gif"}
-STATIC = {"index.html", "app.css", "app.js", "vendor/marked.min.js"}
+STATIC = {"index.html", "app.css", "app.js", "graph.js", "vendor/marked.min.js"}
 MAX_UPLOAD = 25 * 1024 * 1024
 BAD_NAME = re.compile(r'[\\/:*?"<>|#^\[\]]')
 
