@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carpeta del Máster</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e0d0c'/%3E%3Cpath d='M16 5l11 11-11 11L5 16z' fill='none' stroke='%23d1a654' stroke-width='2.5'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23d1a654'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+<script src="vendor/marked.min.js"></script>
+</head>
+<body>
+<header>
+  <h1>Carpeta del Máster</h1>
+  <nav class="tabs" id="tabs">
+    <button data-tab="carpeta">Carpeta</button>
+    <button data-tab="notas">Notas</button>
+    <button data-tab="mesa">Mesa</button>
+  </nav>
+  <span class="meta" id="sessionMeta">Cargando vault…</span>
+  <span class="spacer"></span>
+  <span class="meta hints" id="hints"></span>
+</header>
+
+<!-- ======================= CARPETA ======================= -->
+<main id="carpeta" class="view">
+  <aside class="side">
+    <div class="side-top">
+      <input id="search" placeholder="Buscar en el vault…  ( / )" autocomplete="off">
+      <div class="newwrap">
+        <button class="primary" id="newBtn">+ Nueva ficha</button>
+        <div class="menu" id="newMenu" hidden></div>
+      </div>
+    </div>
+    <nav class="tree" id="tree"></nav>
+  </aside>
+  <section class="content" id="content"></section>
+</main>
+
+<!-- ======================= NOTAS ======================= -->
+<main id="notas" class="view" hidden>
+  <aside class="nt-list" id="ntList"></aside>
+  <section class="nt-main">
+    <div class="nt-bar" id="ntBar"></div>
+    <div class="nt-body" id="ntBody"></div>
+  </section>
+  <aside class="nt-side" id="ntSide"></aside>
+</main>
+
+<!-- ======================= MESA ======================= -->
+<main id="mesa" class="view" hidden>
+  <section class="col">
+    <div class="block">
+      <h2>Combate <span class="sub" id="combatSub"></span></h2>
+      <div class="row add-row">
+        <input list="creatureList" id="addName" placeholder="Enemigo, anormalidad o nombre libre">
+        <input type="number" id="addQty" value="1" min="1" max="20" title="Cantidad">
+        <button class="primary" id="addBtn">Agregar</button>
+      </div>
+      <div class="row" style="margin-top:8px">
+        <button id="addParty">+ Sinners presentes</button>
+        <button id="rollInit">Tirar iniciativa</button>
+        <button class="ghost" id="clearCombat" style="margin-left:auto">Terminar</button>
+      </div>
+      <div class="turn-bar">
+        <span class="round" id="roundLbl">Ronda <b>–</b></span>
+        <button id="prevTurn" title="Turno anterior">◀</button>
+        <button class="primary" id="nextTurn">Siguiente turno ▶</button>
+      </div>
+    </div>
+    <ul class="combatants" id="combatants"></ul>
+  </section>
+
+  <section class="col" id="mesaCenter">
+    <div class="mesa-search">
+      <button class="ghost" id="mesaBack" title="Volver">←</button>
+      <input id="mesaSearch" placeholder="Buscar ficha…" autocomplete="off">
+    </div>
+    <div id="mesaResults" hidden></div>
+    <div id="mesaNote"></div>
+  </section>
+
+  <section class="col mesa-right">
+    <div class="block">
+      <h2>Dados</h2>
+      <div class="dice-btns" id="diceBtns"></div>
+      <div class="mode" id="modeBtns">
+        <button data-mode="dis">Desventaja</button>
+        <button data-mode="normal" class="on">Normal</button>
+        <button data-mode="adv">Ventaja</button>
+      </div>
+      <div class="dice-expr">
+        <input id="diceExpr" placeholder="2d6+3, 1d20+5, 4d8-1…">
+        <button id="diceRoll">Tirar</button>
+      </div>
+      <ul class="dice-log" id="diceLog"></ul>
+    </div>
+    <div class="block">
+      <h2>Sinners <span class="sub">Sobrecarga de E.G.O.</span></h2>
+      <ul class="party" id="party"></ul>
+      <div class="hint">El punto marca presente/ausente. «¡Sobrecarga!» deja los p.s. en 1, o en 0 si ya tenía 1.</div>
+    </div>
+    <div class="block">
+      <h2>Sesión <span class="sub" id="sessionFile"></span></h2>
+      <div class="session-md md" id="sessionMd"></div>
+      <div class="quick"><input id="quickNote" placeholder="Nota rápida al resumen… (Enter)"></div>
+      <div class="row" style="margin-top:8px">
+        <span class="hint" style="margin:0;flex:1">Va al final de <code>Sesiones/Sesion_N.md</code>.</span>
+        <button class="ghost" id="newSession">Nueva sesión</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<datalist id="creatureList"></datalist>
+<datalist id="condList"></datalist>
+<input type="file" id="filePick" accept="image/png,image/jpeg,image/webp,image/gif" hidden>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
