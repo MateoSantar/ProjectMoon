@@ -1,6 +1,2 @@
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
-__pycache__/
-dm-app/.venv/
-dm-app/tests/screenshots/
-.pytest_cache/
