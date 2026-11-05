@@ -7,7 +7,7 @@
  **Tipo:** Miembro de élite – Duelo, liderazgo, venganza
  Ahora mismo es el **Pájaro Rojo** de [[El Clan Shiroi Tori]]
  
-![[Norberius Tenebrae.png|304x455]]
+![[Nornerius Tenebrae.png|304x455]]
 
 ---
 
