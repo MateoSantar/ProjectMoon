@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>TÍTULO DEL DOCUMENTO</title>
+<meta name="enc-izq"  content="LA CABEZA // REGISTRO DE SINDICATOS">
+<meta name="enc-der"  content="NOMBRE · REF. XXX-01">
+<meta name="pie"      content="DOCUMENTO DE USO INTERNO · LA NUEVA CIUDAD">
+<meta name="etiqueta" content="EXPEDIENTE">
+<!--CSS-->
+</head>
+<body>
+<!--
+  PLANTILLA: copiala como cuerpo.html en la carpeta de trabajo, borrá lo que no uses y reemplazá los textos.
+  Componentes disponibles (todos ya tienen estilo en estilo.css):
+    .tapa (portada; con <img> opcional + .velo), .meta, .titulo/.sobre/.grande/.barra/.desc, .sello, .lema, .indice/.fila
+    section.cols (dos columnas) · .seccion (salto de página antes) · .intro/.ancho (ocupa las dos columnas)
+    h1 (numerado automáticamente con la etiqueta) · h2 · h3 · h4 · h5 (rótulo rojo monoespaciado) · span.lvl (chip "NIVEL 3")
+    .resumen (4 datos clave) · .nota / .nota.roja / .nota.opcional · .caja (formato terminal) · .ejemplo · ol.pasos · .tt + table
+    .vineta (texto de ambientación) · .cita + cite · .emblema (imagen cuadrada flotante) · .arte
+    .grilla (dos bloques lado a lado) · .bloque (estadísticas) · .bloque.jefe (ancho completo, interior en 2 columnas)
+-->
+
+<!-- ============ TAPA ============ -->
+<section class="tapa">
+  <!-- Opcional: <img src="ruta/imagen.jpg" alt=""><div class="velo"></div> -->
+  <div class="marco"></div>
+  <div class="meta"><span>LA CABEZA // REGISTRO</span><span>REF. XXX-01</span></div>
+  <div class="titulo">
+    <div class="sobre">BESTIARIO</div>
+    <div class="grande">Título<br>en dos líneas</div>
+    <div class="barra"></div>
+    <div class="desc">Descripción de una o dos líneas, en tono de informe institucional.</div>
+  </div>
+  <div class="sello">Lema del grupo</div>
+  <div class="indice">
+    <div class="fila"><span class="num">EXP. 01</span><span class="nom">Primera sección</span><span class="res">Resumen breve</span></div>
+    <div class="fila"><span class="num">EXP. 02</span><span class="nom">Segunda sección</span><span class="res">Resumen breve</span></div>
+  </div>
+</section>
+
+<!-- ============ SECCIÓN DE TEXTO (dos columnas) ============ -->
+<section class="cols">
+<h1>Primera sección</h1>
+<div class="resumen">
+  <div><b>Dato 1</b><span>Valor</span></div>
+  <div><b>Dato 2</b><span>Valor</span></div>
+  <div><b>Dato 3</b><span>Valor</span></div>
+  <div><b>Dato 4</b><span>Valor</span></div>
+</div>
+<p class="vineta">Párrafo de ambientación en cursiva.</p>
+<h3>Subtítulo</h3>
+<p>Texto normal con <strong>negritas</strong>.</p>
+<ol class="pasos">
+<li>Primer paso.</li>
+<li>Segundo paso.</li>
+</ol>
+<div class="tt">Título de tabla</div>
+<table><thead><tr><th>Columna</th><th class="c">Valor</th></tr></thead><tbody>
+<tr><td>Fila</td><td class="c">1</td></tr>
+</tbody></table>
+<div class="nota roja">
+<h5>Regla o estado nuevo</h5>
+<p>Explicación breve.</p>
+</div>
+<div class="ejemplo">
+<h5>Ejemplo en mesa</h5>
+<p>Una situación concreta con números.</p>
+</div>
+</section>
+
+<!-- ============ SECCIÓN DE ENEMIGOS (grilla de bloques) ============ -->
+<section class="seccion">
+<h1>Segunda sección</h1>
+<p class="intro">Introducción opcional a lo ancho.</p>
+<div class="grilla">
+
+<div class="bloque">
+  <div class="cab"><div><div class="nombre">Nombre</div><div class="tipo">Humanoide mediano, neutral maligno</div></div><div class="vd">VD 1 · 200 PX</div></div>
+  <div class="lema">Una línea que define al enemigo.</div>
+  <div class="base"><div><b>CA</b><span>13</span></div><div><b>PG</b><span>27 (6d8)</span></div><div><b>VEL</b><span>30 pies</span></div></div>
+  <div class="attr"><div><b>FUE</b><span>10 (+0)</span></div><div><b>DES</b><span>14 (+2)</span></div><div><b>CON</b><span>10 (+0)</span></div><div><b>INT</b><span>12 (+1)</span></div><div><b>SAB</b><span>10 (+0)</span></div><div><b>CAR</b><span>10 (+0)</span></div></div>
+  <div class="datos"><b>Habilidades</b> Sigilo +4 · <b>Sentidos</b> Percepción pasiva 10 · <b>Idiomas</b> Común</div>
+  <h6>Rasgos</h6>
+  <p><b>Rasgo.</b> Descripción.</p>
+  <h6>Acciones</h6>
+  <p><b>Arma.</b> <em>Ataque cuerpo a cuerpo con arma:</em> +4 al ataque, alcance 5 pies. <em>Impacto:</em> 6 (1d8+2) cortante.</p>
+  <h6>Reacciones</h6>
+  <p><b>Reacción.</b> Descripción.</p>
+</div>
+
+<div class="ejemplo">
+<h5>Cómo jugarlos</h5>
+<p>Tácticas en dos o tres oraciones.</p>
+</div>
+
+</div>
+</section>
+
+<!-- ============ JEFE (bloque ancho) ============ -->
+<section class="cols seccion">
+<h1>El jefe</h1>
+<p class="intro">Quién es, en tres oraciones.</p>
+<div class="bloque jefe">
+  <div class="cab"><div><div class="nombre">Nombre, «Apodo»</div><div class="tipo">Tipo · Commander nivel N, Doctrina X</div></div><div class="vd">VD 4 · 1.100 PX</div></div>
+  <div class="lema">«Frase del jefe.»</div>
+  <div class="base"><div><b>CA</b><span>18</span></div><div><b>PG</b><span>66</span></div><div><b>VEL</b><span>30 pies</span></div><div><b>CD DE MANDO</b><span>15</span></div></div>
+  <div class="attr"><div><b>FUE</b><span>16 (+3)</span></div><div><b>DES</b><span>12 (+1)</span></div><div><b>CON</b><span>14 (+2)</span></div><div><b>INT</b><span>12 (+1)</span></div><div><b>SAB</b><span>12 (+1)</span></div><div><b>CAR</b><span>18 (+4)</span></div></div>
+  <div class="datos"><b>Salvaciones</b> SAB +4, CAR +7 · <b>Sentidos</b> Percepción pasiva 11</div>
+  <div class="interior">
+  <h6>Rasgos</h6>
+  <p><b>Rasgo.</b> Descripción.</p>
+  <h6>Acciones</h6>
+  <p><b>Arma.</b> Descripción.</p>
+  <h6>En combate</h6>
+  <p>Cómo pelea y qué hace cuando pierde.</p>
+  </div>
+</div>
+</section>
+
+</body>
+</html>

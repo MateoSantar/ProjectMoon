@@ -1,0 +1,9 @@
+{
+  "id": "terminal-claude",
+  "name": "Terminal y Claude",
+  "version": "0.2.0",
+  "minAppVersion": "1.5.0",
+  "description": "Terminal dentro de Obsidian para correr Claude Code y retomar conversaciones, más un chat con Claude sobre la nota abierta.",
+  "author": "MateoSantar",
+  "isDesktopOnly": true
+}

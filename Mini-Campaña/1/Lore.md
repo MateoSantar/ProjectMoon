@@ -1,0 +1,6 @@
+Actualmente forman parte de la oficina Light House, son fixers lv 9, son Una Plaga Urbana. Su Representante de Oficina es Kai (Mujer), una fixer de grado 6.
+
+Actualmente están en el [[Sector 12]].
+
+
+Recibieron un contrato de parte de un tercero a nombre de Orlando, al parecer esta siendo hostigado por un Sindicato pequeño local del sector 11 conocido como los Sangre de Silicio, un grupo transhumanista que se quieren hacer con los territorios de la tienda de Orlando, basicamente un grupo de artífices y lo que en su momento eran considerados humanos (constructos protipo) que parecen haberse ido del Sector 9, vuestro trabajo es dirigirse al lugar, recabar información y, en ultima instancia enfrentarse a los Sangre de Silicio. Recuerden y presten atención, la Corporacion que controla el Sector 11 en La Nueva Ciudad es Black knives, asi que cuidado de no meterse en problemas con ellos, los de arriba quieren que seamos lo mas discretos posibles. Despues de todo lo que ocurrió con El Incidente del Musico de Bremen, somos la ultima oficina les quedan. Como siempre, Alsto los esta esperando afuera para transportarlos al WARP Train. Mucha Suerte.

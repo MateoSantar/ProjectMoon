@@ -1,4 +1,6 @@
 {
-  "cssTheme": "80s Neon",
-  "nativeMenus": false
+  "cssTheme": "",
+  "nativeMenus": false,
+  "showRibbon": true,
+  "accentColor": ""
 }

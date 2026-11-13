@@ -4,17 +4,33 @@
     "type": "split",
     "children": [
       {
-        "id": "710124a73d9052b6",
+        "id": "3ace849c78b12468",
         "type": "tabs",
         "children": [
           {
-            "id": "59429abeecb37988",
+            "id": "d07db9805c4bb4ba",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Vista gráfica"
+              "type": "terminal-claude-terminal",
+              "state": {
+                "cwd": "C:\\Users\\Pc\\orca\\ProjectMoon",
+                "titulo": "Claude Code",
+                "env": null
+              },
+              "icon": "square-terminal",
+              "title": "Claude Code"
+            }
+          },
+          {
+            "id": "5bd99b0231b3fb12",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Mini-Campaña/1/Documentos/Enciclopedia de La Nueva Ciudad.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Enciclopedia de La Nueva Ciudad"
             }
           }
         ]
@@ -37,7 +53,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Explorador de archivos"
@@ -74,7 +92,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 383.5
   },
   "right": {
     "id": "7c75fa2cd6b07357",
@@ -137,6 +155,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Mini-Campaña/1/Videos/Informe - Contrato de Orlando.mp4",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -144,8 +163,19 @@
               "icon": "lucide-list",
               "title": "Esquema"
             }
+          },
+          {
+            "id": "9a4de2c474f65471",
+            "type": "leaf",
+            "state": {
+              "type": "terminal-claude-chat",
+              "state": {},
+              "icon": "bot",
+              "title": "Claude"
+            }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -160,57 +190,60 @@
       "canvas:Crear nuevo lienzo": false,
       "daily-notes:Abrir la nota de hoy": false,
       "templates:Insertar plantilla": false,
-      "command-palette:Abrir paleta de comandos": false
+      "command-palette:Abrir paleta de comandos": false,
+      "terminal-claude:Abrir terminal": false,
+      "terminal-claude:Retomar una conversación de Claude": false,
+      "terminal-claude:Chat con Claude": false
     }
   },
-  "active": "59429abeecb37988",
+  "active": "d07db9805c4bb4ba",
   "lastOpenFiles": [
-    "Sin título.md",
-    "Personajes/Enemigos/Nornerius Tenebrae.md",
-    "Personajes/Jugadores/Varek Ankonam.md",
-    "Personajes/Enemigos/Clan Shiroi Tori/Retlaw Shiro.md",
-    "Personajes/Enemigos/Clan Shiroi Tori/Aoi Tori.md",
-    "Personajes/Enemigos/Clan Shiroi Tori/Guerrero Rojo.md",
-    "Project Moon.md",
-    "Conceptos/Distorsión.md",
-    "Conceptos/E.G.O.md",
-    "Conceptos/La Cabeza.md",
-    "Conceptos/Singularidad.md",
-    "Conceptos/Sobrecarga de E.G.O.md",
-    "Conceptos/Wild Hunt.md",
-    "Imagenes/Dadinho.png",
-    "Personajes/Enemigos/Genericos/The Mind/Mayordomo Pícaro.md",
-    "Lugares/MoreGunSon.md",
-    "Personajes/Enemigos/Clan Shiroi Tori/Guerrero Azul.md",
-    "Sectores/Sector 3.md",
-    "Sin título.base",
-    "Sectores/Sector 1.md",
-    "Lugares/La Nueva Ciudad.md",
-    "Corps/Entropy Corp.md",
-    "Personajes/Jugadores/Kimi Morgunson.md",
-    "Personajes/Otros/Angelica.md",
-    "Personajes/Enemigos/La Bruja Gris.md",
-    "Sesiones/Sesion_1.md",
-    "Sesiones/Sesion_6.md",
-    "Sesiones/Sesion_4.md",
-    "Imagenes/WhiteNight.png",
-    "Imagenes/Angela Y Carmen.png",
-    "Sin título 1.base",
-    "Imagenes/Invitacion al Concierto de Luana.png",
-    "Imagenes/Yin Yang.png",
-    "Imagenes/The White Death.png",
-    "Imagenes/Shiroi Tori - Azul.png",
-    "Imagenes/Norberius Tenebrae.png",
-    "Imagenes/Dnd Skill Mod Chart.jpg",
-    "Imagenes/Shiroi Tori - Rojo.png",
-    "Imagenes/Sin nombre",
-    "Personajes/Enemigos/Clan Shiroi Tori",
-    "Personajes/Enemigos/El Puño",
-    "Sindicatos",
-    "Personajes/Enemigos/Genericos/Azarex",
-    "Templates",
-    "Anormalidades/Registros",
-    "Imagenes",
+    "Conceptos/Sweepers.md",
+    "Mini-Campaña/1/Documentos/Bestiario - Sweepers.pdf",
+    "Mini-Campaña/1/Documentos/Enciclopedia de La Nueva Ciudad.pdf",
+    "Corps/Nails & Hammer/Nails & Hammer.md",
+    "Corps/S Corp/S Corp.md",
+    "Corps/The Hand/The Hand.md",
+    "Corps/The Mind/The Mind.md",
+    "Corps/The Mind/The Mind.png",
+    "Mini-Campaña/1/Documentos/Ataque en Conjunto.pdf",
+    "Conceptos/sed6aTlXm",
+    "Conceptos/Ataque en Conjunto.md",
+    "Conceptos/Ataque en Conjunto.md.tmp.11876.7f1f66dc5444",
+    "Mini-Campaña/1/Sesión 1/Sesión 1 - Guion del máster.md",
+    "Mini-Campaña/1/Sesión 1/Sesión 1 - PNJ.md",
+    "Mini-Campaña/1/Sesión 1/Sesión 1 - Tablas.md",
+    "Mini-Campaña/1/Videos/La Nueva Ciudad.mp4",
+    "Mini-Campaña/1/Documentos/Mecánicas de La Nueva Ciudad.pdf",
+    "Mini-Campaña/1/Documentos/Archivo especial de E Corp (jugadores).pdf",
+    "Mini-Campaña/1/Documentos/Bestiario - Sangre de Silicio.pdf",
+    "Mini-Campaña/1/Videos/Informe - Contrato de Orlando.mp4",
+    "Mini-Campaña/1/Imagenes/Light House - Icono.png",
+    "Videos/Piloto - Pájaro Rojo.md",
+    "Videos/Biblia visual - Sinners.md",
+    "Anormalidades/Registros/T-02-91.md",
+    "Anormalidades/Registros/T-03-00.md",
+    "Anormalidades/Registros/F-02-99.md",
+    "Anormalidades/Registros/O-06-73.md",
+    "Anormalidades/Registros/F-01-36.md",
+    "Anormalidades/Registros/T-01-62.md",
+    "Anormalidades/Registros/O-03-15.md",
+    "Anormalidades/Registros/O-05-44.md",
+    "Anormalidades/Registros/F-04-23.md",
+    "Anormalidades/Registros/O-05-31.md",
+    "Anormalidades/Registros/T-04-12.md",
+    "Conceptos/Escena Simultánea.md",
+    "Conceptos/Commander.md",
+    "Conceptos/Choque.md",
+    "AGENTS.md",
+    "Corps/Entropy Corp/Entropy Corp.png",
+    "Corps/The Body/The Body.png",
+    "Corps/Nails & Hammer/Nails & Hammer.png",
+    "Corps/Black Knives/Black Knives.png",
+    "Corps/Black Judge/Black Judge.png",
+    "Corps/Green/Green.png",
+    "Corps/Transhumanism & Upgrade/Transhumanism & Upgrade.png",
+    "Corps/Third Eye/Third Eye.png",
     "Sin título.canvas",
     "Personajes/Sin título.canvas"
   ]
