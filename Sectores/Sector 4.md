@@ -7,7 +7,7 @@ Lema oficial = «La energía que mantiene encendida la ciudad.»
 |---|---|---|---|
 | Humanos, gnomos, semielfos | Muy alta: redes de energía, transporte por tubos, identificación por implante | Llanuras de centrales y torres de enfriamiento; niebla verdosa | Amable, burocrático |
 
-Lobotomy Corporation estudia Singularidades de todo tipo y genera la energía que vende a toda La Nueva Ciudad. Si una lámpara se enciende en el Sector 11 o en una cueva del 12, la energía salió de aquí. Su rostro público es **Angela**, que habla por los altoparlantes de todo el sector con voz serena. Nadie la vio nunca en persona. Angela es una inteligencia artificial, en violación directa de la Sexta Norma.
+Lobotomy Corporation estudia Singularidades de todo tipo y genera la energía que vende a toda La Nueva Ciudad. Si una lámpara se enciende en el Sector 11 o en una cueva del 12, la energía salió de aquí. Su rostro público es **Angela**, que habla por los altoparlantes de todo el sector con voz serena. Nadie la vio nunca en persona.
 
 ## El Nido
 El Nido es una ciudad de oficinas blancas alrededor de las torres de energía. Nunca se apaga: los empleados, a los que la corporación llama **agentes**, trabajan en turnos de doce horas y viven en complejos residenciales a pocos minutos de su puesto. El salario es alto, la atención médica es excelente y las cláusulas de confidencialidad son de por vida.

@@ -38,7 +38,7 @@ Todo en **español rioplatense**. Leé el `CLAUDE.md` del vault antes de escribi
   - El precio o la debilidad de su estilo de vida.
   - Cómo pelean.
   - Un **estado o mecánica propia** en una `.nota.roja`. Ejemplo: la Estática de Sangre de Silicio, −1 por carga a ataque y Choque. Que toque al Choque, las Órdenes o la Escena Simultánea.
-  - Inspiración y botín.
+  - Botín. **Nunca** una caja de «Inspiración»: no se nombran las fuentes (ni Project Moon, ni Limbus, ni Library of Ruina, ni otros juegos).
 - **Tropa:** bloques en `.grilla`, de a dos por fila. Cerrá con un `.ejemplo` "Cómo jugarlos".
 - **Élite / variantes:** bloques en `.grilla`. Dales un rasgo con **tabla d6** de color narrativo, por ejemplo frases residuales o piezas que se rompen. Esas tablas son lo que más vida da.
 - **Jefe:**

@@ -36,11 +36,97 @@ Fuera de los sectores: **Las Afueras** (sin supervisión de La Cabeza) y **S Cor
 ## Mini-campaña (`Mini-Campaña/1/`)
 
 - Los jugadores son fixers grado 9 de la oficina **Light House** (clasificada "Plaga Urbana"). Representante: **Kai** (mujer, fixer grado 6). Base: Sector 12. Ver `Mini-Campaña/1/Lore.md`.
+- **El Músico de Bremen** (año 6 d.F., Sector 12, parador «Bremen» sobre la Ruta 9): entidad que controlaba la mente de los seres conscientes con su música. Light House se encargó de él y quedó reducida a su sede principal (la del 12). **Kai fue la fixer principal** que lo enfrentó y por eso hoy es la representante. En material de jugadores no se la nombra: aparece como rumor («volvió una sola, caminando»).
 - Contrato actual: Orlando (tienda en el Sector 11) es hostigado por el sindicato **Sangre de Silicio** (artífices y constructos prototipo venidos del Sector 9); le atacaron la tienda y secuestraron a su hija. Black Knives controla el Sector 11: discreción. Alsto los lleva al WARP Train.
 - **Continuidad separada de la partida principal**: los eventos de `Sesiones/` NO ocurrieron (p. ej. Kromer no murió).
 - **Material para jugadores sin lore oculto**: no nombrar COGITO, las clases de Anormalidades (ZAYIN…ALEPH), que E Corp usaba Anormalidades, WhiteNight, La Bruja Gris ni el objetivo secreto de The Hand. El Pianista solo en un glitch esporádico. Angela sí puede insinuarse ("A█GEL█", "Yo lo recuerdo bien").
 - **Todo entregable va en `Mini-Campaña/1/`** (`Videos/`, `Imagenes/`, `Audio/`, guiones `.md`). Nunca carpetas nuevas en la raíz del vault. Excepción: emblemas de corps → `Corps/<Corp>/`.
 - Entregables actuales: `Videos/Informe - Contrato de Orlando.mp4` (Kai), `Videos/La Nueva Ciudad.mp4` (anuncio de La Cabeza narrado por Angela) y su `Guion - La Nueva Ciudad.md`.
+
+## Mundo: datos fijos (ya decididos)
+
+- **Mapa**: espiral de hexágonos como La Ciudad de Limbus Company, **no anillos**. S1 al centro; S2–S7 alrededor (S2 O, S3 NO, S4 NE, S5 E, S6 SE, S7 SO); S8–S12 segunda vuelta al norte. Fuera: Las Afueras.
+- **Normas de La Cabeza** (7). La **Séptima Norma** restringe las armas de fuego (como The Head en Project Moon): fabricar, vender o portar solo con licencia de La Cabeza; muy pocos talleres autorizados; **Lineamientos de fuego** (más calibre = cañón más corto, nada atraviesa acero ni muros, todo disparo se oye, prohibido investigar tecnología que los viole); balas a 5.000 ahn con impuesto; portar exige permiso de Black Judge aparte de la licencia de fixer (grado 6+, seguridad corporativa o contrato). Fabricar fuera de los Lineamientos: el taller y sus dueños desaparecen del Registro. Los personajes no fabrican armas de fuego ni balas.
+- La **Sexta Norma** prohíbe crear mentes artificiales: no se juzga, el laboratorio y su gente dejan de existir. Por eso **Angela siendo una IA es tabú**. Los forjados son personas convertidas, no mentes creadas (necesitan registro de Black Judge).
+- **Nido y Callejones**: cada sector tiene su Nido (centro corporativo) y sus Callejones (barrios pobres). Black Judge lleva el **Registro de Fixers** (licencias, grados, sanciones). 1 po = 1.000 ahn. Año 7 d.F.
+- **La Noche de los Callejones**: los **Sweepers** salen de **2:33 a 3:53**, solo en los Callejones (nunca en los Nidos), en tres oleadas (2:33 / 3:00 / 3:25). Puerta cerrada = a salvo. Nota: `Conceptos/Sweepers.md`.
+- **Niveles de amenaza** (para cualquier amenaza, no solo oficinas): Mito Urbano → Leyenda Urbana → Plaga Urbana → Pesadilla Urbana → Estrella de la Ciudad → Impuritas Civitatis.
+- **Nunca nombrar las inspiraciones** (Project Moon, Limbus Company, Library of Ruina, Lobotomy Corporation como juego, ni otros juegos o sistemas) en ningún documento, nota nueva ni PDF, ni siquiera en material del máster: nada de cajas «Inspiración», «Origen» o créditos. Las ideas se toman sin decir de dónde.
+- **Siempre censurado en material de jugadores** (franja `{{texto}}`): que Angela es una IA, **toda** mención de la Biblioteca/Librería, y lo restringido de los Sectores 1–3 (razas Aasimar/Vedalken y sus trasfondos solo con permiso del máster).
+
+**Distorsiones y La Voz**
+- **La Voz** es Carmen: le habla a quien está al borde (deseo sincero + golpe personal), solo esa persona la oye. Cálida, amable, insistente; nunca ordena ni miente, siempre pregunta. Darle la razón acerca a la **Distorsión**; negarla puede florecer en E.G.O. El nombre «Carmen» solo en material del máster.
+- Mecánica (copia del máster del Manual del Fixer): habla al entrar en Sobrecarga, en un Quiebre bajo la mitad de PG o ante un golpe narrativo (máx. 1 vez por sesión y PJ); cuesta 1 Punto de Escena y congela la ronda; medidor oculto **Eco 0–3**. Darle la razón: +1 Eco, ventaja en el Choque hasta el final del combate, Tensión a 0. Negarla: salvación de CAR CD 10/15/20 (éxito −1 Eco y Sobrecarga a 0; fallo: desventaja en salvaciones de SAB hasta descanso largo). Eco 3 + darle la razón = Distorsión (1 ronda intocable; un Quiebre provocado por aliados antes de su próximo turno la corta y deja Eco 2).
+- En el **manual de jugadores** La Voz es solo una página distorsionada: título «La Voz», texto del manual que se desarma, «No la escuches.» limpio y «Escuchala.» en rojo corrido debajo. Nada de reglas ni del nombre Carmen.
+- **En Las Afueras no ocurren Distorsiones.** Todo incidente va dentro de un sector.
+- En material de jugadores **nunca se dice «Distorsión»**: son «entidades de origen no determinado» del **Registro de incidentes** de La Cabeza (Enciclopedia, Parte 4). Cada ficha: apodo, sector, año, nivel de amenaza, hecho, saldo, explicación oficial (siempre falsa: laboratorio ilegal, gas, ruinas, «criatura de Las Afueras») y un testimonio. **Patrón oculto: siempre falta alguien** (la persona que se distorsionó no figura entre muertos ni detenidos; muchas veces la vieron «hablando sola»).
+- **La Segunda Noche** (IC-001, año 4 d.F., Sector 4, Distrito 4-17): primer **Impuritas Civitatis**. Apagón total de 9 h 12 min; una ventana encendida flotando donde no hay edificio; quien la miraba caminaba hacia ella. Origen: la señora del 14, que dejó una lámpara en la ventana los 762 días esperando a su hijo. Respuesta: **Black Judge y Nails & Hammer en alianza temporal** (el Acuerdo del 4-17; los purificadores entraron vendados), Lobotomy de testigo. Secuelas: los Sentados (Pabellón 17), la Noche del Cordón (aniversario), la Ordenanza 4-17 (prohibido dejar luz en ventanas; las familias lo hacen igual), los Vendados de Nails & Hammer.
+- Incidentes publicados: La Madre de las Cuevas (S12, año 2), El Último en Pie (S5, año 3), La Última Mano (S8, año 5), El Penitente (S10, año 5), El Músico de Bremen (S12, año 6) y 9 menores en tabla. Fuente: `C:\Users\Pc\craft\docs\enciclopedia\incidentes.py`.
+
+## Mecánicas de casa (fuente: notas de `Conceptos/`)
+
+**Choque** (`Conceptos/Choque.md`)
+- Reacción contra un ataque **cuerpo a cuerpo** (no distancia, conjuros, armas de fuego ni ataques de Orden).
+- Tirada enfrentada d20 + ataque, sin CA. Gana el atacante: daño normal. Gana el defensor: anula y devuelve el daño de su arma. Empate: nada.
+- **Aplastante** (gana por 5+ o 20 natural): +1 dado de daño. Con E.G.O: +2 y 1 punto de Sobrecarga.
+
+**Aturdimiento** (`Conceptos/Aturdimiento.md`)
+- Tensión: +1 por Choque o golpe perdido (+1 si es aplastante), por crítico o por Efecto de Conjunto recibido; Bloqueo ganado +1 al rival; Esquiva ganada −1; Recomponerse (acción) −2.
+- Umbral: PJ y enemigos 3 + comp.; tropa 3; jefe 5 + comp. y **umbrales de vida que decide el máster** (no fijarlos por defecto).
+- Quiebre: aturdido (5e) + Expuesto (+1 dado por impacto) hasta el final de su próximo turno; sin Choque, Órdenes ni Conjunto; Tensión a 0. Portador de E.G.O: +1 Sobrecarga. Primer quiebre de un jefe = Escena Simultánea gratis.
+
+**Técnicas** (`Conceptos/Técnicas.md`)
+- Ataque dividido en 2–4 **golpes** (no «monedas»): ATQ, BLQ, ESQ, ◆ irrompible; cada uno con daño y efecto propio. Reemplaza la acción de Atacar.
+- Se tira **un d20 por golpe, todos juntos**, y el jugador **reparte los resultados** entre los golpes. Sin Choque: cada golpe contra la CA. Con Choque: reparte primero el defensor y después el atacante; par contra par; golpe perdido = 1 Tensión; los golpes sin rival impactan solos.
+
+**Escena Simultánea** (`Conceptos/Escena Simultánea.md`)
+- **Puntos de Escena** del máster por combate: 1 normal, 2 jefe, 3 final. Se gasta 1 al final del turno de cualquier criatura (¡Respondan! del Commander inicia una gratis).
+- Se congela la ronda, cada uno declara en secreto una acción (atacar, mover ½, proteger, acción simple), se revela y se resuelve en paralelo. Ataque mutuo cuerpo a cuerpo = Choque. No gasta acciones ni reacciones normales.
+
+**Ataque en Conjunto** (`Conceptos/Ataque en Conjunto.md`)
+- Etiqueta **Conjunto (X)** + un **Efecto de Conjunto** propio. Hasta 2 compañeros válidos gastan su reacción.
+- Con Choque: +2 por compañero (máx. +4); gana el atacante = daño + Efecto. Sin Choque: cada compañero ataca después (no se puede chocar); principal + 1 compañero impactan = Efecto.
+- 1 vez por ronda por grupo; uno por Multiataque; las Órdenes no lo activan; en Escena Simultánea no gasta reacciones. Opcional: Sincronía (3 pilas → crítico 19–20).
+
+**Commander** (`Conceptos/Commander.md`): clase de enemigo/jefe
+- d10, CD de Mando = 8 + comp. + CAR. Órdenes por ronda 1/2/3 (niveles 1/10/17). Alcance 30–120 pies.
+- **Orden Exaltada**: al impactar, un aliado ataca con su reacción sin oposición (no se puede chocar).
+- Doctrinas: Señor de la Guerra, Estratega, Cabecilla, Mariscal Corporativo. Dados de Tormenta. Un jefe de facción con aliados casi siempre es Commander.
+
+**E.G.O y Sobrecarga** (`Conceptos/E.G.O.md`, `Conceptos/Sobrecarga de E.G.O.md`)
+- 1 uso por ronda; efectos duraderos no se repiten hasta que terminan. Normalmente se encuentra en las ruinas de E Corp (Hallado); el Manifestado es rarísimo.
+- Puntos de Sobrecarga 1/2/3 → dificultad 10/15/20, 1d20 sin modificadores. En Sobrecarga el máster ordena una acción.
+
+**Estados propios**
+- **Estática** (Sangre de Silicio): hasta 3 cargas, −1 por carga a ataque y Choque, pierde 1 por turno, acción para descargarse.
+- **Enganchado** (Sweepers): por un impacto que supera la CA por 5+ o por perder un Choque contra un Sweeper. Apresado, −2 al Choque contra Sweepers, objetivo de Extraer combustible.
+- **Implacable** (rasgo de Sweeper): pierde el Choque y aun así hiere a la mitad.
+- Regla de diseño: todo estado o rasgo nuevo debería tocar el **Choque**, las **Órdenes** o la **Escena Simultánea**.
+
+**Manual del Fixer** (creación de personajes, reglas propias)
+- 18 razas con linajes de sector, 17 trasfondos, 13 subclases (una por clase: Protesista, Senda del Coliseo, Colegio de la Ficha, El Contrato, Dominio del Aliento, Círculo de las Ruinas, Guía de Las Afueras, Fixer de Oficina, Los 762 Días, Doctrina del Cuerpo Arcano, Camino del Clavo, Juramento de la Toga Negra, Cuchillo).
+- **Armas de fuego**: no permiten Choque; cada bala cuesta 5.000 ahn; permiso de portación 300.000 ahn/año; nunca ignoran cobertura completa; sin silenciadores (Séptima Norma). La licencia de fixer no alcanza para portarlas.
+- **Armas de Workshop**: arma base + mecanismo con cargas (se recuperan en descanso largo o en un taller).
+- **Prótesis**: de grado civil (sin límite) o de combate (máximo 1 + mod. CON).
+- Nivel ↔ grado de referencia: 1–2 grado 9 … 17–18 grado 1, 19–20 Color (el grado lo otorga el Registro).
+
+## Documentos de la mini-campaña (`Mini-Campaña/1/Documentos/`)
+
+Se hacen con la skill `hojas-nueva-ciudad` (estilo "expediente de La Cabeza"); fuentes en `C:\Users\Pc\craft\docs\<nombre>\`. Lista y cómo regenerar cada uno: `.claude/skills/hojas-nueva-ciudad/references/mecanicas-casa.md`.
+- Enciclopedia de La Nueva Ciudad, Manual del Fixer (+ copia del máster), Mecánicas de La Nueva Ciudad, Ataque en Conjunto, Commander, Equipamiento E.G.O, Bestiarios (Sangre de Silicio, Sweepers), Registros y Archivo de E Corp.
+- Documentos de antes de La Fuga: siempre muy deteriorados (`registros-ecorp/danar.py`).
+- **Manual del Fixer**: `C:\Users\Pc\craft\docs\manual\` → `python gen.py --master` + build `--nombre manual_master`, después `python gen.py` + build `--nombre manual` (comparten `cuerpo.html`). La Voz está en `cap_voz.py` (página distorsionada para los dos, mecánica solo con `--master`); su fondo glicheado lo genera `fondo_voz.py`.
+- **Enciclopedia**: `C:\Users\Pc\craft\docs\enciclopedia\` → `python gen.py` + build `--nombre enciclopedia`. Partes: 1 Vida en la Ciudad, 2 Razas y orígenes, 3 Sectores, **4 Incidentes** (`incidentes.py`), 5 Las Afueras.
+- Build: `python .claude/skills/hojas-nueva-ciudad/scripts/build.py <carpeta> --nombre <x>`; mirar siempre `previa/pag_NN.png` antes de entregar.
+
+**Estilos de página especiales** (además del expediente normal)
+- **Página distorsionada** (La Voz): página completa sin encabezado real (`page:portada`), fondo glicheado generado con PIL (cortes horizontales, bloques corridos, separación RGB, estática, barrido, viñeta), texto que se corrompe con █▓▒░ de forma creciente y determinística (semilla fija), renglones corridos con fantasma rojo, encabezado y pie rotos («PÁG. ▒▒ / ▒▒»). El texto clave queda legible.
+- **Página de alerta Impuritas**: franjas de peligro diagonales rojo/negro arriba y abajo con texto («ALERTA // IMPURITAS CIVITATIS», «NO MIRAR // NO ACERCARSE // NO DIFUNDIR»), símbolos de peligro propios en SVG (triángulos rojos: «!», ventana encendida, ojo tachado, puerta), escala de amenaza de 6 segmentos con el último rayado, tabla de datos, esquema SVG del perímetro, protocolo en recuadro rojo, testimonio. Una hoja por cara del incidente (hecho / secuelas).
+- **Fichas de incidente**: tarjeta con borde según nivel (oro → carmesí), barra de escala de amenaza, «Saldo» y «Explicación oficial» en rótulos mono rojos, testimonio como recorte.
+
+**Entrega y Drive**
+- Ver el PDF con el usuario **antes** de subir. Los PDF finales van a `Mini-Campaña/1/Documentos/` en calidad completa.
+- Drive: carpeta **ROL** (`18jtTjxUvOqKyUmnbV7ZweSroFxqVG3zs`), **solo material de jugadores** (nunca copias del máster). El conector rechaza más de ~7 MB: achicar con `.claude/skills/hojas-nueva-ciudad/scripts/comprimir_drive.py entrada.pdf salida.pdf [--lado 1200 --calidad 62]` (aplana imágenes con transparencia; no usar `rewrite_images` de pymupdf, rompe patrones). Subir desde el scratchpad con referencia `sha256:<hash>:<ruta>`. El conector no reemplaza archivos: sube uno nuevo y el viejo queda duplicado.
 
 ## Pipeline de producción
 
@@ -51,7 +137,12 @@ Fuera de los sectores: **Las Afueras** (sin supervisión de La Cabeza) y **S Cor
 - Tiempos por palabra: Whisper (`faster-whisper` small) → usar el texto del guion para subtítulos y Whisper solo para tiempos.
 
 **Imágenes (ComfyUI, skill `imagenes-comfyui-photocraft`)**
-- Emblemas de corps: medallón siniestro de hierro ennegrecido y oro oxidado con brillo rojo, fondo negro, `realista`, semilla `3207426129`; poner el símbolo al principio del prompt y "gem, red orb" en el negativo para que no salga una gema genérica. Cerrar ComfyUI al terminar.
+- **Tres modelos, cada uno para lo suyo (no borrar ninguno)**, todos en `E:\ComfyUI-modelos\`:
+  - **RealVisXL** (`realista`) → **emblemas de corps**: medallón siniestro de hierro ennegrecido y oro oxidado con brillo rojo, fondo negro, semilla `3207426129`; poner el símbolo al principio del prompt y "gem, red orb" en el negativo para que no salga una gema genérica. Los prompts originales están en los metadatos de `C:\Users\Pc\craft\in\corp_*_oscuro-3207426129.png`. Se probó Z-Image y el usuario prefirió los actuales.
+  - **Animagine XL** (`anime`) → **chibis** sin cara, traje negro y corbata roja (receta en la memoria `ilustraciones-chibi`). Se probó Z-Image y el usuario prefirió los actuales.
+  - **Z-Image Turbo** (NVFP4, para la RTX 5060 de 8 GB) → **escenas e ilustraciones realistas**. Script: `python C:\Users\Pc\ComfyUI-claude\zimage.py "prompt" --nombre x --ancho --alto --semilla` (8 pasos, cfg 1, ~33 s). Sin negativo: describir en positivo. Sigue prompts largos y escenas con varias figuras mucho mejor que RealVisXL.
+- Imagen para un PDF: generar con la proporción del hueco (ej. 1664×640 para una franja ancha) y retocar con PIL: apagar lo que contradiga la escena, dar luz para que las siluetas se recorten y, si es material «de archivo», glitch moderado (cortes, color corrido, barrido, grano) **sin tocar el foco** de la imagen. Mirar siempre el resultado en la página.
+- Si ComfyUI se cae (errores de conexión 10061), relanzarlo con `Start-Process ... main.py --listen 127.0.0.1` y esperar `/system_stats`. Cerrar ComfyUI al terminar.
 - Paleta del mundo: negro, carmesí profundo (#d0262c / #8e1b1b), oro oxidado (#9c7a35), hueso (#d6cbb6). Tono oscuro y siniestro.
 
 **Video (ArtCraft: EffectCraft + FilmCraft, sin Remotion)**
