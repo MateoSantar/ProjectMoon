@@ -38,7 +38,7 @@ Una de las tantas cobradoras de [[Black Knives]] en la zona.
 
 - **Quiere:** que el sector siga tranquilo y que todo el que hace negocios ahí pague algo.
 - **Cómo habla:** amable, demasiado. Sabe el nombre de cada uno antes de que se lo digan.
-- **Sabe:** que Sangre de Silicio está creciendo y que eso a Black Knives no le gusta. **No lo va a decir.** Si los fixers le sacan el tema (Perspicacia CD 14), notan que no le molesta que alguien les haga el trabajo sucio.
+- **Sabe:** que Sangre de Silicio está creciendo y que eso a Black Knives no le gusta. **No lo va a decir.** Si los fixers le sacan el tema (Perspicacia CD 15), notan que no le molesta que alguien les haga el trabajo sucio.
 - **Si el Ruido llega a 5:** cobra la multa con una sonrisa.
 - **Frase:** «Nadie les prohíbe nada. Solo les recuerdo que todo tiene un precio.»
 - **Si pelean contra ella:** no pelea. Se va. El Ruido pasa a 6.
@@ -60,7 +60,7 @@ Compra y vende prótesis usadas en un puesto lleno de manos colgadas.
 - **Frase:** «Esta mano estuvo en un relojero. O en un carnicero. Para el caso es lo mismo.»
 
 ## La patrulla de cobro
-Cortacadenas + 3 Remachados (ver `Documentos/Bestiario - Sangre de Silicio.pdf`).
+Garra (Cortacadenas veterano) + 4 Remachados. Para nivel 5 usá las estadísticas del final de [[Sesión 1 - Guion del máster]], no las del bestiario.
 
-- **El Cortacadenas** *(sugerencia de nombre: Garra)* habla por los cuatro. Le debe dinero a alguien y se nota.
+- **Garra, el Cortacadenas** *(sugerencia de nombre)* habla por los cinco. Le debe dinero a alguien y se nota.
 - **Los Remachados** obedecen, pero miran al Cortacadenas antes de cada movimiento.

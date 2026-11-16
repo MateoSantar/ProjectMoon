@@ -15,7 +15,7 @@ Todo en **español rioplatense**. Leé el `CLAUDE.md` del vault antes de escribi
    - Leé las notas del vault que correspondan (`Conceptos/`, `Personajes/Enemigos/`, `Sindicatos/`, `Corps/`, `Mini-Campaña/1/Lore.md`).
    - Leé `references/mecanicas-casa.md` para que lo nuevo interactúe con Choque, Escena Simultánea, Commander y E.G.O.
    - Si el usuario nombra una inspiración de Project Moon (un sindicato de Library of Ruina, un personaje de Limbus Company), buscala en la web (libraryofruina.wiki.gg, limbuscompany.wiki.gg) y tomá la **idea**, no la copies: nombres, números y textos propios.
-2. **Preguntar solo lo que cambia el resultado.** Para qué nivel de grupo es, si es para jugadores o solo para el máster. Si no está claro y hay un default razonable (mini-campaña: 4 fixers grado 9, niveles 1–3), usalo y decilo.
+2. **Preguntar solo lo que cambia el resultado.** Para qué nivel de grupo es, si es para jugadores o solo para el máster. Si no está claro y hay un default razonable (mini-campaña: 4 fixers de **nivel 5**, grado 9 en el Registro; umbrales del grupo en PX ajustados: medio 2.000, difícil 3.000, mortal 4.400), usalo y decilo.
 3. **Escribir el contenido.** Copiá `assets/plantilla.html` como `cuerpo.html` en una carpeta de trabajo nueva: `C:\Users\Pc\craft\docs\<nombre>\`. Reemplazá los textos y borrá los componentes que no uses. La plantilla lista todos los componentes en un comentario.
 4. **Generar el PDF:**
    ```
