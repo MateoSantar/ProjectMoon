@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="theme-color" content="#0a0d0e">
+  <meta name="robots" content="noindex">
+  <title>Pulso</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='none' stroke='%23cfd4d6' stroke-width='3'/%3E%3Cpath d='M19 3 L13 17 h6 l-6 12' stroke='%23cfd4d6' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="chat.css">
+</head>
+<body>
+  <!-- candado -->
+  <section class="candado" id="candado">
+    <div class="candado-caja">
+      <svg class="sigilo" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="24" fill="none" stroke="currentColor" stroke-width="5"/><path d="M38 4 L26 34 h12 l-12 26" stroke="currentColor" stroke-width="5" fill="none" stroke-linejoin="round"/></svg>
+      <p class="app">PULSO · canal cifrado</p>
+      <h1>Este canal es privado</h1>
+      <p class="candado-texto">Ingresá el código para descifrar el historial.</p>
+      <form id="form-codigo" autocomplete="off">
+        <label class="sr" for="codigo">Código</label>
+        <input id="codigo" name="codigo" type="text" inputmode="text" autocapitalize="characters" spellcheck="false" maxlength="24" placeholder="· · · · · ·">
+        <button type="submit">Descifrar</button>
+      </form>
+      <p class="candado-eco" id="candado-eco" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- chat -->
+  <section class="chat" id="chat" hidden>
+    <header class="chat-barra">
+      <button class="chat-grupo" id="btn-info" type="button" aria-label="Información del grupo">
+        <span class="avatares" id="avatares"></span>
+        <span class="chat-titulos">
+          <b id="nombre-grupo">—</b>
+          <small id="sub-grupo"></small>
+        </span>
+      </button>
+      <button class="icono" id="btn-codigo" type="button" aria-label="Ingresar otro código" title="Ingresar otro código">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 14a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm5.6-4H22v4h-2v3h-3v-3h-4.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </header>
+    <div class="fijado" id="fijado" hidden></div>
+    <main class="mensajes" id="mensajes" aria-live="polite"></main>
+    <footer class="chat-pie">
+      <div class="campo-falso" aria-hidden="true">Solo lectura · no sos miembro de este grupo</div>
+    </footer>
+  </section>
+
+  <!-- info del grupo -->
+  <div class="hoja-info" id="hoja-info" hidden>
+    <div class="hoja-info-caja" role="dialog" aria-modal="true" aria-labelledby="info-titulo">
+      <h2 id="info-titulo">Miembros</h2>
+      <ul id="lista-miembros"></ul>
+      <p class="partes" id="partes"></p>
+      <button type="button" class="cerrar" id="cerrar-info">Cerrar</button>
+    </div>
+  </div>
+
+  <!-- otro código -->
+  <div class="hoja-info" id="hoja-codigo" hidden>
+    <form class="hoja-info-caja" id="form-codigo-2" autocomplete="off">
+      <h2>Otro código</h2>
+      <p class="candado-texto">Cada código descifra otra parte del historial.</p>
+      <label class="sr" for="codigo-2">Código</label>
+      <input id="codigo-2" type="text" autocapitalize="characters" spellcheck="false" maxlength="24" placeholder="· · · · · ·">
+      <p class="candado-eco" id="candado-eco-2" aria-live="polite"></p>
+      <div class="fila-botones">
+        <button type="button" class="cerrar" id="cerrar-codigo">Cancelar</button>
+        <button type="submit">Descifrar</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="chat.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "orden": 1,
+  "nombre": "La semana",
+  "grupo": "COBRO JUEVES",
+  "miembros": [
+    { "id": "dinamo", "nombre": "Dínamo", "rol": "admin", "estado": "la carne es debilidad", "color": "#cfd4d6" },
+    { "id": "arco", "nombre": "Arco", "rol": "taller", "estado": "si no contesto, no entren", "color": "#4fc3d9" },
+    { "id": "garra", "nombre": "Garra", "rol": "cobro", "estado": "pago lo que debo cuando me paguen", "color": "#e0893a" },
+    { "id": "tornillo", "nombre": "Tornillo", "rol": "", "estado": "🦾 (pronto)", "color": "#a3d35c" }
+  ],
+  "mensajes": [
+    { "dia": "Lunes" },
+    { "de": "arco", "hora": "22:10", "texto": "Necesito más celda húmeda. Si no llega, los hermanos bajan de carga en dos días." },
+    { "de": "dinamo", "hora": "22:14", "voz": "0:09", "texto": "[estática] compren por cajón. no regateen. que se note que pagamos." },
+    { "de": "garra", "hora": "22:15", "texto": "con que plata. a mi todavia no me pagaron lo de la cuadra de los tanques" },
+    { "de": "dinamo", "hora": "22:15", "texto": "garra. vos cobrás cuando la cuadra firme." },
+    { "de": "tornillo", "hora": "22:17", "texto": "el chatarrero del mercado viejo tiene cajones!! lo vi hoy" },
+    { "de": "arco", "hora": "22:19", "texto": "Mosca. Le vende a cualquiera. Que los deje en la puerta de carga del mercado viejo, como siempre. Nadie entra por adelante." },
+    { "dia": "Martes" },
+    { "de": "garra", "hora": "19:02", "texto": "el de los repuestos no quiere firmar. ni vender. barre y no dice nada" },
+    { "de": "dinamo", "hora": "19:30", "texto": "entonces nos llevamos algo que quiera más que la cuadra." },
+    { "de": "tornillo", "hora": "19:31", "texto": "que cosa" },
+    { "de": "tornillo", "hora": "19:44", "texto": "??" },
+    { "dia": "Miércoles" },
+    { "de": "dinamo", "hora": "23:58", "texto": "la nota ya está. el jueves pasan a buscar la firma. garra y cuatro." },
+    { "sistema": "Garra cambió el nombre del grupo a «COBRO JUEVES»" },
+    { "de": "garra", "hora": "23:59", "texto": "si firma me pagan. si no firma tambien me pagan. no?" },
+    { "dia": "Jueves" },
+    { "de": "dinamo", "hora": "00:01", "texto": "dormí, garra." }
+  ]
+}

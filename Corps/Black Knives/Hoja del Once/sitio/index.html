@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#08090a">
+  <title>Hoja del Once · El diario del Sector 11</title>
+  <link rel="icon" type="image/png" href="img/emblema.png">
+  <link rel="preload" href="fuentes/hoja-led.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Ir a las noticias</a>
+
+  <div class="envoltura">
+    <div class="barra-sup">
+      <span id="edicion"></span>
+      <span class="reloj" id="reloj" aria-label="Hora local"></span>
+      <span class="estado-noche" id="estado-noche"></span>
+    </div>
+
+    <header class="letrero">
+      <img class="emblema" src="img/emblema.png" alt="Emblema de Black Knives: tres dagas en un anillo" width="72" height="72">
+      <div class="letrero-texto">
+        <p class="letrero-sub"><span>Publicación de Black Knives</span><span>Sector 11</span></p>
+        <h1 class="titulo-diario"><a href="#/" class="led">HOJA DEL ONCE</a></h1>
+        <p class="letrero-sub"><span id="lema"></span></p>
+      </div>
+    </header>
+
+    <div class="marquesina" aria-label="Cotizaciones de criptos">
+      <div class="marquesina-pista" id="cinta"></div>
+    </div>
+
+    <nav class="secciones" id="secciones" aria-label="Secciones"></nav>
+
+    <p class="aviso"><span id="aviso"></span></p>
+
+    <main id="contenido" class="contenido" tabindex="-1"></main>
+
+    <footer class="pie">
+      <div class="pie-costumbres">
+        <h2 class="rot"><span>Costumbres del Once</span></h2>
+        <ul>
+          <li>Nadie pregunta de dónde venís. Todos preguntan cuánto tenés.</li>
+          <li>Un trato se cierra cortando la misma moneda en dos.</li>
+          <li>Pagar el filo a tiempo es la única forma de honradez que se respeta.</li>
+          <li>La jerga cambia cada pocos meses. Hablar con la vieja te delata.</li>
+        </ul>
+      </div>
+      <div class="pie-moneda">
+        <button class="moneda" id="moneda" type="button" tabindex="-1" aria-hidden="true">
+          <svg viewBox="0 0 100 100" class="moneda-mitad izq" aria-hidden="true"><use href="#svg-moneda"/></svg>
+          <svg viewBox="0 0 100 100" class="moneda-mitad der" aria-hidden="true"><use href="#svg-moneda"/></svg>
+          <span class="moneda-tajo" id="moneda-tajo"></span>
+        </button>
+      </div>
+      <p class="pie-legal">La Hoja del Once es publicada por Black Knives. Todo lo que se lee acá tiene un precio. Este ejemplar ya lo pagó alguien.</p>
+    </footer>
+  </div>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="svg-moneda" viewBox="0 0 100 100">
+        <circle cx="50" cy="50" r="46" fill="#120d06" stroke="var(--led)" stroke-width="3"/>
+        <circle cx="50" cy="50" r="38" fill="none" stroke="var(--led)" stroke-width="1.2" stroke-dasharray="2 3" opacity=".7"/>
+        <text x="50" y="63" text-anchor="middle" font-family="hoja-led, monospace" font-size="36" fill="var(--led)">11</text>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="puerta" id="puerta" hidden>
+    <form class="puerta-caja" id="puerta-form" autocomplete="off">
+      <p class="puerta-voz">Del otro lado de la moneda hay una puerta. Alguien habla bajo.</p>
+      <label for="puerta-resp" class="puerta-pregunta led">¿DE DÓNDE VENÍS?</label>
+      <input id="puerta-resp" name="r" type="text" maxlength="40" spellcheck="false" autocapitalize="off">
+      <p class="puerta-eco" id="puerta-eco" aria-live="polite"></p>
+      <div class="puerta-botones">
+        <button type="button" class="btn-sec" id="puerta-irse">Irse</button>
+        <button type="submit" class="btn">Golpear</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="noticias.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

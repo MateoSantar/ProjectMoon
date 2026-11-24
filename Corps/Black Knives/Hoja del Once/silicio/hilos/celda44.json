@@ -1,0 +1,29 @@
+{
+  "orden": 2,
+  "nombre": "El taller",
+  "miembros": [
+    { "id": "h3", "nombre": "H-3", "rol": "sin permisos", "estado": "", "color": "#6c7a80" }
+  ],
+  "fijado": { "de": "dinamo", "texto": "garra: cobro, con tornillo y los remachados. arco: taller y hermanos. el ariete no sale salvo que yo diga. nadie toca el fondo." },
+  "mensajes": [
+    { "dia": "Martes" },
+    { "de": "arco", "hora": "14:20", "texto": "Para los nuevos que entraron ayer, así se llega:" },
+    { "de": "arco", "hora": "14:20", "ubicacion": "Mercado viejo de las antenas · nivel −1", "detalle": "Entrada por la puerta de carga" },
+    { "de": "arco", "hora": "14:21", "croquis": true },
+    { "de": "arco", "hora": "14:22", "texto": "Tres golpes, pausa, uno. Si no contesto, no entren. Si contesta otro, tampoco." },
+    { "de": "dinamo", "hora": "14:40", "texto": "fijé quién hace qué. léanlo." },
+    { "de": "tornillo", "hora": "15:03", "texto": "arco cuando me ponen el otro brazo" },
+    { "de": "arco", "hora": "15:10", "texto": "Cuando haya celda. Los hermanos primero." },
+    { "de": "tornillo", "hora": "15:11", "texto": "ok" },
+    { "de": "tornillo", "hora": "15:12", "texto": "los hermanos estan parados en el fondo con los ojos abiertos. no me gusta pasar por ahi" },
+    { "de": "arco", "hora": "15:15", "texto": "Están apagados. Si alguno te habla, no le contestes. No es con vos." },
+    { "de": "h3", "hora": "15:15", "texto": "mamá ya llegué" },
+    { "sistema": "H-3 no tiene permiso para escribir en este grupo." },
+    { "de": "tornillo", "hora": "15:16", "texto": "arco" },
+    { "de": "tornillo", "hora": "15:16", "texto": "ARCO" },
+    { "de": "arco", "hora": "15:20", "texto": "Ya lo desconecté de la red. Pasa a veces." },
+    { "dia": "Jueves" },
+    { "de": "garra", "hora": "08:05", "texto": "la chica come poco" },
+    { "de": "dinamo", "hora": "08:07", "texto": "la carne come. que coma. y que nadie le hable." }
+  ]
+}

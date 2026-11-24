@@ -1,0 +1,20 @@
+{
+  "orden": 3,
+  "nombre": "Jueves",
+  "miembros": [],
+  "mensajes": [
+    { "dia": "Jueves" },
+    { "de": "tornillo", "hora": "11:20", "texto": "bajaron unos fixers del warp jajaja tienen credenciales de plastico" },
+    { "de": "garra", "hora": "11:24", "texto": "y?" },
+    { "de": "tornillo", "hora": "11:24", "texto": "nada. raros" },
+    { "de": "dinamo", "hora": "11:31", "texto": "no son nadie. sigan con lo de hoy." },
+    { "de": "garra", "hora": "16:05", "texto": "salimos para lo de orlando" },
+    { "de": "arco", "hora": "17:40", "texto": "Garra, contestá." },
+    { "de": "arco", "hora": "17:52", "texto": "Tornillo.", "fallo": true },
+    { "de": "arco", "hora": "17:53", "texto": "Dínamo, la patrulla no volvió.", "fallo": false },
+    { "de": "dinamo", "hora": "18:01", "voz": "0:14", "texto": "[estática] cierren la puerta de carga. despierten a dos hermanos. el ariete al pie de la escalera. si bajan, que bajen." },
+    { "de": "dinamo", "hora": "18:02", "texto": "y muevan la carne al fondo del fondo." },
+    { "de": "arco", "hora": "18:03", "texto": "Hecho." },
+    { "escribiendo": "dinamo" }
+  ]
+}
