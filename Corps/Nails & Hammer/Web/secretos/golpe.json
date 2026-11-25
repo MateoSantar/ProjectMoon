@@ -1,0 +1,6 @@
+{
+  "_nota": "Ritmos que dan vuelta la hoja en «El yunque». Cada número es una tanda de golpes; las tandas se separan con una pausa. Se escriben con espacios: «3 2 6». Después de editar, corré: python secretos/sellar.py",
+  "ritmos": {
+    "3 2 6": "La hoja se da vuelta sola. Del otro lado alguien escribió en lápiz."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "_nota": "Dorso de la hoja 361, escrito en lápiz por la red de la Liebre. Solo se ve después de golpear el ritmo en «El yunque». Después de editar, corré: python secretos/sellar.py",
+  "titulo": "Si sabés golpear, leé.",
+  "bloques": [
+    { "t": "Martes y viernes, después de la misa: Calle Seis, puerta sin cartel. Pedí una capucha «de talle largo». Si te preguntan para quién, decí que para tu tío." },
+    { "t": "Salida: tren de carga de las 04:10 al Once, último vagón de chatarra. Desde la semana 42 lo revisan en el andén. Se sube en la curva del Riel, donde frena." },
+    { "t": "Nunca subas desde el Andén 0. De ahí salen los derivados del Control de Hierro. No sabemos adónde van. Volvieron dos clavos. Ninguna persona.", "fuerte": true },
+    { "t": "Los clavos sin dibujo los forja O. en la Fundición 3.", "tachado": true },
+    { "t": "Tomé Arrieta está con nosotros. Que no lo busquen." },
+    { "t": "A los Vidal de la Calle Seis no los señaló nadie de afuera. Cuidado con quién reza al lado tuyo." },
+    { "t": "En el Once no le pidas nada a Black Knives: cobran por pasar y cobran por callar. Preguntá en el Canal por la sastrera." },
+    { "t": "Desde que el sindicato del rayo se instaló al sur del Once, dos de los nuestros no llegaron a la sastrera. Uno tenía una mano de metal." },
+    { "t": "Necesitamos escolta: familia de cuatro, martes, del Callejón Sur a la curva del Riel antes de las 04:10. Pagamos 60.000 ahn y lo que el Once nos deba. Si sos fixer, dejá un clavo sin grabar en el atrio y te encontramos.", "fuerte": true }
+  ],
+  "firma": "— la Liebre",
+  "posdata": "Devolvé la hoja doblada, como todos.",
+  "dibujo": "<svg viewBox='0 0 120 90' aria-hidden='true'><g fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><path d='M20 70c-6-14 4-30 22-32 10-1 20 2 28 8 6-6 14-7 20-3 6 4 7 12 2 17-3 3-8 4-12 3'/><path d='M80 63c2 5-1 9-7 9H28c-6 0-9-1-8-2'/><path d='M82 43c-2-10 0-24 6-34 3 8 2 22-2 33'/><path d='M76 44c-6-9-8-22-5-33 5 7 8 20 7 32'/><path d='M89 52h.1'/><path d='M96 57l6 1M96 59l5 3'/><path d='M36 72c-2 4-6 6-10 5M58 72c0 3 3 5 7 5'/><path d='M18 60c-5-1-8 2-7 6'/></g></svg>"
+}

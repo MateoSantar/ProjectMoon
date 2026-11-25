@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lobotomy Corp · Propuestas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;800&family=IBM+Plex+Mono:wght@400;600&family=Libre+Barcode+39&family=Barlow+Condensed:wght@500;600;700&family=Share+Tech+Mono&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,800;1,9..144,500&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap">
+<style>
+/* ======================================================================
+   Herramienta de comparación (neutral)
+   ====================================================================== */
+:root { --ui-bg: #1b1d1f; --ui-panel: #232629; --ui-borde: #34383c; --ui-fg: #e6e8ea; --ui-tenue: #9aa1a7; --ui-acento: #e8b04a; color-scheme: dark; }
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--ui-bg); color: var(--ui-fg); font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; overflow-x: hidden; }
+.barra { position: sticky; top: 0; z-index: 50; background: rgba(27,29,31,.96); border-bottom: 1px solid var(--ui-borde); padding: 10px 16px; display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; }
+.barra h1 { font-size: 15px; margin: 0; font-weight: 650; }
+.barra h1 small { color: var(--ui-tenue); font-weight: 400; }
+.grupo { display: flex; gap: 4px; flex-wrap: wrap; }
+.grupo button { font: inherit; color: var(--ui-tenue); background: var(--ui-panel); border: 1px solid var(--ui-borde); padding: 7px 11px; border-radius: 8px; cursor: pointer; }
+.grupo button[aria-pressed="true"] { color: #1b1d1f; background: var(--ui-acento); border-color: var(--ui-acento); font-weight: 650; }
+.grupo button:focus-visible { outline: 2px solid var(--ui-acento); outline-offset: 2px; }
+.ficha { padding: 18px 16px 6px; display: grid; gap: 14px 28px; grid-template-columns: minmax(0, 1fr); max-width: 1320px; margin: 0 auto; }
+@media (min-width: 900px) { .ficha { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.2fr) minmax(0, .9fr); } }
+.ficha h2 { margin: 0; font-size: 22px; }
+.ficha .idea { margin: 4px 0 10px; color: var(--ui-tenue); }
+.ficha dl { margin: 0; display: grid; gap: 4px; }
+.ficha dt { font-size: 11px; text-transform: uppercase; letter-spacing: .12em; color: var(--ui-acento); margin-top: 6px; }
+.ficha dd { margin: 0; }
+.ficha .muestras { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.ficha .muestra { display: flex; align-items: center; gap: 6px; font: 12px/1 ui-monospace, Consolas, monospace; color: var(--ui-tenue); }
+.ficha .muestra i { width: 22px; height: 22px; border-radius: 4px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.18); }
+.escenario { padding: 16px 0 60px; overflow-x: auto; }
+.marco { container: m / inline-size; margin: 0 auto; width: var(--ancho, 100%); max-width: 100%; box-shadow: 0 0 0 1px var(--ui-borde), 0 20px 60px rgba(0,0,0,.5); overflow: hidden; }
+.marco[data-ancho="390"] { border-radius: 26px; }
+.medida { text-align: center; color: var(--ui-tenue); font-size: 12px; margin-bottom: 8px; }
+.marco * { min-width: 0; }
+.marco svg { display: block; max-width: 100%; height: auto; }
+/* señal intrusa compartida */
+.glitch { color: #8fd3ff; text-shadow: 2px 0 #d0262c, -2px 0 #8fd3ff; animation: tiembla .9s steps(2) infinite; }
+@keyframes tiembla { 50% { transform: translateX(1px); } }
+
+/* ======================================================================
+   1 · MI SUMINISTRO — portal de clientes, boleta de luz
+   Blanco de oficina, verde de red, naranja de aviso. Grilla suiza con filetes.
+   ====================================================================== */
+.p1 {
+  --blanco: #f6f7f4; --tinta: #1f2b27; --verde: #1d7a5f; --verde-claro: #d7ebe2; --naranja: #e2622b; --gris: #6b7671; --filete: #c9d0cb;
+  --sans: "Public Sans", "Segoe UI", sans-serif; --mono: "IBM Plex Mono", Consolas, monospace;
+  background: var(--blanco); color: var(--tinta); font: 15px/1.5 var(--sans);
+}
+.p1 .top { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; justify-content: space-between; padding: 14px 18px; border-bottom: 3px solid var(--verde); }
+.p1 .marca { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: -.01em; }
+.p1 .marca small { display: block; font: 500 11px/1.2 var(--mono); color: var(--gris); letter-spacing: .04em; }
+.p1 .marca svg { width: 34px; flex: none; }
+.p1 nav { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 13px; }
+.p1 nav a { color: var(--tinta); text-decoration: none; padding: 3px 0; border-bottom: 2px solid transparent; }
+.p1 nav a.on { border-color: var(--naranja); font-weight: 700; }
+.p1 .cuerpo { padding: 18px 18px 34px; display: grid; gap: 22px; grid-template-columns: minmax(0, 1fr); }
+.p1 .saludo h1 { font-size: clamp(24px, 6cqi, 40px); line-height: 1.05; margin: 0; font-weight: 800; letter-spacing: -.02em; }
+.p1 .saludo p { margin: 6px 0 0; font: 13px/1.4 var(--mono); color: var(--gris); }
+.p1 .estado { display: inline-block; margin-top: 10px; background: var(--naranja); color: #fff; font: 600 12px/1 var(--mono); padding: 6px 8px; letter-spacing: .06em; }
+.p1 .rot { font: 600 11px/1.2 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--verde); margin: 0 0 8px; padding-bottom: 6px; border-bottom: 1px solid var(--filete); }
+.p1 .total .monto { font-size: clamp(40px, 11cqi, 64px); font-weight: 800; letter-spacing: -.03em; line-height: 1; margin: 4px 0; }
+.p1 .total .monto small { font-size: .38em; font-weight: 500; letter-spacing: 0; }
+.p1 .total .vence { font: 13px/1.4 var(--mono); }
+.p1 .total .vence b { color: var(--naranja); }
+.p1 table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.p1 td { padding: 6px 0; border-bottom: 1px solid var(--filete); vertical-align: top; }
+.p1 td:last-child { text-align: right; font-family: var(--mono); white-space: nowrap; padding-left: 10px; }
+.p1 tr.sum td { border-bottom: 0; border-top: 2px solid var(--tinta); font-weight: 700; }
+.p1 .graf svg { width: 100%; }
+.p1 .graf .ley { display: flex; flex-wrap: wrap; gap: 4px 16px; font: 12px/1.3 var(--mono); color: var(--gris); margin-top: 6px; }
+.p1 .graf .ley i { display: inline-block; width: 10px; height: 10px; margin-right: 5px; vertical-align: -1px; }
+.p1 .aviso { background: var(--naranja); color: #fff; padding: 16px 18px; margin: 0 -18px; }
+.p1 .aviso h2 { margin: 0 0 6px; font-size: 20px; line-height: 1.15; }
+.p1 .aviso p { margin: 4px 0; font-size: 14px; }
+.p1 .aviso .cuenta { font: 600 13px/1.3 var(--mono); background: rgba(0,0,0,.18); display: inline-block; padding: 5px 8px; margin-top: 6px; }
+.p1 .ordenanza { align-self: start; border-left: 4px solid var(--verde); padding: 4px 0 4px 12px; font-size: 13.5px; }
+.p1 .ordenanza b { display: block; font: 600 11px/1.3 var(--mono); letter-spacing: .1em; color: var(--verde); }
+.p1 .talon { border: 2px dashed var(--gris); padding: 14px; background: #fff; display: grid; gap: 6px; }
+.p1 .talon .tij { font: 11px/1 var(--mono); color: var(--gris); }
+.p1 .talon .barras { font: 400 44px/1 "Libre Barcode 39", monospace; letter-spacing: 0; overflow: hidden; white-space: nowrap; }
+.p1 .talon .cod { font: 12px/1.2 var(--mono); }
+.p1 .talon dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; margin: 0; font-size: 13px; }
+.p1 .talon dt { color: var(--gris); }
+.p1 .talon dd { margin: 0; font-family: var(--mono); text-align: right; }
+.p1 .pie { padding: 14px 18px; border-top: 1px solid var(--filete); font: 12px/1.5 var(--mono); color: var(--gris); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px; }
+@container m (min-width: 700px) {
+  .p1 .cuerpo { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 26px 30px; padding: 26px 28px 40px; }
+  .p1 .saludo, .p1 .aviso, .p1 .graf { grid-column: 1 / -1; }
+  .p1 .aviso { margin: 0; }
+}
+@container m (min-width: 1100px) {
+  .p1 .top { padding: 16px 40px; }
+  .p1 .cuerpo { grid-template-columns: repeat(12, minmax(0, 1fr)); padding: 34px 40px 48px; }
+  .p1 .saludo { grid-column: 1 / 8; }
+  .p1 .total { grid-column: 8 / 13; grid-row: 1 / 2; }
+  .p1 .graf { grid-column: 1 / 8; }
+  .p1 .aviso { grid-column: 1 / 8; }
+  .p1 .desglose { grid-column: 8 / 13; grid-row: 2 / 5; }
+  .p1 .ordenanza { grid-column: 1 / 5; }
+  .p1 .talon { grid-column: 5 / 8; }
+  .p1 .pie { padding: 14px 40px; }
+}
+
+/* ======================================================================
+   2 · TABLERO DE LA RED — panel mímico del despacho central
+   Esmalte petróleo, líneas pintadas, chapas grabadas y lámparas.
+   ====================================================================== */
+.p2 {
+  --esmalte: #12333b; --esmalte-2: #18414a; --linea: #f2c94c; --blanco: #e9efe8; --chapa: #d8d2bf; --chapa-tinta: #26302e; --rojo: #e5483a; --verde: #4fd18b; --tenue: #8fb0b2;
+  --cond: "Barlow Condensed", "Arial Narrow", sans-serif; --mono: "Share Tech Mono", Consolas, monospace;
+  background: var(--esmalte); color: var(--blanco); font: 14px/1.45 var(--mono);
+  background-image: linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
+  background-size: 24px 24px; padding: 14px 14px 30px;
+}
+.p2 .placa { background: var(--chapa); color: var(--chapa-tinta); padding: 10px 14px; display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: center; justify-content: space-between; box-shadow: inset 0 0 0 2px #b6ae96, 0 3px 0 #0a1f24; }
+.p2 .placa h1 { font: 700 clamp(20px, 5.4cqi, 34px)/1 var(--cond); text-transform: uppercase; letter-spacing: .04em; margin: 0; }
+.p2 .placa h1 small { display: block; font: 600 12px/1.3 var(--cond); letter-spacing: .14em; margin-top: 3px; }
+.p2 .placa .emb { width: 44px; height: 44px; object-fit: cover; border-radius: 50%; box-shadow: 0 0 0 2px var(--chapa-tinta); flex: none; }
+.p2 .placa .izq { display: flex; align-items: center; gap: 12px; }
+.p2 .reloj { font: 700 22px/1 var(--mono); letter-spacing: .04em; }
+.p2 .reloj small { display: block; font-size: 10px; letter-spacing: .12em; }
+.p2 .grid { display: grid; gap: 14px; align-items: start; grid-template-columns: minmax(0, 1fr); margin-top: 14px; }
+.p2 .panel { border: 2px solid #2b5862; background: rgba(0,0,0,.12); padding: 12px; }
+.p2 .panel > h2 { font: 700 15px/1 var(--cond); letter-spacing: .16em; text-transform: uppercase; margin: 0 0 10px; color: var(--linea); display: flex; justify-content: space-between; gap: 10px; }
+.p2 .panel > h2 span { color: var(--tenue); font-weight: 500; letter-spacing: .08em; }
+.p2 .mapa svg { width: 100%; }
+.p2 .mapa text { font-family: var(--cond); }
+.p2 .medidores { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.p2 .med b { display: block; font: 700 clamp(24px, 6cqi, 34px)/1 var(--mono); color: var(--verde); }
+.p2 .med span { font: 600 12px/1.2 var(--cond); letter-spacing: .1em; text-transform: uppercase; color: var(--tenue); }
+.p2 .med .barra-m { height: 8px; background: #0a2328; margin-top: 6px; position: relative; }
+.p2 .med .barra-m i { position: absolute; inset: 0 auto 0 0; background: var(--linea); }
+.p2 .med.alto b { color: var(--linea); }
+.p2 .torres { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.p2 .torre { display: flex; align-items: center; gap: 8px; font: 600 13px/1.1 var(--cond); letter-spacing: .06em; }
+.p2 .lamp { width: 16px; height: 16px; border-radius: 50%; flex: none; background: var(--verde); box-shadow: 0 0 8px var(--verde), inset 0 -3px 0 rgba(0,0,0,.25); }
+.p2 .lamp.r { background: var(--rojo); box-shadow: 0 0 9px var(--rojo), inset 0 -3px 0 rgba(0,0,0,.25); }
+.p2 .lamp.a { background: var(--linea); box-shadow: 0 0 8px var(--linea), inset 0 -3px 0 rgba(0,0,0,.25); }
+.p2 .lamp.o { background: #3a4a4c; box-shadow: inset 0 -3px 0 rgba(0,0,0,.25); }
+.p2 table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+.p2 th { text-align: left; font: 600 11px/1.2 var(--cond); letter-spacing: .12em; text-transform: uppercase; color: var(--tenue); padding: 0 6px 6px 0; border-bottom: 1px solid #2b5862; }
+.p2 td { padding: 6px 6px 6px 0; border-bottom: 1px dashed #2b5862; vertical-align: top; }
+.p2 td.n { text-align: right; white-space: nowrap; }
+.p2 td .lamp { display: inline-block; width: 10px; height: 10px; margin-right: 6px; vertical-align: -1px; }
+.p2 .eventos { list-style: none; margin: 0; padding: 0; font-size: 12.5px; }
+.p2 .eventos li { padding: 6px 0; border-bottom: 1px dashed #2b5862; display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 8px; }
+.p2 .eventos time { color: var(--linea); }
+.p2 .informe { background: var(--linea); color: var(--esmalte); padding: 12px 14px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 16px; }
+.p2 .informe b { font: 700 clamp(26px, 7cqi, 40px)/1 var(--mono); }
+.p2 .informe span { font: 700 14px/1.2 var(--cond); letter-spacing: .12em; text-transform: uppercase; }
+.p2 .col { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); }
+.p2 .pie { margin-top: 14px; font-size: 11.5px; color: var(--tenue); display: flex; flex-wrap: wrap; gap: 4px 18px; justify-content: space-between; }
+@container m (min-width: 700px) {
+  .p2 { padding: 20px 20px 36px; }
+  .p2 .grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .p2 .mapa, .p2 .col, .p2 .cortes, .p2 .eventos-p { grid-column: 1 / -1; }
+  .p2 .col { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .p2 .informe { grid-column: 1 / -1; }
+}
+@container m (min-width: 1100px) {
+  .p2 { padding: 24px 32px 40px; }
+  .p2 .grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .p2 .mapa { grid-column: 1 / 8; }
+  .p2 .col { grid-column: 8 / 13; grid-template-columns: minmax(0, 1fr); }
+  .p2 .cortes { grid-column: 1 / 8; }
+  .p2 .eventos-p { grid-column: 8 / 13; }
+}
+
+/* ======================================================================
+   3 · FIRMAR ES DE FAMILIA — folleto de ingreso, plegado en cuatro
+   Crema, rojo tomate y verde agua; formas planas, letra chica apretada.
+   ====================================================================== */
+.p3 {
+  --crema: #f1e6cf; --crema-2: #e8dabb; --tomate: #d9482b; --agua: #3f8f86; --tinta: #2b2320; --tenue: #6f5f55;
+  --disp: "Fraunces", Georgia, serif; --sans: "Bricolage Grotesque", "Segoe UI", sans-serif;
+  background: #b9ad95; color: var(--tinta); font: 15px/1.5 var(--sans); padding: 18px 12px 30px;
+}
+.p3 .papel { display: grid; grid-template-columns: minmax(0, 1fr); background: var(--crema); box-shadow: 0 10px 30px rgba(40,30,20,.35); }
+.p3 .cara { padding: 22px 20px 26px; position: relative; border-bottom: 1px dashed #c3b48f; }
+.p3 .tapa { background: var(--agua); color: var(--crema); overflow: hidden; }
+.p3 .tapa .kicker { font: 600 12px/1.3 var(--sans); letter-spacing: .14em; text-transform: uppercase; }
+.p3 .tapa h1 { font: 800 clamp(38px, 11cqi, 62px)/.95 var(--disp); margin: 14px 0 12px; letter-spacing: -.02em; max-width: 11ch; }
+.p3 .tapa h1 em { font-style: italic; font-weight: 500; color: #ffd9b0; }
+.p3 .tapa p { margin: 0; max-width: 32ch; }
+.p3 .tapa svg { width: 62%; margin: 18px 0 -26px auto; }
+.p3 h2 { font: 800 26px/1.05 var(--disp); margin: 0 0 12px; color: var(--tomate); letter-spacing: -.01em; }
+.p3 .cifras { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px 16px; margin: 0; }
+.p3 .cifras div { border-top: 3px solid var(--tinta); padding-top: 6px; }
+.p3 .cifras b { display: block; font: 800 34px/1 var(--disp); }
+.p3 .cifras span { font-size: 13px; line-height: 1.3; display: block; margin-top: 4px; }
+.p3 .testimonio { margin: 0 0 16px; padding-left: 14px; border-left: 4px solid var(--tomate); }
+.p3 .testimonio p { font: italic 500 17px/1.35 var(--disp); margin: 0 0 4px; }
+.p3 .testimonio cite { font: 600 12px/1.3 var(--sans); font-style: normal; color: var(--tenue); letter-spacing: .04em; }
+.p3 .testimonio.raro p { font-style: normal; }
+.p3 .pasos { list-style: none; margin: 0; padding: 0; counter-reset: p; }
+.p3 .pasos li { counter-increment: p; display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 10px; padding: 8px 0; border-bottom: 1px solid #d6c7a4; }
+.p3 .pasos li::before { content: counter(p); font: 800 30px/1 var(--disp); color: var(--agua); }
+.p3 .pasos b { display: block; }
+.p3 .chica { font-size: 10.5px; line-height: 1.35; color: var(--tenue); columns: 1; column-gap: 16px; margin-top: 16px; text-align: justify; hyphens: auto; }
+.p3 .chica p { margin: 0 0 5px; }
+.p3 .talon { margin-top: 18px; border: 2px dashed var(--tinta); padding: 12px; background: var(--crema-2); }
+.p3 .talon h3 { margin: 0 0 8px; font: 800 15px/1.1 var(--sans); text-transform: uppercase; letter-spacing: .08em; }
+.p3 .talon .renglon { display: flex; gap: 8px; font-size: 13px; margin: 8px 0; }
+.p3 .talon .renglon span { flex: 1; border-bottom: 1px solid var(--tinta); }
+.p3 .sello { position: absolute; top: 18px; right: 16px; width: 74px; height: 74px; border-radius: 50%; border: 3px solid var(--tomate); color: var(--tomate); display: grid; place-items: center; text-align: center; font: 800 10px/1.1 var(--sans); letter-spacing: .06em; transform: rotate(-12deg); text-transform: uppercase; }
+.p3 .glitch { color: var(--tinta); text-shadow: 2px 0 var(--tomate), -2px 0 #5fc7d9; }
+.p3 .con-sello h2 { padding-right: 84px; }
+.p3 .pie { margin-top: 12px; font-size: 11px; color: #3d342c; text-align: right; }
+@container m (min-width: 700px) {
+  .p3 { padding: 28px 24px 36px; }
+  .p3 .papel { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .p3 .cara { border-bottom: 0; }
+  .p3 .cara:nth-child(odd) { border-right: 1px dashed #c3b48f; }
+  .p3 .chica { columns: 2; }
+}
+@container m (min-width: 1100px) {
+  .p3 { padding: 40px 40px 44px; }
+  .p3 .papel { grid-template-columns: repeat(4, minmax(0, 1fr)); background: linear-gradient(90deg, var(--crema) 0 49.4%, #e4d6b6 50%, var(--crema) 50.6% 74.4%, #e4d6b6 75%, var(--crema) 75.6%); }
+  .p3 .tapa h1 { font-size: 46px; }
+  .p3 .cifras { grid-template-columns: minmax(0, 1fr); }
+  .p3 .cara + .cara { box-shadow: inset 6px 0 8px -6px rgba(60,40,20,.35); }
+  .p3 .cara:nth-child(odd) { border-right: 0; }
+  .p3 .cara { padding: 28px 26px 30px; }
+  .p3 .chica { columns: 1; }
+}
+</style>
+</head>
+<body>
+<header class="barra">
+  <h1>Lobotomy Corp <small>· propuestas de página</small></h1>
+  <div class="grupo" id="estilos" role="group" aria-label="Propuesta"></div>
+  <div class="grupo" id="anchos" role="group" aria-label="Tamaño de pantalla">
+    <button type="button" data-ancho="390">Teléfono</button>
+    <button type="button" data-ancho="820">Tablet</button>
+    <button type="button" data-ancho="1280">Desktop</button>
+    <button type="button" data-ancho="auto">Ajustar</button>
+  </div>
+</header>
+
+<section class="ficha" id="ficha" aria-live="polite"></section>
+<div class="escenario">
+  <p class="medida" id="medida"></p>
+  <div class="marco" id="marco"></div>
+</div>
+
+<script>
+(() => {
+  /* ---------- 1 · gráfico de consumo diario ---------- */
+  const consumo = [11,12,10,13,12,14,13,11,12,15,14,13,12,13,14,12,11,13,14,12,13,15,14,13,12,13,26,29,31,30];
+  const grafico = () => {
+    const W = 600, H = 170, bw = W / consumo.length;
+    const barras = consumo.map((v, i) => {
+      const h = v * 4.6, x = i * bw + 2, raro = i >= 26;
+      return `<rect x="${x.toFixed(1)}" y="${(H - 22 - h).toFixed(1)}" width="${(bw - 4).toFixed(1)}" height="${h.toFixed(1)}" fill="${raro ? "#e2622b" : "#1d7a5f"}"/>`;
+    }).join("");
+    const marcas = [1, 8, 15, 22, 29].map((d) => `<text x="${((d - 1) * bw + bw / 2).toFixed(1)}" y="${H - 6}" text-anchor="middle" font-size="12" fill="#6b7671" font-family="IBM Plex Mono, monospace">${String(d).padStart(2, "0")}/10</text>`).join("");
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Consumo diario de octubre: estable hasta el 26, se duplica del 27 al 30">
+      <line x1="0" x2="${W}" y1="${H - 22 - 13 * 4.6}" y2="${H - 22 - 13 * 4.6}" stroke="#1f2b27" stroke-dasharray="4 4" stroke-width="1"/>
+      ${barras}<line x1="0" x2="${W}" y1="${H - 22}" y2="${H - 22}" stroke="#1f2b27" stroke-width="1.5"/>${marcas}</svg>`;
+  };
+  const marcaBombilla = `<svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#1d7a5f"/><circle cx="20" cy="17" r="9" fill="none" stroke="#f6f7f4" stroke-width="3"/><path d="M15 29h10M16 33h8" stroke="#f6f7f4" stroke-width="3"/><path d="M17 17h6" stroke="#e2622b" stroke-width="3"/></svg>`;
+
+  /* ---------- 2 · mapa mímico de hexágonos (S1 al centro, S8–S12 al norte) ---------- */
+  const SECT = [
+    [1, 0, 0, "The Hand", null], [2, -1, 0, "Black Judge", null], [3, 0, -1, "The Mind", null],
+    [4, 1, -1, "Lobotomy", 91], [5, 1, 0, "The Body", 78], [6, 0, 1, "Third Eye", 64], [7, -1, 1, "The Soul", 22],
+    [8, -1, -1, "Azarex", 97], [9, 0, -2, "T&U", 71], [10, 1, -2, "Nails & H.", 58], [11, 2, -2, "Black Knives", 83], [12, 2, -1, "Green", 34],
+  ];
+  const mapa = () => {
+    const s = 50, k = Math.sqrt(3);
+    const pos = SECT.map(([n, q, r, c, v]) => ({ n, c, v, x: s * k * (q + r / 2), y: s * 1.5 * r }));
+    const xs = pos.map((p) => p.x), ys = pos.map((p) => p.y);
+    const rx = Math.max(...xs.map(Math.abs)) + s + 10;  /* S1 centrado en horizontal */
+    const minX = -rx, minY = Math.min(...ys) - s - 10, W = 2 * rx, H = Math.max(...ys) - minY + s + 30;
+    const hex = (x, y, r) => Array.from({ length: 6 }, (_, i) => { const a = Math.PI / 180 * (60 * i - 30); return `${(x + r * Math.cos(a)).toFixed(1)},${(y + r * Math.sin(a)).toFixed(1)}`; }).join(" ");
+    /* barra de la red: recorre la espiral 1 → 12 desde el centro */
+    const espiral = pos.map((p) => `${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(" ");
+    const lineas = `<polyline points="${espiral}" stroke="#f2c94c" stroke-width="4" fill="none" stroke-linejoin="round" opacity=".9"/>`;
+    const celdas = pos.map((p) => {
+      const res = p.v === null, alto = p.v !== null && p.v >= 90, bajo = p.v !== null && p.v < 40;
+      const lamp = res ? "#3a4a4c" : alto ? "#e5483a" : bajo ? "#f2c94c" : "#4fd18b";
+      return `<g>
+        <polygon points="${hex(p.x, p.y, s - 3)}" fill="${p.n === 4 ? "#f2c94c" : res ? "url(#rayado)" : "#18414a"}" stroke="${p.n === 4 ? "#f2c94c" : p.n === 1 ? "#e9efe8" : "#8fb0b2"}" stroke-width="${p.n === 1 ? 4 : 2}"/>
+        <text x="${p.x.toFixed(1)}" y="${(p.y - 14).toFixed(1)}" text-anchor="middle" font-size="22" font-weight="700" fill="${p.n === 4 ? "#12333b" : "#e9efe8"}">${p.n}</text>
+        <text x="${p.x.toFixed(1)}" y="${(p.y + 4).toFixed(1)}" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing=".5" fill="${p.n === 4 ? "#12333b" : "#c8d6d4"}">${p.c.toUpperCase()}</text>
+        <text x="${p.x.toFixed(1)}" y="${(p.y + 22).toFixed(1)}" text-anchor="middle" font-size="14" font-weight="700" fill="${p.n === 4 ? "#12333b" : res ? "#8fb0b2" : "#e9efe8"}">${res ? "RESERVADO" : p.v + " %"}</text>
+        <circle cx="${(p.x + 24).toFixed(1)}" cy="${(p.y - 22).toFixed(1)}" r="5" fill="${lamp}"/>
+      </g>`;
+    }).join("");
+    return `<svg viewBox="${minX.toFixed(0)} ${minY.toFixed(0)} ${W.toFixed(0)} ${H.toFixed(0)}" role="img" aria-label="Mapa de la red: carga por sector">
+      <defs><pattern id="rayado" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#16393f"/><rect width="3" height="8" fill="#1f4c55"/></pattern></defs>
+      ${lineas}${celdas}
+      <text x="${(minX + 8).toFixed(0)}" y="${(minY + H - 8).toFixed(0)}" font-size="12" fill="#8fb0b2" letter-spacing="1">LAS AFUERAS · SIN SUMINISTRO DE RED</text>
+    </svg>`;
+  };
+
+  /* ---------- 3 · bombilla del folleto ---------- */
+  const bombilla = `<svg viewBox="0 0 220 260" aria-hidden="true">
+    <circle cx="120" cy="104" r="96" fill="#d9482b"/>
+    <circle cx="120" cy="104" r="62" fill="#f1e6cf"/>
+    <path d="M104 92 q16 -26 32 0" stroke="#3f8f86" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M100 160 h40 v14 h-40z M104 180 h32 v12 h-32z M110 198 h20 v10 h-20z" fill="#2b2320"/>
+    <path d="M58 30 l-18 -18 M182 30 l18 -18" stroke="#ffd9b0" stroke-width="6" stroke-linecap="round"/>
+  </svg>`;
+
+  const P = [
+    {
+      id: "boleta", nombre: "1 · Mi Suministro",
+      idea: "El portal donde cualquier cliente de la ciudad mira su boleta de luz. Acá está abierta la cuenta de la sede de Light House: deuda, consumo raro y el aviso de apagón de la cuadra.",
+      que: "Portal de clientes y boleta digital. Lo usa cualquier casa o comercio conectado a la red, en los 12 sectores.",
+      quien: "Atención al Cliente de Lobotomy Corp, área Facturación. Textos automáticos, tono amable y burocrático.",
+      aporta: "Pone a la oficina de los jugadores dentro de la red: les llega una deuda real, una fecha de corte y un consumo que ellos no hicieron. Sirve como gancho para un contrato del Sector 4.",
+      secreto: "El consumo se duplica del 27 al 30 de octubre y el pico es siempre de 02:30 a 04:00. Tocar tres veces el código de barras del talón muestra la lectura de un segundo medidor («circuito C-2») en la misma dirección. La oficina no tiene circuito C-2. Revela que algo bajo la sede está conectado a la red.",
+      paleta: [["blanco", "#f6f7f4"], ["tinta", "#1f2b27"], ["verde red", "#1d7a5f"], ["naranja aviso", "#e2622b"], ["filete", "#c9d0cb"]],
+      tipos: "Public Sans (interfaz y montos) · IBM Plex Mono (códigos, fechas) · Libre Barcode 39 (talón)",
+      html: () => `<div class="p1">
+        <header class="top"><div class="marca">${marcaBombilla}<div>Lobotomy Corp<small>Mi Suministro · Atención al Cliente</small></div></div>
+          <nav><a class="on" href="#boleta">Mi cuenta</a><a href="#boleta">Pagar</a><a href="#boleta">Cortes en mi zona</a><a href="#boleta">Reclamos</a></nav></header>
+        <div class="cuerpo">
+          <section class="saludo"><h1>Oficina Light House</h1><p>Cuenta 12-0447-319 · Sector 12 · Tarifa Callejón C · Medidor LC-88213</p><span class="estado">SALDO VENCIDO</span></section>
+          <section class="total"><p class="rot">Total a pagar</p><p class="monto">25.716 <small>ahn</small></p><p class="vence">Vence el <b>28/11</b> a las 06:00. Después de esa hora rige el corte de cuadra.</p></section>
+          <section class="graf"><p class="rot">Consumo diario · octubre, año 7 d.F.</p>${grafico()}
+            <div class="ley"><span><i style="background:#1d7a5f"></i>Consumo normal</span><span><i style="background:#e2622b"></i>Fuera de su promedio</span><span>- - - promedio de la cuadra</span><span>Pico registrado: 02:30–04:00</span></div></section>
+          <section class="aviso"><h2>Su cuadra figura en la lista de apagones selectivos</h2>
+            <p>Cuatro domicilios de la cuadra tienen deuda. Si dos de ellos no regularizan antes del vencimiento, el corte alcanza a los once.</p>
+            <p>Ruta 9, cuadra 4.100 · lado par.</p><span class="cuenta">Domicilios al día: 7 de 11</span></section>
+          <section class="desglose"><p class="rot">Detalle de la boleta</p><table>
+            <tr><td>Cargo fijo de conexión</td><td>1.800</td></tr>
+            <tr><td>Energía · 412 kWh × 23 ahn</td><td>9.476</td></tr>
+            <tr><td>Recargo por distancia · Sector 12</td><td>1.327</td></tr>
+            <tr><td>Tasa de La Cabeza · 3 %</td><td>378</td></tr>
+            <tr><td>Saldo anterior impago</td><td>11.240</td></tr>
+            <tr><td>Interés por mora</td><td>1.495</td></tr>
+            <tr class="sum"><td>Total</td><td>25.716 ahn</td></tr></table></section>
+          <section class="ordenanza"><b>Recordatorio · Ordenanza 4-17</b>No deje luces encendidas en ventanas entre las 21:00 y las 06:00. Rige en toda la red. La multa se cobra en esta boleta.</section>
+          <section class="talon"><span class="tij">✂ - - - talón para pagar en ventanilla - - -</span>
+            <div class="barras">*120447319*</div><span class="cod">12-0447-319 · 28/11 · 25716</span>
+            <dl><dt>Titular</dt><dd>Light House</dd><dt>Vence</dt><dd>28/11 · 06:00</dd><dt>Total</dt><dd>25.716 ahn</dd></dl></section>
+        </div>
+        <footer class="pie"><span>Lobotomy Corp · La energía que mantiene encendida la ciudad.</span><span>Reclamos: ventanilla 4 de cualquier estación del WARP.</span></footer>
+      </div>`,
+    },
+    {
+      id: "tablero", nombre: "2 · Tablero de la Red",
+      idea: "El panel mímico del despacho central, como los tableros esmaltados de las centrales: un mapa pintado con líneas, lámparas y chapas grabadas. Muestra la carga de cada sector en vivo.",
+      que: "Pantalla del Despacho Central del Nido 4. Una copia corre en las pantallas de la Plaza del Informe y en las estaciones del WARP.",
+      quien: "Despacho Central de Lobotomy Corp. Datos automáticos; las notas de eventos las carga el operador de turno.",
+      aporta: "Sirve de mapa de la ciudad con la espiral de sectores, horarios de corte y apagones vigentes. El máster puede usar la tabla de cortes para mandar a los jugadores a un Callejón a oscuras.",
+      secreto: "En la lista de eventos, a veces (≈15 %) aparece una emisión de altoparlantes fuera de horario a las 03:07 con el texto tapado. Tocar la lámpara apagada de la Torre 9 abre el registro de esa emisión: una lista de nombres leída en voz serena y una línea corrida, «A█GEL█: Yo lo recuerdo bien.». Uno de los nombres puede ser el de un PJ ex-agente.",
+      paleta: [["esmalte", "#12333b"], ["línea", "#f2c94c"], ["chapa", "#d8d2bf"], ["lámpara verde", "#4fd18b"], ["lámpara roja", "#e5483a"]],
+      tipos: "Barlow Condensed (chapas grabadas, rótulos) · Share Tech Mono (cifras e instrumentos)",
+      html: () => `<div class="p2">
+        <header class="placa"><div class="izq"><img class="emb" src="../Lobotomy Corp.png" alt=""><h1>Red de Suministro<small>Despacho Central · Nido 4 · Lobotomy Corp</small></h1></div>
+          <div class="reloj">05:52:10<small>HORA DE RED · 24/11</small></div></header>
+        <div class="grid">
+          <section class="panel mapa"><h2>Carga por sector <span>actualizado hace 4 s</span></h2>${mapa()}</section>
+          <div class="col"><section class="informe"><span>Próximo Informe de las seis</span><b>00:07:50</b></section>
+          <section class="panel medidores-p"><h2>Instrumentos</h2><div class="medidores">
+            <div class="med"><span>Frecuencia</span><b>50,02 Hz</b><div class="barra-m"><i style="width:52%"></i></div></div>
+            <div class="med alto"><span>Carga total</span><b>74 %</b><div class="barra-m"><i style="width:74%"></i></div></div>
+            <div class="med"><span>Reserva</span><b>18,4 GW</b><div class="barra-m"><i style="width:31%"></i></div></div>
+            <div class="med"><span>Pérdida en Callejones</span><b>6,1 %</b><div class="barra-m"><i style="width:61%"></i></div></div></div></section>
+          <section class="panel torres-p"><h2>Torres de enfriamiento</h2><div class="torres">
+            ${["1", "2", "3", "4", "5", "6", "7", "8", "9"].map((t) => `<div class="torre"><i class="lamp ${t === "6" ? "a" : t === "9" ? "o" : ""}"></i>TORRE ${t}${t === "6" ? " · MANT." : t === "9" ? " · —" : ""}</div>`).join("")}</div></section></div>
+          <section class="panel cortes"><h2>Apagones selectivos vigentes <span>por mora</span></h2><table>
+            <tr><th>Callejón</th><th>Desde</th><th class="n">Mora</th></tr>
+            <tr><td><i class="lamp r"></i>4-22 · Callejón de los Bornes</td><td>19/11 06:15</td><td class="n">1.240.000</td></tr>
+            <tr><td><i class="lamp r"></i>11-08 · Pasaje Cobre</td><td>21/11 06:15</td><td class="n">612.500</td></tr>
+            <tr><td><i class="lamp r"></i>9-31 · Barracas Viejas</td><td>22/11 06:15</td><td class="n">2.008.000</td></tr>
+            <tr><td><i class="lamp a"></i>12 · Ruta 9, cuadra 4.100</td><td>28/11 06:00</td><td class="n">aviso</td></tr></table></section>
+          <section class="panel eventos-p"><h2>Eventos del turno</h2><ul class="eventos">
+            <li><time>05:41</time><span>Sector 8 supera el 95 %. Se deriva reserva de la Torre 3.</span></li>
+            <li><time>04:58</time><span>Robo de línea en el túnel de servicio 4-B. Cuadrilla enviada.</span></li>
+            <li><time>03:53</time><span>Callejones de los 12 sectores: fin de la restricción nocturna. Carga normal.</span></li>
+            <li><time>03:07</time><span>Altoparlantes S4 · emisión fuera de horario · 00:41 · contenido <span class="glitch">██████ ████</span></span></li>
+            <li><time>02:33</time><span>Callejones: corte preventivo de alumbrado público. Nidos sin cambios.</span></li></ul></section>
+        </div>
+        <footer class="pie"><span>Sectores 1, 2 y 3: suministro reservado por disposición de La Cabeza.</span><span>Operador de turno: legajo 4-01977</span></footer>
+      </div>`,
+    },
+    {
+      id: "folleto", nombre: "3 · Firmar es de familia",
+      idea: "El folleto plegado en cuatro que Lobotomy reparte en las casas del Sector 4 cuando un chico cumple dieciocho y enciende la bombilla que le regalaron al nacer. Optimista, impreso en tres tintas, con letra chica muy apretada.",
+      que: "Folleto de reclutamiento del Programa de Ingreso Familiar. Llega por debajo de la puerta la semana del cumpleaños dieciocho.",
+      quien: "Recursos Humanos de Lobotomy Corp, Oficina de Ingreso Familiar. Los testimonios los firman agentes en actividad.",
+      aporta: "Hace sentir la tradición familiar del sector: salario alto, turnos de doce horas y cláusulas de por vida. Sirve para el contrato «convencer a una familia de que firme» y para el trasfondo Ex-agente.",
+      secreto: "La letra chica, ampliada, tiene una cláusula sobre recuerdos que pasan a custodia de la empresa al dejar el puesto. El tercer testimonio no tiene nombre ni turnos: dice «Yo lo recuerdo bien» y lo firma «A█GEL█, agente desde el turno 1». Mantener apretado el sello rojo muestra el número de legajo de quien entregó el folleto (sirve como pista hacia un agente que quiere salir).",
+      paleta: [["crema", "#f1e6cf"], ["rojo tomate", "#d9482b"], ["verde agua", "#3f8f86"], ["tinta", "#2b2320"], ["durazno", "#ffd9b0"]],
+      tipos: "Fraunces (titulares y testimonios) · Bricolage Grotesque (texto, letra chica)",
+      html: () => `<div class="p3"><div class="papel">
+        <section class="cara tapa"><p class="kicker">Programa de Ingreso Familiar · Sector 4</p>
+          <h1>Cumpliste dieciocho. <em>Encendé la bombilla.</em></h1>
+          <p>Tu familia ya trabaja en Lobotomy Corp. Ahora te toca a vos. La entrevista es en el Nido 4 y la pagamos nosotros.</p>${bombilla}</section>
+        <section class="cara"><h2>Lo que firmás</h2><div class="cifras">
+            <div><b>12 h</b><span>por turno, con dos comidas incluidas</span></div>
+            <div><b>6 min</b><span>de tu casa al puesto, en el complejo residencial</span></div>
+            <div><b>410.000</b><span>ahn por mes desde el primer turno</span></div>
+            <div><b>4</b><span>familiares con atención médica completa</span></div></div>
+          <div class="chica"><p>1. El agente se compromete a no hablar de sus tareas con terceros, incluidos familiares convivientes. Este compromiso no vence.</p>
+            <p>2. La empresa puede reasignar puesto, turno y complejo residencial sin aviso previo.</p>
+            <p>3. Los recuerdos vinculados a tareas del turno se consideran información de la empresa y pueden quedar bajo su custodia al finalizar el vínculo laboral.</p>
+            <p>4. La renuncia se presenta por escrito en la Oficina de Ingreso Familiar. El agente recibe una copia firmada que no necesita conservar.</p>
+            <p>5. La Ordenanza 4-17 rige también en los complejos residenciales.</p></div></section>
+        <section class="cara"><h2>Tres generaciones</h2>
+          <blockquote class="testimonio"><p>«Mi abuelo firmó, mi madre firmó. Yo llevo 9.300 turnos y no me falta nada.»</p><cite>ROSA QUIROGA · técnica de red, Torre 2</cite></blockquote>
+          <blockquote class="testimonio"><p>«El primer día te dan la credencial y una llave. Mi hijo empieza en marzo.»</p><cite>TOMÁS ELIZALDE · administración, 4.120 turnos</cite></blockquote>
+          <blockquote class="testimonio raro"><p>«<span class="glitch">Yo lo recuerdo bien.</span>»</p><cite><span class="glitch">A█GEL█</span> · agente desde el turno 1</cite></blockquote></section>
+        <section class="cara con-sello"><span class="sello">Ingreso<br>familiar<br>año 7</span><h2>Cómo es la firma</h2><ol class="pasos">
+            <li><span><b>Entrevista · día 1</b>Nido 4, Oficina de Ingreso Familiar. Traé la bombilla encendida.</span></li>
+            <li><span><b>Examen médico · día 3</b>Ayuno de doce horas. Dura toda la mañana.</span></li>
+            <li><span><b>Firma · día 7</b>Plaza del Informe, 06:15, después del Informe de las seis. Con un familiar agente como testigo.</span></li>
+            <li><span><b>Primer turno · día 8</b>Te esperamos a las 18:00 con la credencial puesta.</span></li></ol>
+          <div class="talon"><h3>Pedido de entrevista</h3><div class="renglon">Nombre <span></span></div><div class="renglon">Familiar agente <span></span></div><div class="renglon">N.º de bombilla <span></span></div></div></section>
+      </div><p class="pie">Lobotomy Corp · Oficina de Ingreso Familiar · La energía que mantiene encendida la ciudad.</p></div>`,
+    },
+  ];
+
+  /* ---------- controles ---------- */
+  const $ = (s) => document.querySelector(s);
+  const qs = new URLSearchParams(location.search);
+  let actual = 0, ancho = "auto";
+  const pedido = qs.get("p") || location.hash.slice(1);
+  actual = Math.max(0, P.findIndex((p) => p.id === pedido));
+  try { ancho = localStorage.getItem("prop-ancho-lob") || "auto"; } catch (e) {}
+  if (qs.get("ancho")) ancho = qs.get("ancho");
+  $("#estilos").innerHTML = P.map((p, i) => `<button type="button" data-i="${i}">${p.nombre}</button>`).join("");
+
+  function pintar() {
+    const p = P[actual];
+    $("#ficha").innerHTML = `<div><h2>${p.nombre}</h2><p class="idea">${p.idea}</p>
+        <dl><dt>Qué es</dt><dd>${p.que}</dd><dt>Quién la escribe</dt><dd>${p.quien}</dd></dl></div>
+      <dl><dt>Qué le aporta a la mesa</dt><dd>${p.aporta}</dd><dt>Secreto posible</dt><dd>${p.secreto}</dd></dl>
+      <dl><dt>Paleta</dt><dd class="muestras">${p.paleta.map(([n, c]) => `<span class="muestra"><i style="background:${c}"></i>${n} ${c}</span>`).join("")}</dd>
+        <dt>Tipografías</dt><dd>${p.tipos}</dd></dl>`;
+    $("#marco").innerHTML = p.html();
+    document.querySelectorAll("#estilos button").forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.i === actual)));
+    document.querySelectorAll("#anchos button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.ancho === ancho)));
+    const m = $("#marco");
+    m.dataset.ancho = ancho;
+    m.style.setProperty("--ancho", ancho === "auto" ? "100%" : ancho + "px");
+    $("#medida").textContent = ancho === "auto" ? "Ancho de esta ventana" : `${ancho} px · ${{ 390: "teléfono", 820: "tablet", 1280: "desktop" }[ancho]}`;
+  }
+  $("#estilos").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; actual = +b.dataset.i; history.replaceState(null, "", "#" + P[actual].id); pintar(); });
+  $("#anchos").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; ancho = b.dataset.ancho; try { localStorage.setItem("prop-ancho-lob", ancho); } catch (e) {} pintar(); });
+  $("#marco").addEventListener("click", (e) => { if (e.target.closest("a[href^='#']")) e.preventDefault(); });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowRight") { actual = (actual + 1) % P.length; pintar(); }
+    if (e.key === "ArrowLeft") { actual = (actual + P.length - 1) % P.length; pintar(); }
+  });
+  pintar();
+})();
+</script>
+</body>
+</html>

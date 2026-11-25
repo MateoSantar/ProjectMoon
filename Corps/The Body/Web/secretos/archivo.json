@@ -1,0 +1,37 @@
+{
+  "titulo": "Incomparecencias",
+  "sub": "Archivo de la Secretaría de Arena · campeona B. Ossek · 41 asientos · uso interno",
+  "intro": "Juicios y defensas de título de Bruna Ossek que se resolvieron porque la otra parte no se presentó. La última columna es la última entrada del rival en un registro de puerta (Coliseo, estaciones, hospitales, locales habilitados) antes de la hora del Juicio.",
+  "asientos": [
+    { "n": "01", "fecha": "año 1 · día 214", "causa": "5-0019", "rival": "Domo Kesh", "detalle": "Semiorco, campeón a sueldo, 30-2.", "ultima": "Foso de Cobre, 23:40 de la noche anterior", "foso": true },
+    { "n": "04", "fecha": "año 2 · día 41", "causa": "5-0088", "rival": "Talla Brinn", "detalle": "Orca, defensa de título. Había anunciado que ganaba.", "ultima": "Foso de Cobre, 00:15", "foso": true },
+    { "n": "07", "fecha": "año 2 · día 300", "causa": "5-0131", "rival": "Ulf Varna", "detalle": "Humano, demandaba por una casa del 5-3.", "ultima": "Hospital de Arena 5-2, 06:00, ingreso por caída", "foso": false },
+    { "n": "11", "fecha": "año 3 · día 77", "causa": "5-0190", "rival": "Grom Hedd", "detalle": "Semiorco, 58-4. El favorito de las apuestas.", "ultima": "Foso de Cobre, 22:50", "foso": true },
+    { "n": "15", "fecha": "año 4 · día 12", "causa": "5-0262", "rival": "Nessa Dorn", "detalle": "Dracónida, campeona traída del Sector 2.", "ultima": "Foso de Cobre, 01:30", "foso": true },
+    { "n": "19", "fecha": "año 4 · día 190", "causa": "5-0301", "rival": "Kael Rusk", "detalle": "Orco, defensa de título.", "ultima": "Foso de Cobre, 23:10", "foso": true },
+    { "n": "23", "fecha": "año 5 · día 5", "causa": "5-0377", "rival": "Pell Arno", "detalle": "Humano, categoría Carne, invicto en el 5-20.", "ultima": "Foso de Cobre, 23:55", "foso": true },
+    { "n": "28", "fecha": "año 5 · día 260", "causa": "5-0455", "rival": "Brega Toll", "detalle": "Orca, demandaba a la Secretaría por un título anulado.", "ultima": "Foso de Cobre, 00:40", "foso": true },
+    { "n": "33", "fecha": "año 6 · día 98", "causa": "5-0561", "rival": "Ilsa Brand", "detalle": "Artífice llegada del Sector 9. Demandada por las Forjas de Varn por planos de placas de choque.", "ultima": "Andén del WARP Train, salida al Sector 11, 01:50", "foso": false },
+    { "n": "36", "fecha": "año 6 · día 301", "causa": "5-0640", "rival": "Hollo Mesk", "detalle": "Semiorco, 22-1.", "ultima": "Foso de Cobre, 23:20", "foso": true },
+    { "n": "39", "fecha": "año 7 · día 120", "causa": "5-0702", "rival": "Sarn Ivo", "detalle": "Orco, defensa de título.", "ultima": "Foso de Cobre, 00:05", "foso": true },
+    { "n": "41", "fecha": "año 7 · día 290", "causa": "5-0759", "rival": "Wenna Struk", "detalle": "Orca, 47-3. Tercera vez que salía sorteada.", "ultima": "Foso de Cobre, 23:30", "foso": true }
+  ],
+  "resto": "Asientos 02, 03, 05, 06, 08 a 10, 12 a 14, 16 a 18, 20 a 22, 24 a 27, 29 a 32, 34, 35, 37, 38 y 40: mismo patrón. Total de los 41: 38 con última entrada en el Foso de Cobre la noche anterior; 2 en el Hospital de Arena 5-2; 1 en el andén del WARP Train. Ninguno volvió a pelear en el Coliseo.",
+  "libro": {
+    "titulo": "Rubro: seguridad de tribunas, extraordinario",
+    "lineas": [
+      "41 pagos a El Puño, de 250.000 ahn cada uno.",
+      "Todos asentados el día anterior a un Juicio de la campeona.",
+      "Autoriza: Despacho de Imagen de la corporación. No pasa por la Ventanilla 1."
+    ]
+  },
+  "proximo": {
+    "titulo": "Sábado · causa 5-0780",
+    "lineas": [
+      "Sorteo del viernes: ya asignado. Rival: Hask Muro-de-Sal.",
+      "Visita programada: viernes, 23:00, Foso de Cobre, mesa del fondo.",
+      "Pago extraordinario n.º 42: aprobado."
+    ]
+  },
+  "firma": "Copia del escribano de turno. Este archivo no se lee en la explanada."
+}

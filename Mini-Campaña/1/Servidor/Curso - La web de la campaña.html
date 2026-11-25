@@ -1,0 +1,804 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Curso: la web de la campaña</title>
+<style>
+/* Apunte de clase en la misma chapa que el diario: fondo oscuro, LED ámbar para lo importante.
+   Una columna de lectura (65–70 caracteres) con índice fijo a la izquierda en pantallas anchas. */
+@font-face { font-family: "hoja-led"; src: url("../../../Corps/Black Knives/Hoja del Once/sitio/fuentes/hoja-led.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "hoja-sans"; src: url("../../../Corps/Black Knives/Hoja del Once/sitio/fuentes/hoja-sans.woff2") format("woff2"); font-weight: 100 700; font-display: swap; }
+@font-face { font-family: "hoja-cond"; src: url("../../../Corps/Black Knives/Hoja del Once/sitio/fuentes/hoja-cond-semi.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "hoja-mono"; src: url("../../../Corps/Black Knives/Hoja del Once/sitio/fuentes/hoja-mono.woff2") format("woff2"); font-display: swap; }
+:root {
+  --fondo: #0b0d0e; --chapa: #13171a; --chapa-2: #181d20; --borde: #262e33;
+  --texto: #cfd6d9; --tenue: #8a969c; --blanco: #f1f4f5;
+  --led: #ffb03a; --rojo: #ff5a4a; --ok: #6dde8a; --frio: #8fd3ff;
+  --f-led: "hoja-led", "Courier New", monospace; --f-sans: "hoja-sans", system-ui, "Segoe UI", sans-serif;
+  --f-cond: "hoja-cond", "Arial Narrow", sans-serif; --f-mono: "hoja-mono", ui-monospace, Consolas, monospace;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--fondo); color: var(--texto); font: 17px/1.65 var(--f-sans); -webkit-font-smoothing: antialiased; }
+a { color: var(--frio); }
+code, kbd { font: .88em/1.4 var(--f-mono); background: #1d2327; color: var(--blanco); padding: .1em .35em; border-radius: 4px; }
+.pagina {
+  max-width: 1180px; margin: 0 auto;
+  padding: 28px max(16px, env(safe-area-inset-right, 0px)) 80px max(16px, env(safe-area-inset-left, 0px));
+  display: grid; gap: 40px; grid-template-columns: minmax(0, 1fr);
+}
+@media (min-width: 1000px) { .pagina { grid-template-columns: 230px minmax(0, 1fr); } }
+.indice { font: 13px/1.5 var(--f-sans); }
+@media (min-width: 1000px) { .indice { position: sticky; top: 20px; align-self: start; } }
+.indice p { font: 11px/1 var(--f-led); letter-spacing: .14em; text-transform: uppercase; color: var(--tenue); margin: 0 0 10px; }
+.indice ol { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; counter-reset: i; }
+.indice li:not(.grupo) { counter-increment: i; }
+.indice a { color: var(--texto); text-decoration: none; display: flex; gap: 8px; padding: 3px 0; }
+.indice a::before { content: counter(i, decimal-leading-zero); font-family: var(--f-led); color: var(--led); }
+.indice a:hover { color: var(--blanco); }
+@media (max-width: 999px) { .indice ol { grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); } }
+
+main { min-width: 0; }
+.portada { border-bottom: 1px solid var(--borde); padding-bottom: 26px; margin-bottom: 10px; }
+.portada .eyebrow { font: 12px/1 var(--f-led); letter-spacing: .16em; text-transform: uppercase; color: var(--led); margin: 0 0 12px; }
+h1 { font: 600 clamp(34px, 6vw, 58px)/1.02 var(--f-cond); color: var(--blanco); margin: 0 0 14px; text-wrap: balance; }
+.portada p.intro { font-size: 19px; max-width: 62ch; margin: 0; color: var(--texto); }
+section { padding-top: 34px; }
+h2 { font: 600 clamp(26px, 3.6vw, 36px)/1.1 var(--f-cond); color: var(--blanco); margin: 0 0 14px; display: flex; gap: 14px; align-items: baseline; text-wrap: balance; }
+h2 .n { font: 18px/1 var(--f-led); color: var(--led); }
+h3 { font: 600 21px/1.2 var(--f-cond); color: var(--blanco); margin: 26px 0 8px; }
+p, li { max-width: 68ch; }
+main p { margin: 0 0 14px; }
+.idea { border-left: 3px solid var(--led); background: rgba(255,176,58,.06); padding: 12px 16px; border-radius: 0 8px 8px 0; margin: 18px 0; max-width: 68ch; }
+.idea b:first-child { font: 12px/1 var(--f-led); letter-spacing: .12em; text-transform: uppercase; color: var(--led); display: block; margin-bottom: 6px; }
+.ojo { border-left-color: var(--rojo); background: rgba(255,90,74,.06); }
+.ojo b:first-child { color: var(--rojo); }
+figure { margin: 20px 0; }
+figure svg { display: block; width: 100%; height: auto; max-width: 860px; }
+figcaption { font: 13px/1.4 var(--f-sans); color: var(--tenue); margin-top: 8px; max-width: 68ch; }
+.codigo { background: #0f1315; border: 1px solid var(--borde); border-radius: 8px; overflow-x: auto; margin: 16px 0; max-width: 860px; }
+.codigo pre { margin: 0; padding: 14px 16px; font: 13.5px/1.6 var(--f-mono); color: var(--texto); }
+.codigo .titulo { font: 11px/1 var(--f-led); letter-spacing: .12em; text-transform: uppercase; color: var(--tenue); padding: 10px 16px 0; }
+.c { color: #6f7d84; } .k { color: var(--led); } .s { color: var(--ok); } .v { color: var(--frio); }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+.tabla { overflow-x: auto; margin: 16px 0; max-width: 860px; border: 1px solid var(--borde); border-radius: 8px; }
+th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--borde); vertical-align: top; }
+th { font: 11px/1.2 var(--f-led); letter-spacing: .1em; text-transform: uppercase; color: var(--tenue); background: var(--chapa); }
+tr:last-child td { border-bottom: 0; }
+td code { white-space: nowrap; }
+.pasos { counter-reset: p; list-style: none; padding: 0; margin: 14px 0; display: grid; gap: 10px; max-width: 760px; }
+.pasos li { counter-increment: p; display: grid; grid-template-columns: 34px 1fr; gap: 10px; align-items: start; }
+.pasos li::before { content: counter(p); font: 16px/30px var(--f-led); color: #0b0d0e; background: var(--led); border-radius: 50%; width: 30px; height: 30px; text-align: center; }
+
+/* simulador */
+.sim { background: var(--chapa); border: 1px solid var(--borde); border-radius: 12px; padding: 16px; margin: 18px 0; max-width: 860px; }
+.sim label { font: 11px/1 var(--f-led); letter-spacing: .12em; text-transform: uppercase; color: var(--tenue); display: block; margin-bottom: 8px; }
+.sim-fila { display: flex; gap: 0; align-items: stretch; border: 1px solid var(--borde); border-radius: 8px; overflow: hidden; background: #0b0e10; }
+.sim-fila span { font: 15px/1 var(--f-mono); color: var(--tenue); padding: 12px 0 12px 12px; white-space: nowrap; display: flex; align-items: center; }
+.sim-fila input { flex: 1; min-width: 0; background: transparent; border: 0; color: var(--blanco); font: 15px/1 var(--f-mono); padding: 12px 12px 12px 2px; outline: none; }
+.sim-fila:focus-within { border-color: var(--led); }
+.ejemplos { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 14px; }
+.ejemplos button { font: 12.5px/1 var(--f-mono); background: #1b2125; color: var(--texto); border: 1px solid var(--borde); border-radius: 6px; padding: 7px 9px; cursor: pointer; }
+.ejemplos button:hover, .ejemplos button:focus-visible { border-color: var(--led); color: var(--blanco); outline: none; }
+.resultado { display: grid; gap: 10px; }
+.res-cab { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.estado { font: 14px/1 var(--f-led); padding: 6px 9px; border-radius: 4px; color: #0b0d0e; }
+.e200 { background: var(--ok); } .e301 { background: var(--frio); } .e403, .e404 { background: var(--rojo); }
+.res-cab b { color: var(--blanco); font-weight: 600; }
+.res-pasos { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; font-size: 15px; }
+.res-pasos li { max-width: none; }
+
+details { background: var(--chapa); border: 1px solid var(--borde); border-radius: 8px; padding: 10px 14px; margin: 10px 0; max-width: 760px; }
+summary { cursor: pointer; color: var(--blanco); font-weight: 600; }
+details[open] summary { margin-bottom: 8px; }
+.glosario { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); max-width: 860px; margin: 14px 0; }
+.glosario div { background: var(--chapa); border: 1px solid var(--borde); border-radius: 8px; padding: 12px 14px; }
+.glosario dt { font: 14px/1.2 var(--f-led); color: var(--led); margin-bottom: 4px; }
+.glosario dd { margin: 0; font-size: 15px; }
+:focus-visible { outline: 2px solid var(--led); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.parte { font: 12px/1 var(--f-led); letter-spacing: .18em; text-transform: uppercase; color: var(--frio); margin: 56px 0 0; padding-top: 18px; border-top: 1px dashed var(--borde); }
+.indice .grupo { font: 10px/1 var(--f-led); letter-spacing: .14em; text-transform: uppercase; color: var(--frio); margin: 12px 0 2px; counter-increment: none; }
+.indice .grupo::before { content: none; }
+.dos { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); max-width: 860px; margin: 16px 0; }
+.caja { background: var(--chapa); border: 1px solid var(--borde); border-radius: 10px; padding: 14px 16px; }
+.caja h4 { font: 600 17px/1.2 var(--f-cond); color: var(--blanco); margin: 0 0 6px; }
+.caja p { margin: 0; font-size: 15px; }
+.huella-res { font: 13px/1.5 var(--f-mono); word-break: break-all; display: grid; gap: 6px; }
+.huella-res .si { color: var(--ok); } .huella-res .no { color: var(--rojo); }
+</style>
+</head>
+<body>
+<div class="pagina">
+  <nav class="indice" aria-label="Índice">
+    <p>El curso</p>
+    <ol>
+      <li class="grupo">Parte 1 · El mapa</li>
+      <li><a href="#idea">La idea general</a></li>
+      <li><a href="#servidor">Qué es un servidor web</a></li>
+      <li class="grupo">Parte 2 · Crear el sitio</li>
+      <li><a href="#mundo">Del mundo al diseño</a></li>
+      <li><a href="#carpeta-sitio">Los archivos del sitio</a></li>
+      <li><a href="#esqueleto">El esqueleto</a></li>
+      <li><a href="#contenido-js">El contenido</a></li>
+      <li><a href="#motor">El motor</a></li>
+      <li><a href="#aspecto">El aspecto</a></li>
+      <li><a href="#pagina">Cómo se arma todo en el teléfono</a></li>
+      <li class="grupo">Parte 3 · Los secretos</li>
+      <li><a href="#secretos">Tres secretos, una regla</a></li>
+      <li><a href="#huella">La huella</a></li>
+      <li><a href="#sellar">Sellar</a></li>
+      <li><a href="#terminal">La terminal y las páginas nuevas</a></li>
+      <li class="grupo">Parte 4 · Servirlo con nginx</li>
+      <li><a href="#direcciones">IP, puertos y nombres</a></li>
+      <li><a href="#mdns">Cómo se encuentra el nombre (mDNS)</a></li>
+      <li><a href="#nginx">Cómo piensa nginx</a></li>
+      <li><a href="#simulador">Probalo vos</a></li>
+      <li><a href="#archivos">Los archivos del servidor</a></li>
+      <li><a href="#config">config.json, campo por campo</a></li>
+      <li><a href="#scripts">El comando servidor</a></li>
+      <li><a href="#firewall">El firewall</a></li>
+      <li class="grupo">Parte 5 · Cuando algo no anda</li>
+      <li><a href="#problemas">Cuando algo no anda</a></li>
+      <li><a href="#ejercicios">Ejercicios</a></li>
+      <li><a href="#glosario">Glosario</a></li>
+    </ol>
+  </nav>
+
+  <main>
+    <header class="portada">
+      <p class="eyebrow">Apunte de clase · La web de la campaña</p>
+      <h1>De una idea al wifi de la mesa</h1>
+      <p class="intro">Cómo se hizo la Hoja del Once y cómo llega a los teléfonos: el diseño, los archivos, el código que dibuja la página, cómo se esconden los secretos sin dejarlos en el código fuente y cómo nginx sirve todo desde tu PC. Cada parte usa los archivos reales del proyecto.</p>
+    </header>
+
+    <p class="parte">Parte 1 · El mapa</p>
+
+    <section id="idea">
+      <h2><span class="n">01</span> La idea general</h2>
+      <p>Cuando un jugador escribe <code>hojadelonce.local</code> en su teléfono pasan tres cosas, siempre en este orden:</p>
+      <ol class="pasos">
+        <li><span><b>Encontrar la PC.</b> El teléfono tiene que saber a qué aparato de la red pedirle la página. Pregunta en voz alta por el nombre y tu PC contesta con su dirección (su IP).</span></li>
+        <li><span><b>Pedir la página.</b> El teléfono se conecta a esa IP y pide un archivo: «dame <code>/</code>», después «dame <code>estilos.css</code>», «dame <code>noticias.js</code>»…</span></li>
+        <li><span><b>Entregar el archivo.</b> En tu PC corre <b>nginx</b>, un programa que escucha esos pedidos, busca el archivo en una carpeta y lo devuelve.</span></li>
+      </ol>
+      <figure>
+        <svg viewBox="0 0 860 300" role="img" aria-labelledby="d1t">
+          <title id="d1t">Un teléfono pide la página por el wifi; el router la pasa a la PC, donde nginx lee los archivos de las carpetas sitio y silicio.</title>
+          <defs><marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#ffb03a"/></marker></defs>
+          <rect x="10" y="90" width="150" height="120" rx="14" fill="#181d20" stroke="#262e33"/>
+          <rect x="62" y="108" width="46" height="78" rx="7" fill="none" stroke="#cfd6d9" stroke-width="2"/>
+          <text x="85" y="196" text-anchor="middle" font-family="hoja-sans, sans-serif" font-size="14" fill="#f1f4f5"></text>
+          <text x="85" y="232" text-anchor="middle" font-family="hoja-sans, sans-serif" font-size="14" fill="#f1f4f5">Teléfono del jugador</text>
+
+          <rect x="250" y="110" width="140" height="80" rx="14" fill="#181d20" stroke="#262e33"/>
+          <text x="320" y="146" text-anchor="middle" font-family="hoja-sans, sans-serif" font-size="15" fill="#f1f4f5">Router wifi</text>
+          <text x="320" y="168" text-anchor="middle" font-family="hoja-mono, monospace" font-size="12" fill="#8a969c">10.4.40.1</text>
+
+          <rect x="480" y="30" width="370" height="250" rx="16" fill="#13171a" stroke="#ffb03a" stroke-opacity=".5"/>
+          <text x="500" y="58" font-family="hoja-led, monospace" font-size="13" fill="#ffb03a" letter-spacing="2">TU PC · 10.4.40.85</text>
+          <rect x="500" y="76" width="150" height="80" rx="10" fill="#1e1a12" stroke="#ffb03a"/>
+          <text x="575" y="110" text-anchor="middle" font-family="hoja-sans, sans-serif" font-size="16" font-weight="600" fill="#f1f4f5">nginx</text>
+          <text x="575" y="132" text-anchor="middle" font-family="hoja-mono, monospace" font-size="12" fill="#8a969c">puerto 80</text>
+          <rect x="500" y="180" width="150" height="80" rx="10" fill="#181d20" stroke="#262e33"/>
+          <text x="575" y="214" text-anchor="middle" font-family="hoja-sans, sans-serif" font-size="15" fill="#f1f4f5">mdns.py</text>
+          <text x="575" y="236" text-anchor="middle" font-family="hoja-mono, monospace" font-size="12" fill="#8a969c">contesta el nombre</text>
+          <rect x="690" y="76" width="140" height="56" rx="8" fill="#181d20" stroke="#262e33"/>
+          <text x="760" y="102" text-anchor="middle" font-family="hoja-mono, monospace" font-size="13" fill="#f1f4f5">sitio/</text>
+          <text x="760" y="120" text-anchor="middle" font-family="hoja-sans, sans-serif" font-size="12" fill="#8a969c">el diario</text>
+          <rect x="690" y="146" width="140" height="56" rx="8" fill="#181d20" stroke="#262e33"/>
+          <text x="760" y="172" text-anchor="middle" font-family="hoja-mono, monospace" font-size="13" fill="#f1f4f5">silicio/</text>
+          <text x="760" y="190" text-anchor="middle" font-family="hoja-sans, sans-serif" font-size="12" fill="#8a969c">el chat</text>
+
+          <path d="M160 150 H246" stroke="#ffb03a" stroke-width="2" marker-end="url(#fl)"/>
+          <text x="203" y="140" text-anchor="middle" font-family="hoja-sans, sans-serif" font-size="12" fill="#8a969c">wifi</text>
+          <path d="M390 140 C 430 140, 450 116, 496 116" stroke="#ffb03a" stroke-width="2" fill="none" marker-end="url(#fl)"/>
+          <path d="M650 108 H686" stroke="#ffb03a" stroke-width="2" marker-end="url(#fl)"/>
+          <path d="M650 126 C 668 126, 668 174, 686 174" stroke="#ffb03a" stroke-width="2" fill="none" marker-end="url(#fl)"/>
+        </svg>
+        <figcaption>El pedido viaja por el wifi hasta tu PC. nginx atiende en el puerto 80 y elige la carpeta según el nombre y la ruta pedidos. mdns.py solo sirve para que el nombre <code>hojadelonce.local</code> apunte a tu PC.</figcaption>
+      </figure>
+      <div class="idea"><b>La idea</b>Nada sale a internet. Todo pasa dentro del wifi: por eso anda sin conexión, y por eso los jugadores tienen que estar en la misma red que vos.</div>
+    </section>
+
+    <section id="servidor">
+      <h2><span class="n">02</span> Qué es un servidor web</h2>
+      <p>Pensalo como el mozo de La Moneda Partida. El cliente (el navegador del teléfono) pide algo de la carta; el mozo (nginx) va a la cocina (las carpetas), trae exactamente eso y avisa cómo salió con un número:</p>
+      <div class="tabla"><table>
+        <thead><tr><th>Código</th><th>Qué significa</th><th>Ejemplo en la Hoja</th></tr></thead>
+        <tbody>
+          <tr><td><code>200</code></td><td>Acá tenés lo que pediste.</td><td><code>/noticias.js</code></td></tr>
+          <tr><td><code>301</code></td><td>Eso está en otra dirección, andá para allá.</td><td><code>/silicio</code> → <code>/silicio/</code></td></tr>
+          <tr><td><code>403</code></td><td>Existe, pero no te lo muestro.</td><td>La lista de <code>/silicio/hilos/</code></td></tr>
+          <tr><td><code>404</code></td><td>No existe.</td><td>Un código del chat que está mal</td></tr>
+        </tbody>
+      </table></div>
+      <p>Un sitio como la Hoja es <b>estático</b>: son archivos que ya están escritos (HTML, CSS, JavaScript, imágenes, fuentes). nginx no «piensa» la página; la entrega tal cual. Lo que se mueve (el reloj, las criptos, el chat) lo hace el propio teléfono con el JavaScript que recibió.</p>
+      <p><b>¿Por qué nginx?</b> Es uno de los servidores más usados del mundo, es gratis, liviano, en Windows viene en un zip que no se instala y su configuración es un archivo de texto. Para servir archivos en una red chica sobra.</p>
+    </section>
+
+    <p class="parte">Parte 2 · Crear el sitio</p>
+
+    <section id="mundo">
+      <h2><span class="n">03</span> Del mundo al diseño</h2>
+      <p>Antes de escribir una línea de código se decidió <b>qué objeto del mundo</b> es la página. La Hoja del Once no es «una web sobre el Sector 11»: es la pantalla de LED que Black Knives tiene colgada en el mercado del Canal. Esa decisión ordena todo lo demás: los colores salen del LED ámbar, las letras de un cartel de puntos y la maqueta de los mosaicos de una pantalla partida.</p>
+      <ol class="pasos">
+        <li><span><b>Juntar material.</b> Se leyeron las notas del vault sobre el Sector 11 y se anotaron objetos y costumbres: carteles de criptos que cambian de nombre, afiches de «Se busca» con caras raspadas, la moneda partida, el filo, la jerga.</span></li>
+        <li><span><b>Mostrar opciones.</b> Se armaron cinco propuestas con el mismo contenido y estilos muy distintos (fanzine, pantalla LED, muro de afiches, libro de cuentas, revista de lujo). Están en <code>propuestas/</code>.</span></li>
+        <li><span><b>Elegir y mezclar.</b> Ganó la pantalla LED, con los afiches de papel para «Se busca». Que lo único que no es pantalla sea papel pegado con cinta se volvió la marca del diario.</span></li>
+        <li><span><b>Anotar.</b> Los colores, las letras y las reglas quedaron en <code>Diseño - Bitácora de estilos.md</code>, para que una página nueva salga igual.</span></li>
+      </ol>
+      <div class="idea"><b>La idea</b>El estilo sale de quién escribe la página. Black Knives escribe en un cartel LED; Sangre de Silicio, en una app de mensajes; una terminal de Entropy Corp enterrada hace siete años escribe en verde gastado y con huecos.</div>
+    </section>
+
+    <section id="carpeta-sitio">
+      <h2><span class="n">04</span> Los archivos del sitio</h2>
+      <p>Un sitio estático es una carpeta. Lo que hay en <code>sitio/</code> es exactamente lo que puede pedir un teléfono; lo que está afuera, no.</p>
+      <div class="codigo"><p class="titulo">Corps/Black Knives/Hoja del Once/</p><pre><span class="k">sitio/</span>                 <span class="c"># PÚBLICO: el diario, en /</span>
+  index.html             <span class="c"># el esqueleto</span>
+  estilos.css            <span class="c"># el aspecto</span>
+  app.js                 <span class="c"># el motor: dibuja, mueve, abre puertas</span>
+  <span class="s">noticias.js</span>            <span class="c"># ← EL CONTENIDO (lo que más vas a tocar)</span>
+  e762/index.html        <span class="c"># la terminal de Entropy Corp</span>
+  puerta/  t/            <span class="c"># generados por sellar.py: no se editan</span>
+  img/  fuentes/         <span class="c"># emblema y letras (todo local, anda sin internet)</span>
+<span class="k">silicio/</span>               <span class="c"># PÚBLICO: el chat, en /silicio/</span>
+  index.html  chat.css  chat.js  canal.json
+  <span class="s">hilos/</span>                 <span class="c"># ← una parte del chat por código</span>
+<span class="k">secretos/</span>              <span class="c"># PRIVADO: el servidor nunca lo publica</span>
+  trastienda.js  puerta.json  sellar.py  llave.txt
+propuestas/            <span class="c"># las 5 propuestas de diseño</span>
+LEEME - Máster.md      <span class="c"># soluciones y códigos</span>
+Diseño - Bitácora de estilos.md</pre></div>
+      <p>La regla que separa todo: <b>público</b> es lo que está en <code>sitio/</code> y en las rutas declaradas (como <code>silicio/</code>); <b>privado</b> es todo lo demás. Por eso las soluciones viven en <code>secretos/</code> y en las notas del máster, fuera del alcance de nginx.</p>
+    </section>
+
+    <section id="esqueleto">
+      <h2><span class="n">05</span> El esqueleto: index.html</h2>
+      <p>El HTML dice <b>qué partes</b> tiene la página, no qué dicen. Casi todas las cajas llegan vacías y las llena <code>app.js</code>:</p>
+      <div class="codigo"><p class="titulo">sitio/index.html (resumido)</p><pre>&lt;<span class="k">link</span> rel="stylesheet" href="<span class="s">estilos.css</span>"&gt;          <span class="c">← el aspecto</span>
+
+&lt;<span class="k">div</span> class="barra-sup"&gt;                           <span class="c">← edición, reloj, estado de la Noche</span>
+  &lt;span id="<span class="v">reloj</span>"&gt;&lt;/span&gt; &lt;span id="<span class="v">estado-noche</span>"&gt;&lt;/span&gt;
+&lt;<span class="k">header</span> class="letrero"&gt;                        <span class="c">← emblema y «HOJA DEL ONCE»</span>
+&lt;<span class="k">div</span> class="marquesina" id="<span class="v">cinta</span>"&gt;            <span class="c">← criptos que pasan</span>
+&lt;<span class="k">nav</span> id="<span class="v">secciones</span>"&gt;                          <span class="c">← menú de secciones</span>
+&lt;<span class="k">main</span> id="<span class="v">contenido</span>"&gt;&lt;/main&gt;                   <span class="c">← VACÍO: acá dibuja app.js</span>
+&lt;<span class="k">footer</span>&gt; … &lt;button id="<span class="v">moneda</span>"&gt;           <span class="c">← la moneda «adorno»</span>
+&lt;<span class="k">div</span> id="<span class="v">puerta</span>" hidden&gt;                       <span class="c">← la puerta, escondida</span>
+
+&lt;<span class="k">script</span> src="<span class="s">noticias.js</span>"&gt;&lt;/script&gt;           <span class="c">← primero los datos</span>
+&lt;<span class="k">script</span> src="<span class="s">app.js</span>"&gt;&lt;/script&gt;                <span class="c">← después el motor</span></pre></div>
+      <p>El orden de los <code>&lt;script&gt;</code> importa: <code>app.js</code> lee los datos que dejó <code>noticias.js</code>, así que tiene que cargarse después.</p>
+    </section>
+
+    <section id="contenido-js">
+      <h2><span class="n">06</span> El contenido: noticias.js</h2>
+      <p>Todo el texto del diario está en un solo archivo, separado del código. <code>noticias.js</code> no dibuja nada: guarda un objeto llamado <code>HOJA</code> con las notas, las criptos, la jerga, Ruda, los afiches y el horario de la Noche.</p>
+      <div class="codigo"><p class="titulo">sitio/noticias.js (una nota)</p><pre>window.<span class="v">HOJA</span> = {
+  edicion: { numero: <span class="k">2204</span>, lema: <span class="s">"…"</span> },
+  notas: [
+    {
+      id: <span class="s">"oficina-de-afuera"</span>,          <span class="c">← va en la dirección: #/nota/oficina-de-afuera</span>
+      seccion: <span class="s">"cuadras"</span>,
+      ilustracion: <span class="s">"tren"</span>,               <span class="c">← dibujo SVG que ya trae app.js</span>
+      volanta: <span class="s">"Estación del WARP"</span>,
+      titulo: <span class="s">"Bajó del tren una oficina de fixers de afuera"</span>,
+      bajada: <span class="s">"Credenciales de plástico, mirada de forasteros."</span>,
+      hora: <span class="s">"11:15"</span>,
+      cuerpo: [ <span class="s">"Párrafo uno…"</span>, <span class="s">"Párrafo con **negrita**…"</span> ],
+    },
+  ],
+  noche: { trancar: <span class="s">"02:30"</span>, inicio: <span class="s">"02:33"</span>, fin: <span class="s">"03:53"</span> },
+  …
+};</pre></div>
+      <p>Separar contenido y código tiene dos ventajas: para cambiar una nota no hace falta saber programar, y un error de tipeo en el texto no rompe la lógica. El riesgo es una coma o una comilla de más: si la página aparece sin contenido, mirá el último cambio en este archivo.</p>
+      <div class="idea ojo"><b>Ojo</b>Todo lo que está en <code>noticias.js</code> lo puede leer cualquier jugador que abra el código fuente. Ahí van solo cosas públicas y pistas, nunca soluciones.</div>
+    </section>
+
+    <section id="motor">
+      <h2><span class="n">07</span> El motor: app.js</h2>
+      <p><code>app.js</code> hace cuatro trabajos:</p>
+      <h3>1. Elegir la vista según la dirección</h3>
+      <p>El sitio tiene una sola página. Lo que cambia es lo que va después del <code>#</code>: el navegador no recarga nada y avisa con el evento <code>hashchange</code>.</p>
+      <div class="codigo"><p class="titulo">sitio/app.js · el enrutador</p><pre><span class="k">function</span> ruta() {
+  <span class="k">const</span> h = location.hash.replace(/^#\/?/, <span class="s">""</span>);   <span class="c">// "#/nota/abc" → "nota/abc"</span>
+  <span class="k">const</span> [a, b] = h.split(<span class="s">"/"</span>);
+  <span class="k">if</span> (a === <span class="s">"nota"</span> &amp;&amp; b) vistaNota(b);            <span class="c">// #/nota/&lt;id&gt;</span>
+  <span class="k">else if</span> (a === <span class="s">"s"</span> &amp;&amp; b) vistaPortada(b);        <span class="c">// #/s/&lt;sección&gt;</span>
+  <span class="k">else if</span> (a === <span class="s">"trastienda"</span>) vistaTrastienda();
+  <span class="k">else</span> vistaPortada();                            <span class="c">// la portada</span>
+}
+window.addEventListener(<span class="s">"hashchange"</span>, ruta);</pre></div>
+      <h3>2. Dibujar mosaicos</h3>
+      <p>Hay una función por tipo de mosaico (la Noche, el filo, las criptos, Ruda, los afiches, la jerga…) agrupadas en un objeto <code>M</code>. Cada una devuelve HTML como texto, y la vista los junta en cuatro franjas: arriba, notas, panel y pie. Todo texto que viene de <code>noticias.js</code> pasa por <code>esc()</code>, que neutraliza los <code>&lt;</code> y <code>&gt;</code>.</p>
+      <h3>3. Moverse solo</h3>
+      <p>Cada segundo, <code>tic()</code> actualiza el reloj y el estado de la Noche (02:33–03:53): durante la Noche le pone al <code>body</code> la clase <code>es-noche</code> y todo el LED pasa a rojo. Cada 2,6 segundos las criptos dan un paso al azar y, de vez en cuando, una cambia de nombre.</p>
+      <h3>4. La moneda y la puerta</h3>
+      <p>La moneda escucha los eventos de puntero (<code>pointerdown</code>, <code>pointermove</code>, <code>pointerup</code>), que valen igual para dedo y mouse. Si el trazo tocó el borde izquierdo (menos del 20 % del ancho) y el derecho (más del 80 %), la moneda se parte y aparece la puerta. Cómo se comprueba la respuesta se ve en la parte de secretos.</p>
+    </section>
+
+    <section id="aspecto">
+      <h2><span class="n">08</span> El aspecto: estilos.css</h2>
+      <h3>Variables de color</h3>
+      <p>Los colores se definen una sola vez, como variables, y el resto del archivo las usa. Así la Noche puede cambiar todo el diario cambiando una sola variable:</p>
+      <div class="codigo"><p class="titulo">sitio/estilos.css</p><pre>:root {
+  <span class="v">--fondo</span>: #08090a;   <span class="v">--chapa</span>: #111416;
+  <span class="v">--led</span>: <span class="k">#ffb03a</span>;      <span class="c">/* ámbar: títulos, cifras, rótulos */</span>
+  <span class="v">--rojo</span>: #ff4433;     <span class="v">--ok</span>: #6dde8a;   <span class="v">--frio</span>: #8fd3ff;
+}
+<span class="c">/* durante la Noche y en la Trastienda, el LED pasa a rojo */</span>
+body.es-noche, body.en-trastienda { <span class="v">--led</span>: <span class="k">#ff4433</span>; }</pre></div>
+      <h3>Letras locales</h3>
+      <p>Las fuentes (DotGothic16 para el LED, IBM Plex para el texto, Alfa Slab One y Stardos Stencil para los afiches) están en <code>sitio/fuentes/</code> como archivos <code>.woff2</code>, recortadas a los caracteres del español. Como no se bajan de internet, el diario se ve igual sin conexión. Todas tienen licencia libre (OFL).</p>
+      <h3>Una grilla para tres pantallas</h3>
+      <p>La maqueta se escribe para el teléfono y se ensancha con <code>@media</code>:</p>
+      <div class="tabla"><table>
+        <thead><tr><th>Ancho</th><th>Columnas</th><th>Dónde</th></tr></thead>
+        <tbody>
+          <tr><td>menos de 700 px</td><td>1</td><td>teléfono</td></tr>
+          <tr><td>700 px o más</td><td>2</td><td>tablet</td></tr>
+          <tr><td>1100 px o más</td><td>3 o 6</td><td>compu</td></tr>
+        </tbody>
+      </table></div>
+      <p>Dos detalles que evitan que la página se desborde de costado en el teléfono: las columnas se declaran <code>minmax(0, 1fr)</code> y las cajas con texto llevan <code>min-width: 0</code>. Si la última fila de notas queda con una sola, esa nota ocupa todo el ancho en formato horizontal.</p>
+    </section>
+
+    <section id="pagina">
+      <h2><span class="n">09</span> Cómo se arma todo en el teléfono</h2>
+      <p>nginx manda archivos sueltos; el teléfono los junta:</p>
+      <ol class="pasos">
+        <li><span>Llega <code>index.html</code>: un esqueleto casi vacío (cabecera, marquesina, menú, pie).</span></li>
+        <li><span>Llega <code>estilos.css</code>: el aspecto LED y los mosaicos.</span></li>
+        <li><span>Llega <code>noticias.js</code>: no dibuja nada, solo guarda el contenido en un objeto llamado <code>HOJA</code>.</span></li>
+        <li><span>Llega <code>app.js</code>: lee <code>HOJA</code> y arma los mosaicos. Cada segundo actualiza el reloj y la Noche; cada 2,6 segundos mueve las criptos.</span></li>
+      </ol>
+      <p>Por eso para cambiar una nota solo editás <code>noticias.js</code> y recargás el navegador: no hay que reiniciar nada.</p>
+      <h3>Lo que recuerda cada teléfono</h3>
+      <p>Cada navegador guarda un poco de memoria propia (<code>localStorage</code>), que no viaja a los demás:</p>
+      <ul>
+        <li><code>hoja-trastienda</code>: la llave de la Trastienda, si ese teléfono ya abrió la puerta.</li>
+        <li><code>pulso-codigos</code>: qué códigos del chat descifró ese teléfono.</li>
+      </ul>
+      <p>Para olvidarlos: <code>?cerrar</code> al final de la dirección (en el diario borra la Trastienda; en <code>/silicio/</code>, los códigos). Para mostrar la Noche a cualquier hora: <code>?hora=02:41</code>.</p>
+    </section>
+
+    <p class="parte">Parte 3 · Los secretos</p>
+
+    <section id="secretos">
+      <h2><span class="n">10</span> Tres secretos, una regla</h2>
+      <p>Cualquier jugador puede abrir el código fuente de una página (en la compu, clic derecho → «Ver código fuente») y leer el HTML, el CSS y el JavaScript que recibió. La regla de la Hoja es que <b>ahí no haya ninguna solución</b>.</p>
+      <div class="tabla"><table>
+        <thead><tr><th>Secreto</th><th>Qué hay en el código fuente</th><th>Dónde está la solución</th></tr></thead>
+        <tbody>
+          <tr><td>La puerta de la Trastienda</td><td>Cómo calcular una huella. Ninguna respuesta.</td><td>En <code>secretos/puerta.json</code>, que no se publica. En <code>sitio/puerta/</code> solo hay huellas.</td></tr>
+          <tr><td>La Trastienda</td><td>Nada: se carga de <code>t/&lt;llave&gt;.js</code>, y la llave la da la puerta.</td><td>En un archivo con nombre al azar, que no se puede listar.</td></tr>
+          <tr><td>Los códigos del chat</td><td>Cómo pedir <code>hilos/&lt;código&gt;.json</code>. Ningún código ni mensaje.</td><td>En el nombre del archivo. El croquis del taller viaja dentro de <code>celda44.json</code>.</td></tr>
+          <tr><td>La terminal <code>/e762/</code></td><td>La señal de la marquesina, codificada en base64.</td><td>En la propia pista: hay que verla pasar.</td></tr>
+        </tbody>
+      </table></div>
+      <p>Las tres cerraduras se apoyan en lo mismo: <b>nginx no muestra el contenido de una carpeta</b> (<code>autoindex off</code> → 403). Si no sabés el nombre exacto del archivo, no lo podés pedir.</p>
+      <div class="idea"><b>Hasta dónde llega</b>Esto protege contra el que lee el código, que es lo que hace un jugador curioso. Alguien que pruebe miles de combinaciones a ciegas podría acertar, igual que con cualquier contraseña. En una mesa de rol alcanza de sobra.</div>
+    </section>
+
+    <section id="huella">
+      <h2><span class="n">11</span> La huella: comprobar una contraseña sin saberla</h2>
+      <p>Una <b>huella</b> (o <i>hash</i>) es un número que se calcula a partir de un texto. Tiene dos propiedades que la vuelven útil: el mismo texto siempre da la misma huella, y a partir de la huella no se puede volver al texto. La Hoja usa SHA-256, que da 64 caracteres hexadecimales.</p>
+      <ol class="pasos">
+        <li><span>El jugador escribe <code>  Ningún lado!! </code>. La página lo <b>normaliza</b>: minúsculas, sin tildes ni signos, espacios simples → <code>ningun lado</code>.</span></li>
+        <li><span>Le agrega una <b>sal</b> adelante (<code>hoja-del-once|puerta|</code>) para que la huella no coincida con la de otro sitio, y calcula SHA-256.</span></li>
+        <li><span>Pide <code>puerta/&lt;huella&gt;.json</code>. Si el archivo existe (200), la respuesta era buena: el archivo trae la llave de la Trastienda y la frase del portero. Si no existe (404), estaba mal.</span></li>
+      </ol>
+      <p>La página nunca supo cuál era la respuesta: solo supo calcular huellas. Probalo:</p>
+      <div class="sim">
+        <label for="huella-in">Lo que escribe el jugador</label>
+        <div class="sim-fila"><span>¿De dónde venís?&nbsp;</span><input id="huella-in" type="text" value="Ningún lado!!" spellcheck="false" autocomplete="off"></div>
+        <div class="ejemplos" id="huella-ej"></div>
+        <div class="huella-res" id="huella-res" aria-live="polite"></div>
+      </div>
+      <p class="figcaption" style="font-size:13px;color:var(--tenue)">El simulador compara con las huellas que había en <code>sitio/puerta/</code> cuando se escribió este apunte.</p>
+      <div class="idea ojo"><b>Por qué no se usa crypto.subtle</b>Los navegadores traen SHA-256 incorporado, pero solo lo habilitan en páginas <code>https://</code>. La Hoja se sirve por <code>http://</code> en el wifi, así que <code>app.js</code> trae su propia función <code>huella()</code>, unas 30 líneas. Se comprobó contra Python con los mismos textos y da lo mismo.</div>
+    </section>
+
+    <section id="sellar">
+      <h2><span class="n">12</span> Sellar: secretos/sellar.py</h2>
+      <p>Las respuestas y la Trastienda se escriben en <code>secretos/</code>, que es privado. Para que los teléfonos puedan usarlas, un script de Python las convierte en archivos que no revelan nada:</p>
+      <div class="codigo"><p class="titulo">Desde la carpeta «Hoja del Once»</p><pre>python secretos/sellar.py
+
+<span class="c">Puerta: 10 respuestas selladas en sitio/puerta/</span>
+<span class="c">Trastienda: sitio/t/45170b…js</span></pre></div>
+      <ol class="pasos">
+        <li><span>Lee <code>secretos/puerta.json</code>: cada respuesta válida y lo que contesta el portero.</span></li>
+        <li><span>Lee o crea la <b>llave</b> en <code>secretos/llave.txt</code>: 24 caracteres al azar.</span></li>
+        <li><span>Borra <code>sitio/puerta/</code> y <code>sitio/t/</code> y los vuelve a escribir: un <code>puerta/&lt;huella&gt;.json</code> por respuesta (con la llave adentro) y la Trastienda como <code>t/&lt;llave&gt;.js</code>.</span></li>
+      </ol>
+      <p>Cuándo correrlo: cada vez que cambies <code>secretos/trastienda.js</code> o <code>secretos/puerta.json</code>. No hace falta reiniciar el servidor.</p>
+      <p>La llave se reusa, así que los teléfonos que ya entraron siguen entrando. Si querés que todos tengan que resolver la puerta de nuevo, borrá <code>llave.txt</code> y volvé a sellar: la llave vieja deja de servir y la página los manda a la portada.</p>
+    </section>
+
+    <section id="terminal">
+      <h2><span class="n">13</span> La terminal y las páginas nuevas</h2>
+      <p>La terminal de Entropy Corp es una página suelta en <code>sitio/e762/index.html</code>. Como es una subcarpeta de <code>sitio/</code>, abre en <code>/e762/</code> sin tocar el servidor. Su texto es una lista de líneas (<code>LOG</code>) que se escriben de a una; <code>?ya</code> la muestra completa.</p>
+      <p>Para hacer otra página así (otra terminal, la intranet de una oficina, el chat de otro sindicato) está la skill <code>paginas-nueva-ciudad</code>, que trae la plantilla, los tres estilos aprobados y las reglas de este curso: dónde va cada archivo, cómo se esconde la pista y cómo se revisa que ningún secreto quede en el código fuente.</p>
+    </section>
+
+    <p class="parte">Parte 4 · Servirlo con nginx</p>
+
+    <section id="direcciones">
+      <h2><span class="n">14</span> IP, puertos y nombres</h2>
+      <p>Una dirección como <code>http://hojadelonce.local:80/silicio/</code> tiene cuatro partes. Compará con un edificio del Once:</p>
+      <div class="tabla"><table>
+        <thead><tr><th>Parte</th><th>En la dirección</th><th>En el edificio</th></tr></thead>
+        <tbody>
+          <tr><td>Protocolo</td><td><code>http://</code></td><td>El idioma en que se habla en la puerta.</td></tr>
+          <tr><td>Nombre o IP</td><td><code>hojadelonce.local</code> = <code>10.4.40.85</code></td><td>La dirección del edificio. La IP es el número; el nombre es el apodo fácil de recordar.</td></tr>
+          <tr><td>Puerto</td><td><code>:80</code> (no se escribe) o, por ejemplo, <code>:8012</code></td><td>Qué puerta. Todos los sitios usan el 80. Un sitio que no es el principal puede tener otra puerta (<code>puertoIp</code>) para abrirlo por IP.</td></tr>
+          <tr><td>Ruta</td><td><code>/silicio/</code></td><td>El piso y el departamento: qué cosa querés adentro.</td></tr>
+        </tbody>
+      </table></div>
+      <div class="idea ojo"><b>Ojo</b>La IP la reparte el router y puede cambiar de una red a otra (o de un día al otro). Por eso <code>servidor iniciar</code> la averigua cada vez y rehace los QR. El nombre <code>.local</code> no cambia: siempre apunta a donde esté tu PC.</div>
+    </section>
+
+    <section id="mdns">
+      <h2><span class="n">15</span> Cómo se encuentra el nombre (mDNS)</h2>
+      <p>En internet, los nombres (como <code>google.com</code>) los traduce un servicio llamado DNS. En una red de casa no hay quien sepa qué es <code>hojadelonce.local</code>. Para eso existe <b>mDNS</b> (DNS por «multidifusión»): el teléfono grita la pregunta a toda la red y el aparato que tiene ese nombre contesta.</p>
+      <figure>
+        <svg viewBox="0 0 860 220" role="img" aria-labelledby="d2t">
+          <title id="d2t">El teléfono pregunta a toda la red quién es hojadelonce.local; mdns.py en la PC contesta con 10.4.40.85.</title>
+          <defs><marker id="fl2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#8fd3ff"/></marker><marker id="fl3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#6dde8a"/></marker></defs>
+          <rect x="10" y="70" width="170" height="80" rx="12" fill="#181d20" stroke="#262e33"/>
+          <text x="95" y="116" text-anchor="middle" font-family="hoja-sans, sans-serif" font-size="15" fill="#f1f4f5">Teléfono</text>
+          <rect x="680" y="70" width="170" height="80" rx="12" fill="#1e1a12" stroke="#ffb03a"/>
+          <text x="765" y="106" text-anchor="middle" font-family="hoja-sans, sans-serif" font-size="15" fill="#f1f4f5">Tu PC</text>
+          <text x="765" y="128" text-anchor="middle" font-family="hoja-mono, monospace" font-size="12" fill="#8a969c">mdns.py</text>
+          <rect x="300" y="10" width="260" height="44" rx="10" fill="#14232b" stroke="#8fd3ff" stroke-opacity=".6"/>
+          <text x="430" y="37" text-anchor="middle" font-family="hoja-sans, sans-serif" font-size="14" fill="#cfe9f7">«¿Quién es hojadelonce.local?»</text>
+          <path d="M180 96 C 260 96, 300 40, 296 36" stroke="#8fd3ff" stroke-width="2" fill="none"/>
+          <path d="M562 36 C 620 40, 640 96, 676 96" stroke="#8fd3ff" stroke-width="2" fill="none" marker-end="url(#fl2)"/>
+          <text x="430" y="74" text-anchor="middle" font-family="hoja-sans, sans-serif" font-size="12" fill="#8a969c">la pregunta llega a todos los aparatos del wifi</text>
+          <rect x="300" y="160" width="260" height="44" rx="10" fill="#13251a" stroke="#6dde8a" stroke-opacity=".6"/>
+          <text x="430" y="187" text-anchor="middle" font-family="hoja-sans, sans-serif" font-size="14" fill="#d3f5dd">«Soy yo: 10.4.40.85»</text>
+          <path d="M680 128 C 640 128, 620 180, 562 182" stroke="#6dde8a" stroke-width="2" fill="none"/>
+          <path d="M298 182 C 250 180, 230 128, 184 128" stroke="#6dde8a" stroke-width="2" fill="none" marker-end="url(#fl3)"/>
+        </svg>
+        <figcaption>Pasa una sola vez; después el teléfono ya sabe a qué IP ir. Lo hace el script <code>Servidor/mdns.py</code>, que usa una librería de Python llamada <code>zeroconf</code>.</figcaption>
+      </figure>
+      <h3>Lo que hay que saber</h3>
+      <ul>
+        <li>Los nombres de mDNS <b>siempre terminan en <code>.local</code></b>.</li>
+        <li>iPhone, iPad, Mac y Windows los entienden. En <b>Android</b> depende de la versión: si no abre, se usa la IP o el QR.</li>
+        <li>Un nombre de dos niveles (<code>silicio.hojadelonce.local</code>) lo resuelven Apple pero no Windows. Por eso cada sitio usa un nombre de un nivel (<code>hojadelonce.local</code>) y lo secreto va en <b>rutas</b> (<code>/silicio/</code>), que andan en todos lados.</li>
+        <li>Si quisieras un nombre sin <code>.local</code> (por ejemplo <code>hoja.once</code>), haría falta un DNS propio y que el router se lo dé a los teléfonos. Eso necesita entrar a la configuración del router.</li>
+      </ul>
+    </section>
+
+    <section id="nginx">
+      <h2><span class="n">16</span> Cómo piensa nginx</h2>
+      <p>nginx lee un archivo de configuración y, ante cada pedido, se hace dos preguntas: <b>¿a qué «sitio» va?</b> (bloque <code>server</code>, según el puerto y el nombre) y <b>¿qué regla aplica a esta ruta?</b> (bloques <code>location</code>). Este es el corazón de la nuestra, comentado:</p>
+      <div class="codigo"><p class="titulo">nginx-1.30.8/conf/campania/nginx.conf (fragmento generado)</p><pre><span class="c"># Hoja del Once</span>
+<span class="k">server</span> {
+    <span class="k">listen</span>      80 default_server;        <span class="c"># sitio principal: también atiende por IP</span>
+    <span class="k">server_name</span> <span class="v">hojadelonce</span>.local;      <span class="c"># responde a este nombre</span>
+    <span class="k">root</span>        <span class="s">"…/www/hojadelonce"</span>;   <span class="c"># su carpeta (sitio/)</span>
+    <span class="k">index</span>       index.html;              <span class="c"># si piden una carpeta, mandá su index.html</span>
+
+    <span class="k">location</span> ~ /\. { deny all; }        <span class="c"># nunca mostrar archivos ocultos</span>
+    <span class="k">location</span> / { try_files $uri $uri/ =404; }   <span class="c"># el archivo pedido, o 404</span>
+
+    <span class="c"># Ruta escondida: /silicio/</span>
+    <span class="k">location</span> = /<span class="v">silicio</span> { return 301 /<span class="v">silicio</span>/; }   <span class="c"># sin barra → con barra</span>
+    <span class="k">location</span> /<span class="v">silicio</span>/ {
+        <span class="k">alias</span> <span class="s">"…/www/hojadelonce--silicio/"</span>;   <span class="c"># esta ruta sale de OTRA carpeta</span>
+        <span class="k">index</span> index.html;
+        <span class="k">add_header</span> Cache-Control "no-store";   <span class="c"># el teléfono no guarda copia</span>
+    }
+}
+
+<span class="c"># Otro sitio: mismo puerto, otro nombre</span>
+<span class="k">server</span> {
+    <span class="k">listen</span>      80;
+    <span class="k">server_name</span> <span class="v">otrositio</span>.local;
+    <span class="k">root</span>        <span class="s">"…/www/otrositio"</span>;
+    …
+}</pre></div>
+      <h3>root y alias, la diferencia que importa</h3>
+      <p><code>root</code> dice «la web empieza en esta carpeta»: <code>/noticias.js</code> se busca en <code>sitio/noticias.js</code>. <code>alias</code> dice «esta ruta en particular es otra carpeta»: <code>/silicio/chat.js</code> se busca en <code>silicio/chat.js</code>, no en <code>sitio/silicio/</code>. Así el chat vive en su propia carpeta y no se mezcla con el diario.</p>
+      <h3>Un bloque por sitio</h3>
+      <p>Todos los sitios comparten el puerto 80. nginx los separa por el <b>nombre</b> que escribió el teléfono (<code>server_name</code>). Quien entra por IP no manda nombre y cae en el bloque marcado <code>default_server</code>, que es el sitio <b>principal</b>.</p>
+      <p>Este archivo no se edita a mano. <code>servidor.ps1</code> lo escribe a partir de <code>config.json</code> en <code>C:/Users/elgey/nginx-1.30.8/conf/campania/nginx.conf</code>.</p>
+      <div class="idea"><b>Por qué no se ve la lista de archivos</b>nginx trae apagado el «índice automático» (<code>autoindex off</code>). Si alguien pide una carpeta sin <code>index.html</code>, recibe 403 en vez de una lista. Eso protege los códigos del chat.</div>
+    </section>
+
+    <section id="simulador">
+      <h2><span class="n">17</span> Probalo vos: ¿qué haría nginx?</h2>
+      <p>Escribí una ruta (o tocá un ejemplo) y mirá qué regla aplica, qué archivo busca y qué contesta. Es una simulación de nuestra configuración; no se conecta al servidor.</p>
+      <div class="sim">
+        <label for="ruta">Ruta pedida</label>
+        <div class="sim-fila"><span>http://hojadelonce.local</span><input id="ruta" type="text" value="/silicio" spellcheck="false" autocomplete="off"></div>
+        <div class="ejemplos" id="ejemplos"></div>
+        <div class="resultado" id="resultado" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="archivos">
+      <h2><span class="n">18</span> Los archivos del servidor</h2>
+      <div class="codigo"><p class="titulo">Mini-Campaña/1/Servidor/ · el servidor (uno para toda la campaña)</p><pre><span class="s">config.json</span>            <span class="c"># ← lista de sitios, puerto, red</span>
+servidor.ps1           <span class="c"># iniciar, detener, reiniciar, estado, sitios</span>
+servidor.cmd           <span class="c"># atajo: «servidor iniciar»</span>
+permitir-firewall.ps1  <span class="c"># una vez, como administrador</span>
+mdns.py  qr.py         <span class="c"># nombres .local y QR</span>
+qr/                    <span class="c"># QR de cada sitio (se rehacen al iniciar)</span>
+Curso - La web de la campaña.html     <span class="c"># este apunte</span></pre></div>
+      
+      <p>El servidor vive aparte de los sitios porque es uno solo para toda la campaña. Lo marcado en verde es lo que vas a tocar seguido.</p>
+      <h3>Un detalle: los «enlaces» de carpeta</h3>
+      <p>La ruta real tiene espacios («Black Knives», «Hoja del Once») y el vault puede tener tildes o eñes, cosas que a nginx en Windows no le gustan. Por eso <code>servidor iniciar</code> crea en la carpeta de nginx un <b>enlace</b> (<i>junction</i>) por sitio y por ruta: <code>nginx-1.30.8/www/hojadelonce</code> apunta a <code>sitio/</code> y <code>www/hojadelonce--silicio</code> a <code>silicio/</code>. Son como accesos directos que el sistema sigue solo: si editás <code>noticias.js</code> en el vault, nginx ya ve el cambio.</p>
+    </section>
+
+    <section id="config">
+      <h2><span class="n">19</span> config.json, campo por campo</h2>
+      <div class="codigo"><p class="titulo">Mini-Campaña/1/Servidor/config.json</p><pre>{
+  <span class="v">"red"</span>: <span class="s">"local"</span>,               <span class="c">→ "local": solo esta PC · "wifi": también los teléfonos</span>
+  <span class="v">"nginx"</span>: <span class="s">"C:/Users/elgey/nginx-1.30.8"</span>,
+  <span class="v">"python"</span>: <span class="s">"python"</span>,
+  <span class="v">"puerto"</span>: <span class="k">80</span>,                    <span class="c">→ puerto de todos los sitios (80 = no se escribe)</span>
+  <span class="v">"interfaz"</span>: <span class="s">"auto"</span>,              <span class="c">→ qué red usar ("auto", "Wi-Fi" o una IP)</span>
+  <span class="v">"mdns"</span>: <span class="k">true</span>,                    <span class="c">→ anunciar los nombres .local</span>
+  <span class="v">"sitios"</span>: [
+    {
+      <span class="v">"nombre"</span>: <span class="s">"hojadelonce"</span>,        <span class="c">→ http://hojadelonce.local</span>
+      <span class="v">"titulo"</span>: <span class="s">"Hoja del Once"</span>,      <span class="c">→ cómo aparece en «servidor estado»</span>
+      <span class="v">"principal"</span>: <span class="k">true</span>,             <span class="c">→ el que abre por IP</span>
+      <span class="v">"carpeta"</span>: <span class="s">"Corps/Black Knives/Hoja del Once/sitio"</span>,   <span class="c">→ desde la raíz del vault</span>
+      <span class="v">"rutas"</span>: {                      <span class="c">→ rutas escondidas que salen de otra carpeta</span>
+        <span class="v">"silicio"</span>: <span class="s">"Corps/Black Knives/Hoja del Once/silicio"</span>
+      }
+    }
+  ]
+}</pre></div>
+      <h3>Local o wifi</h3>
+      <p>Con <code>"red": "local"</code> nginx escucha solo en <code>127.0.0.1</code>, la dirección que significa «esta misma PC». Un teléfono del wifi que pida tu IP no encuentra a nadie escuchando, aunque el firewall estuviera abierto. Tampoco se anuncian nombres <code>.local</code> ni se hacen QR. Los sitios se abren en <code>http://&lt;nombre&gt;.localhost/</code>: los navegadores mandan cualquier <code>*.localhost</code> a la propia PC sin configurar nada.</p>
+      <p>Con <code>"red": "wifi"</code> vuelve todo lo de esta parte: escucha en todas las redes, anuncia los nombres y genera los QR. Para cambiar: editás <code>"red"</code> y corrés <code>servidor reiniciar</code>.</p>
+      <h3>Agregar un sitio</h3>
+      <p>Sumá otro bloque a <code>"sitios"</code> con su <code>nombre</code> y su <code>carpeta</code>, guardá y corré <code>servidor iniciar</code>. Abre en <code>http://&lt;nombre&gt;.local</code>. Para abrirlo también por IP, agregale <code>"puertoIp": 8012</code> y corré otra vez <code>permitir-firewall.ps1</code>.</p>
+      <p>Nombres y rutas: minúsculas, sin espacios ni tildes. Las carpetas pueden tener espacios y eñes.</p>
+    </section>
+
+    <section id="scripts">
+      <h2><span class="n">20</span> El comando <code>servidor</code></h2>
+      <p>Se usa desde una terminal abierta en <code>Mini-Campaña/1/Servidor/</code>:</p>
+      <div class="tabla"><table>
+        <thead><tr><th>Escribís</th><th>Qué hace</th></tr></thead>
+        <tbody>
+          <tr><td><code>servidor iniciar</code></td><td>Prende todo, o recarga si ya estaba prendido, y muestra las direcciones.</td></tr>
+          <tr><td><code>servidor detener</code></td><td>Apaga nginx y los nombres <code>.local</code>.</td></tr>
+          <tr><td><code>servidor reiniciar</code></td><td>Apaga y vuelve a prender.</td></tr>
+          <tr><td><code>servidor estado</code></td><td>Si está prendido, la IP y cada dirección, con <code>[ok]</code> si responde.</td></tr>
+          <tr><td><code>servidor sitios</code></td><td>De qué carpeta sale cada nombre y cada ruta.</td></tr>
+        </tbody>
+      </table></div>
+      <h3><code>servidor iniciar</code>, paso a paso</h3>
+      <ol class="pasos">
+        <li><span>Lee <code>config.json</code> y revisa que existan las carpetas.</span></li>
+        <li><span>Averigua la IP de tu PC en el wifi (saltea adaptadores virtuales como Tailscale).</span></li>
+        <li><span>Crea los enlaces en <code>www/</code>, uno por sitio y por ruta.</span></li>
+        <li><span>Escribe la configuración de nginx, con un bloque <code>server</code> por sitio.</span></li>
+        <li><span>Le pide a nginx que la revise (<code>nginx -t</code>). Si hay un error, para y lo muestra.</span></li>
+        <li><span>Si nginx ya andaba, lo <b>recarga</b> sin cortar; si no, lo arranca en segundo plano.</span></li>
+        <li><span>Reinicia <code>mdns.py</code> con todos los nombres <code>.local</code> y la IP de hoy.</span></li>
+        <li><span>Rehace los QR en <code>Servidor/qr/</code>, prueba cada dirección y muestra el estado. Si falta la regla del firewall, avisa.</span></li>
+      </ol>
+      <h3>permitir-firewall.ps1</h3>
+      <p>Se corre una vez, y otra si sumás puertos. Pide permiso de administrador y abre los puertos en el firewall de Windows (próxima sección).</p>
+      <div class="idea"><b>Abrir la terminal en esa carpeta</b>En el Explorador, entrá a <code>Mini-Campaña\1\Servidor</code>, escribí <code>cmd</code> en la barra de direcciones y apretá Enter. En PowerShell hay que escribir <code>.\servidor iniciar</code>.</div>
+    </section>
+
+    <section id="firewall">
+      <h2><span class="n">21</span> El firewall: el patovica de Windows</h2>
+      <p>Aunque nginx esté atendiendo, Windows tiene un patovica en la puerta que por defecto no deja entrar a nadie de afuera. <code>permitir-firewall.ps1</code> le deja dos reglas:</p>
+      <div class="tabla"><table>
+        <thead><tr><th>Regla</th><th>Qué abre</th><th>Para qué</th></tr></thead>
+        <tbody>
+          <tr><td>Campaña web (páginas)</td><td>TCP 80 (y los <code>puertoIp</code>)</td><td>Que los teléfonos pidan páginas.</td></tr>
+          <tr><td>Campaña web (nombres .local)</td><td>UDP 5353</td><td>Que llegue la pregunta de mDNS.</td></tr>
+        </tbody>
+      </table></div>
+      <p>Las dos tienen <code>RemoteAddress LocalSubnet</code>: solo dejan pasar a aparatos <b>de tu misma red</b>. Alguien desde internet no puede entrar aunque sepa tu IP.</p>
+      <div class="idea ojo"><b>Redes públicas</b>Wifis de coworking, bares o facultades suelen tener «aislamiento de clientes»: el router no deja que dos aparatos se hablen entre sí. Ahí no hay firewall que valga. Para jugar, usá el wifi de una casa o compartí internet desde tu teléfono y conectá todo a esa red.</div>
+    </section>
+
+    <p class="parte">Parte 5 · Cuando algo no anda</p>
+
+    <section id="problemas">
+      <h2><span class="n">22</span> Cuando algo no anda</h2>
+      <div class="tabla"><table>
+        <thead><tr><th>Síntoma</th><th>Causa probable</th><th>Qué hacer</th></tr></thead>
+        <tbody>
+          <tr><td>En tu PC abre, en el teléfono no</td><td>Firewall cerrado</td><td>Correr <code>permitir-firewall.ps1</code>.</td></tr>
+          <tr><td>Sigue sin abrir en el teléfono</td><td>Red con aislamiento de clientes, o el teléfono está en otra red (datos móviles)</td><td>Mismo wifi para todos; usar el de una casa o un hotspot.</td></tr>
+          <tr><td>Abre por IP pero no por <code>.local</code></td><td>Android viejo sin mDNS, o <code>mdns.py</code> no está corriendo</td><td>Usar la IP o el QR; volver a correr <code>servidor iniciar</code>.</td></tr>
+          <tr><td>«El puerto 80 ya lo usa otro programa»</td><td>Otro programa (IIS, otro nginx, el servidor viejo de la Hoja)</td><td>Cambiar <code>puerto</code> en <code>config.json</code> (por ejemplo 8080).</td></tr>
+          <tr><td>Cambié una nota y no se ve</td><td>El navegador guardó la versión vieja</td><td>Recargar (en el teléfono, cerrar y abrir la pestaña).</td></tr>
+          <tr><td>La página se ve sin estilos</td><td>Un error en <code>noticias.js</code> (una coma o comilla de más)</td><td>Revisar el último cambio en <code>noticias.js</code>.</td></tr>
+          <tr><td>La puerta no abre con una respuesta que agregué</td><td>No se volvió a sellar</td><td>Correr <code>python secretos/sellar.py</code>.</td></tr>
+          <tr><td>La Trastienda echa a todos a la portada</td><td>Se borró <code>llave.txt</code> y se selló de nuevo</td><td>Es lo esperado: tienen que resolver la puerta otra vez.</td></tr>
+          <tr><td>La IP cambió</td><td>Otra red u otro día</td><td>Volver a correr <code>servidor iniciar</code>: detecta la nueva y rehace los QR.</td></tr>
+        </tbody>
+      </table></div>
+      <p>Si nginx no arranca, el detalle está en <code>C:/Users/elgey/nginx-1.30.8/logs/campania-error.log</code>. Cada pedido queda anotado en <code>campania-access.log</code> (sirve para ver si un teléfono llegó o no).</p>
+    </section>
+
+    <section id="ejercicios">
+      <h2><span class="n">23</span> Ejercicios</h2>
+      <details><summary>1. Cambiá la ruta del chat a <code>/canal/</code>.</summary>
+        <p>En <code>config.json</code>, dentro de <code>"rutas"</code>, cambiá <code>"silicio"</code> por <code>"canal"</code> (la carpeta queda igual), guardá y corré <code>servidor iniciar</code>. Ahora <code>hojadelonce.local/canal/</code> abre el chat y <code>/silicio/</code> da 404. No hace falta tocar el firewall: el puerto es el mismo.</p></details>
+      <details><summary>2. Agregá una cuarta parte del chat con el código <code>MOSCA22</code>.</summary>
+        <p>Copiá <code>silicio/hilos/dinamo11.json</code> como <code>mosca22.json</code>, cambiale <code>"orden": 4</code> y los mensajes. En <code>silicio/canal.json</code> poné <code>"partes": 4</code>. No hay que reiniciar: nginx ya sirve el archivo nuevo.</p></details>
+      <details><summary>3. ¿Por qué <code>/silicio/hilos/</code> da 403 y <code>/silicio/hilos/xxx.json</code> da 404?</summary>
+        <p>La primera es una carpeta sin <code>index.html</code> y el índice automático está apagado: nginx sabe que existe pero no la muestra (403). La segunda es un archivo que no existe (404). Probalo en el simulador.</p></details>
+      <details><summary>4. Querés jugar en lo de un amigo. ¿Qué cambia?</summary>
+        <p>Casi nada: conectás la PC a su wifi y corrés <code>servidor iniciar</code>. Detecta la IP nueva y regenera los QR. La primera vez en esa red, Windows puede preguntar si es pública o privada: elegí privada.</p></details>
+      <details><summary>5. Hacé que la puerta acepte «del once».</summary>
+        <p>En <code>secretos/puerta.json</code> agregá <code>"del once": "—Bien. Pasá."</code> y corré <code>python secretos/sellar.py</code>. Probalo en el simulador de la huella: antes de sellar da 404; después, 200.</p></details>
+      <details><summary>6. ¿Por qué no alcanza con borrar la lista de respuestas de app.js y comparar «a mano»?</summary>
+        <p>Porque cualquier comparación escrita en el JavaScript deja la respuesta a la vista: si dice <code>if (r === "nadie")</code>, el jugador lee «nadie». Con la huella, el código solo sabe calcular; la comparación la hace el servidor al decir si el archivo existe.</p></details>
+      <details><summary>7. Sumá un sitio nuevo: la intranet de una oficina.</summary>
+        <p>Armá una carpeta con un <code>index.html</code> (por ejemplo <code>Corps/&lt;Corp&gt;/Intranet/sitio/</code>), agregá <code>{ "nombre": "intranet", "carpeta": "Corps/&lt;Corp&gt;/Intranet/sitio" }</code> a <code>"sitios"</code> y corré <code>servidor iniciar</code>. Abre en <code>http://intranet.local</code> y la Hoja sigue igual.</p></details>
+    </section>
+
+    <section id="glosario">
+      <h2><span class="n">24</span> Glosario</h2>
+      <dl class="glosario">
+        <div><dt>Servidor web</dt><dd>Programa que recibe pedidos de páginas y devuelve archivos. El nuestro es nginx.</dd></div>
+        <div><dt>IP</dt><dd>El número de un aparato en la red (<code>10.4.40.85</code>). Lo reparte el router.</dd></div>
+        <div><dt>Puerto</dt><dd>La «puerta» de un programa dentro de una PC. La web usa el 80.</dd></div>
+        <div><dt>mDNS</dt><dd>Forma de traducir nombres <code>.local</code> a IPs preguntando a toda la red.</dd></div>
+        <div><dt>root / alias</dt><dd>Reglas de nginx que dicen de qué carpeta sale cada ruta.</dd></div>
+        <div><dt>location</dt><dd>Un bloque de nginx con reglas para un grupo de rutas.</dd></div>
+        <div><dt>Firewall</dt><dd>El control de Windows que decide quién puede entrar a tu PC desde la red.</dd></div>
+        <div><dt>Sitio estático</dt><dd>Un sitio hecho de archivos ya escritos. El servidor los entrega tal cual; lo que se mueve lo hace el navegador.</dd></div>
+        <div><dt>Huella (hash)</dt><dd>Número que se calcula de un texto. El mismo texto da la misma huella y no se puede volver atrás. La Hoja usa SHA-256.</dd></div>
+        <div><dt>Sal</dt><dd>Texto fijo que se agrega antes de calcular la huella, para que no coincida con la de otros sitios.</dd></div>
+        <div><dt>Sellar</dt><dd>Convertir los secretos de <code>secretos/</code> en archivos públicos que no los revelan.</dd></div>
+        <div><dt>Hash de la dirección (#)</dt><dd>Lo que va después del <code>#</code>. Cambia la vista sin recargar la página.</dd></div>
+        <div><dt>Junction</dt><dd>Un enlace de carpeta en Windows: una carpeta que «es» otra.</dd></div>
+        <div><dt>localStorage</dt><dd>Memoria chica que cada navegador guarda por sitio. No se comparte entre teléfonos.</dd></div>
+        <div><dt>Código 200 / 301 / 403 / 404</dt><dd>Listo / mudado / prohibido / no existe.</dd></div>
+      </dl>
+    </section>
+  </main>
+</div>
+
+<script>
+(() => {
+  // Lo que existe de verdad en las carpetas (para que la simulación sea fiel).
+  const SITIO = ["index.html", "estilos.css", "app.js", "noticias.js", "img/emblema.png", "fuentes/hoja-led.woff2", "e762/index.html", "puerta/523bc5cc0951adfcb341d0e9f5f7d979b13b845873e6427ea78ec860cbeb0300.json", "t/45170ba5f7d6e4a89ac06cb0.js"];
+  const SILICIO = ["index.html", "chat.css", "chat.js", "canal.json", "hilos/sierra7.json", "hilos/celda44.json", "hilos/dinamo11.json"];
+  const CARPETAS_SITIO = ["", "img", "fuentes", "e762", "puerta", "t"];
+  const CARPETAS_SILICIO = ["", "hilos"];
+  const RUTA = "silicio";
+  const ejemplos = ["/", "/noticias.js", "/silicio", "/silicio/", "/silicio/chat.js", "/silicio/hilos/sierra7.json", "/silicio/hilos/abc123.json", "/silicio/hilos/", "/e762/", "/trastienda.js", "/puerta/", "/secretos/llave.txt", "/.secreto", "/img/"];
+
+  const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  function simular(r) {
+    let ruta = (r || "/").trim();
+    if (!ruta.startsWith("/")) ruta = "/" + ruta;
+    ruta = ruta.split("?")[0].split("#")[0];
+    const pasos = [];
+    if (/\/\./.test(ruta)) {
+      pasos.push("Coincide con <code>location ~ /\\.</code> (archivos ocultos).");
+      pasos.push("La regla dice <code>deny all</code>: no se entrega nunca.");
+      return { codigo: 403, que: "Prohibido", pasos };
+    }
+    if (ruta === "/" + RUTA) {
+      pasos.push(`Coincide exacto con <code>location = /${RUTA}</code>.`);
+      pasos.push(`La regla dice <code>return 301 /${RUTA}/</code>: le pide al navegador que vaya a la misma ruta con barra al final.`);
+      pasos.push("El navegador lo hace solo; el jugador ni se entera.");
+      return { codigo: 301, que: `Mudado a /${RUTA}/`, pasos };
+    }
+    let base, archivos, carpetas, resto, carpetaReal;
+    if (ruta.startsWith("/" + RUTA + "/")) {
+      resto = ruta.slice(RUTA.length + 2);
+      pasos.push(`Coincide con <code>location /${RUTA}/</code>, que es más específica que <code>location /</code>.`);
+      pasos.push(`Usa <code>alias</code>: la ruta sale de la carpeta <code>silicio/</code>, no de <code>sitio/</code>.`);
+      archivos = SILICIO; carpetas = CARPETAS_SILICIO; carpetaReal = "silicio/";
+    } else {
+      resto = ruta.slice(1);
+      pasos.push("Coincide con <code>location /</code> (la regla general).");
+      pasos.push("Usa <code>root</code>: la ruta se busca dentro de <code>sitio/</code>.");
+      archivos = SITIO; carpetas = CARPETAS_SITIO; carpetaReal = "sitio/";
+    }
+    const esCarpeta = resto === "" || resto.endsWith("/");
+    if (esCarpeta) {
+      const carpeta = resto.replace(/\/$/, "");
+      if (!carpetas.includes(carpeta)) { pasos.push(`Busca la carpeta <code>${esc(carpetaReal + resto)}</code>: no existe.`); return { codigo: 404, que: "No existe", pasos }; }
+      const idx = (carpeta ? carpeta + "/" : "") + "index.html";
+      if (archivos.includes(idx)) { pasos.push(`Es una carpeta: aplica <code>index index.html</code> y entrega <code>${esc(carpetaReal + idx)}</code>.`); return { codigo: 200, que: "Entregado", archivo: carpetaReal + idx, pasos }; }
+      pasos.push(`Es una carpeta sin <code>index.html</code> y el índice automático está apagado.`);
+      pasos.push("nginx sabe que existe pero no muestra qué hay adentro.");
+      return { codigo: 403, que: "No se muestra la lista", pasos };
+    }
+    if (archivos.includes(resto)) { pasos.push(`Encuentra <code>${esc(carpetaReal + resto)}</code> y lo entrega.`); return { codigo: 200, que: "Entregado", archivo: carpetaReal + resto, pasos }; }
+    pasos.push(`Busca <code>${esc(carpetaReal + resto)}</code>: no existe.`);
+    if (resto.startsWith("hilos/")) pasos.push("En el chat, esto es lo que pasa con un código equivocado: «Código inválido».");
+    return { codigo: 404, que: "No existe", pasos };
+  }
+  function mostrar() {
+    const r = simular(document.getElementById("ruta").value);
+    document.getElementById("resultado").innerHTML = `
+      <div class="res-cab"><span class="estado e${r.codigo}">${r.codigo}</span><b>${esc(r.que)}</b>${r.archivo ? `<code>${esc(r.archivo)}</code>` : ""}</div>
+      <ol class="res-pasos">${r.pasos.map((p) => `<li>${p}</li>`).join("")}</ol>`;
+  }
+  document.getElementById("ejemplos").innerHTML = ejemplos.map((e) => `<button type="button">${esc(e)}</button>`).join("");
+  document.getElementById("ejemplos").addEventListener("click", (e) => {
+    const b = e.target.closest("button"); if (!b) return;
+    document.getElementById("ruta").value = b.textContent; mostrar();
+  });
+  document.getElementById("ruta").addEventListener("input", mostrar);
+  mostrar();
+})();
+</script>
+<script>
+(() => {
+  /* SHA-256 propio: en http:// (sin https) el navegador no ofrece crypto.subtle. */
+  const huella = (() => {
+    const K = [], H = [];
+    const frac = (x) => ((x - Math.floor(x)) * 0x100000000) | 0;
+    for (let n = 2, c = 0; c < 64; n++) {
+      let primo = true;
+      for (let d = 2; d * d <= n; d++) if (n % d === 0) { primo = false; break; }
+      if (!primo) continue;
+      if (c < 8) H[c] = frac(Math.pow(n, 1 / 2));
+      K[c++] = frac(Math.pow(n, 1 / 3));
+    }
+    const rot = (x, n) => (x >>> n) | (x << (32 - n));
+    return (texto) => {
+      const b = new TextEncoder().encode(texto);
+      const nw = (((b.length + 8) >> 6) + 1) * 16;
+      const w = new Array(nw).fill(0);
+      for (let i = 0; i < b.length; i++) w[i >> 2] |= b[i] << (24 - (i % 4) * 8);
+      w[b.length >> 2] |= 0x80 << (24 - (b.length % 4) * 8);
+      w[nw - 1] = b.length * 8;
+      const h = H.slice();
+      for (let j = 0; j < nw; j += 16) {
+        const W = w.slice(j, j + 16);
+        let [a, bb, c, d, e, f, g, hh] = h;
+        for (let i = 0; i < 64; i++) {
+          if (i >= 16) {
+            const x = W[i - 15], y = W[i - 2];
+            W[i] = (W[i - 16] + (rot(x, 7) ^ rot(x, 18) ^ (x >>> 3)) + W[i - 7] + (rot(y, 17) ^ rot(y, 19) ^ (y >>> 10))) | 0;
+          }
+          const t1 = (hh + (rot(e, 6) ^ rot(e, 11) ^ rot(e, 25)) + ((e & f) ^ (~e & g)) + K[i] + W[i]) | 0;
+          const t2 = ((rot(a, 2) ^ rot(a, 13) ^ rot(a, 22)) + ((a & bb) ^ (a & c) ^ (bb & c))) | 0;
+          hh = g; g = f; f = e; e = (d + t1) | 0; d = c; c = bb; bb = a; a = (t1 + t2) | 0;
+        }
+        [a, bb, c, d, e, f, g, hh].forEach((v, i) => { h[i] = (h[i] + v) | 0; });
+      }
+      return h.map((x) => (x >>> 0).toString(16).padStart(8, "0")).join("");
+    };
+  })();
+
+  const VALIDAS = new Set(["523bc5cc0951adfcb341d0e9f5f7d979b13b845873e6427ea78ec860cbeb0300", "021a37e57a46cc4c1ec77db38c515207d95e046835c14c9463b6f99d2c25f289", "dd9b8e07dcaa2799bcfe308b74a17fc7902c15bb2f858d5650b8ae5749d60369", "5465b0aa576f7a01e5f3625be72c15ef8ec8a7587b4ba5cce6d9a40196301645", "684a8b3c0c72a885d8811154dcd952c415040931052889a5944c8a6d9f5b02cc", "480563aa948b378b3430040f193df9409f8da22aca2991f23dbe5546fd9b0af1", "f0aa877315d1e0326dff967bf842585789a775f8f55110e9946a0516f2840d0f", "7c173cf92d888a471a3d326cc1e400e0a98f5002b7c5dcdc1b80d112ce55b766", "ac516ad71a8227f28b18a4b8d7a040d3d0fbdaae9573489da5c71a4da1a773e0", "067ffa05e2d6885299fd19652b0dd1cd832a7d242e5f552bbdabbd2c55468b75"]);
+  const SAL = "hoja-del-once|puerta|";
+  const norm = (t) => t.trim().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z ]/g, "").replace(/\s+/g, " ").trim();
+  const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const inp = document.getElementById("huella-in"), res = document.getElementById("huella-res");
+  function mostrar() {
+    const n = norm(inp.value), h = huella(SAL + n), ok = VALIDAS.has(h);
+    res.innerHTML = `<div>normalizado: <b>«${esc(n)}»</b></div><div>pide: puerta/${h}.json</div>`
+      + `<div class="${ok ? "si" : "no"}">${ok ? "200 · el archivo existe: la puerta abre" : "404 · no existe: «—Mal.»"}</div>`;
+  }
+  const ej = ["Ningún lado!!", "", "del sector 12", "Eso no se pregunta.", "NADIE"];
+  document.getElementById("huella-ej").innerHTML = ej.map((e) => `<button type="button">${e ? esc(e) : "(vacío)"}</button>`).join("");
+  document.getElementById("huella-ej").addEventListener("click", (e) => {
+    const b = e.target.closest("button"); if (!b) return;
+    inp.value = b.textContent === "(vacío)" ? "" : b.textContent; mostrar();
+  });
+  inp.addEventListener("input", mostrar);
+  mostrar();
+})();
+</script>
+</body>
+</html>

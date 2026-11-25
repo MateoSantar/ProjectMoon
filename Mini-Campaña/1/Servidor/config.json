@@ -1,0 +1,80 @@
+{
+  "red": "local",
+  "nginx": "C:/Users/elgey/nginx-1.30.8",
+  "python": "python",
+  "puerto": 80,
+  "interfaz": "auto",
+  "mdns": true,
+  "sitios": [
+    {
+      "nombre": "hojadelonce",
+      "titulo": "Hoja del Once",
+      "principal": true,
+      "carpeta": "Corps/Black Knives/Hoja del Once/sitio",
+      "rutas": {
+        "silicio": "Corps/Black Knives/Hoja del Once/silicio"
+      },
+      "dominio": "black-knives"
+    },
+    {
+      "nombre": "thebody",
+      "titulo": "The Body · Gran Coliseo",
+      "carpeta": "Corps/The Body/Web/sitio",
+      "dominio": "the-body"
+    },
+    {
+      "nombre": "nailshammer",
+      "titulo": "Nails & Hammer · El Yunque",
+      "carpeta": "Corps/Nails & Hammer/Web/sitio",
+      "dominio": "nails-hammer"
+    },
+    {
+      "nombre": "green",
+      "titulo": "Green · Portal de La Sede",
+      "carpeta": "Corps/Green/Web/sitio",
+      "dominio": "green"
+    },
+    {
+      "nombre": "azarex",
+      "titulo": "Azarex · Mesas de Trato",
+      "carpeta": "Corps/Azarex/Web/sitio",
+      "dominio": "azarex"
+    },
+    {
+      "nombre": "thesoul",
+      "titulo": "The Soul · Catálogo de Preservadores",
+      "carpeta": "Corps/The Soul/Web/sitio",
+      "dominio": "the-soul"
+    },
+    {
+      "nombre": "lobotomy",
+      "titulo": "Lobotomy Corp · Red de Suministro",
+      "carpeta": "Corps/Lobotomy Corp/Web/sitio",
+      "dominio": "lobotomy-corp"
+    },
+    {
+      "nombre": "tyu",
+      "titulo": "Transhumanism & Upgrade · Programa de Mejora",
+      "carpeta": "Corps/Transhumanism & Upgrade/Web/sitio",
+      "dominio": "transhumanism-upgrade"
+    },
+    {
+      "nombre": "thehand",
+      "titulo": "The Hand · Tablero de Cumplimiento",
+      "carpeta": "Corps/The Hand/Web/sitio",
+      "dominio": "the-hand"
+    },
+    {
+      "nombre": "thirdeye",
+      "titulo": "Third Eye · La Biblia Azul",
+      "carpeta": "Corps/Third Eye/Web/sitio",
+      "dominio": "third-eye"
+    },
+    {
+      "nombre": "blackjudge",
+      "titulo": "Black Judge · Torre Tribunal 9",
+      "carpeta": "Corps/Black Judge/Web/sitio",
+      "dominio": "black-judge"
+    }
+  ]
+}

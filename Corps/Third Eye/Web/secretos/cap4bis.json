@@ -1,0 +1,16 @@
+{
+  "id": "4bis",
+  "n": "IV bis",
+  "titulo": "De los que esperan",
+  "sello": "Reservado · Rectorado · no se imprime",
+  "epi": "Este capítulo no figura en el índice. Lo leen el Rectorado y la guardia del piso 9.",
+  "lapiz": "lo encontré buscando lo que decía el capítulo IV. en mi turno eran 14.",
+  "arts": [
+    { "t": "El cadete que no termina el examen final pasa al piso 9 de la Aguja Mayor. El piso 9 no figura en los planos ni en las listas." },
+    { "t": "Se los alimenta a las 06:00 y a las 18:00. No se les habla. Si hablan, no se contesta.", "l": "Dorrel me reconoció. no contesté.", "s": true },
+    { "t": "La guardia del piso 9 cambia a las 04:10. Durante el cambio, la puerta de la escalera de servicio del piso 8 queda sin custodia cuatro minutos.", "l": "cuatro minutos alcanzan. bajé descalzo.", "s": true },
+    { "t": "Los que esperan conservan el cuello. No se les quita, porque no recibieron la baja." },
+    { "t": "Ningún familiar recibe aviso. En el registro de la Academia, el cadete figura como trasladado, sin destino." }
+  ],
+  "cierre": "Dorrel sigue ahí. Ondina también. Yo salí por la escalera de servicio del piso 8 un 30 de septiembre. Si alguien lee esto: pabellón 2, cama 31, debajo del listón flojo. Dejé la lista con los catorce nombres."
+}

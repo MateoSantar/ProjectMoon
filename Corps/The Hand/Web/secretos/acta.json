@@ -1,0 +1,37 @@
+{
+  "_nota": "Contenido del acta archivada. Entre ▇ y ▇ va un texto tapado con negro. Después de editar, corré: python secretos/sellar.py",
+  "encabezado": "Secretaría de Cumplimiento · Archivo · no se publica",
+  "titulo": "Acta de inspección AR-11-0162",
+  "datos": [
+    ["Fecha", "Día 181 · año 7 d.F. · 11:40"],
+    ["Sector", "11 · Black Knives"],
+    ["Lugar", "Mercado viejo de las antenas, nivel −1. Entrada por la puerta de carga."],
+    ["Inspector", "Funcionario de Cumplimiento 4471-C"],
+    ["Motivo", "Consumo eléctrico fuera de cuota en un local sin titular"],
+    ["Estado", "Archivada"]
+  ],
+  "secciones": [
+    {
+      "titulo": "Hallazgos",
+      "items": [
+        "Taller sin registro en la Cámara de Talleres. No tiene titular ni licencia.",
+        "Seis constructos de serie, apagados, en el depósito del fondo. Cuatro llevan número de baja de Transhumanism & Upgrade (Res. 7-0408).",
+        "Baterías de celda húmeda apiladas por cajón. Se cuentan 12 cajones.",
+        "Tres personas trabajando. Dos tienen la garganta reemplazada. No dan nombre.",
+        "En la pared, pintado: un círculo atravesado por un rayo.",
+        "▇Contenido retenido por la Secretaría▇"
+      ]
+    },
+    {
+      "titulo": "Resolución",
+      "items": [
+        "Se notifica a Black Knives, corporación del sector.",
+        "No se interviene. Fundamento: Norma 3. Es un asunto interno del Sector 11.",
+        "No se publica en el tablero. El Sector 11 conserva el 100 %.",
+        "Se reabre si Transhumanism & Upgrade declara el destino de sus prototipos antes del día 242."
+      ]
+    }
+  ],
+  "mano": "Que siga. Que el 9 explique primero sus bajas.",
+  "pie": "Esta acta no figura en el tablero. Su consulta queda registrada a nombre de este dispositivo."
+}

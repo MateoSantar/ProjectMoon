@@ -1,0 +1,7 @@
+{
+  "_nota": "Frases que abren el Archivo de incomparecencias. Se normalizan (minúsculas, sin tildes ni ñ, solo letras y espacios) antes de sellar. Después de editar: python secretos/sellar.py",
+  "respuestas": {
+    "el puño nunca olvida": "Frase correcta. El acceso queda asentado a nombre del contratista.",
+    "puño nunca olvida": "Frase correcta. El acceso queda asentado a nombre del contratista."
+  }
+}

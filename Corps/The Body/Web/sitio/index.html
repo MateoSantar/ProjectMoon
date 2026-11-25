@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#141210">
+<title>Gran Coliseo · Secretaría de Arena</title>
+<link rel="icon" href="img/emblema.png">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header class="top">
+  <a class="marca" href="#/"><img src="img/emblema.png" alt=""><span><b>Gran Coliseo</b><small>Nido · Sector 5 · Secretaría de Arena</small></span></a>
+  <nav id="nav">
+    <a href="#/" data-v="portada">Hoy</a>
+    <a href="#/cartelera" data-v="cartelera">Cartelera</a>
+    <a href="#/luchadores" data-v="luchadores">Luchadores</a>
+    <a href="#/tribunas" data-v="tribunas">Tribunas</a>
+    <a href="#/campeones" data-v="campeones">Campeones</a>
+    <a href="#/reglamento" data-v="reglamento">Reglamento</a>
+  </nav>
+</header>
+<div class="aviso-banda" aria-label="Avisos"><div id="avisos"></div></div>
+<main id="vista"></main>
+<footer class="pie">
+  <span id="pie-lema"></span>
+  <span id="pie-seguridad"></span>
+</footer>
+
+<div class="modal" id="archivo-puerta" hidden>
+  <form class="modal-caja" id="archivo-form" autocomplete="off">
+    <p class="rot n">Secretaría de Arena · acceso restringido</p>
+    <h2>Archivo de incomparecencias</h2>
+    <p>Solo para escribanos y para el contratista de seguridad.</p>
+    <label for="archivo-resp">Frase del contratista de seguridad</label>
+    <input id="archivo-resp" type="text" spellcheck="false" autocapitalize="off">
+    <p class="eco" id="archivo-eco" aria-live="polite"></p>
+    <div class="fila-botones"><button type="submit" class="b-si">Abrir</button><button type="button" class="b-no" id="archivo-irse">Volver</button></div>
+  </form>
+</div>
+
+<script src="datos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

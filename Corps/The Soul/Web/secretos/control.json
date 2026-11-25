@@ -1,0 +1,31 @@
+{
+  "folio": "Uso interno · Envasadora",
+  "sello": "USO INTERNO · NO EXHIBIR",
+  "titulo": "Control de lote 7-0412 · Votivo V-1",
+  "datos": [
+    ["Lote", "7-0412 (serie de otoño)"],
+    ["Unidades", "300"],
+    ["Envasado en", "Envasadora del Pasaje Albo, Pasaje Albo 40, Barrio de los Remiendos (fuera de muralla)"],
+    ["Cierre", "cera blanca prensada en frío"],
+    ["Oficiante", "ninguno"],
+    ["Fecha", "día 188 del año 7"],
+    ["Capataz", "R. Duval"]
+  ],
+  "medicion": {
+    "titulo": "Contenido medido · muestra de 30 sobre 300 · ml de aliento",
+    "pie": "0,0 ml en 30 de 30. Resultado esperado para la serie de otoño."
+  },
+  "despacho": [
+    ["Sector 11 · Mercado del Canal, puesto 31", "120 u."],
+    ["Sector 12 · Estación de la Ruta 9, casilla 4", "90 u."],
+    ["Sector 4 · Estación del Nido 4, depósito 12", "60 u."],
+    ["Catedral · sin destino declarado", "30 u."]
+  ],
+  "notas": [
+    { "texto": "No sostener el vidrio delante del cliente." },
+    { "texto": "Calentar el vidrio antes de entregar.", "tachado": true },
+    { "texto": "Si reclaman: cambio por un Familiar en la ventanilla 3, sin explicaciones. Anotar nombre y sector de quien reclama." },
+    { "texto": "Los 30 sin destino se entregan cerrados y sin asiento en la puerta de servicio del Museo Guertena, día 236, después de la última campana." }
+  ],
+  "mano": "Que nadie del Canal vuelva a abrir una caja. — R. D."
+}

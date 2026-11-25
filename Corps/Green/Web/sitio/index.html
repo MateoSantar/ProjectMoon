@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#a6cf2a">
+  <title>Green Corp. · Portal de La Sede</title>
+  <link rel="icon" type="image/png" href="img/emblema.png">
+  <link rel="preload" href="fuentes/green-disp.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Ir al contenido</a>
+
+  <header class="cab">
+    <a class="marca" href="#/">
+      <img class="emblema" src="img/emblema.png" alt="Emblema de Green: tres hojas en un anillo de hierro" width="56" height="56">
+      <span class="marca-texto"><span class="marca-nombre">GREEN<small>corp.</small></span><span class="marca-lema" id="lema"></span></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Secciones"></nav>
+  </header>
+
+  <div class="franja" id="franja" aria-live="polite"></div>
+  <p class="tu-cargo" id="tu-cargo" hidden></p>
+
+  <main id="contenido" class="contenido" tabindex="-1"></main>
+
+  <footer class="pie">
+    <div class="pie-sello"><img src="img/emblema.png" alt="" width="40" height="40"><span>Sello de La Sede</span></div>
+    <div class="pie-texto" id="pie"></div>
+  </footer>
+
+  <aside class="memo-toast" id="memo-toast" role="status" hidden></aside>
+
+  <script src="datos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

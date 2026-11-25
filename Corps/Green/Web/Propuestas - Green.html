@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Green · Propuestas de página</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Familjen+Grotesk:wght@400;600&family=Permanent+Marker&family=Doto:wght@700;900&family=IBM+Plex+Mono:wght@400;600&family=Rubik+Mono+One&family=Chivo:wght@400;600;800&display=swap">
+<style>
+/* ======================================================================
+   Herramienta de comparación (neutral)
+   ====================================================================== */
+:root {
+  --ui-bg: #1b1d1f; --ui-panel: #232629; --ui-borde: #34383c; --ui-fg: #e6e8ea; --ui-tenue: #9aa1a7; --ui-acento: #b9d24a;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--ui-bg); color: var(--ui-fg); font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; overflow-x: hidden; }
+.barra {
+  position: sticky; top: 0; z-index: 50; background: rgba(27,29,31,.96); backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--ui-borde);
+  padding: 10px max(16px, env(safe-area-inset-right, 0px)) 10px max(16px, env(safe-area-inset-left, 0px));
+  display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center;
+}
+.barra h1 { font-size: 15px; margin: 0; font-weight: 650; letter-spacing: .02em; }
+.barra h1 small { color: var(--ui-tenue); font-weight: 400; }
+.grupo { display: flex; gap: 4px; flex-wrap: wrap; }
+.grupo button {
+  font: inherit; color: var(--ui-tenue); background: var(--ui-panel); border: 1px solid var(--ui-borde);
+  padding: 7px 11px; border-radius: 8px; cursor: pointer;
+}
+.grupo button[aria-pressed="true"] { color: #1b1d1f; background: var(--ui-acento); border-color: var(--ui-acento); font-weight: 650; }
+.grupo button:focus-visible { outline: 2px solid var(--ui-acento); outline-offset: 2px; }
+.ficha {
+  padding: 16px max(16px, env(safe-area-inset-right, 0px)) 6px max(16px, env(safe-area-inset-left, 0px));
+  display: grid; gap: 10px 28px; grid-template-columns: minmax(0, 1fr); max-width: 1320px; margin: 0 auto;
+}
+@media (min-width: 760px) { .ficha { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+@media (min-width: 1100px) { .ficha { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 1fr); } }
+.ficha h2 { margin: 0; font-size: 22px; }
+.ficha .que { margin: 4px 0 0; color: var(--ui-fg); }
+.ficha dl { margin: 0; display: grid; gap: 4px; }
+.ficha dt { font-size: 11px; text-transform: uppercase; letter-spacing: .12em; color: var(--ui-acento); margin-top: 6px; }
+.ficha dd { margin: 0; color: var(--ui-tenue); }
+.ficha dd b { color: var(--ui-fg); font-weight: 600; }
+.paleta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.paleta span { display: inline-flex; align-items: center; gap: 6px; font: 12px/1 ui-monospace, Consolas, monospace; color: var(--ui-tenue); background: var(--ui-panel); border: 1px solid var(--ui-borde); border-radius: 6px; padding: 4px 7px 4px 4px; }
+.paleta i { width: 16px; height: 16px; border-radius: 3px; display: inline-block; box-shadow: inset 0 0 0 1px rgba(255,255,255,.15); }
+.escenario { padding: 16px 0 60px; overflow-x: auto; }
+.marco {
+  container: m / inline-size;
+  margin: 0 auto; width: var(--ancho, 100%); max-width: none;
+  box-shadow: 0 0 0 1px var(--ui-borde), 0 20px 60px rgba(0,0,0,.5);
+  overflow: hidden; transition: width .35s ease;
+}
+.marco[data-ancho="390"] { border-radius: 26px; }
+.medida { text-align: center; color: var(--ui-tenue); font-size: 12px; margin-bottom: 8px; }
+
+/* ======================================================================
+   1 · PORTAL DE LA SEDE — sitio institucional armado con manual prestado
+   Papel blanco de oficina, verde lima de la corp, correcciones a fibrón.
+   ====================================================================== */
+.p1 {
+  --hoja: #f3f4ee; --tinta: #151a10; --lima: #a6cf2a; --musgo: #3c4f16; --naranja: #ff6a13; --fibron: #d0262c; --gris: #6e7365; --linea: #c9cdbd;
+  --disp: "Bricolage Grotesque", "Arial Black", sans-serif; --texto: "Familjen Grotesk", Arial, sans-serif; --mano: "Permanent Marker", "Comic Sans MS", cursive;
+  background: var(--hoja); color: var(--tinta); font: 15px/1.5 var(--texto);
+}
+.p1 * { min-width: 0; }
+.p1 a { color: inherit; }
+.p1-cab { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px 14px; align-items: center; padding: 14px 16px; border-bottom: 3px solid var(--tinta); }
+.p1-emb { width: 52px; height: 52px; border-radius: 50%; display: block; border: 3px solid var(--lima); }
+.p1-marca { margin: 0; font: 800 34px/.9 var(--disp); letter-spacing: -.04em; }
+.p1-marca span { font-size: 15px; letter-spacing: 0; color: var(--musgo); margin-left: 4px; }
+.p1-lema { margin: 2px 0 0; font-size: 13px; color: var(--gris); }
+.p1-nav { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 4px 14px; font: 600 13px/1.2 var(--texto); }
+.p1-nav a { text-decoration: none; padding: 4px 0; border-bottom: 3px solid transparent; }
+.p1-nav a.on { border-color: var(--lima); }
+.p1-nav a.tachado { text-decoration: line-through; color: var(--gris); }
+.p1-aviso { background: var(--naranja); color: var(--tinta); padding: 9px 16px; font-size: 13px; line-height: 1.35; }
+.p1-aviso b { font-family: var(--disp); font-weight: 800; }
+.p1-hero { padding: 24px 16px 8px; display: grid; gap: 16px; }
+.p1-hero h1 { margin: 0; font: 800 clamp(40px, 11cqi, 104px)/.92 var(--disp); letter-spacing: -.035em; position: relative; }
+.p1-hero h1 .lima { background: var(--lima); padding: 0 .08em; }
+.p1-correccion { display: inline-block; font: 400 .38em/1 var(--mano); color: var(--fibron); transform: rotate(-6deg) translateY(-.6em); letter-spacing: 0; margin-left: .2em; }
+.p1-bajada { margin: 0; font-size: 17px; max-width: 46ch; }
+.p1-cifras { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); border-top: 1px solid var(--tinta); }
+.p1-cifra { padding: 10px 10px 12px 0; border-bottom: 1px solid var(--linea); }
+.p1-cifra b { display: block; font: 800 30px/1 var(--disp); letter-spacing: -.03em; }
+.p1-cifra small { font-size: 12px; color: var(--gris); }
+.p1-cifra .mal { color: var(--fibron); }
+.p1-sec { padding: 22px 16px 6px; }
+.p1-rot { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; border-bottom: 3px solid var(--tinta); margin-bottom: 12px; }
+.p1-rot h2 { margin: 0; font: 800 26px/1.1 var(--disp); letter-spacing: -.02em; }
+.p1-rot span { font-size: 12px; color: var(--gris); text-align: right; }
+.p1-organi { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0; border-left: 1px solid var(--linea); border-top: 1px solid var(--linea); }
+.p1-puesto { padding: 10px; border-right: 1px solid var(--linea); border-bottom: 1px solid var(--linea); position: relative; background: #fff; }
+.p1-puesto small { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--musgo); font-weight: 600; }
+.p1-puesto p { margin: 4px 0 0; font-weight: 600; }
+.p1-puesto del { color: var(--gris); font-weight: 400; text-decoration-color: var(--fibron); text-decoration-thickness: 2px; }
+.p1-puesto .mano { font: 400 16px/1.1 var(--mano); color: var(--fibron); display: block; transform: rotate(-2deg); }
+.p1-puesto.presi { grid-column: 1 / -1; background: var(--lima); }
+.p1-puesto.presi small { color: var(--tinta); }
+.p1-puesto.vacante { background: repeating-linear-gradient(135deg, #fff 0 8px, #eceee4 8px 16px); }
+.p1-puesto.roto small span { background: var(--tinta); color: var(--tinta); }
+.p1-com { list-style: none; margin: 0; padding: 0; }
+.p1-com li { display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--linea); }
+.p1-com time { font: 600 12px/1.3 var(--texto); color: var(--musgo); text-transform: uppercase; }
+.p1-com p { margin: 0; }
+.p1-tabla { width: 100%; border-collapse: collapse; font-size: 13px; table-layout: fixed; }
+.p1-tabla th { text-align: left; font: 600 11px/1.2 var(--texto); text-transform: uppercase; letter-spacing: .06em; color: var(--gris); padding: 6px 6px 6px 0; border-bottom: 1px solid var(--tinta); }
+.p1-tabla td { padding: 8px 6px 8px 0; border-bottom: 1px solid var(--linea); vertical-align: top; overflow-wrap: anywhere; }
+.p1-tabla td:last-child { font-weight: 600; }
+.p1-tabla .mojado { color: transparent; background: radial-gradient(ellipse at 40% 50%, #b9bfae 0 40%, #d7dacd 60%, transparent 72%); border-radius: 40%; user-select: none; }
+.p1-tabla .cobrado { color: var(--fibron); font-family: var(--mano); font-weight: 400; font-size: 15px; }
+.p1-cargo { background: var(--tinta); color: var(--hoja); padding: 18px 16px; margin: 22px 16px 0; display: grid; gap: 10px; }
+.p1-cargo h2 { margin: 0; font: 800 24px/1.05 var(--disp); color: var(--lima); }
+.p1-cargo p { margin: 0; font-size: 13px; color: #c7cbbb; }
+.p1-form { display: flex; flex-wrap: wrap; gap: 6px; }
+.p1-form input { flex: 1 1 180px; font: 15px/1 var(--texto); padding: 11px 10px; border: 2px solid var(--lima); background: var(--hoja); color: var(--tinta); border-radius: 0; }
+.p1-form button { font: 800 15px/1 var(--disp); padding: 11px 16px; border: 0; background: var(--lima); color: var(--tinta); cursor: pointer; border-radius: 0; }
+.p1-pie { padding: 22px 16px 26px; font-size: 12px; color: var(--gris); display: grid; gap: 4px; }
+@container m (min-width: 700px) {
+  .p1-cab { grid-template-columns: auto auto minmax(0, 1fr); padding: 16px 28px; }
+  .p1-nav { grid-column: auto; justify-content: flex-end; }
+  .p1-aviso, .p1-hero, .p1-sec, .p1-pie { padding-left: 28px; padding-right: 28px; }
+  .p1-cargo { margin: 26px 28px 0; padding: 22px 24px; }
+  .p1-cifras { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .p1-organi { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .p1-cuerpo { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: start; }
+}
+@container m (min-width: 1100px) {
+  .p1-hero { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); align-items: end; padding-top: 40px; }
+  .p1-hero h1 { grid-column: 1 / -1; max-width: 13ch; }
+  .p1-cifras { grid-column: 1 / -1; }
+  .p1-organi { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .p1-puesto.presi { grid-column: span 2; }
+  .p1-cuerpo { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); }
+  .p1-cargo { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); align-items: center; }
+}
+
+/* ======================================================================
+   2 · PARTE DEL CAMPO — papel continuo a bandas verdes, impresora de agujas
+   Tinta azul gastada, perforaciones de arrastre, una línea que no mandó nadie.
+   ====================================================================== */
+.p2 {
+  --fondo: #5d5a4f; --papel: #f6f4ea; --banda: #d9e8c8; --tinta: #2a3158; --tenue: #6c7395; --rojo: #b8312a;
+  --punto: "Doto", "Courier New", monospace; --mono: "IBM Plex Mono", Consolas, monospace;
+  background: var(--fondo); padding: 18px 8px 30px; font: 13px/24px var(--mono); color: var(--tinta);
+}
+.p2 * { min-width: 0; }
+.p2-hoja {
+  position: relative; background-color: var(--papel); max-width: 980px; margin: 0 auto;
+  background-image: repeating-linear-gradient(180deg, var(--banda) 0 48px, transparent 48px 96px);
+  background-position: 0 72px;
+  padding: 18px 30px 30px; box-shadow: 0 10px 30px rgba(0,0,0,.35);
+  text-shadow: .3px .2px 0 rgba(42,49,88,.55);
+}
+.p2-hoja::before, .p2-hoja::after {
+  content: ""; position: absolute; top: 0; bottom: 0; width: 22px;
+  background: radial-gradient(circle at 11px 12px, var(--fondo) 0 4.5px, transparent 5px) 0 0 / 22px 24px repeat-y;
+  border-right: 1px dashed #b9b6a8;
+}
+.p2-hoja::before { left: 0; }
+.p2-hoja::after { right: 0; border-right: 0; border-left: 1px dashed #b9b6a8; }
+.p2-hoja + .p2-hoja { margin-top: 0; border-top: 1px dashed #9d9a8c; }
+.p2 p { margin: 0; }
+.p2-enc { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; text-transform: uppercase; }
+.p2-tit { font: 900 clamp(34px, 9cqi, 76px)/1.05 var(--punto); letter-spacing: .02em; margin: 14px 0 6px; text-transform: uppercase; }
+.p2-reg { border-top: 2px solid var(--tinta); border-bottom: 2px solid var(--tinta); margin: 6px 0 0; text-transform: uppercase; }
+.p2-sec { margin-top: 24px; }
+.p2-sec h3 { margin: 0; font: 900 22px/24px var(--punto); letter-spacing: .04em; text-transform: uppercase; }
+.p2-sec h3::after { content: " ··································································"; font: 400 13px/24px var(--mono); white-space: nowrap; }
+.p2-sec h3 { overflow: hidden; white-space: nowrap; text-overflow: clip; }
+.p2-t { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.p2-t th { text-align: left; font-weight: 600; text-transform: uppercase; font-size: 11px; color: var(--tenue); }
+.p2-t td, .p2-t th { padding: 0 8px 0 0; vertical-align: top; overflow-wrap: anywhere; line-height: 24px; }
+.p2-t td.n { text-align: right; padding-right: 4px; }
+.p2-t .sube::after { content: " ▲"; }
+.p2-t .baja::after { content: " ▼"; }
+.p2-est { display: inline-block; padding: 0 5px; line-height: 20px; border: 1.5px solid currentColor; font-weight: 600; font-size: 11px; }
+.p2-est.no { color: var(--papel); background: var(--tinta); }
+.p2-est.nueva { color: var(--rojo); }
+.p2-giros { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 10px; margin-top: 4px; }
+.p2-giro { border-left: 3px solid var(--tinta); padding-left: 8px; }
+.p2-giro b { display: block; font: 900 30px/36px var(--punto); }
+.p2-giro.corte { border-left-style: dotted; color: var(--rojo); }
+.p2-aviso { padding-left: 2ch; text-indent: -2ch; }
+.p2 .p2-fantasma {
+  margin-top: 24px; color: #4f6a63; opacity: .78; transform: translateX(7px); letter-spacing: .06em; text-transform: uppercase;
+  text-shadow: -1px 0 0 rgba(184,49,42,.35), 1px 0 0 rgba(42,49,88,.35); overflow-wrap: anywhere;
+}
+.p2 .p2-corte { margin-top: 24px; text-align: center; color: var(--tenue); text-transform: uppercase; letter-spacing: .2em; font-size: 11px; }
+.p2-manchita { position: absolute; width: 90px; height: 70px; right: 14%; top: 300px; background: radial-gradient(ellipse, rgba(120,98,52,.16) 0 45%, transparent 70%); pointer-events: none; }
+@container m (min-width: 700px) {
+  .p2 { padding: 30px 24px 40px; font-size: 14px; }
+  .p2-hoja { padding: 22px 50px 34px; }
+  .p2-hoja::before, .p2-hoja::after { width: 30px; background-size: 30px 24px; background-image: radial-gradient(circle at 15px 12px, var(--fondo) 0 5px, transparent 5.5px); }
+  .p2-dos { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 32px; }
+}
+@container m (min-width: 1100px) {
+  .p2 { padding: 40px 0 50px; }
+  .p2-hoja { padding: 26px 64px 40px; }
+}
+
+/* ======================================================================
+   3 · LA SALA — app interna del directorio: se vota a gritos
+   Tierra oscura, colores de huerta, sombras duras corridas, números enormes.
+   ====================================================================== */
+.p3 {
+  --tierra: #1d150f; --panel: #2b2017; --surco: #3a2c20; --papa: #ecdcae; --tenue: #a8977a;
+  --zanahoria: #ff7b2e; --remolacha: #c2306b; --repollo: #94b84a; --nabo: #e9e2f0;
+  --disp: "Rubik Mono One", "Arial Black", sans-serif; --texto: "Chivo", Arial, sans-serif;
+  background: var(--tierra); color: var(--papa); font: 15px/1.4 var(--texto); padding-bottom: 24px;
+}
+.p3 * { min-width: 0; }
+.p3-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 14px 16px; border-bottom: 2px solid var(--surco); }
+.p3-app { font: 400 20px/1 var(--disp); letter-spacing: -.02em; color: var(--zanahoria); }
+.p3-ses { font-size: 12px; color: var(--tenue); text-align: right; line-height: 1.25; }
+.p3-ses b { color: var(--papa); }
+.p3-vivo { display: inline-block; width: 8px; height: 8px; background: var(--remolacha); margin-right: 5px; animation: p3-lat 1s steps(2) infinite; }
+@keyframes p3-lat { 50% { opacity: .2; } }
+.p3-grid { display: grid; gap: 16px; padding: 16px; }
+.p3-bloque { background: var(--panel); border: 2px solid var(--papa); box-shadow: 5px 5px 0 var(--remolacha); padding: 14px; }
+.p3-bloque.zan { box-shadow: 5px 5px 0 var(--zanahoria); }
+.p3-bloque.rep { box-shadow: 5px 5px 0 var(--repollo); }
+.p3-et { font: 800 11px/1 var(--texto); letter-spacing: .14em; text-transform: uppercase; color: var(--tenue); margin: 0 0 8px; }
+.p3-cargo h2 { margin: 0; font: 400 clamp(20px, 5.4cqi, 30px)/1.1 var(--disp); color: var(--zanahoria); letter-spacing: -.02em; }
+.p3-cargo p { margin: 8px 0 0; font-size: 13px; color: var(--tenue); }
+.p3-mocion h2 { margin: 0 0 12px; font: 800 20px/1.2 var(--texto); }
+.p3-bando { display: grid; grid-template-columns: 84px minmax(0, 1fr) 56px; align-items: center; gap: 8px; margin-bottom: 8px; font-size: 13px; font-weight: 600; }
+.p3-barra { height: 22px; background: var(--tierra); border: 2px solid var(--papa); position: relative; }
+.p3-barra i { position: absolute; inset: 0 auto 0 0; background: repeating-linear-gradient(90deg, var(--c) 0 6px, transparent 6px 8px); }
+.p3-bando b { font: 400 16px/1 var(--disp); text-align: right; }
+.p3-gritar { display: block; width: 100%; margin-top: 12px; padding: 16px 10px; font: 400 15px/1.1 var(--disp); background: var(--zanahoria); color: var(--tierra); border: 2px solid var(--papa); box-shadow: 4px 4px 0 var(--papa); cursor: pointer; letter-spacing: .02em; }
+.p3-nota { font-size: 12px; color: var(--tenue); margin: 10px 0 0; }
+.p3-sala { list-style: none; margin: 0; padding: 0; }
+.p3-sala li { display: grid; grid-template-columns: 30px minmax(0, 1fr) auto; gap: 4px 10px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--surco); }
+.p3-sala .num { font: 400 13px/1 var(--disp); color: var(--tenue); }
+.p3-sala .quien b { display: block; font-weight: 800; }
+.p3-sala .quien small { font-size: 12px; color: var(--tenue); }
+.p3-sala .db { font: 400 18px/1 var(--disp); }
+.p3-sala .db.fuerte { color: var(--remolacha); }
+.p3-sala .db.bajo { color: var(--tenue); font-size: 13px; }
+.p3-sala li.trece { border: 2px dashed var(--surco); border-left: 0; border-right: 0; opacity: .7; }
+.p3-sala li.trece .quien b { font-weight: 600; color: var(--tenue); }
+.p3-mociones { list-style: none; margin: 0; padding: 0; counter-reset: m; }
+.p3-mociones li { padding: 8px 0; border-bottom: 1px solid var(--surco); display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 10px; align-items: start; font-size: 14px; }
+.p3-tag { font: 800 10px/1 var(--texto); letter-spacing: .1em; text-transform: uppercase; padding: 5px 6px; color: var(--tierra); background: var(--repollo); white-space: nowrap; }
+.p3-tag.no { background: var(--remolacha); color: var(--nabo); }
+.p3-tag.pos { background: var(--papa); }
+.p3-feed { list-style: none; margin: 0; padding: 0; font-size: 13px; }
+.p3-feed li { padding: 6px 0; border-bottom: 1px dotted var(--surco); }
+.p3-feed time { font: 400 11px/1 var(--disp); color: var(--zanahoria); margin-right: 6px; }
+.p3-tab { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 2px solid var(--surco); margin-top: 6px; }
+.p3-tab span { text-align: center; font: 800 11px/1 var(--texto); text-transform: uppercase; letter-spacing: .06em; padding: 14px 2px; color: var(--tenue); }
+.p3-tab span.on { color: var(--zanahoria); box-shadow: inset 0 3px 0 var(--zanahoria); }
+@container m (min-width: 700px) {
+  .p3-top { padding: 16px 24px; }
+  .p3-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); padding: 22px 24px; gap: 20px; }
+  .p3-cargo { grid-column: 1 / -1; }
+  .p3-tab { display: none; }
+}
+@container m (min-width: 1100px) {
+  .p3-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) minmax(0, 1fr); grid-template-areas: "sala cargo feed" "sala mocion mociones"; align-items: start; }
+  .p3-cargo { grid-column: auto; grid-area: cargo; }
+  .p3-sala-b { grid-area: sala; }
+  .p3-mocion { grid-area: mocion; }
+  .p3-moc-b { grid-area: mociones; }
+  .p3-feed-b { grid-area: feed; }
+}
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<header class="barra">
+  <h1>Green <small>· propuestas de página</small></h1>
+  <div class="grupo" id="estilos" role="group" aria-label="Propuesta"></div>
+  <div class="grupo" id="anchos" role="group" aria-label="Tamaño de pantalla">
+    <button type="button" data-ancho="390">Teléfono</button>
+    <button type="button" data-ancho="820">Tablet</button>
+    <button type="button" data-ancho="1280">Desktop</button>
+    <button type="button" data-ancho="auto">Ajustar</button>
+  </div>
+</header>
+
+<section class="ficha" id="ficha" aria-live="polite"></section>
+<div class="escenario">
+  <p class="medida" id="medida"></p>
+  <div class="marco" id="marco"></div>
+</div>
+
+<script>
+(() => {
+  const paleta = (l) => `<div class="paleta">${l.map(([n, c]) => `<span><i style="background:${c}"></i>${n} ${c}</span>`).join("")}</div>`;
+
+  const P = [
+    {
+      id: "portal", nombre: "1 · Portal de La Sede",
+      que: "El sitio institucional de Green Corp. Quiere parecer el de una corporación grande y no le sale: el organigrama cambia cada semana y alguien corrige el sitio a fibrón.",
+      quien: "El Encargado de Memos de turno, cuando hay. Hoy el cargo está vacante y las correcciones las hace cualquiera que pase por La Sede.",
+      aporta: "Contratos para fixers, nombres y cargos de NPC para improvisar, y un tono cómico que contrasta con el resto de la campaña. La tabla de contratos con otras corps arma ganchos solos.",
+      como: "En la tabla de contratos, una fila mojada dice «COBRADO». En el organigrama hay un cargo con el nombre tapado. Un NPC de Green dice el cargo completo en la mesa («Gerente del Tercer Giro»). Escrito en «Consultá tu cargo», abre el archivo de memos (comprobado por huella, como la Trastienda).",
+      revela: "Un memo pintado en una chapa: Green cobró por adelantado por algo que tiene que sacar del tercer giro de las Cuevas de Brote antes de la cosecha. La contraparte no figura.",
+      pal: [["hoja", "#f3f4ee"], ["tinta", "#151a10"], ["lima", "#a6cf2a"], ["musgo", "#3c4f16"], ["naranja", "#ff6a13"], ["fibrón", "#d0262c"]],
+      tipos: "Bricolage Grotesque 800 (marca y titulares) · Familjen Grotesk (texto) · Permanent Marker (correcciones a mano)",
+      html: () => `<div class="p1">
+        <header class="p1-cab">
+          <img class="p1-emb" src="../Green.png" alt="">
+          <div><p class="p1-marca">GREEN<span>corp.</span></p><p class="p1-lema">Donde todo vuelve a crecer.</p></div>
+          <nav class="p1-nav"><a class="on" href="#">Inicio</a><a href="#">Directorio</a><a href="#">Contratos</a><a href="#">Cargos</a><a href="#">Ruinas</a><a class="tachado" href="#">Inversores</a></nav>
+        </header>
+        <div class="p1-aviso"><b>Reestructuración N.º 364</b> · vigente desde el martes a las 16:40. Lo que diga este sitio sobre cargos puede haber cambiado mientras lo leés.</div>
+        <section class="p1-hero">
+          <h1>Una corporación <span class="lima">seria</span>.<span class="p1-correccion">casi</span></h1>
+          <p class="p1-bajada">Green administra el Sector 12 desde el año 0 d.F.: 41 aldeas, campo hasta donde da la vista y más ruinas de las que nadie contó.</p>
+          <div class="p1-cifras">
+            <div class="p1-cifra"><b>11.208</b><small>cargos vigentes</small></div>
+            <div class="p1-cifra"><b>63</b><small>directores (a las 9:00)</small></div>
+            <div class="p1-cifra"><b>212</b><small>ruinas abiertas a exploración</small></div>
+            <div class="p1-cifra"><b>19 <span class="mal">/ 2</span></b><small>contratos firmados / cumplidos</small></div>
+          </div>
+        </section>
+        <section class="p1-sec">
+          <div class="p1-rot"><h2>Organigrama</h2><span>semana 364 · se actualiza a mano</span></div>
+          <div class="p1-organi">
+            <div class="p1-puesto presi"><small>Presidencia</small><p><del>Bruga Tresdientes</del> <span class="mano">Tobo, desde el miércoles 14:10</span></p></div>
+            <div class="p1-puesto"><small>Vicegerencia de Zanahorias</small><p>Pila Raspa</p></div>
+            <div class="p1-puesto"><small>Dirección de Ruinas del Norte</small><p>Ñaco <span class="mano">no hay ruinas en el norte</span></p></div>
+            <div class="p1-puesto"><small>Secretaría del Secretario</small><p>Mopi</p></div>
+            <div class="p1-puesto"><small>Seguridad de una puerta</small><p>Grell (la del galpón 4)</p></div>
+            <div class="p1-puesto vacante"><small>Encargado de Memos</small><p>Vacante desde el jueves</p></div>
+            <div class="p1-puesto"><small>Cosecha y Fiestas</small><p><del>Durga</del> <del>Pip</del> <span class="mano">Durga otra vez</span></p></div>
+            <div class="p1-puesto roto"><small>Gerencia del <span>▓▓▓▓▓▓▓</span> Giro</small><p>—</p></div>
+          </div>
+        </section>
+        <div class="p1-cuerpo">
+          <section class="p1-sec">
+            <div class="p1-rot"><h2>Comunicados</h2><span>del directorio</span></div>
+            <ul class="p1-com">
+              <li><time>Lunes 14:00</time><p>Se suspende la fiesta de la cosecha hasta que vuelva la comida. La comida no se fue: se la comieron.</p></li>
+              <li><time>Martes 09:30</time><p>El tractor del galpón 2 no fue robado. Está prestado a alguien que no lo devuelve. Tiene un cañón. Hay contrato en La Sede.</p></li>
+              <li><time>Miércoles</time><p>Green informa a The Body que el puente de Las Tres Vacas sigue a la venta. Precio a convenir. A los gritos, si hace falta.</p></li>
+              <li><time>Jueves 06:15</time><p>Tres jóvenes entraron ayer a las Cuevas de Brote. Salieron dos. Se paga por traer al tercero, hasta el segundo giro.</p></li>
+            </ul>
+          </section>
+          <section class="p1-sec">
+            <div class="p1-rot"><h2>Contratos</h2><span>con otras corps</span></div>
+            <table class="p1-tabla">
+              <thead><tr><th>Con</th><th>Prometimos</th><th>Estado</th></tr></thead>
+              <tbody>
+                <tr><td>The Body</td><td>800 toneladas de papa</td><td>En eso</td></tr>
+                <tr><td>Lobotomy Corp</td><td>Pagar la luz de La Sede</td><td>Atrasado 4 años</td></tr>
+                <tr><td>Azarex</td><td>Un torneo de blackjack en La Sede</td><td>Perdimos</td></tr>
+                <tr><td>Nails &amp; Hammer</td><td>No dejar pasar a nadie raro</td><td>Imposible</td></tr>
+                <tr><td><span class="mojado">contraparte</span></td><td><span class="mojado">lo que dice acá</span></td><td class="cobrado">COBRADO</td></tr>
+              </tbody>
+            </table>
+          </section>
+        </div>
+        <section class="p1-cargo">
+          <div><h2>Consultá tu cargo</h2><p>Escribí el cargo que te dieron. Si no figura, pedí otro en La Sede: hay de sobra.</p></div>
+          <form class="p1-form" onsubmit="return false"><input type="text" placeholder="Ej.: Secretario del Secretario" aria-label="Tu cargo"><button type="submit">Consultar</button></form>
+        </section>
+        <footer class="p1-pie"><span>Green Corp. · La Sede, Sector 12 · Abierto mientras dure la sesión.</span><span>Este sitio lo actualiza el Encargado de Memos (vacante).</span></footer>
+      </div>`,
+    },
+    {
+      id: "parte", nombre: "2 · Parte del Campo",
+      que: "El parte diario que imprime La Sede a las 05:10 en papel continuo y se clava en cada aldea: clima por zona, precios, estado de las ruinas y de las Cuevas de Brote, avisos.",
+      quien: "El Departamento de Campo y Ruinas, en la «impresora 2 (la buena)», una máquina de agujas que alguien sacó de una ruina y todavía anda.",
+      aporta: "Datos de mesa listos para usar: qué ruina está abierta, qué cuesta la chatarra, hasta qué giro se puede bajar, dónde llueve. Cada sesión puede arrancar con el parte del día.",
+      como: "Algunos partes traen al final una línea que nadie mandó, con otra tinta y corrida. Sale en uno de cada seis partes (azar en JS; el máster la fuerza con un parámetro). Quien compara dos partes ve que el número de días sube de a uno.",
+      revela: "La impresora está conectada a algo de antes de la Fuga que sigue andando debajo de la ruina R-212: una bomba que cuenta los días sin operario desde el Día 0. Lleva a la puerta de metal del aviso.",
+      pal: [["papel", "#f6f4ea"], ["banda", "#d9e8c8"], ["tinta", "#2a3158"], ["tenue", "#6c7395"], ["rojo", "#b8312a"], ["mesa", "#5d5a4f"]],
+      tipos: "Doto 900 (titulares de puntos, como la cabeza de agujas) · IBM Plex Mono (todo el texto, a renglón fijo de 24 px)",
+      html: () => `<div class="p2">
+        <article class="p2-hoja">
+          <span class="p2-manchita"></span>
+          <div class="p2-enc"><p>Green Corp. · Depto. de Campo y Ruinas</p><p>Hoja 1/2</p></div>
+          <h2 class="p2-tit">Parte del Campo</h2>
+          <div class="p2-reg">
+            <p>N.º 2.417 · jueves · año 7 d.F. · impreso 05:10 en La Sede</p>
+            <p>Impresora 2 (la buena) · clavar en la puerta del galpón</p>
+          </div>
+          <div class="p2-dos">
+            <section class="p2-sec">
+              <h3>Clima</h3>
+              <table class="p2-t"><thead><tr><th>Zona</th><th>Cielo</th><th class="n">mm</th></tr></thead><tbody>
+                <tr><td>Colinas de Pasto Alto</td><td>nublado</td><td class="n">4</td></tr>
+                <tr><td>Llanura del Molino</td><td>sol, calma</td><td class="n">0</td></tr>
+                <tr><td>Aldea Raspa</td><td>granizo 16:00</td><td class="n">11</td></tr>
+                <tr><td>Ruta Vieja</td><td>niebla hasta 9:00</td><td class="n">0</td></tr>
+              </tbody></table>
+            </section>
+            <section class="p2-sec">
+              <h3>Precios en La Sede</h3>
+              <table class="p2-t"><thead><tr><th>Qué</th><th class="n">Ahn</th></tr></thead><tbody>
+                <tr><td>Papa, bolsa de 25 kg</td><td class="n sube">1.800</td></tr>
+                <tr><td>Zanahoria, bolsa (la compró toda la Vicegerencia)</td><td class="n sube">2.100</td></tr>
+                <tr><td>Cobre de ruina, kg</td><td class="n baja">6.400</td></tr>
+                <tr><td>Batería de antes, si prende</td><td class="n">45.000</td></tr>
+                <tr><td>Tornillos, frasco</td><td class="n">300</td></tr>
+              </tbody></table>
+            </section>
+          </div>
+          <section class="p2-sec">
+            <h3>Ruinas</h3>
+            <table class="p2-t"><tbody>
+              <tr><td style="width:8ch;white-space:nowrap">R-071</td><td>El Silo Torcido</td><td><span class="p2-est">saqueada</span></td></tr>
+              <tr><td style="white-space:nowrap">R-188</td><td>Galpones del Molino · 2 grupos adentro</td><td><span class="p2-est">abierta</span></td></tr>
+              <tr><td style="white-space:nowrap">R-212</td><td>Se hundió el piso con el granizo del lunes. Sin explorar. Contrato en La Sede</td><td><span class="p2-est nueva">nueva</span></td></tr>
+              <tr><td style="white-space:nowrap">R-044</td><td>Derrumbe en la entrada este</td><td><span class="p2-est no">cerrada</span></td></tr>
+            </tbody></table>
+          </section>
+        </article>
+        <article class="p2-hoja">
+          <section class="p2-sec" style="margin-top:0">
+            <h3>Cuevas de Brote</h3>
+            <div class="p2-giros">
+              <div class="p2-giro"><b>1.º</b>abierto</div>
+              <div class="p2-giro"><b>2.º</b>abierto, llevar soga</div>
+              <div class="p2-giro corte"><b>3.º</b>no se entra</div>
+            </div>
+            <p style="margin-top:12px">Jóvenes adentro ayer: 3. Salieron: 2.</p>
+          </section>
+          <section class="p2-sec">
+            <h3>Avisos</h3>
+            <p class="p2-aviso">— Se busca Encargado de Memos. El anterior se fue a dormir el jueves.</p>
+            <p class="p2-aviso">— La fiesta de la cosecha empieza cuando llegue la papa del Molino.</p>
+            <p class="p2-aviso">— Si encuentran una puerta de metal en R-212, no la abran hasta que llegue alguien del directorio. Cualquiera.</p>
+            <p class="p2-aviso">— Galpón 2: el tractor tiene un cañón. Acercarse por la izquierda.</p>
+          </section>
+          <p class="p2-fantasma">▒▒ subest. 12-█ · bomba 3 · operando · días sin operario: 2.5▓▓ · esperando operario ▒</p>
+          <p class="p2-corte">- - - - - cortar por la línea - - - - -</p>
+        </article>
+      </div>`,
+    },
+    {
+      id: "sala", nombre: "3 · La Sala",
+      que: "La app interna del directorio de Green. En las sesiones se vota a gritos y la app lo mide: decibeles por silla, mociones abiertas y cargos que cambian de mano cada pocos minutos.",
+      quien: "La usa todo el que tiene cargo, o sea todo el sector. La armó un goblin de sistemas que ya no tiene ese cargo; nadie sabe cómo se actualiza.",
+      aporta: "Los jugadores pueden recibir un cargo y perderlo en vivo. El máster tiene una herramienta para escenas de negociación en La Sede: quién grita, qué se vota, qué quedó pospuesto. Sirve para «Representar a Green en una reunión».",
+      como: "La silla 13 figura siempre como «reservada» y nunca marca decibeles. Mantener apretada la fila abre el acta de la Sesión 1 (archivo con nombre al azar que se pide solo después del gesto).",
+      revela: "La silla 13 es de alguien que bajó al tercer giro en el año 0 y no volvió. El directorio votó por unanimidad no repartir su cargo y no entrar a buscarlo. El motivo del acta está en blanco.",
+      pal: [["tierra", "#1d150f"], ["panel", "#2b2017"], ["papa", "#ecdcae"], ["zanahoria", "#ff7b2e"], ["remolacha", "#c2306b"], ["repollo", "#94b84a"]],
+      tipos: "Rubik Mono One (nombre, decibeles y cargos) · Chivo (interfaz y texto)",
+      html: () => `<div class="p3">
+        <header class="p3-top"><span class="p3-app">LA SALA</span><span class="p3-ses"><span class="p3-vivo"></span><b>Sesión 2.551</b> · día 3<br>hora 61 de sesión</span></header>
+        <div class="p3-grid">
+          <section class="p3-bloque zan p3-cargo"><p class="p3-et">Tu cargo ahora</p><h2>Subdirector de Puertas Laterales</h2><p>Lo tenés desde las 11:52. Lo perdés si alguien grita más fuerte en una moción sobre puertas.</p></section>
+          <section class="p3-bloque p3-mocion"><p class="p3-et">Moción 7 · en curso</p><h2>Venderle a The Body el puente de Las Tres Vacas</h2>
+            <div class="p3-bando"><span>A favor</span><span class="p3-barra"><i style="--c:var(--repollo);width:76%"></i></span><b>98</b></div>
+            <div class="p3-bando"><span>En contra</span><span class="p3-barra"><i style="--c:var(--remolacha);width:84%"></i></span><b>103</b></div>
+            <button class="p3-gritar" type="button">Mantené para gritar</button>
+            <p class="p3-nota">Callarse cuenta como renuncia. Bruga lleva 41 minutos sin voz.</p>
+          </section>
+          <section class="p3-bloque rep p3-sala-b"><p class="p3-et">En la sala · dB</p>
+            <ul class="p3-sala">
+              <li><span class="num">01</span><span class="quien"><b>Tobo</b><small>Presidente desde el miércoles</small></span><span class="db fuerte">104</span></li>
+              <li><span class="num">02</span><span class="quien"><b>Bruga Tresdientes</b><small>ex Presidenta · afónica</small></span><span class="db bajo">sin voz</span></li>
+              <li><span class="num">03</span><span class="quien"><b>Pila Raspa</b><small>Vicegerente de Zanahorias</small></span><span class="db">91</span></li>
+              <li><span class="num">04</span><span class="quien"><b>Mopi</b><small>Secretario del Secretario</small></span><span class="db bajo">12</span></li>
+              <li><span class="num">05</span><span class="quien"><b>Grell</b><small>Seguridad de una puerta</small></span><span class="db">88</span></li>
+              <li><span class="num">06</span><span class="quien"><b>Durga</b><small>Cosecha y Fiestas</small></span><span class="db fuerte">109</span></li>
+              <li class="trece"><span class="num">13</span><span class="quien"><b>Silla 13</b><small>reservada</small></span><span class="db bajo">—</span></li>
+            </ul>
+          </section>
+          <section class="p3-bloque p3-moc-b"><p class="p3-et">Mociones de hoy</p>
+            <ul class="p3-mociones">
+              <li><span>Cambiar el lema a «Donde todo vuelve a crecer, más».</span><span class="p3-tag">aprobada</span></li>
+              <li><span>Suspender la fiesta hasta que vuelva la comida.</span><span class="p3-tag">aprobada</span></li>
+              <li><span>Averiguar qué firmamos en el último contrato.</span><span class="p3-tag pos">pospuesta 41.ª</span></li>
+              <li><span>Pagar la luz.</span><span class="p3-tag no">nadie gritó</span></li>
+            </ul>
+          </section>
+          <section class="p3-bloque zan p3-feed-b"><p class="p3-et">Cargos repartidos · última hora</p>
+            <ul class="p3-feed">
+              <li><time>11:52</time>Vos → Subdirector de Puertas Laterales</li>
+              <li><time>11:40</time>Mopi → Secretario del Secretario del Secretario</li>
+              <li><time>11:31</time>Encargado de Memos → nadie lo quiso</li>
+              <li><time>11:08</time>Ñaco → Director de Ruinas del Norte (otra vez)</li>
+            </ul>
+          </section>
+        </div>
+        <nav class="p3-tab"><span class="on">Sala</span><span>Mociones</span><span>Cargos</span><span>Yo</span></nav>
+      </div>`,
+    },
+  ];
+
+  /* ---------- controles ---------- */
+  const $ = (s) => document.querySelector(s);
+  const qs = new URLSearchParams(location.search);
+  let actual = 0, ancho = "auto";
+  try { ancho = localStorage.getItem("green-prop-ancho") || "auto"; } catch (e) {}
+  const pedido = qs.get("p") || location.hash.slice(1);
+  if (pedido) actual = Math.max(0, P.findIndex((p) => p.id === pedido));
+  if (qs.get("ancho")) ancho = qs.get("ancho");
+  $("#estilos").innerHTML = P.map((p, i) => `<button type="button" data-i="${i}">${p.nombre}</button>`).join("");
+
+  function pintar() {
+    const p = P[actual];
+    $("#ficha").innerHTML = `<div><h2>${p.nombre}</h2><p class="que">${p.que}</p>
+        <dl><dt>Quién la escribe</dt><dd>${p.quien}</dd></dl></div>
+      <dl><dt>Qué le aporta a la mesa</dt><dd>${p.aporta}</dd>
+        <dt>Secreto posible · cómo se llega</dt><dd>${p.como}</dd>
+        <dt>Secreto posible · qué revela</dt><dd>${p.revela}</dd></dl>
+      <dl><dt>Paleta</dt><dd>${paleta(p.pal)}</dd><dt>Tipografías</dt><dd>${p.tipos}</dd></dl>`;
+    $("#marco").innerHTML = p.html();
+    document.querySelectorAll("#estilos button").forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.i === actual)));
+    document.querySelectorAll("#anchos button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.ancho === ancho)));
+    const m = $("#marco");
+    m.dataset.ancho = ancho;
+    m.style.setProperty("--ancho", ancho === "auto" ? "100%" : ancho + "px");
+    $("#medida").textContent = ancho === "auto" ? "Ancho de esta ventana" : `${ancho} px · ${{ 390: "teléfono", 820: "tablet", 1280: "desktop" }[ancho]}`;
+  }
+  $("#estilos").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; actual = +b.dataset.i; history.replaceState(null, "", location.pathname + "#" + P[actual].id); pintar(); });
+  $("#anchos").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; ancho = b.dataset.ancho; try { localStorage.setItem("green-prop-ancho", ancho); } catch (e) {} pintar(); });
+  document.addEventListener("keydown", (e) => {
+    if (e.target.closest("input, textarea")) return;
+    if (e.key === "ArrowRight") { actual = (actual + 1) % P.length; pintar(); }
+    if (e.key === "ArrowLeft") { actual = (actual + P.length - 1) % P.length; pintar(); }
+  });
+  pintar();
+})();
+</script>
+</body>
+</html>

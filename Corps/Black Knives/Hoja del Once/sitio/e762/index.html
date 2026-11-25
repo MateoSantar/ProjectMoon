@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>TERMINAL 11-B</title>
+<style>
+  @font-face { font-family: "t-mono"; src: url("/fuentes/hoja-mono.woff2") format("woff2"); }
+  :root { --fondo: #050706; --texto: #b9c9bd; --tenue: #5d6b61; --alerta: #e0483c; --ok: #7fd49a; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--fondo); color: var(--texto); }
+  body { font: 15px/1.55 "t-mono", ui-monospace, Consolas, monospace; min-height: 100vh; padding: 20px max(16px, env(safe-area-inset-left)) 60px; }
+  body::after { /* líneas de pantalla vieja */
+    content: ""; position: fixed; inset: 0; pointer-events: none;
+    background: repeating-linear-gradient(0deg, rgba(0,0,0,.28) 0 1px, transparent 1px 3px);
+  }
+  main { max-width: 760px; margin: 0 auto; }
+  .l { white-space: pre-wrap; word-break: break-word; margin: 0; min-height: 1.55em; }
+  .tenue { color: var(--tenue); }
+  .alerta { color: var(--alerta); }
+  .ok { color: var(--ok); }
+  .roto { color: var(--tenue); letter-spacing: .05em; }
+  .titulo { color: #e8efe9; }
+  .humano { color: #d8cfb8; padding-left: 2ch; border-left: 2px solid #3a332a; }
+  .fantasma { color: var(--alerta); text-shadow: 2px 0 rgba(80,160,255,.5), -2px 0 rgba(255,60,60,.5); animation: tiembla .18s steps(2) infinite; }
+  .cursor::after { content: "█"; animation: parpadeo 1s steps(1) infinite; }
+  .saltar { position: fixed; right: max(12px, env(safe-area-inset-right)); bottom: 12px; background: none; border: 1px solid var(--tenue); color: var(--tenue); font: inherit; font-size: 12px; padding: 4px 10px; cursor: pointer; }
+  @keyframes parpadeo { 50% { opacity: 0; } }
+  @keyframes tiembla { 50% { transform: translateX(1px); } }
+  @media (max-width: 480px) { body { font-size: 13px; } }
+</style>
+</head>
+<body>
+<main id="salida" aria-live="polite"></main>
+<button class="saltar" id="saltar" type="button">[ saltar ]</button>
+<script>
+/* Registro de la Terminal 11-B. Cada línea: [clase, texto, pausa en ms].
+   «~» en el texto = se corrompe (documento de antes de la Fuga). */
+const LOG = [
+  ["tenue", "ARRANQUE DE EMERGENCIA ........ batería de respaldo 3%", 500],
+  ["tenue", "memoria: 12% legible · 88% [ILEGIBLE]", 400],
+  ["titulo", "ENTROPY CORP · SUBESTACIÓN 11-B · NIVEL −4", 300],
+  ["tenue", "uso interno · no difundir", 700],
+  ["", "", 200],
+  ["titulo", "── REGISTRO AUTOMÁTICO ──", 300],
+  ["", "D-000 06:12  Turno normal. Carga de la red: 100%.", 120],
+  ["", "D-000 06:40  Aviso desde la ~sede central~: corte preventivo.", 120],
+  ["alerta", "D-000 06:41  PÉRDIDA DE ENLACE CON LA SEDE.", 300],
+  ["", "D-000 06:41  Sellado de niveles −3 a −5 en curso.", 120],
+  ["roto", "D-000 06:4~  ~~~~~~~~~ [CONTENIDO RETENIDO] ~~~~~~~~~~~", 120],
+  ["alerta", "D-000 06:52  Nivel −5: sellado FALLIDO.", 120],
+  ["", "D-001 00:00  Red externa: sin luz.", 120],
+  ["roto", "D-0~~ ~~:~~  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~", 300],
+  ["", "", 200],
+  ["titulo", "── BITÁCORA DEL TURNO · operario T. ──", 300],
+  ["humano", "Día 3. Somos once acá abajo. Nadie contesta arriba. El jefe dice que esperemos.", 900],
+  ["humano", "Día 40. Somos siete. Racionamos. La escalera de servicio sube hasta el −1, al depósito del mercado.", 900],
+  ["humano", "Día 211. Del −5 sale un ruido como de radio mal sintonizada. Ya nadie baja.", 900],
+  ["humano", "Día 5~~. Soy el único. La puerta sur aguanta. ~~~~ la puerta sur ~~~~~", 900],
+  ["humano", "Día 762. Volvió la luz arriba. No voy a subir. Alguien tiene que quedarse con la puerta.", 1200],
+  ["", "", 300],
+  ["fantasma", "A█GEL█: Yo lo recuerdo bien.", 1100],
+  ["", "", 300],
+  ["titulo", "── ÚLTIMOS EVENTOS ──", 300],
+  ["tenue", "[hace 7 años]   sin eventos", 200],
+  ["tenue", "[hace 7 años]   sin eventos", 200],
+  ["alerta", "[hace 31 días]  PUERTA SUR: ABIERTA DESDE AFUERA.", 500],
+  ["alerta", "[hace 3 días]   MOVIMIENTO EN NIVEL −4.", 500],
+  ["", "", 200],
+  ["titulo", "── ACCESO ──", 300],
+  ["", "Mercado viejo de las antenas › nivel −1 › depósito del fondo.", 200],
+  ["", "Detrás de los estantes: escalera de servicio, 3 tramos hacia abajo.", 200],
+  ["", "Puerta sur, nivel −4. Emblema raspado.", 400],
+  ["", "", 200],
+  ["tenue cursor", "esperando operario", 0],
+];
+
+/* Corrupción determinística: cada «~» se vuelve un bloque roto, siempre igual. */
+const BLOQ = "█▓▒░";
+const romper = (t) => t.replace(/~/g, (_, i) => BLOQ[(i * 7) % 4]);
+
+const salida = document.getElementById("salida");
+let i = 0, rapido = new URLSearchParams(location.search).has("ya");  // ?ya = todo de una
+function siguiente() {
+  if (i >= LOG.length) { document.getElementById("saltar").hidden = true; return; }
+  const [clase, texto, pausa] = LOG[i++];
+  const p = document.createElement("p");
+  p.className = "l " + clase;
+  p.textContent = romper(texto);
+  salida.appendChild(p);
+  window.scrollTo(0, document.body.scrollHeight);
+  rapido ? siguiente() : setTimeout(siguiente, pausa);
+}
+document.getElementById("saltar").onclick = () => { rapido = true; };
+rapido ? siguiente() : setTimeout(siguiente, 600);
+</script>
+</body>
+</html>

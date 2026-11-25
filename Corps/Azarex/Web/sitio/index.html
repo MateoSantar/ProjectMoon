@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d3b2e">
+  <title>Azarex · Mesas de Trato</title>
+  <link rel="icon" type="image/png" href="img/emblema.png">
+  <link rel="preload" href="fuentes/azx-cond.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Ir al contenido</a>
+
+  <div class="envoltura">
+    <div class="barra-sup">
+      <span id="piso"></span>
+      <span class="tiempo">Tiempo en el piso <b id="tiempo">00:00:00</b></span>
+    </div>
+
+    <header class="cab">
+      <a class="cab-marca" href="#/">
+        <img class="emblema" src="img/emblema.png" alt="Emblema de Azarex" width="64" height="64">
+        <span class="cab-texto">
+          <span class="cab-sub">Azarex Corporation · Sector 8</span>
+          <span class="cab-titulo">Mesas de <em>Trato</em></span>
+        </span>
+      </a>
+      <div class="racha" id="racha" aria-live="polite"></div>
+    </header>
+
+    <nav class="secciones" id="secciones" aria-label="Secciones"></nav>
+
+    <main id="contenido" class="contenido" tabindex="-1"></main>
+
+    <footer class="pie">
+      <p class="pie-lema" id="lema"></p>
+      <p class="pie-legal">Azarex Corporation. Las Mesas de Trato funcionan en el Casino Central y en todo casino del Strip con banca autorizada. Lo que se gana en la mesa se firma en la mesa.</p>
+    </footer>
+  </div>
+
+  <div class="jefe" id="jefe" hidden>
+    <form class="jefe-caja" id="jefe-form" autocomplete="off">
+      <p class="jefe-rot">Corte al revés · jefe de mesa</p>
+      <label for="jefe-clave" class="jefe-preg">Clave de turno</label>
+      <input id="jefe-clave" name="c" type="text" maxlength="40" spellcheck="false" autocapitalize="off">
+      <p class="jefe-eco" id="jefe-eco" aria-live="polite"></p>
+      <div class="jefe-botones">
+        <button type="button" class="btn sec" id="jefe-volver">Volver a la mesa</button>
+        <button type="submit" class="btn">Confirmar</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="datos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

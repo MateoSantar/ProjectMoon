@@ -1,0 +1,7 @@
+{
+  "_nota": "Números que abren el acta archivada desde la ficha del Sector 11. Se comparan normalizados: minúsculas, sin tildes, solo letras y números (AR-11-0162 = ar110162). Después de editar, corré: python secretos/sellar.py",
+  "respuestas": {
+    "AR-11-0162": "Acta AR-11-0162. Acceso registrado.",
+    "11-0162": "Acta AR-11-0162. Acceso registrado."
+  }
+}

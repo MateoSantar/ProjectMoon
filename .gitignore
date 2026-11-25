@@ -1,2 +1,6 @@
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
+
+# Webs de la campaña: capturas de prueba (se regeneran) y caché de Python
+Corps/*/Web/capturas/
+__pycache__/

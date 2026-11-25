@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Judge · Torre Tribunal 9</title>
+<link rel="icon" href="img/emblema.png">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<div class="torre">
+  <header class="cabecera">
+    <div class="cab-linea">
+      <span>La Cabeza · Sector 2 · Nido</span>
+      <span id="reloj-cab">—</span>
+    </div>
+    <a class="cab-marca" href="#/">
+      <img src="img/emblema.png" alt="" width="64" height="64">
+      <span class="cab-txt">
+        <span class="cab-sub" id="cab-torre">Torre Tribunal 9</span>
+        <span class="cab-nombre">BLACK JUDGE</span>
+      </span>
+    </a>
+  </header>
+
+  <nav class="ascensor" aria-label="Plantas de la torre">
+    <span class="asc-rotulo">Plantas</span>
+    <a href="#/organigrama" data-p="organigrama"><b>PA</b><span>Organigrama</span></a>
+    <a href="#/audiencias" data-p="audiencias"><b>P2</b><span>Audiencias</span></a>
+    <a href="#/registro" data-p="registro"><b>P1</b><span>Registro</span></a>
+    <a href="#/requisitorias" data-p="requisitorias"><b>P0</b><span>Requisitorias</span></a>
+    <a href="#/" data-p="vestibulo" class="asc-hall"><b>H</b><span>Vestíbulo</span></a>
+  </nav>
+
+  <main id="vista" tabindex="-1"></main>
+
+  <footer class="pie">
+    <p class="pie-doctrina" id="pie-doctrina"></p>
+    <p>Black Judge no responde por contratos firmados con licencias suspendidas o dadas de baja. <a href="sinners/">Planta alta · Los Abogados</a></p>
+  </footer>
+</div>
+
+<div class="ficha-fondo" id="ficha" hidden>
+  <article class="ficha" role="dialog" aria-modal="true" aria-labelledby="ficha-titulo">
+    <button class="ficha-cerrar" id="ficha-cerrar" type="button" aria-label="Cerrar">×</button>
+    <div id="ficha-cuerpo"></div>
+  </article>
+</div>
+
+<div class="modal-fondo" id="modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true">
+    <button class="ficha-cerrar" id="modal-cerrar" type="button" aria-label="Cerrar">×</button>
+    <div id="modal-cuerpo"></div>
+  </div>
+</div>
+
+<script src="datos.js"></script>
+<script src="comun.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

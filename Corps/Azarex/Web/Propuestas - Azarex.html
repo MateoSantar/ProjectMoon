@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Azarex · Propuestas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=DM+Mono:ital,wght@0,400;0,500;1,400&family=Big+Shoulders+Display:wght@500;800;900&family=Red+Hat+Mono:wght@400;600&display=swap">
+<style>
+/* ======================================================================
+   Herramienta de comparación (neutral)
+   ====================================================================== */
+:root {
+  --ui-bg: #1b1d1f; --ui-panel: #232629; --ui-borde: #34383c; --ui-fg: #e6e8ea; --ui-tenue: #9aa1a7; --ui-acento: #e8b04a;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--ui-bg); color: var(--ui-fg); font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; overflow-x: hidden; }
+.barra {
+  position: sticky; top: 0; z-index: 50; background: rgba(27,29,31,.96); backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--ui-borde); padding: 10px 16px;
+  display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center;
+}
+.barra h1 { font-size: 15px; margin: 0; font-weight: 650; letter-spacing: .02em; }
+.barra h1 small { color: var(--ui-tenue); font-weight: 400; }
+.grupo { display: flex; gap: 4px; flex-wrap: wrap; }
+.grupo button {
+  font: inherit; color: var(--ui-tenue); background: var(--ui-panel); border: 1px solid var(--ui-borde);
+  padding: 7px 11px; border-radius: 8px; cursor: pointer;
+}
+.grupo button[aria-pressed="true"] { color: #1b1d1f; background: var(--ui-acento); border-color: var(--ui-acento); font-weight: 650; }
+.grupo button:focus-visible { outline: 2px solid var(--ui-acento); outline-offset: 2px; }
+.ficha { padding: 18px 16px 6px; display: grid; gap: 14px 28px; grid-template-columns: minmax(0, 1fr); max-width: 1320px; margin: 0 auto; }
+@media (min-width: 900px) { .ficha { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.2fr) minmax(0, .9fr); } }
+.ficha h2 { margin: 0; font-size: 22px; }
+.ficha .idea { margin: 4px 0 10px; color: var(--ui-tenue); }
+.ficha dl { margin: 0; display: grid; gap: 4px; }
+.ficha dt { font-size: 11px; text-transform: uppercase; letter-spacing: .12em; color: var(--ui-acento); margin-top: 6px; }
+.ficha dd { margin: 0; }
+.ficha .muestras { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.ficha .muestra { display: flex; align-items: center; gap: 6px; font: 12px/1 ui-monospace, Consolas, monospace; color: var(--ui-tenue); }
+.ficha .muestra i { width: 22px; height: 22px; border-radius: 4px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.18); }
+.escenario { padding: 16px 0 60px; overflow-x: auto; }
+.marco {
+  container: m / inline-size; margin: 0 auto; width: var(--ancho, 100%); max-width: none;
+  box-shadow: 0 0 0 1px var(--ui-borde), 0 20px 60px rgba(0,0,0,.5); overflow: hidden; transition: width .35s ease;
+}
+.marco[data-ancho="390"] { border-radius: 26px; }
+.medida { text-align: center; color: var(--ui-tenue); font-size: 12px; margin-bottom: 8px; }
+.marco * { min-width: 0; overflow-wrap: break-word; }
+
+/* ======================================================================
+   1 · RACHA — app de la corp para medir, comprar y vender suerte
+   Capa: blanco de pantalla, tinta azul marino, coral de alerta, verde trébol.
+   ====================================================================== */
+.p1 {
+  --blanco: #fbfbf8; --gris: #eceeea; --linea: #d9dcd6; --tinta: #13233a; --tenue: #66707c;
+  --coral: #ff5b3a; --trebol: #2f9e5a; --lima: #c8ef6b;
+  --sans: "Space Grotesk", "Segoe UI", sans-serif; --mono: "IBM Plex Mono", Consolas, monospace;
+  background: var(--blanco); color: var(--tinta); font: 15px/1.45 var(--sans);
+  display: grid; grid-template-columns: minmax(0, 1fr);
+}
+.p1 .top { display: flex; justify-content: space-between; align-items: center; padding: 16px 18px; border-bottom: 1px solid var(--linea); }
+.p1 .logo { display: flex; align-items: center; gap: 8px; font: 700 22px/1 var(--sans); letter-spacing: -.03em; }
+.p1 .logo svg { width: 28px; height: 28px; }
+.p1 .cuenta { text-align: right; font-size: 13px; line-height: 1.2; }
+.p1 .cuenta small { font: 11px/1 var(--mono); color: var(--tenue); }
+.p1 .nav { display: none; }
+.p1 .cuerpo { padding: 18px; display: grid; gap: 26px; grid-template-columns: minmax(0, 1fr); }
+.p1 .rot { font: 600 11px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--tenue); margin: 0 0 6px; }
+.p1 h3 { font: 700 18px/1.1 var(--sans); margin: 0 0 12px; letter-spacing: -.01em; display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.p1 h3 small { font: 400 11px/1 var(--mono); color: var(--tenue); }
+.p1 .indice .cifra { font: 700 clamp(88px, 30cqi, 150px)/.82 var(--sans); letter-spacing: -.06em; }
+.p1 .indice .cifra small { font: 500 22px/1 var(--sans); letter-spacing: 0; color: var(--tenue); margin-left: 4px; }
+.p1 .estado { display: inline-flex; align-items: center; gap: 8px; margin: 14px 0 10px; padding: 6px 10px; background: #ffe7e1; color: #b8321a; font-size: 13px; font-weight: 500; }
+.p1 .estado::before { content: ""; width: 8px; height: 8px; background: var(--coral); }
+.p1 .spark { width: 100%; height: 86px; display: block; }
+.p1 .ejes { display: flex; justify-content: space-between; font: 11px/1 var(--mono); color: var(--tenue); margin-top: 4px; }
+.p1 .parche { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 12px 0; border-top: 1px solid var(--linea); }
+.p1 .parche:last-of-type { border-bottom: 1px solid var(--linea); }
+.p1 .parche svg { width: 44px; height: 44px; }
+.p1 .parche b { display: block; font-weight: 700; }
+.p1 .parche span { font: 12px/1.35 var(--mono); color: var(--tenue); }
+.p1 .parche .mas { font: 700 22px/1 var(--sans); color: var(--trebol); }
+.p1 .parche.raro .mas { color: var(--tenue); }
+.p1 .parche .vence { color: var(--coral); }
+.p1 table { width: 100%; border-collapse: collapse; font: 14px/1.3 var(--sans); font-variant-numeric: tabular-nums; }
+.p1 th { text-align: left; font: 600 10px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--tenue); padding: 0 0 8px; }
+.p1 td { padding: 9px 0; border-top: 1px solid var(--linea); }
+.p1 td:nth-child(2), .p1 th:nth-child(2) { text-align: right; font-family: var(--mono); }
+.p1 td:nth-child(3), .p1 th:nth-child(3) { text-align: right; font: 12px/1 var(--mono); width: 62px; }
+.p1 .sube { color: var(--trebol); } .p1 .baja { color: var(--coral); }
+.p1 .vender { background: var(--tinta); color: var(--blanco); padding: 18px; }
+.p1 .vender h3 { font-size: 24px; }
+.p1 .vender p { margin: 0 0 14px; color: #b9c3d0; }
+.p1 .mostr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; padding: 10px 0; border-top: 1px solid #2c3d57; font-size: 14px; }
+.p1 .mostr span { font: 12px/1.3 var(--mono); color: #b9c3d0; }
+.p1 .mostr em { font: normal 12px/1.3 var(--mono); color: var(--lima); text-align: right; }
+.p1 .boton { display: block; margin-top: 14px; background: var(--lima); color: var(--tinta); font: 700 15px/1 var(--sans); padding: 14px; text-align: center; }
+.p1 .mov { display: grid; grid-template-columns: 74px minmax(0, 1fr) auto; gap: 10px; padding: 9px 0; border-top: 1px solid var(--linea); font-size: 14px; }
+.p1 .mov time, .p1 .mov em { font: normal 12px/1.4 var(--mono); color: var(--tenue); }
+.p1 .mov em.baja { color: var(--coral); }
+.p1 .mov.aviso { color: #b8321a; }
+.p1 .buscar { display: flex; border: 2px solid var(--tinta); }
+.p1 .buscar span { flex: 1; padding: 12px; font: 14px/1 var(--mono); color: var(--tenue); }
+.p1 .buscar b { background: var(--tinta); color: var(--blanco); padding: 12px 14px; font: 600 13px/1 var(--mono); }
+.p1 .nota { font: 12px/1.4 var(--mono); color: var(--tenue); margin: 8px 0 0; }
+.p1 .tab { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border-top: 1px solid var(--linea); background: var(--blanco); }
+.p1 .tab span { padding: 12px 2px 14px; text-align: center; font: 500 11px/1 var(--sans); color: var(--tenue); }
+.p1 .tab span.on { color: var(--tinta); box-shadow: inset 0 3px 0 var(--coral); }
+.p1 .legal { padding: 14px 18px 20px; font: 11px/1.5 var(--mono); color: var(--tenue); margin: 0; border-top: 1px solid var(--linea); }
+@container m (min-width: 700px) {
+  .p1 .cuerpo { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 34px; padding: 26px; }
+  .p1 .indice { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 0 30px; align-items: end; }
+  .p1 .indice .izq { align-self: start; }
+  .p1 .vender { align-self: start; }
+}
+@container m (min-width: 1100px) {
+  .p1 { grid-template-columns: 210px minmax(0, 1fr); grid-template-rows: auto 1fr auto; }
+  .p1 .top { grid-column: 1 / -1; padding: 18px 28px; }
+  .p1 .nav { display: grid; align-content: start; gap: 2px; padding: 26px 0; border-right: 1px solid var(--linea); grid-row: 2 / span 2; }
+  .p1 .nav span { padding: 10px 28px; font-weight: 500; color: var(--tenue); }
+  .p1 .nav span.on { color: var(--tinta); box-shadow: inset 4px 0 0 var(--coral); background: var(--gris); }
+  .p1 .tab { display: none; }
+  .p1 .cuerpo { grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 30px 34px; }
+  .p1 .indice { grid-column: 1 / span 2; }
+  .p1 .vender { grid-column: 3; grid-row: 1 / span 2; }
+  .p1 .legal { grid-column: 2; }
+}
+
+/* ======================================================================
+   2 · GIRA VEINTIUNO — portal de la idol: afiche risográfico a dos tintas
+   Capa: papel crema, rosa flúo y verde de riso, corridos de registro.
+   ====================================================================== */
+.p2 {
+  --papel: #f7efe2; --rosa: #ff4fa0; --verde: #00a35c; --tinta: #1d1a22; --tenue: #6e6670;
+  --disp: "Bricolage Grotesque", "Arial Black", sans-serif; --mono: "DM Mono", Consolas, monospace;
+  background: var(--papel); color: var(--tinta); font: 15px/1.5 var(--mono); position: relative; overflow: hidden;
+  background-image: radial-gradient(rgba(29,26,34,.06) 1px, transparent 1.4px); background-size: 5px 5px;
+  padding: 18px 16px 34px;
+}
+.p2 .cab { display: flex; justify-content: space-between; gap: 10px; font: 500 11px/1.3 var(--mono); letter-spacing: .14em; text-transform: uppercase; }
+.p2 .cab img { width: 34px; height: 34px; object-fit: contain; filter: invert(1) grayscale(1) contrast(1.6); mix-blend-mode: multiply; }
+.p2 .nombre {
+  font: 800 clamp(60px, 25cqi, 330px)/.78 var(--disp); letter-spacing: -.06em; margin: 18px 0 0 -.04em;
+  color: var(--rosa); text-shadow: .05em .03em 0 var(--verde); mix-blend-mode: multiply; text-transform: uppercase;
+}
+.p2 .gira { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: baseline; margin: 10px 0 0; font: 700 clamp(22px, 5cqi, 40px)/1 var(--disp); letter-spacing: -.02em; }
+.p2 .gira span { font: 500 12px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--tenue); }
+.p2 .grilla { display: grid; grid-template-columns: minmax(0, 1fr); gap: 26px; margin-top: 22px; }
+.p2 .foto { position: relative; background: var(--verde); aspect-ratio: 4 / 5; overflow: hidden; }
+.p2 .foto svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.p2 .foto .sello { position: absolute; left: 12px; bottom: 12px; background: var(--papel); padding: 6px 10px; font: 500 11px/1.3 var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+.p2 .fecha { position: relative; }
+.p2 .veinte { font: 800 clamp(130px, 40cqi, 260px)/.8 var(--disp); color: transparent; -webkit-text-stroke: 3px var(--tinta); letter-spacing: -.07em; display: block; }
+.p2 .fecha p { margin: 10px 0 0; font-size: 16px; }
+.p2 .fecha b { font-family: var(--disp); font-size: 22px; }
+.p2 .cuenta { display: inline-block; margin-top: 12px; background: var(--rosa); color: var(--papel); padding: 6px 10px; font-weight: 500; transform: rotate(-2deg); }
+.p2 .sorteo { border: 3px solid var(--tinta); padding: 16px; background: var(--papel); }
+.p2 h3 { font: 800 30px/.95 var(--disp); letter-spacing: -.03em; margin: 0 0 10px; }
+.p2 .sorteo p { margin: 0 0 12px; }
+.p2 .num { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--tinta); border: 1px solid var(--tinta); margin-bottom: 14px; }
+.p2 .num div { background: var(--papel); padding: 8px 10px; font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--tenue); }
+.p2 .num b { display: block; font: 800 26px/1.1 var(--disp); color: var(--tinta); letter-spacing: -.02em; text-transform: none; }
+.p2 .boton { display: block; background: var(--tinta); color: var(--papel); text-align: center; padding: 13px; font: 700 18px/1 var(--disp); }
+.p2 .reglas ol { margin: 0; padding: 0; list-style: none; counter-reset: r; }
+.p2 .reglas li { counter-increment: r; display: grid; grid-template-columns: 36px minmax(0, 1fr); padding: 8px 0; border-top: 1px dashed var(--tinta); }
+.p2 .reglas li::before { content: counter(r, decimal-leading-zero); color: var(--rosa); font-weight: 500; }
+.p2 .carta { background: #fff8ee; padding: 18px; box-shadow: 4px 5px 0 var(--verde); transform: rotate(.6deg); }
+.p2 .carta p { margin: 0 0 8px; font-style: italic; font-size: 16px; }
+.p2 .carta .firma { font: 800 26px/1 var(--disp); color: var(--rosa); font-style: normal; }
+.p2 .archivo { margin-top: 14px; font-size: 12px; color: var(--tenue); }
+.p2 .archivo div { display: grid; grid-template-columns: 70px minmax(0, 1fr); gap: 8px; padding: 4px 0; border-top: 1px dotted var(--tenue); }
+.p2 .archivo div span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.p2 .tienda { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.p2 .prod { font-size: 12px; line-height: 1.3; }
+.p2 .prod svg { display: block; width: 100%; height: auto; background: var(--rosa); margin-bottom: 6px; }
+.p2 .prod:nth-child(2) svg { background: var(--verde); }
+.p2 .prod b { display: block; font-size: 13px; }
+.p2 .muro p { margin: 0; padding: 10px 0; border-top: 1px solid var(--tinta); }
+.p2 .muro small { display: block; color: var(--tenue); font-size: 11px; margin-top: 2px; }
+.p2 .pie { margin-top: 30px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--tenue); border-top: 3px solid var(--tinta); padding-top: 10px; }
+@container m (min-width: 700px) {
+  .p2 { padding: 26px 30px 44px; }
+  .p2 .grilla { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 30px; }
+  .p2 .foto { grid-column: 1 / span 4; aspect-ratio: 4 / 3; }
+  .p2 .fecha { grid-column: 5 / span 2; align-self: end; }
+  .p2 .veinte { font-size: 28cqi; }
+  .p2 .sorteo { grid-column: 1 / span 3; }
+  .p2 .reglas { grid-column: 4 / span 3; }
+  .p2 .carta { grid-column: 1 / span 4; }
+  .p2 .muro { grid-column: 5 / span 2; }
+  .p2 .tienda-sec { grid-column: 1 / -1; }
+}
+@container m (min-width: 1100px) {
+  .p2 { padding: 34px 48px 56px; }
+  .p2 .nombre { margin-top: 10px; }
+  .p2 .grilla { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 36px; }
+  .p2 .foto { grid-column: 1 / span 7; grid-row: 1 / span 2; aspect-ratio: auto; min-height: 520px; }
+  .p2 .fecha { grid-column: 8 / span 5; align-self: start; }
+  .p2 .veinte { font-size: 21cqi; }
+  .p2 .sorteo { grid-column: 8 / span 5; }
+  .p2 .reglas { grid-column: 1 / span 4; }
+  .p2 .carta { grid-column: 5 / span 5; align-self: start; }
+  .p2 .muro { grid-column: 10 / span 3; }
+  .p2 .tienda-sec { grid-column: 1 / span 7; }
+}
+
+/* ======================================================================
+   3 · MESA DE TRATO — consola del crupier en una negociación con la corp
+   Capa: paño verde botella, tiza marfil, bermellón, filetes de bronce mate.
+   ====================================================================== */
+.p3 {
+  --pano: #0d3b2e; --pano2: #0a2f25; --tiza: #efe8d6; --tenue: #9bb3a8; --bermellon: #e2452b; --bronce: #a8875a; --intrusa: #8fd3ff;
+  --cond: "Big Shoulders Display", "Arial Narrow", sans-serif; --mono: "Red Hat Mono", Consolas, monospace;
+  background: radial-gradient(130% 90% at 50% 40%, #11493a, var(--pano) 55%, var(--pano2)); color: var(--tiza);
+  font: 14px/1.5 var(--mono); padding: 16px 16px 30px; position: relative;
+}
+.p3::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .25; background-image: repeating-linear-gradient(45deg, rgba(0,0,0,.18) 0 1px, transparent 1px 3px); }
+.p3 > * { position: relative; }
+.p3 .cab { display: grid; gap: 8px; border-bottom: 1px solid var(--bronce); padding-bottom: 12px; }
+.p3 .cab .linea { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--tenue); }
+.p3 .titulo { font: 900 clamp(44px, 12cqi, 104px)/.86 var(--cond); text-transform: uppercase; margin: 0; letter-spacing: .01em; }
+.p3 .titulo span { color: var(--bermellon); }
+.p3 .chip { display: inline-flex; gap: 8px; align-items: center; border: 1px solid var(--bermellon); color: var(--bermellon); padding: 4px 8px; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; }
+.p3 .chip::before { content: ""; width: 7px; height: 7px; background: var(--bermellon); animation: p3late 1.2s steps(2) infinite; }
+@keyframes p3late { 50% { opacity: 0; } }
+.p3 .grilla { display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px; margin-top: 18px; }
+.p3 h3 { font: 800 22px/1 var(--cond); text-transform: uppercase; letter-spacing: .04em; margin: 0 0 10px; color: var(--bronce); }
+.p3 dl { margin: 0; display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 6px 12px; }
+.p3 dt { color: var(--tenue); font-size: 11px; text-transform: uppercase; letter-spacing: .1em; padding-top: 2px; }
+.p3 dd { margin: 0; }
+.p3 .felpa { border: 1px solid rgba(168,135,90,.55); padding: 16px; display: grid; gap: 14px; background: rgba(0,0,0,.14); }
+.p3 .lado { display: grid; grid-template-columns: 70px minmax(0, 1fr) auto; align-items: center; gap: 10px; }
+.p3 .lado > span:first-child { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--tenue); }
+.p3 .total { font: 900 44px/1 var(--cond); }
+.p3 .total.q { color: var(--tenue); }
+.p3 .cartas { display: flex; gap: 6px; flex-wrap: wrap; }
+.p3 .c { width: 44px; height: 62px; background: var(--tiza); color: #16201c; border-radius: 4px; display: grid; place-items: center; font: 800 22px/1 var(--cond); box-shadow: 2px 3px 0 rgba(0,0,0,.35); position: relative; }
+.p3 .c i { font-style: normal; font-size: 16px; position: absolute; right: 4px; bottom: 3px; }
+.p3 .c.r { color: #b3261a; }
+.p3 .c.tapa { background: repeating-linear-gradient(45deg, var(--bermellon) 0 4px, #a3301e 4px 8px); box-shadow: inset 0 0 0 3px var(--tiza), 2px 3px 0 rgba(0,0,0,.35); }
+.p3 .accion { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.p3 .accion span { border: 1px solid var(--tiza); text-align: center; padding: 10px 4px; font: 800 18px/1 var(--cond); text-transform: uppercase; letter-spacing: .06em; }
+.p3 .accion span:first-child { background: var(--tiza); color: var(--pano); }
+.p3 .clausula { font-size: 13px; color: var(--tenue); border-top: 1px dashed rgba(239,232,214,.3); padding-top: 10px; margin: 0; }
+.p3 .clausula b { color: var(--tiza); }
+.p3 .mano { display: grid; grid-template-columns: 38px minmax(0, 1fr) 84px; gap: 10px; padding: 10px 0; border-top: 1px solid rgba(239,232,214,.16); }
+.p3 .mano .n { font: 900 28px/1 var(--cond); color: var(--bronce); }
+.p3 .mano p { margin: 0; }
+.p3 .mano small { display: block; color: var(--tenue); font-size: 12px; }
+.p3 .mano .res { font: 800 16px/1.1 var(--cond); text-transform: uppercase; text-align: right; letter-spacing: .05em; }
+.p3 .mano .res.casa { color: var(--bermellon); }
+.p3 .mano .res.susp { color: var(--tenue); }
+.p3 .medicion { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: rgba(168,135,90,.5); border: 1px solid rgba(168,135,90,.5); margin-bottom: 14px; }
+.p3 .medicion div { background: var(--pano2); padding: 10px; font-size: 11px; text-transform: uppercase; letter-spacing: .1em; color: var(--tenue); }
+.p3 .medicion b { display: block; font: 900 40px/1 var(--cond); color: var(--tiza); letter-spacing: 0; text-transform: none; }
+.p3 .medicion b.no { font-size: 24px; line-height: 40px; color: var(--tenue); }
+.p3 .notas p { margin: 0 0 6px; font-size: 13px; }
+.p3 .notas p::before { content: "— "; color: var(--bronce); }
+.p3 .tapada { margin-top: 14px; border: 1px dashed var(--tenue); padding: 10px; font-size: 12px; color: var(--tenue); }
+.p3 .tapada b { color: var(--intrusa); text-shadow: 2px 0 var(--bermellon), -2px 0 var(--intrusa); font-weight: 600; }
+.p3 .tapada .ras { letter-spacing: .05em; opacity: .7; }
+.p3 .tapada { display: grid; grid-template-columns: 46px minmax(0, 1fr); gap: 12px; align-items: center; }
+.p3 .mazo { width: 34px; height: 48px; margin: 0 0 6px 4px; border-radius: 3px; background: repeating-linear-gradient(45deg, var(--bermellon) 0 3px, #a3301e 3px 6px); box-shadow: inset 0 0 0 2px var(--tiza), -2px 2px 0 var(--tiza), -4px 4px 0 #cfc7b2, -6px 6px 0 #b0a893; position: relative; }
+.p3 .mazo::after { content: ""; position: absolute; left: -10px; right: -10px; top: 46%; border-top: 1px dashed var(--intrusa); opacity: .6; }
+.p3 .pie { margin-top: 24px; border-top: 1px solid var(--bronce); padding-top: 10px; display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--tenue); }
+@container m (min-width: 700px) {
+  .p3 { padding: 24px 28px 36px; }
+  .p3 .cab { grid-template-columns: minmax(0, 1fr) auto; align-items: end; }
+  .p3 .cab .linea { grid-column: 1 / -1; }
+  .p3 .grilla { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 30px; }
+  .p3 .felpa { grid-column: 1 / -1; }
+  .p3 .felpa .accion, .p3 .felpa .clausula { grid-column: 1 / -1; }
+}
+@container m (min-width: 1100px) {
+  .p3 { padding: 30px 44px 44px; }
+  .p3 .grilla { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 1fr); gap: 30px 40px; }
+  .p3 .trato { grid-column: 1; grid-row: 1; }
+  .p3 .felpa { grid-column: 2; grid-row: 1; grid-template-columns: minmax(0, 1fr); }
+  .p3 .manos { grid-column: 1 / span 2; grid-row: 2; }
+  .p3 .lateral { grid-column: 3; grid-row: 1 / span 2; }
+}
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<header class="barra">
+  <h1>Azarex <small>· propuestas de página</small></h1>
+  <div class="grupo" id="estilos" role="group" aria-label="Propuesta"></div>
+  <div class="grupo" id="anchos" role="group" aria-label="Tamaño de pantalla">
+    <button type="button" data-ancho="390">Teléfono</button>
+    <button type="button" data-ancho="820">Tablet</button>
+    <button type="button" data-ancho="1280">Desktop</button>
+    <button type="button" data-ancho="auto">Ajustar</button>
+  </div>
+</header>
+
+<section class="ficha" id="ficha" aria-live="polite"></section>
+<div class="escenario">
+  <p class="medida" id="medida"></p>
+  <div class="marco" id="marco"></div>
+</div>
+
+<script>
+(() => {
+  /* ---------- piezas dibujadas ---------- */
+  const trebol = (c1 = "#2f9e5a", c2 = "#13233a") => `<svg viewBox="0 0 40 40" aria-hidden="true">
+    <circle cx="14" cy="14" r="8" fill="${c1}"/><circle cx="26" cy="14" r="8" fill="${c1}"/>
+    <circle cx="14" cy="26" r="8" fill="${c1}"/><circle cx="26" cy="26" r="8" fill="${c2}"/>
+    <rect x="18.5" y="18.5" width="3" height="3" fill="#fbfbf8"/></svg>`;
+
+  const parche = (fondo, hoja) => `<svg viewBox="0 0 44 44" aria-hidden="true">
+    <rect x="1" y="1" width="42" height="42" fill="${fondo}"/>
+    <g transform="translate(2 2)">${[[14,14],[26,14],[14,26],[26,26]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="7" fill="${hoja}"/>`).join("")}</g>
+    <path d="M22 26 L30 40" stroke="${hoja}" stroke-width="2.5"/></svg>`;
+
+  /* índice de fortuna: 30 días, cae de 71 a 61 con dos rebotes (los parches) */
+  const serie = [71,72,70,70,69,71,68,66,67,65,64,63,70,69,67,66,64,64,62,63,61,60,59,58,66,65,64,65,63,61];
+  const spark = () => {
+    const w = 300, h = 86, min = 50, max = 80;
+    const pts = serie.map((v, i) => [i * w / (serie.length - 1), h - (v - min) / (max - min) * h]);
+    const d = pts.map((p, i) => (i ? "L" : "M") + p[0].toFixed(1) + " " + p[1].toFixed(1)).join(" ");
+    const y40 = h - (60 - min) / (max - min) * h;
+    return `<svg class="spark" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-label="Índice de los últimos 30 días">
+      <line x1="0" x2="${w}" y1="${y40}" y2="${y40}" stroke="#ff5b3a" stroke-dasharray="3 4" stroke-width="1" vector-effect="non-scaling-stroke"/>
+      <path d="${d} L${w} ${h} L0 ${h}Z" fill="rgba(47,158,90,.12)"/>
+      <path d="${d}" fill="none" stroke="#13233a" stroke-width="2.2" vector-effect="non-scaling-stroke"/>
+      ${[12, 24].map((i) => `<circle cx="${pts[i][0]}" cy="${pts[i][1]}" r="4" fill="#2f9e5a"/>`).join("")}
+    </svg>`;
+  };
+
+  /* silueta de la idol con trama de semitono (sin cara) */
+  const idol = () => `<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <pattern id="semi" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(20)"><circle cx="4.5" cy="4.5" r="2.6" fill="#ff4fa0"/></pattern>
+      <pattern id="semi2" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.3" fill="#f7efe2" opacity=".55"/></pattern>
+    </defs>
+    <rect width="400" height="500" fill="url(#semi2)"/>
+    <g style="mix-blend-mode:multiply">
+      <path d="M0 500 L130 230 L190 230 L80 500Z M400 500 L270 230 L210 230 L320 500Z" fill="url(#semi)" opacity=".8"/>
+      <circle cx="200" cy="140" r="44" fill="#1d1a22"/>
+      <path d="M155 120 C150 60 250 60 245 120 L262 210 L232 160 Z" fill="#1d1a22"/>
+      <path d="M150 210 C160 186 240 186 250 210 L276 360 L300 470 L100 470 L124 360 Z" fill="#1d1a22"/>
+      <path d="M248 214 L300 150 L310 158 L262 228Z" fill="#1d1a22"/>
+      <rect x="296" y="128" width="14" height="30" rx="7" fill="#1d1a22" transform="rotate(38 303 143)"/>
+      <path d="M100 470 L300 470 L330 500 L70 500Z" fill="#ff4fa0"/>
+    </g>
+  </svg>`;
+
+  const abanico = () => `<svg viewBox="0 0 120 90" aria-hidden="true"><path d="M60 82 L8 30 A74 74 0 0 1 112 30Z" fill="#f7efe2" opacity=".9"/>${[0,1,2,3,4,5,6].map((i) => `<line x1="60" y1="82" x2="${14 + i * 15.3}" y2="${i === 0 || i === 6 ? 30 : 14}" stroke="#1d1a22" stroke-width="1.5"/>`).join("")}<text x="60" y="56" text-anchor="middle" font-family="Bricolage Grotesque" font-weight="800" font-size="20" fill="#1d1a22">21</text></svg>`;
+  const trebolLuana = () => `<svg viewBox="0 0 120 90" aria-hidden="true">${[[48,34],[72,34],[48,58],[72,58]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="13" fill="#f7efe2"/>`).join("")}<path d="M60 58 L70 84" stroke="#f7efe2" stroke-width="4"/><text x="60" y="51" text-anchor="middle" font-family="DM Mono" font-size="11" fill="#1d1a22">L</text></svg>`;
+  const entrada = () => `<svg viewBox="0 0 120 90" aria-hidden="true"><rect x="14" y="22" width="92" height="46" fill="#f7efe2"/><line x1="78" y1="22" x2="78" y2="68" stroke="#1d1a22" stroke-dasharray="3 3"/><text x="46" y="51" text-anchor="middle" font-family="Bricolage Grotesque" font-weight="800" font-size="16" fill="#1d1a22">LUANA</text><text x="92" y="50" text-anchor="middle" font-family="DM Mono" font-size="10" fill="#1d1a22">km40</text></svg>`;
+
+  const carta = (v, palo) => `<span class="c ${"♥♦".includes(palo) ? "r" : ""}">${v}<i>${palo}</i></span>`;
+
+  /* ---------- propuestas ---------- */
+  const P = [
+    {
+      id: "racha",
+      nombre: "1 · Racha",
+      idea: "La app de Azarex para medir tu suerte, comprar tréboles y venderle la tuya a la corp. Fría y prolija, como un banco.",
+      que: "App del teléfono de cualquier vecino del Sector 8. Muestra el índice de fortuna, los parches pegados, la cotización del día y los mostradores donde se tasa suerte.",
+      quien: "Azarex, área de Cambio. Textos de servicio al cliente: amables, cortos, siempre con un botón para comprar.",
+      aporta: "Pone números a la suerte: los jugadores pueden ver cuánto vale una racha, cuánto les pagan por la suya y cuánto bajó un PNJ. Sirve como medidor en partidas que pasan por el Sector 8.",
+      secreto: "<b>Cómo se llega:</b> el buscador de lotes. Cada trébol trae un código (8C-0417). Si en la mesa consiguen el comprobante de un seco y escriben su lote, la app abre la tasación original. <b>Qué revela:</b> de quién salió la suerte, cuánto le pagaron (38.000 ahn por 67 puntos) y en qué Callejón vive. El mismo trébol se vende a 1.150.000.",
+      paleta: [["Blanco", "#fbfbf8"], ["Tinta", "#13233a"], ["Coral", "#ff5b3a"], ["Trébol", "#2f9e5a"], ["Lima", "#c8ef6b"]],
+      tipos: "Space Grotesk (cifras y títulos) · IBM Plex Mono (lotes, fechas, letra chica).",
+      html: () => `<div class="p1">
+        <header class="top"><div class="logo">${trebol()}<span>Racha</span></div><div class="cuenta">Nilda Ferro<br><small>Cuenta 8-22-0931</small></div></header>
+        <nav class="nav"><span class="on">Inicio</span><span>Mis tréboles</span><span>Mesas</span><span>Mostradores</span><span>Perfil</span></nav>
+        <main class="cuerpo">
+          <section class="indice">
+            <div class="izq">
+              <p class="rot">Tu índice de fortuna</p>
+              <div class="cifra">61<small>/100</small></div>
+              <p class="estado">Bajó 4 puntos desde el martes</p>
+            </div>
+            <div>
+              <p class="rot">Últimos 30 días · línea roja: 60</p>
+              ${spark()}
+              <div class="ejes"><span>25/10</span><span>Hoy · 24/11</span></div>
+              <p class="nota">Debajo de 60 te ofrecemos un trébol sin cargo de pegado.</p>
+            </div>
+          </section>
+          <section>
+            <h3>Tus tréboles <small>2 activos</small></h3>
+            <article class="parche">${parche("#e7f5ec", "#2f9e5a")}<div><b>Trébol Bronce</b><span>Pegado 21/11 · lote 8C-0417<br><span class="vence">Vence según uso</span></span></div><span class="mas">+6</span></article>
+            <article class="parche">${parche("#eceeea", "#66707c")}<div><b>Trébol Bronce</b><span>Pegado 03/11 · lote 8C-0388<br>Agotado el 19/11</span></div><span class="mas">0</span></article>
+            <article class="parche raro">${parche("#fff", "#d9dcd6")}<div><b>Racha de mesa</b><span>Una noche · Casino Marea<br>Se activa al sentarte</span></div><span class="mas">+9</span></article>
+          </section>
+          <section>
+            <h3>Cotización del día <small>14:05</small></h3>
+            <table>
+              <tr><th>Producto</th><th>Ahn</th><th>Hoy</th></tr>
+              <tr><td>Racha de examen · 24 h</td><td>9.500</td><td class="sube">+0,4</td></tr>
+              <tr><td>Racha de mesa · 1 noche</td><td>65.000</td><td class="sube">+2,1</td></tr>
+              <tr><td>Trébol Bronce · +6</td><td>42.000</td><td class="baja">−0,8</td></tr>
+              <tr><td>Trébol Plata · +14</td><td>180.000</td><td class="sube">+1,2</td></tr>
+              <tr><td>Trébol Oro · +30</td><td>1.150.000</td><td class="sube">+3,0</td></tr>
+            </table>
+          </section>
+          <section class="vender">
+            <h3>¿Te sobra suerte?</h3>
+            <p>La tasamos en el mostrador y te pagamos en el acto. Sin turnos los días 21.</p>
+            <div class="mostr"><div>Mostrador 14<br><span>Strip, km 31 · planta baja del Marea</span></div><em>Abierto</em></div>
+            <div class="mostr"><div>Mostrador 6<br><span>Muelle Sur, galpón 2</span></div><em>08 a 20</em></div>
+            <div class="mostr"><div>Mostrador 3<br><span>Callejón de los Cambistas</span></div><em>08 a 02</em></div>
+            <span class="boton">Pedir tasación</span>
+          </section>
+          <section>
+            <h3>Movimientos</h3>
+            <div class="mov"><time>Ayer 23:40</time><span>Mesa 6, Casino Marea</span><em class="baja">−3</em></div>
+            <div class="mov"><time>21/11</time><span>Compra Trébol Bronce</span><em>−42.000</em></div>
+            <div class="mov aviso"><time>19/11</time><span>Tu trébol 8C-0388 se agotó</span><em class="baja">−6</em></div>
+            <div class="mov"><time>03/11</time><span>Regalo de bienvenida a la línea roja</span><em>0</em></div>
+          </section>
+          <section>
+            <h3>Buscar lote</h3>
+            <div class="buscar"><span>Ej.: 8C-0417</span><b>Ver origen</b></div>
+            <p class="nota">Cada trébol está registrado. Consultá su tasación con el código impreso al dorso.</p>
+          </section>
+        </main>
+        <nav class="tab"><span class="on">Inicio</span><span>Tréboles</span><span>Mesas</span><span>Mostrador</span><span>Perfil</span></nav>
+        <p class="legal">Azarex Corporation · Sector 8 · Área de Cambio. La suerte no se reembolsa. El vencimiento depende del uso y no se informa por adelantado. Que la suerte esté de su lado.</p>
+      </div>`,
+    },
+    {
+      id: "gira",
+      nombre: "2 · Gira Veintiuno",
+      idea: "El portal de Luana, la idol de Azarex: afiche de dos tintas, sorteo de entradas, reglas del estadio y la carta del mes.",
+      que: "Página oficial de la gira de Luana en el Estadio Luana (Strip, km 40). Toca una fecha por mes, siempre el 21. Es lo que un jugador abre si un contrato pide entradas.",
+      quien: "Azarex, área de Espectáculos. La carta del mes está firmada por Luana. El muro de fans lo modera la corp.",
+      aporta: "Da un objetivo claro (conseguir entradas, que no se venden) y un lugar con reglas: puertas que cierran, teléfonos que se dejan en el guardarropa. Cruza con Racha: el trébol edición Luana se vende para ganar el sorteo.",
+      secreto: "<b>Cómo se llega:</b> el archivo de cartas. Cada mes aparece solo la primera línea; al abrir cualquiera se ve completa. <b>Qué revela:</b> todas las cartas desde el año 3 son la misma, palabra por palabra; solo cambia el número de la fecha. Junto con el rumor de que Luana nunca envejece, alcanza para que alguien quiera mirar detrás del escenario.",
+      paleta: [["Papel", "#f7efe2"], ["Rosa riso", "#ff4fa0"], ["Verde riso", "#00a35c"], ["Tinta", "#1d1a22"]],
+      tipos: "Bricolage Grotesque 800 (nombre, cifras, títulos) · DM Mono (texto, reglas, letra chica).",
+      html: () => `<div class="p2">
+        <header class="cab"><span>Azarex presenta</span><img src="../Azarex.png" alt=""><span>Año 7 · Sector 8</span></header>
+        <h1 class="nombre">Luana</h1>
+        <p class="gira">Gira Veintiuno <span>Estadio Luana · Strip, km 40</span></p>
+        <div class="grilla">
+          <figure class="foto" style="margin:0">${idol()}<figcaption class="sello">Fecha 47 · Noviembre · 90.000 presentes</figcaption></figure>
+          <section class="fecha">
+            <span class="veinte">21</span>
+            <p><b>Domingo 21 de diciembre</b><br>Puertas 20:00 · Show 21:00</p>
+            <span class="cuenta">Faltan 27 días</span>
+          </section>
+          <section class="sorteo">
+            <h3>Las entradas no se venden</h3>
+            <p>Se sortean entre las cuentas Racha inscriptas. El sorteo es el día 14 a las 21:00. Si salís, te llega la entrada al teléfono.</p>
+            <div class="num"><div>Inscriptos<b>1.204.388</b></div><div>Lugares<b>90.000</b></div></div>
+            <span class="boton">Anotarme con Racha</span>
+          </section>
+          <section class="reglas">
+            <h3>En el estadio</h3>
+            <ol>
+              <li>Los teléfonos se dejan en el guardarropa. Se devuelven a la salida.</li>
+              <li>Prohibido grabar o sacar fotos del escenario.</li>
+              <li>Las puertas cierran a las 20:40 y abren cuando termina el show.</li>
+              <li>No hay relojes. El show dura lo que tiene que durar.</li>
+              <li>Luana no firma autógrafos ni recibe visitas.</li>
+            </ol>
+          </section>
+          <section class="carta">
+            <p>«Gracias por venir otra vez. Cuando las luces se apagan y escucho sus voces, sé que estamos todos. Canto para cada uno de ustedes. Nos vemos el 21.»</p>
+            <span class="firma">— Luana</span>
+            <div class="archivo">
+              <div><b>Oct · 46</b><span>«Gracias por venir otra vez. Cuando las luces…</span></div>
+              <div><b>Sep · 45</b><span>«Gracias por venir otra vez. Cuando las luces…</span></div>
+              <div><b>Ago · 44</b><span>«Gracias por venir otra vez. Cuando las luces…</span></div>
+              <div><b>Año 3</b><span>Ver las 47 cartas</span></div>
+            </div>
+          </section>
+          <section class="muro">
+            <h3>Muro</h3>
+            <p>Salí en el sorteo de agosto. Tres años anotada. Lloré todo el show.<small>Brisa, Distrito 8-14</small></p>
+            <p>Fui en el año 4 y fui ahora. Está igual. ¿Cómo hace?<small>Tomi K., Muelle Sur</small></p>
+            <p>A la salida mi hermano no encontraba su teléfono en el guardarropa. ¿Alguien sabe a quién reclamar?<small>Ofe, Callejón 9</small></p>
+          </section>
+          <section class="tienda-sec">
+            <h3>Tienda</h3>
+            <div class="tienda">
+              <div class="prod">${abanico()}<b>Abanico 21</b>3.000 ahn</div>
+              <div class="prod">${trebolLuana()}<b>Trébol edición Luana</b>+3 · ideal para el sorteo · 48.000 ahn</div>
+              <div class="prod">${entrada()}<b>Réplica de entrada</b>No vale para ingresar · 1.500 ahn</div>
+            </div>
+          </section>
+        </div>
+        <footer class="pie"><span>Una producción de Azarex Corporation</span><span>Que la suerte esté de su lado</span></footer>
+      </div>`,
+    },
+    {
+      id: "mesa",
+      nombre: "3 · Mesa de Trato",
+      idea: "La consola del crupier en una negociación con Azarex: cada mano de blackjack gana o pierde una cláusula del contrato.",
+      que: "Pantalla interna de una Mesa de Trato del Casino Central. Muestra las partes, el objeto del trato, las manos jugadas, la mano en curso y lo que midió la casa al sentarse.",
+      quien: "El sistema de la mesa y el crupier de turno, que deja notas cortas. Nadie de afuera debería verla: los jugadores la ven si se la pasa un crupier o si la piden como prueba de un trato.",
+      aporta: "Convierte el «para negociar hay que jugar» en una escena de mesa: el máster puede correr un trato de los jugadores mano por mano con cláusulas reales. También sirve como pista en un contrato de «la mesa que no se puede perder».",
+      secreto: "<b>Cómo se llega:</b> cortando la baraja. Arrastrar el dedo a través del mazo dibujado (el saludo del Sector 8) y escribir el número de corte que el crupier dijo en voz alta abre el registro de la carta tapada. <b>Qué revela:</b> la carta tapada de la casa se reasigna después de que el cliente se planta, con hora al segundo. La casa no mide su propia suerte porque no la necesita.",
+      paleta: [["Paño", "#0d3b2e"], ["Tiza", "#efe8d6"], ["Bermellón", "#e2452b"], ["Bronce mate", "#a8875a"], ["Señal intrusa", "#8fd3ff"]],
+      tipos: "Big Shoulders Display (títulos, totales, botones) · Red Hat Mono (registro y datos).",
+      html: () => `<div class="p3">
+        <header class="cab">
+          <div class="linea"><span>Azarex · Casino Central · piso 40</span><span>Tiempo en mesa 01:42:10</span></div>
+          <h1 class="titulo">Mesa de Trato <span>21</span></h1>
+          <span class="chip">En juego · mano 5 de 5</span>
+        </header>
+        <div class="grilla">
+          <section class="trato">
+            <h3>Trato 8-T-1187</h3>
+            <dl>
+              <dt>Casa</dt><dd>Azarex Corporation, área de Concesiones</dd>
+              <dt>Cliente</dt><dd>Cooperativa de Pescadores del Muelle Sur · rep. Hernán Vidal</dd>
+              <dt>Objeto</dt><dd>Renovar la concesión del muelle por 3 años</dd>
+              <dt>Formato</dt><dd>5 manos. Quien gana la mano elige la redacción de la cláusula.</dd>
+              <dt>Empate</dt><dd>La cláusula queda en suspenso y la redacta la casa al cierre.</dd>
+              <dt>Testigo</dt><dd>No requerido (trato privado)</dd>
+            </dl>
+          </section>
+          <section class="felpa">
+            <div class="lado"><span>Casa</span><div class="cartas">${carta("K", "♣")}<span class="c tapa"></span></div><span class="total q">?</span></div>
+            <div class="lado"><span>Cliente</span><div class="cartas">${carta("9", "♥")}${carta("7", "♠")}</div><span class="total">16</span></div>
+            <div class="accion"><span>Pedir</span><span>Plantarse</span><span>Doblar</span></div>
+            <p class="clausula">En juego · <b>Cláusula 5: precio de venta del pescado a Azarex.</b> Cliente propone 2.400 ahn el cajón. Casa propone 1.100.</p>
+          </section>
+          <section class="manos">
+            <h3>Manos jugadas</h3>
+            <div class="mano"><span class="n">1</span><p>Canon fijo los 3 años<small>Cliente 19 · Casa 18</small></p><span class="res">Cliente</span></div>
+            <div class="mano"><span class="n">2</span><p>Exclusividad de venta a Azarex<small>Cliente 20 · Casa 21</small></p><span class="res casa">Casa</span></div>
+            <div class="mano"><span class="n">3</span><p>Horario de descarga<small>Cliente se pasa con 23</small></p><span class="res casa">Casa</span></div>
+            <div class="mano"><span class="n">4</span><p>Quién paga los daños del muelle<small>Cliente 21 · Casa 21 · los dos con blackjack</small></p><span class="res susp">Suspenso</span></div>
+          </section>
+          <aside class="lateral">
+            <h3>Medición al sentarse</h3>
+            <div class="medicion"><div>Cliente<b>48</b></div><div>Casa<b class="no">no se mide</b></div></div>
+            <h3>Notas del crupier</h3>
+            <div class="notas">
+              <p>Corte del cliente en la carta 31. Saludo correcto.</p>
+              <p>El representante pidió agua dos veces.</p>
+              <p>Trae un trébol bronce en la muñeca. Declarado.</p>
+              <p>Mano 4: empate registrado. Cláusula al cierre.</p>
+            </div>
+            <div class="tapada"><span class="mazo" aria-hidden="true"></span><div><span class="ras">▒▒▒ ▒▒▒▒▒▒▒ ▒▒ ▒▒ ▒▒▒▒▒ ▒▒▒▒▒▒</span><br>Registro de la tapada · <b>requiere corte</b></div></div>
+          </aside>
+        </div>
+        <footer class="pie"><span>Lo que se gana en la mesa se firma en la mesa</span><span>Crupier 0-8812 · turno noche</span></footer>
+      </div>`,
+    },
+  ];
+
+  /* ---------- controles ---------- */
+  const $ = (s) => document.querySelector(s);
+  const q = new URLSearchParams(location.search);
+  let actual = 0, ancho = "auto";
+  try { ancho = localStorage.getItem("azarex-ancho") || "auto"; } catch (e) {}
+  const pedido = q.get("p") || location.hash.slice(1);
+  if (pedido) actual = Math.max(0, P.findIndex((p) => p.id === pedido));
+  if (q.get("ancho")) ancho = q.get("ancho");
+  $("#estilos").innerHTML = P.map((p, i) => `<button type="button" data-i="${i}">${p.nombre}</button>`).join("");
+
+  function pintar() {
+    const p = P[actual];
+    $("#ficha").innerHTML = `<div><h2>${p.nombre}</h2><p class="idea">${p.idea}</p>
+        <dl><dt>Qué es</dt><dd>${p.que}</dd><dt>Quién la escribe</dt><dd>${p.quien}</dd></dl></div>
+      <dl><dt>Qué le aporta a la mesa</dt><dd>${p.aporta}</dd><dt>Secreto posible</dt><dd>${p.secreto}</dd></dl>
+      <dl><dt>Paleta</dt><dd class="muestras">${p.paleta.map(([n, c]) => `<span class="muestra"><i style="background:${c}"></i>${n} ${c}</span>`).join("")}</dd>
+        <dt>Tipografías</dt><dd>${p.tipos}</dd></dl>`;
+    $("#marco").innerHTML = p.html();
+    document.querySelectorAll("#estilos button").forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.i === actual)));
+    document.querySelectorAll("#anchos button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.ancho === ancho)));
+    const m = $("#marco");
+    m.dataset.ancho = ancho;
+    m.style.setProperty("--ancho", ancho === "auto" ? "100%" : ancho + "px");
+    $("#medida").textContent = ancho === "auto" ? "Ancho de esta ventana" : `${ancho} px · ${{ 390: "teléfono", 820: "tablet", 1280: "desktop" }[ancho]}`;
+  }
+  $("#estilos").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; actual = +b.dataset.i; history.replaceState(null, "", "#" + P[actual].id); pintar(); });
+  $("#anchos").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; ancho = b.dataset.ancho; try { localStorage.setItem("azarex-ancho", ancho); } catch (e) {} pintar(); });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowRight") { actual = (actual + 1) % P.length; pintar(); }
+    if (e.key === "ArrowLeft") { actual = (actual + P.length - 1) % P.length; pintar(); }
+  });
+  pintar();
+})();
+</script>
+</body>
+</html>

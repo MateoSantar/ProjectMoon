@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>S Corp · Propuestas de página</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800;900&family=Spline+Sans+Mono:wght@400;600&family=Barlow+Condensed:wght@500;700;800&family=Kalam:wght@400;700&family=Archivo:wdth,wght@62..125,400;62..125,700;62..125,900&family=DM+Mono:wght@400;500&display=swap">
+<style>
+/* ======================================================================
+   Herramienta de comparación (neutral)
+   ====================================================================== */
+:root {
+  --ui-bg: #1b1d1f; --ui-panel: #232629; --ui-borde: #34383c; --ui-fg: #e6e8ea; --ui-tenue: #9aa1a7; --ui-acento: #e2552b;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--ui-bg); color: var(--ui-fg); font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; overflow-x: hidden; }
+.barra {
+  position: sticky; top: 0; z-index: 50; background: rgba(27,29,31,.96); backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--ui-borde);
+  padding: 10px max(16px, env(safe-area-inset-right, 0px)) 10px max(16px, env(safe-area-inset-left, 0px));
+  display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center;
+}
+.barra h1 { font-size: 15px; margin: 0; font-weight: 650; letter-spacing: .02em; }
+.barra h1 small { color: var(--ui-tenue); font-weight: 400; }
+.grupo { display: flex; gap: 4px; flex-wrap: wrap; }
+.grupo button {
+  font: inherit; color: var(--ui-tenue); background: var(--ui-panel); border: 1px solid var(--ui-borde);
+  padding: 7px 11px; border-radius: 8px; cursor: pointer;
+}
+.grupo button[aria-pressed="true"] { color: #1b1d1f; background: var(--ui-acento); border-color: var(--ui-acento); font-weight: 650; }
+.grupo button:focus-visible { outline: 2px solid var(--ui-acento); outline-offset: 2px; }
+.ficha {
+  padding: 16px max(16px, env(safe-area-inset-right, 0px)) 6px max(16px, env(safe-area-inset-left, 0px));
+  display: grid; gap: 10px 28px; grid-template-columns: minmax(0, 1fr); max-width: 1320px; margin: 0 auto;
+}
+@media (min-width: 760px) { .ficha { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+@media (min-width: 1100px) { .ficha { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 1fr); } }
+.ficha h2 { margin: 0; font-size: 22px; }
+.ficha .que { margin: 4px 0 0; }
+.ficha dl { margin: 0; display: grid; gap: 4px; align-content: start; }
+.ficha dt { font-size: 11px; text-transform: uppercase; letter-spacing: .12em; color: var(--ui-acento); margin-top: 6px; }
+.ficha dd { margin: 0; color: var(--ui-tenue); }
+.ficha dd b { color: var(--ui-fg); font-weight: 600; }
+.paleta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.paleta span { display: inline-flex; align-items: center; gap: 6px; font: 12px/1 ui-monospace, Consolas, monospace; color: var(--ui-tenue); background: var(--ui-panel); border: 1px solid var(--ui-borde); border-radius: 6px; padding: 4px 7px 4px 4px; }
+.paleta i { width: 16px; height: 16px; border-radius: 3px; display: inline-block; box-shadow: inset 0 0 0 1px rgba(255,255,255,.15); }
+.escenario { padding: 16px 0 60px; overflow-x: auto; }
+.marco {
+  container: m / inline-size;
+  margin: 0 auto; width: var(--ancho, 100%); max-width: none;
+  box-shadow: 0 0 0 1px var(--ui-borde), 0 20px 60px rgba(0,0,0,.5);
+  overflow: hidden; transition: width .35s ease;
+}
+.marco[data-ancho="390"] { border-radius: 26px; }
+.medida { text-align: center; color: var(--ui-tenue); font-size: 12px; margin-bottom: 8px; }
+
+/* ======================================================================
+   1 · CONTRATO DE INCORPORACIÓN — formulario de reclutamiento
+   Papel celeste de formulario, tinta azul-negra, sello bermellón.
+   ====================================================================== */
+.p1 {
+  --papel: #e4ecee; --papel2: #d3dfe2; --tinta: #18213a; --azul: #2d4a8a; --sello: #c8321e; --gris: #5b6779; --linea: #a9b9c0;
+  --sans: "Libre Franklin", Arial, sans-serif; --mono: "Spline Sans Mono", Consolas, monospace;
+  background: var(--papel); color: var(--tinta); font: 15px/1.5 var(--sans);
+  background-image: linear-gradient(var(--papel2) 1px, transparent 1px); background-size: 100% 28px;
+}
+.p1 * { min-width: 0; }
+.p1-cab { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 12px; align-items: stretch; padding: 16px; border-bottom: 2px solid var(--tinta); background: var(--papel); }
+.p1-s { width: 64px; height: 64px; border: 3px solid var(--tinta); display: grid; place-items: center; font: 900 46px/1 var(--sans); letter-spacing: -.06em; position: relative; }
+.p1-s::after { content: ""; position: absolute; inset: 5px; border: 1px solid var(--tinta); }
+.p1-cab-t { display: flex; flex-direction: column; justify-content: center; }
+.p1-cab-t b { font: 900 22px/1 var(--sans); letter-spacing: -.01em; text-transform: uppercase; }
+.p1-cab-t span { font: 400 12px/1.35 var(--mono); color: var(--gris); margin-top: 4px; }
+.p1-num { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; font: 400 11px/1.3 var(--mono); color: var(--gris); text-transform: uppercase; letter-spacing: .04em; }
+.p1-num b { color: var(--tinta); font-weight: 600; }
+.p1-hero { padding: 22px 16px 18px; display: grid; gap: 14px; background: var(--papel); border-bottom: 1px solid var(--linea); }
+.p1-hero h1 { margin: 0; font: 900 clamp(34px, 9.5cqi, 84px)/.95 var(--sans); letter-spacing: -.035em; max-width: 15ch; }
+.p1-hero h1 u { text-decoration-color: var(--sello); text-decoration-thickness: .09em; text-underline-offset: .08em; }
+.p1-hero p { margin: 0; font-size: 16px; max-width: 52ch; }
+.p1-pago { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); border: 2px solid var(--tinta); }
+.p1-pago div { padding: 10px 12px; border-right: 1px solid var(--tinta); }
+.p1-pago div:nth-child(2n) { border-right: 0; }
+.p1-pago div:nth-child(-n+2) { border-bottom: 1px solid var(--tinta); }
+.p1-pago small { display: block; font: 600 10px/1.2 var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--azul); }
+.p1-pago b { font: 800 22px/1.1 var(--sans); letter-spacing: -.02em; }
+.p1-cuerpo { display: grid; grid-template-columns: minmax(0, 1fr); }
+.p1-indice { padding: 16px; border-bottom: 1px solid var(--linea); background: var(--papel); }
+.p1-indice h2, .p1-cl h2 { margin: 0 0 8px; font: 600 11px/1.2 var(--mono); text-transform: uppercase; letter-spacing: .1em; color: var(--azul); }
+.p1-indice ol { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2px 14px; font-size: 13px; }
+.p1-indice li { display: flex; gap: 6px; border-bottom: 1px dotted var(--linea); padding: 3px 0; }
+.p1-indice li span { font-family: var(--mono); color: var(--gris); width: 2.2ch; flex: none; }
+.p1-indice li.falta { color: var(--gris); }
+.p1-cl { padding: 18px 16px 8px; }
+.p1-art { display: grid; grid-template-columns: 42px minmax(0, 1fr); gap: 4px 10px; padding: 12px 0; border-top: 1px solid var(--linea); }
+.p1-art > b { font: 900 26px/1 var(--sans); color: var(--azul); }
+.p1-art h3 { margin: 0; font: 800 15px/1.25 var(--sans); text-transform: uppercase; letter-spacing: .02em; }
+.p1-art p { margin: 4px 0 0; font-size: 14px; }
+.p1-art .chica { font-size: 12px; color: var(--gris); }
+.p1-art.vacia p { font-family: var(--mono); font-size: 12px; color: var(--gris); background: repeating-linear-gradient(90deg, var(--papel2) 0 6px, transparent 6px 9px) 0 100% / 100% 1px no-repeat; padding-bottom: 8px; }
+.p1-form { margin: 8px 16px 0; padding: 16px; border: 2px solid var(--tinta); background: #f2f6f7; position: relative; }
+.p1-form h2 { margin: 0 0 12px; font: 900 18px/1 var(--sans); text-transform: uppercase; }
+.p1-campos { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.p1-campo small { display: block; font: 600 10px/1.2 var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--gris); }
+.p1-campo div { border-bottom: 1.5px solid var(--tinta); min-height: 26px; padding: 4px 0 2px; font: 400 14px/1.3 var(--mono); color: var(--azul); }
+.p1-check { display: grid; gap: 6px; margin-top: 14px; font-size: 13px; }
+.p1-check label { display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 8px; align-items: start; }
+.p1-check i { width: 16px; height: 16px; border: 1.5px solid var(--tinta); display: inline-grid; place-items: center; font: 700 13px/1 var(--mono); font-style: normal; color: var(--azul); margin-top: 2px; }
+.p1-sello { position: absolute; right: 12px; top: -20px; transform: rotate(-9deg); border: 3px double var(--sello); color: var(--sello); padding: 6px 10px; font: 900 13px/1.1 var(--sans); text-transform: uppercase; letter-spacing: .06em; text-align: center; background: rgba(242,246,247,.75); }
+.p1-sello span { display: block; font: 400 10px/1.2 var(--mono); letter-spacing: .02em; }
+.p1-pie { margin-top: 22px; padding: 14px 16px 20px; border-top: 2px solid var(--tinta); display: flex; flex-wrap: wrap; gap: 6px 16px; justify-content: space-between; font: 400 11px/1.4 var(--mono); color: var(--gris); background: var(--papel); }
+.p1-pie b { color: var(--tinta); }
+@container m (min-width: 700px) {
+  .p1-cab { grid-template-columns: auto minmax(0, 1fr) auto; padding: 18px 28px; }
+  .p1-num { grid-column: auto; flex-direction: column; justify-content: center; text-align: right; }
+  .p1-hero { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); align-items: end; padding: 34px 28px 26px; }
+  .p1-hero h1 { grid-row: span 2; }
+  .p1-cuerpo { grid-template-columns: 230px minmax(0, 1fr); }
+  .p1-indice { border-bottom: 0; border-right: 1px solid var(--linea); padding: 20px 20px 20px 28px; }
+  .p1-indice ol { grid-template-columns: minmax(0, 1fr); position: sticky; top: 10px; }
+  .p1-cl { padding: 20px 28px 8px; }
+  .p1-form { margin: 8px 28px 0 258px; }
+  .p1-campos { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .p1-pie { padding: 14px 28px 22px; }
+}
+@container m (min-width: 1100px) {
+  .p1-cuerpo { grid-template-columns: 280px minmax(0, 1fr); }
+  .p1-cl { columns: 2; column-gap: 34px; }
+  .p1-art { break-inside: avoid; }
+  .p1-cl h2 { column-span: all; }
+  .p1-form { margin-left: 308px; }
+  .p1-campos { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* ======================================================================
+   2 · PIZARRA DE COSECHA — tablero blanco del galpón, foto en vivo
+   Esmalte blanco, cinta de enmascarar, fibrones, imanes.
+   ====================================================================== */
+.p2 {
+  --esmalte: #f3f5f4; --marco: #9aa3a6; --cinta: #d9cfae; --negro: #23272b; --azul: #1f4fa3; --rojo: #c62b2b; --verde: #217a4b; --iman: #f2c230; --fantasma: rgba(35,39,43,.11);
+  --cond: "Barlow Condensed", "Arial Narrow", sans-serif; --mano: "Kalam", "Comic Sans MS", cursive;
+  background: #5d6466; color: var(--negro); font: 16px/1.35 var(--mano); padding: 10px;
+}
+.p2 * { min-width: 0; }
+.p2-cam { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 12px; font: 500 12px/1.2 var(--cond); letter-spacing: .08em; text-transform: uppercase; color: #e9ecec; padding: 2px 4px 8px; }
+.p2-cam b { color: #ff5a4a; }
+.p2-cam b::before { content: "● "; }
+.p2-tabla { background: var(--esmalte); border: 10px solid var(--marco); border-bottom-width: 18px; box-shadow: inset 0 0 60px rgba(0,0,0,.06), 0 4px 0 #3f4547; padding: 14px 12px 18px; position: relative;
+  background-image: radial-gradient(ellipse at 70% 20%, rgba(255,255,255,.9), transparent 45%), linear-gradient(115deg, transparent 40%, var(--fantasma) 41%, transparent 43%); }
+.p2-tit { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.p2-tit svg { width: 46px; height: 46px; flex: none; }
+.p2-tit h1 { margin: 0; font: 700 30px/1 var(--mano); color: var(--negro); }
+.p2-tit h1 small { display: block; font: 400 15px/1.2 var(--mano); color: var(--azul); }
+.p2-fecha { margin-left: auto; font: 700 18px/1 var(--mano); color: var(--rojo); transform: rotate(-3deg); }
+.p2-cuota { margin: 12px 0 4px; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 10px; align-items: center; }
+.p2-cuota b { font: 700 40px/1 var(--mano); color: var(--azul); }
+.p2-cuota b s { color: var(--rojo); text-decoration-thickness: 3px; font-size: .6em; }
+.p2-barra { height: 22px; border: 2px solid var(--negro); border-radius: 3px; position: relative; background: repeating-linear-gradient(90deg, transparent 0 calc(10% - 2px), var(--negro) calc(10% - 2px) 10%); }
+.p2-barra i { position: absolute; inset: 2px auto 2px 2px; width: 58%; background: repeating-linear-gradient(-55deg, var(--azul) 0 3px, transparent 3px 7px); }
+.p2-cuota small { grid-column: 1 / -1; font-size: 14px; }
+.p2-col { margin-top: 14px; }
+.p2-col h2 { margin: 0 0 6px; display: inline-block; background: var(--cinta); padding: 3px 12px 2px; font: 800 15px/1.1 var(--cond); letter-spacing: .1em; text-transform: uppercase; transform: rotate(-1deg); box-shadow: 0 1px 2px rgba(0,0,0,.15); }
+.p2-grilla { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 15px; }
+.p2-grilla th { font: 700 12px/1.1 var(--cond); text-transform: uppercase; letter-spacing: .06em; text-align: left; padding: 4px 4px 4px 0; border-bottom: 2px solid var(--negro); color: var(--negro); }
+.p2-grilla td { padding: 6px 4px 6px 0; border-bottom: 1.5px solid rgba(35,39,43,.35); vertical-align: top; overflow-wrap: anywhere; }
+.p2-grilla .az { color: var(--azul); font-weight: 700; }
+.p2-grilla .ro { color: var(--rojo); font-weight: 700; }
+.p2-grilla .ve { color: var(--verde); font-weight: 700; }
+.p2-grilla tr.borrado td { color: var(--fantasma); text-shadow: 0 0 2px var(--fantasma); }
+.p2-grilla tr.borrado td:first-child::after { content: "no anotar"; display: block; color: var(--rojo); font-weight: 700; font-size: 14px; transform: rotate(-2deg); text-shadow: none; }
+.p2-imanes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px 8px; margin-top: 4px; }
+.p2-iman { display: grid; justify-items: center; gap: 2px; font-size: 13px; text-align: center; line-height: 1.1; }
+.p2-iman i { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font: 800 14px/1 var(--cond); font-style: normal; color: var(--negro); background: radial-gradient(circle at 35% 30%, #fff6 0 20%, transparent 22%), var(--iman); box-shadow: 0 3px 3px rgba(0,0,0,.25); }
+.p2-iman.afuera i { background: radial-gradient(circle at 35% 30%, #fff6 0 20%, transparent 22%), #e86a3a; }
+.p2-iman.base i { background: radial-gradient(circle at 35% 30%, #fff6 0 20%, transparent 22%), #8fb8e0; }
+.p2-iman.boca i { background: #2a2a2a; color: #2a2a2a; box-shadow: 0 1px 1px rgba(0,0,0,.4); }
+.p2-ref { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13px; margin-top: 8px; }
+.p2-ref span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 4px; background: var(--c); vertical-align: -1px; }
+.p2-notas { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.p2-notas li { padding-left: 16px; position: relative; }
+.p2-notas li::before { content: "—"; position: absolute; left: 0; color: var(--azul); }
+.p2-notas .ro { color: var(--rojo); }
+.p2-post { background: #f7e27a; padding: 10px 12px 12px; margin-top: 14px; transform: rotate(1.5deg); box-shadow: 0 4px 8px rgba(0,0,0,.18); font-size: 15px; max-width: 320px; }
+.p2-post b { display: block; font: 800 12px/1.1 var(--cond); letter-spacing: .1em; text-transform: uppercase; margin-bottom: 4px; }
+.p2-bandeja { height: 10px; margin: 0 -2px; background: linear-gradient(#7c8487, #4b5153); border-radius: 0 0 4px 4px; display: flex; gap: 18px; padding-left: 40px; }
+.p2-bandeja i { width: 54px; height: 6px; margin-top: -3px; border-radius: 3px; background: var(--c); }
+@container m (min-width: 700px) {
+  .p2 { padding: 16px 22px; }
+  .p2-tabla { padding: 18px 22px 22px; border-width: 14px 14px 22px; }
+  .p2-cuerpo { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 0 26px; }
+  .p2-imanes { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .p2-ancha { grid-column: 1 / -1; }
+}
+@container m (min-width: 1100px) {
+  .p2-cuerpo { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, .9fr); }
+  .p2-ancha { grid-column: auto; }
+  .p2-tit h1 { font-size: 38px; }
+}
+
+/* ======================================================================
+   3 · PASAJE DEL COCHE — app de viaje para los Sinners a bordo
+   Azul petróleo de la carrocería, crema de boleto, naranja de señal.
+   ====================================================================== */
+.p3 {
+  --petroleo: #0e3a4a; --petroleo2: #0a2c39; --crema: #efe6cf; --crema2: #e2d6b8; --naranja: #e2552b; --tinta: #10232b; --gris: #6f7d7f; --claro: #9fc2c9;
+  --disp: "Archivo", "Arial Narrow", sans-serif; --mono: "DM Mono", Consolas, monospace;
+  background: var(--petroleo); color: var(--crema); font: 15px/1.45 var(--disp);
+  background-image: repeating-linear-gradient(0deg, transparent 0 46px, rgba(0,0,0,.12) 46px 48px);
+}
+.p3 * { min-width: 0; }
+.p3-sup { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 12px 16px; font: 500 12px/1 var(--mono); color: var(--claro); background: var(--petroleo2); }
+.p3-sup b { color: var(--crema); }
+.p3-ruta { padding: 18px 16px 6px; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px 14px; align-items: center; }
+.p3-disco { width: 56px; height: 56px; border-radius: 50%; background: var(--naranja); display: grid; place-items: center; font: 900 30px/1 var(--disp); font-stretch: 125%; color: var(--crema); box-shadow: 0 0 0 4px var(--petroleo), 0 0 0 6px var(--naranja); }
+.p3-ruta h1 { margin: 0; font: 900 30px/.95 var(--disp); font-stretch: 125%; text-transform: uppercase; letter-spacing: -.01em; }
+.p3-ruta p { margin: 4px 0 0; font: 400 13px/1.3 var(--mono); color: var(--claro); }
+.p3-proxima { margin: 12px 16px; padding: 14px; border: 2px solid var(--naranja); display: grid; gap: 4px; }
+.p3-proxima small { font: 500 11px/1.2 var(--mono); text-transform: uppercase; letter-spacing: .1em; color: var(--naranja); }
+.p3-proxima b { font: 900 34px/1 var(--disp); font-stretch: 62%; text-transform: uppercase; letter-spacing: .01em; }
+.p3-proxima span { font: 400 13px/1.35 var(--mono); color: var(--claro); }
+.p3-linea { list-style: none; margin: 6px 16px 0; padding: 0; position: relative; }
+.p3-linea::before { content: ""; position: absolute; left: 11px; top: 10px; bottom: 10px; width: 4px; background: var(--crema); }
+.p3-linea li { display: grid; grid-template-columns: 18px minmax(0, 1fr) auto; gap: 10px; align-items: baseline; padding: 7px 0; position: relative; }
+.p3-linea li::before { content: ""; width: 18px; height: 18px; border-radius: 50%; background: var(--petroleo); border: 4px solid var(--crema); position: relative; top: 3px; }
+.p3-linea li.hecha { color: var(--claro); }
+.p3-linea li.hecha::before { background: var(--crema); }
+.p3-linea li.aca::before { background: var(--naranja); border-color: var(--naranja); box-shadow: 0 0 0 4px rgba(226,85,43,.35); }
+.p3-linea b { font: 700 16px/1.2 var(--disp); text-transform: uppercase; }
+.p3-linea small { display: block; font: 400 12px/1.3 var(--mono); color: var(--claro); }
+.p3-linea time { font: 500 13px/1 var(--mono); }
+.p3-linea li.sin b { color: transparent; background: repeating-linear-gradient(90deg, var(--claro) 0 4px, transparent 4px 7px) 0 60% / 100% 2px no-repeat; }
+.p3-boleto { margin: 22px 16px 0; background: var(--crema); color: var(--tinta); display: grid; grid-template-columns: minmax(0, 1fr); position: relative;
+  -webkit-mask: radial-gradient(circle 9px at 0 50%, transparent 98%, #000) left / 51% 100% no-repeat, radial-gradient(circle 9px at 100% 50%, transparent 98%, #000) right / 51% 100% no-repeat;
+          mask: radial-gradient(circle 9px at 0 50%, transparent 98%, #000) left / 51% 100% no-repeat, radial-gradient(circle 9px at 100% 50%, transparent 98%, #000) right / 51% 100% no-repeat; }
+.p3-bol-a { padding: 14px 16px; border-bottom: 2px dashed var(--crema2); }
+.p3-bol-a small, .p3-bol-b small { display: block; font: 500 10px/1.2 var(--mono); text-transform: uppercase; letter-spacing: .1em; color: var(--gris); }
+.p3-bol-a h2 { margin: 2px 0 8px; font: 900 22px/1 var(--disp); font-stretch: 125%; text-transform: uppercase; }
+.p3-datos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.p3-datos b { font: 700 20px/1.1 var(--disp); font-stretch: 75%; }
+.p3-bol-b { padding: 12px 16px 14px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; align-items: end; }
+.p3-barras { height: 40px; width: 120px; background: repeating-linear-gradient(90deg, var(--tinta) 0 2px, transparent 2px 4px, var(--tinta) 4px 7px, transparent 7px 8px, var(--tinta) 8px 9px, transparent 9px 12px); }
+.p3-bol-b p { margin: 2px 0 0; font: 400 12px/1.35 var(--mono); }
+.p3-sec { margin: 22px 16px 0; }
+.p3-sec h2 { margin: 0 0 8px; font: 700 12px/1.2 var(--mono); text-transform: uppercase; letter-spacing: .14em; color: var(--naranja); }
+.p3-asientos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)) 14px repeat(2, minmax(0, 1fr)); gap: 6px; background: var(--petroleo2); padding: 10px; border: 2px solid var(--claro); border-radius: 22px 22px 6px 6px; }
+.p3-asientos span { height: 34px; display: grid; place-items: center; font: 500 13px/1 var(--mono); background: var(--crema2); color: var(--tinta); border-radius: 4px 4px 8px 8px; }
+.p3-asientos span.vos { background: var(--naranja); color: var(--crema); font-weight: 700; }
+.p3-asientos span.vacio { background: transparent; border: 1.5px dashed var(--claro); color: var(--claro); }
+.p3-asientos span.pasillo { background: none; }
+.p3-asientos span.conduce { grid-column: 4 / span 2; background: var(--claro); color: var(--tinta); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
+.p3-asientos span.guia { grid-column: 1 / span 2; background: transparent; border: 1.5px solid var(--naranja); color: var(--naranja); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
+.p3-normas { margin: 0; padding: 0; list-style: none; counter-reset: n; display: grid; gap: 8px; }
+.p3-normas li { counter-increment: n; display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 8px; }
+.p3-normas li::before { content: counter(n, decimal-leading-zero); font: 500 13px/1.45 var(--mono); color: var(--naranja); }
+.p3-aviso { margin: 22px 16px 0; background: var(--naranja); color: var(--tinta); padding: 12px 14px; font: 500 14px/1.4 var(--disp); }
+.p3-aviso b { font-weight: 900; text-transform: uppercase; font-stretch: 125%; }
+.p3-tab { margin-top: 24px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); background: var(--petroleo2); border-top: 2px solid var(--crema2); }
+.p3-tab span { text-align: center; padding: 12px 4px 14px; font: 500 12px/1 var(--mono); color: var(--claro); text-transform: uppercase; letter-spacing: .06em; }
+.p3-tab span.on { color: var(--crema); box-shadow: inset 0 3px 0 var(--naranja); }
+@container m (min-width: 700px) {
+  .p3-ruta, .p3-proxima, .p3-linea, .p3-boleto, .p3-sec, .p3-aviso { margin-left: 28px; margin-right: 28px; }
+  .p3-ruta { padding-left: 0; padding-right: 0; }
+  .p3-ruta h1 { font-size: 42px; }
+  .p3-cuerpo { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: start; }
+  .p3-cuerpo > div { min-width: 0; }
+  .p3-cuerpo .p3-boleto { margin-top: 12px; }
+}
+@container m (min-width: 1100px) {
+  .p3-cuerpo { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, .9fr); }
+  .p3-ruta h1 { font-size: 54px; }
+  .p3-tab { max-width: 520px; margin: 28px auto 24px; border: 2px solid var(--crema2); }
+}
+</style>
+</head>
+<body>
+<header class="barra">
+  <h1>S Corp <small>· propuestas de página</small></h1>
+  <div class="grupo" id="estilos" role="group" aria-label="Propuesta"></div>
+  <div class="grupo" id="anchos" role="group" aria-label="Tamaño de pantalla">
+    <button type="button" data-ancho="390">Teléfono</button>
+    <button type="button" data-ancho="820">Tablet</button>
+    <button type="button" data-ancho="1280">Desktop</button>
+    <button type="button" data-ancho="auto">Ajustar</button>
+  </div>
+</header>
+
+<section class="ficha" id="ficha" aria-live="polite"></section>
+<div class="escenario">
+  <p class="medida" id="medida"></p>
+  <div class="marco" id="marco"></div>
+</div>
+
+<script>
+(() => {
+  const paleta = (l) => `<div class="paleta">${l.map(([n, c]) => `<span><i style="background:${c}"></i>${n} ${c}</span>`).join("")}</div>`;
+
+  const P = [
+    {
+      id: "contrato", nombre: "1 · Contrato de Incorporación",
+      que: "El formulario público con el que S Corp recluta Sinners. Circula impreso en los Callejones y como página: un contrato de una sola cara que se firma a mano y se entrega en el andén.",
+      quien: "La Oficina de Incorporaciones, desde Las Afueras. Lo redacta alguien que escribe como escribano y cobra como prestamista.",
+      aporta: "Explica qué es S Corp sin decir para qué junta los Brotes. Da precio a la deuda de un PJ o NPC, un gancho de reclutamiento y una cláusula en blanco que pide preguntas en la mesa.",
+      como: "La cláusula 13 dice «se lee en persona» y el pie marca «pág. 1 de 2». Un reclutador le dicta al PJ su número de legajo en la mesa (por ejemplo «S-0413»). Escrito en «Legajo», abre la página 2, comprobada por huella como la Trastienda.",
+      revela: "La cláusula 13 completa: la Compañía conserva «lo que quede» del firmante si vuelve de una ruina «cambiado», y no informa a la familia. Tres legajos anteriores con la misma fecha de baja.",
+      pal: [["papel", "#e4ecee"], ["tinta", "#18213a"], ["azul", "#2d4a8a"], ["sello", "#c8321e"], ["gris", "#5b6779"]],
+      tipos: "Libre Franklin 900 (titulares y artículos) · Libre Franklin 400 (texto) · Spline Sans Mono (campos, números de legajo, pie)",
+      html: () => `<div class="p1">
+        <header class="p1-cab">
+          <div class="p1-s" aria-hidden="true">S</div>
+          <div class="p1-cab-t"><b>Sinners Corp</b><span>Oficina de Incorporaciones · Andén de Las Afueras, km 0</span></div>
+          <div class="p1-num"><span>Formulario <b>SC-01</b></span><span>Rev. <b>año 7 d.F.</b></span><span>Pág. <b>1 de 2</b></span></div>
+        </header>
+        <section class="p1-hero">
+          <h1>Tu deuda tiene <u>comprador</u>.</h1>
+          <p>S Corp compra deudas registradas con Black Knives, The Body y Azarex. A cambio, el firmante trabaja en las cuadrillas de recolección hasta saldarla. Se paga en ahn, por salida, el día que el Coche vuelve.</p>
+          <div class="p1-pago">
+            <div><small>Por salida</small><b>180.000 ahn</b></div>
+            <div><small>Por Brote entregado</small><b>+1.200.000</b></div>
+            <div><small>Deuda máxima</small><b>40 M ahn</b></div>
+            <div><small>Plazas abiertas</small><b>2 de 12</b></div>
+          </div>
+        </section>
+        <div class="p1-cuerpo">
+          <nav class="p1-indice"><h2>Índice de cláusulas</h2><ol>
+            <li><span>01</span>Objeto</li><li><span>02</span>Compra de deuda</li><li><span>03</span>Salidas</li><li><span>04</span>El Coche</li>
+            <li><span>05</span>El Guía</li><li><span>06</span>Entrega</li><li><span>07</span>Heridas</li><li><span>08</span>Baja</li>
+            <li><span>09</span>Registro</li><li><span>10</span>Silencio</li><li><span>11</span>Nombre</li><li><span>12</span>Familia</li>
+            <li class="falta"><span>13</span>—</li>
+          </ol></nav>
+          <section class="p1-cl"><h2>Cláusulas (extracto)</h2>
+            <div class="p1-art"><b>01</b><div><h3>Objeto</h3><p>La Compañía recupera Brotes Dorados de las ruinas que dejó la Fuga, dentro y fuera de los sectores. El firmante integra una cuadrilla de recolección.</p></div></div>
+            <div class="p1-art"><b>03</b><div><h3>Salidas</h3><p>Cada salida dura entre 2 y 9 días. El firmante no elige el destino ni lo conoce antes de subir.</p></div></div>
+            <div class="p1-art"><b>04</b><div><h3>El Coche</h3><p>El traslado se hace únicamente en el Coche de la Compañía. Quien baja antes de la parada indicada por la Conductora pierde la salida y paga el viaje de vuelta.</p></div></div>
+            <div class="p1-art"><b>05</b><div><h3>El Guía</h3><p>Dentro de una ruina manda el Guía. Sus indicaciones no se discuten ni se repiten.</p><p class="chica">Si el Guía dice «volvemos», se vuelve. Aunque falte poco.</p></div></div>
+            <div class="p1-art"><b>06</b><div><h3>Entrega</h3><p>Todo Brote hallado es de la Compañía desde que se ve. Tocarlo sin guantes de la Compañía es causa de baja.</p></div></div>
+            <div class="p1-art"><b>08</b><div><h3>Baja</h3><p>La deuda vuelve a su dueño anterior, con intereses, el día de la baja.</p></div></div>
+            <div class="p1-art"><b>11</b><div><h3>Nombre</h3><p>Durante el contrato el firmante figura con un número. La Compañía no confirma nombres a nadie, incluido Black Judge.</p></div></div>
+            <div class="p1-art vacia"><b>13</b><div><h3>—</h3><p>Esta cláusula se lee en persona, en el andén, antes de firmar.</p></div></div>
+          </section>
+        </div>
+        <section class="p1-form">
+          <div class="p1-sello">Plaza reservada<span>Andén · 06:10</span></div>
+          <h2>Datos del firmante</h2>
+          <div class="p1-campos">
+            <div class="p1-campo"><small>Legajo</small><div>S-04__</div></div>
+            <div class="p1-campo"><small>Deuda declarada (ahn)</small><div></div></div>
+            <div class="p1-campo"><small>Acreedor actual</small><div></div></div>
+            <div class="p1-campo"><small>Sector de origen</small><div></div></div>
+            <div class="p1-campo"><small>Prótesis de combate</small><div></div></div>
+            <div class="p1-campo"><small>A quién no avisar</small><div></div></div>
+          </div>
+          <div class="p1-check">
+            <label><i>✓</i><span>Leí las cláusulas 01 a 12.</span></label>
+            <label><i></i><span>Me leyeron la cláusula 13.</span></label>
+            <label><i></i><span>No tengo licencia vigente de Black Judge, o la entrego al subir.</span></label>
+          </div>
+        </section>
+        <footer class="p1-pie"><span>Sinners Corp no opera dentro de los sectores sin permiso de paso.</span><span>Entregar firmado en el andén · <b>pág. 1 de 2</b></span></footer>
+      </div>`,
+    },
+    {
+      id: "pizarra", nombre: "2 · Pizarra de Cosecha",
+      que: "La pizarra blanca del galpón donde guardan el Coche. Una cámara la transmite a las cuadrillas para que vean la cuota y quién está afuera. La página es esa foto, actualizada cada hora.",
+      quien: "El encargado del galpón, a fibrón. Lo que nadie quiere borrar del todo queda como fantasma en el esmalte.",
+      aporta: "Un tablero de estado para la mesa: cuánto falta para la cuota, qué ruinas se trabajan, quién está afuera. El máster cambia imanes y filas entre sesiones y los jugadores lo leen como noticia.",
+      como: "Una fila borrada dice «no anotar» y un imán está dado vuelta. En la mesa, alguien del galpón dice en voz baja el número del imán dado vuelta. Escrito como código (igual que el chat de Sangre de Silicio), carga la foto de la pizarra de otra semana.",
+      revela: "La salida a la ruina del km 412 de la Ruta 9: «salieron 12, volvieron 11». Nadie anotó quién faltó. El imán número 7 nunca volvió a la pizarra.",
+      pal: [["esmalte", "#f3f5f4"], ["fibrón negro", "#23272b"], ["fibrón azul", "#1f4fa3"], ["fibrón rojo", "#c62b2b"], ["imán", "#f2c230"], ["cinta", "#d9cfae"]],
+      tipos: "Kalam (todo lo escrito a fibrón) · Barlow Condensed 800 (cinta de enmascarar y rótulos impresos)",
+      html: () => `<div class="p2">
+        <div class="p2-cam"><span>Galpón 2 · cámara pizarra</span><b>en vivo</b><span>Foto 14:00 · próxima 15:00</span></div>
+        <div class="p2-tabla">
+          <div class="p2-tit">
+            <svg viewBox="0 0 46 46" aria-hidden="true"><circle cx="23" cy="23" r="19" fill="none" stroke="#c62b2b" stroke-width="2.5" stroke-dasharray="104 8"/><path d="M30 14c-3-3-12-3-13 2-1 6 13 5 12 12-1 5-10 5-14 1" fill="none" stroke="#23272b" stroke-width="3.4" stroke-linecap="round"/></svg>
+            <h1>Cosecha · semana 47<small>cuota del trimestre: 30 Brotes</small></h1>
+            <span class="p2-fecha">¡¡NO BORRAR!!</span>
+          </div>
+          <div class="p2-cuota"><b>17<s>16</s></b><div class="p2-barra"><i></i></div><small>Faltan 13 Brotes y quedan 5 semanas. Si no llegamos, no hay pago de cuota para nadie.</small></div>
+          <div class="p2-cuerpo">
+            <div class="p2-col p2-ancha"><h2>Ruinas abiertas</h2>
+              <table class="p2-grilla">
+                <thead><tr><th style="width:38%">Ruina</th><th>Cuadrilla</th><th>Brotes</th><th style="width:24%">Estado</th></tr></thead>
+                <tbody>
+                  <tr><td>Subestación de la Ruta 9, km 380</td><td class="az">B</td><td class="az">4</td><td class="ve">agotada</td></tr>
+                  <tr><td>Galería S12 «Las Tres Bocas»</td><td class="az">A</td><td class="az">2</td><td>trabajando</td></tr>
+                  <tr><td>Depósito sellado S10, nivel −2</td><td class="az">C</td><td>0</td><td class="ro">esperando permiso</td></tr>
+                  <tr><td>Torre caída S7, frente norte</td><td class="az">A</td><td class="az">1</td><td>Guía dice NO</td></tr>
+                  <tr class="borrado"><td>Ruta 9, km 412</td><td>B</td><td>1</td><td>12 / 11</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="p2-col"><h2>Quién está dónde</h2>
+              <div class="p2-imanes">
+                <div class="p2-iman afuera"><i>1</i>S12</div><div class="p2-iman afuera"><i>2</i>S12</div><div class="p2-iman base"><i>3</i>galpón</div>
+                <div class="p2-iman afuera"><i>4</i>S12</div><div class="p2-iman"><i>5</i>enfermería</div><div class="p2-iman base"><i>6</i>galpón</div>
+                <div class="p2-iman boca"><i>·</i>—</div><div class="p2-iman base"><i>8</i>galpón</div><div class="p2-iman"><i>9</i>Black Judge</div>
+                <div class="p2-iman afuera"><i>10</i>S12</div><div class="p2-iman base"><i>11</i>galpón</div><div class="p2-iman base"><i>12</i>galpón</div>
+              </div>
+              <div class="p2-ref"><span style="--c:#e86a3a">afuera</span><span style="--c:#8fb8e0">en base</span><span style="--c:#f2c230">otro</span></div>
+            </div>
+            <div class="p2-col"><h2>Coche</h2>
+              <ul class="p2-notas">
+                <li>Sale jueves 06:10 · cuadrilla C</li>
+                <li>Vuelve de S12 el sábado si el Guía quiere</li>
+                <li class="ro">Cubierta trasera izq. → cambiar ANTES del jueves</li>
+                <li>Conductora pide que nadie toque la radio</li>
+              </ul>
+              <div class="p2-post"><b>Enfermería</b>El 5 tiene fiebre desde que volvió. No lo dejen subir hasta que lo vea el doctor. Dice que escucha la ruina.</div>
+            </div>
+          </div>
+        </div>
+        <div class="p2-bandeja"><i style="--c:#23272b"></i><i style="--c:#1f4fa3"></i><i style="--c:#c62b2b"></i></div>
+      </div>`,
+    },
+    {
+      id: "pasaje", nombre: "3 · Pasaje del Coche",
+      que: "La app que cada Sinner tiene en el teléfono mientras viaja: el recorrido del Coche, la próxima parada, su asiento y las normas a bordo. Funciona sin señal en Las Afueras con lo último que bajó.",
+      quien: "El sistema de la Compañía. Las normas las agregó la Conductora a mano, una por cada vez que alguien rompió una.",
+      aporta: "Pone a la mesa arriba del Coche: horarios, kilómetros y paradas concretas para planificar. Sirve si los PJ viajan con S Corp, la contratan o persiguen el Coche por la Ruta 9.",
+      como: "En el recorrido hay una parada sin nombre a las 03:00 que el Coche hace igual. Si la Conductora le dice a un PJ «bajate en la que no tiene nombre», el código es el número del asiento vacío (el 13, que no figura en el plano). Escrito en «Asiento», carga esa parada.",
+      revela: "La parada del km 431: una boca de ruina de antes de la Fuga que no figura en ningún permiso de paso. Hora de bajada, hora límite de subida y una sola norma: «No mirar el andén de enfrente».",
+      pal: [["petróleo", "#0e3a4a"], ["petróleo oscuro", "#0a2c39"], ["crema", "#efe6cf"], ["naranja señal", "#e2552b"], ["celeste gastado", "#9fc2c9"]],
+      tipos: "Archivo ancho 125 % 900 (rótulos de ruta) y angosto 62 % (próxima parada) · DM Mono (horas, kilómetros, asientos)",
+      html: () => `<div class="p3">
+        <div class="p3-sup"><span>SC · Pasaje</span><b>sin señal · datos de 02:12</b><span>bat. 41 %</span></div>
+        <section class="p3-ruta">
+          <div class="p3-disco" aria-hidden="true">S</div>
+          <div><h1>Ruta 9 → Afueras</h1><p>Coche de la Compañía · salida 47-C · Conductora a cargo</p></div>
+        </section>
+        <div class="p3-cuerpo">
+          <div>
+            <section class="p3-proxima"><small>Próxima parada · 02:48</small><b>Parador km 404</b><span>Bajada de 10 min. Agua y baño. No se compra nada a nadie.</span></section>
+            <ol class="p3-linea">
+              <li class="hecha"><span><b>Andén km 0</b><small>Las Afueras · subida</small></span><time>21:40</time></li>
+              <li class="hecha"><span><b>Control S12</b><small>Permiso de paso visado</small></span><time>23:05</time></li>
+              <li class="hecha"><span><b>Subestación km 380</b><small>Baja cuadrilla B</small></span><time>01:30</time></li>
+              <li class="aca"><span><b>Parador km 404</b><small>10 min</small></span><time>02:48</time></li>
+              <li class="sin"><span><b>sin nombre</b><small>km 431 · el Coche para</small></span><time>03:00</time></li>
+              <li><span><b>Ruina km 452</b><small>Baja cuadrilla C · el Guía sube acá</small></span><time>04:20</time></li>
+              <li><span><b>Vuelta al andén</b><small>Si el Guía da la salida por cerrada</small></span><time>—</time></li>
+            </ol>
+          </div>
+          <div>
+            <div class="p3-boleto">
+              <div class="p3-bol-a"><small>Pasajero</small><h2>Sinner n.º 9</h2>
+                <div class="p3-datos"><div><small>Asiento</small><b>09</b></div><div><small>Cuadrilla</small><b>C</b></div><div><small>Baja en</small><b>km 452</b></div></div>
+              </div>
+              <div class="p3-bol-b"><div><small>Vuelta</small><p>Abierta. La fija el Guía.</p></div><div class="p3-barras" aria-hidden="true"></div></div>
+            </div>
+            <section class="p3-sec"><h2>Plano del Coche</h2>
+              <div class="p3-asientos">
+                <span class="guia">Guía</span><span class="pasillo"></span><span class="conduce">Conduce</span>
+                <span>01</span><span>02</span><span class="pasillo"></span><span>03</span><span>04</span>
+                <span>05</span><span>06</span><span class="pasillo"></span><span>07</span><span class="vacio">08</span>
+                <span class="vos">09</span><span>10</span><span class="pasillo"></span><span>11</span><span>12</span>
+              </div>
+            </section>
+          </div>
+          <div>
+            <section class="p3-sec"><h2>Normas a bordo</h2>
+              <ol class="p3-normas">
+                <li>Nadie le habla a la Conductora mientras maneja.</li>
+                <li>La radio no se toca. Si hace ruido, se deja.</li>
+                <li>Los Brotes viajan en la caja de plomo del fondo. Nunca en el regazo.</li>
+                <li>Si el Coche para donde no hay parada, nadie baja hasta que lo diga el Guía.</li>
+                <li>El asiento 08 queda vacío esta salida.</li>
+                <li>Se cuenta a todos al subir y al bajar. En voz alta.</li>
+              </ol>
+            </section>
+            <div class="p3-aviso"><b>Aviso:</b> Black Judge visa el permiso de paso en el Control S12. Llevá el pasaje abierto en pantalla y no digas tu nombre.</div>
+          </div>
+        </div>
+        <nav class="p3-tab"><span class="on">Viaje</span><span>Asiento</span><span>Normas</span><span>Cuenta</span></nav>
+      </div>`,
+    },
+  ];
+
+  /* ---------- controles ---------- */
+  const $ = (s) => document.querySelector(s);
+  const qs = new URLSearchParams(location.search);
+  let actual = 0, ancho = "auto";
+  try { ancho = localStorage.getItem("scorp-prop-ancho") || "auto"; } catch (e) {}
+  const pedido = qs.get("p") || location.hash.slice(1);
+  if (pedido) actual = Math.max(0, P.findIndex((p) => p.id === pedido));
+  if (qs.get("ancho")) ancho = qs.get("ancho");
+  $("#estilos").innerHTML = P.map((p, i) => `<button type="button" data-i="${i}">${p.nombre}</button>`).join("");
+
+  function pintar() {
+    const p = P[actual];
+    $("#ficha").innerHTML = `<div><h2>${p.nombre}</h2><p class="que">${p.que}</p>
+        <dl><dt>Quién la escribe</dt><dd>${p.quien}</dd></dl></div>
+      <dl><dt>Qué le aporta a la mesa</dt><dd>${p.aporta}</dd>
+        <dt>Secreto posible · cómo se llega</dt><dd>${p.como}</dd>
+        <dt>Secreto posible · qué revela</dt><dd>${p.revela}</dd></dl>
+      <dl><dt>Paleta</dt><dd>${paleta(p.pal)}</dd><dt>Tipografías</dt><dd>${p.tipos}</dd></dl>`;
+    $("#marco").innerHTML = p.html();
+    document.querySelectorAll("#estilos button").forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.i === actual)));
+    document.querySelectorAll("#anchos button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.ancho === ancho)));
+    const m = $("#marco");
+    m.dataset.ancho = ancho;
+    m.style.setProperty("--ancho", ancho === "auto" ? "100%" : ancho + "px");
+    $("#medida").textContent = ancho === "auto" ? "Ancho de esta ventana" : `${ancho} px · ${{ 390: "teléfono", 820: "tablet", 1280: "desktop" }[ancho]}`;
+  }
+  $("#estilos").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; actual = +b.dataset.i; history.replaceState(null, "", location.pathname + "#" + P[actual].id); pintar(); });
+  $("#anchos").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; ancho = b.dataset.ancho; try { localStorage.setItem("scorp-prop-ancho", ancho); } catch (e) {} pintar(); });
+  document.addEventListener("keydown", (e) => {
+    if (e.target.closest("input, textarea")) return;
+    if (e.key === "ArrowRight") { actual = (actual + 1) % P.length; pintar(); }
+    if (e.key === "ArrowLeft") { actual = (actual + P.length - 1) % P.length; pintar(); }
+  });
+  pintar();
+})();
+</script>
+</body>
+</html>

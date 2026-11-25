@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Soul · Propuestas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Fragment+Mono&family=Alegreya:ital,wght@0,400;0,700;1,400&family=Alegreya+SC:wght@400;700&family=Martian+Mono:wght@300;400;600&family=Inter+Tight:wght@400;500;700&display=swap">
+<style>
+/* ======================================================================
+   Herramienta de comparación (neutral)
+   ====================================================================== */
+:root {
+  --ui-bg: #1b1d1f; --ui-panel: #232629; --ui-borde: #34383c; --ui-fg: #e6e8ea; --ui-tenue: #9aa1a7; --ui-acento: #b9d3c8;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--ui-bg); color: var(--ui-fg); font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; overflow-x: hidden; }
+.barra {
+  position: sticky; top: 0; z-index: 50; background: rgba(27,29,31,.96);
+  border-bottom: 1px solid var(--ui-borde);
+  padding: 10px 16px; display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center;
+}
+.barra h1 { font-size: 15px; margin: 0; font-weight: 650; }
+.barra h1 small { color: var(--ui-tenue); font-weight: 400; }
+.grupo { display: flex; gap: 4px; flex-wrap: wrap; }
+.grupo button {
+  font: inherit; color: var(--ui-tenue); background: var(--ui-panel); border: 1px solid var(--ui-borde);
+  padding: 7px 11px; border-radius: 8px; cursor: pointer;
+}
+.grupo button[aria-pressed="true"] { color: #1b1d1f; background: var(--ui-acento); border-color: var(--ui-acento); font-weight: 650; }
+.grupo button:focus-visible { outline: 2px solid var(--ui-acento); outline-offset: 2px; }
+
+.ficha { padding: 18px 16px 6px; max-width: 1320px; margin: 0 auto; display: grid; gap: 14px 28px; grid-template-columns: minmax(0,1fr); }
+@media (min-width: 900px) { .ficha { grid-template-columns: minmax(0,1.15fr) minmax(0,1fr) minmax(0,1fr); } }
+.ficha h2 { margin: 0 0 4px; font-size: 22px; }
+.ficha .que { margin: 0; color: var(--ui-fg); }
+.ficha dl { margin: 0; display: grid; gap: 4px; }
+.ficha dt { font-size: 11px; text-transform: uppercase; letter-spacing: .12em; color: var(--ui-acento); margin-top: 6px; }
+.ficha dd { margin: 0; color: #c9ced2; }
+.ficha .secreto { border-left: 2px solid #8e1b1b; padding-left: 10px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.chip { display: inline-flex; align-items: center; gap: 6px; font: 12px/1 ui-monospace, Consolas, monospace; color: var(--ui-tenue); }
+.chip i { width: 18px; height: 18px; border-radius: 4px; border: 1px solid #ffffff30; display: inline-block; }
+
+.escenario { padding: 16px 0 60px; overflow-x: auto; }
+.medida { text-align: center; color: var(--ui-tenue); font-size: 12px; margin: 0 0 8px; }
+.marco {
+  container: m / inline-size;
+  margin: 0 auto; width: var(--ancho, 100%); max-width: 100%;
+  box-shadow: 0 0 0 1px var(--ui-borde), 0 20px 60px rgba(0,0,0,.5);
+  overflow: hidden;
+}
+.marco[data-ancho="390"] { border-radius: 26px; }
+.marco * { min-width: 0; }
+
+/* ======================================================================
+   1 · CATÁLOGO DE PRESERVADORES — hoja de muestras para los otros sectores
+   Cal blanca, vidrio celadón, grilla de laboratorio.
+   ====================================================================== */
+.v {
+  --cal: #f3f4f0; --blanco: #fbfbf8; --vidrio: #d5e4dd; --celadon: #6f9a8a; --hondo: #2f4a42; --tinta: #1d2624; --gris: #78837f; --linea: #c9d1cc; --cera: #b3322b;
+  --sans: "Instrument Sans", "Segoe UI", sans-serif; --mono: "Fragment Mono", ui-monospace, monospace;
+  background: var(--cal); color: var(--tinta); font: 15px/1.55 var(--sans);
+}
+.v .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 18px; border-bottom: 1px solid var(--linea); font: 12px/1.2 var(--mono); }
+.v .marca { display: flex; align-items: center; gap: 10px; font: 600 15px/1 var(--sans); letter-spacing: .02em; }
+.v .marca svg { width: 28px; height: 28px; }
+.v nav { display: none; gap: 22px; color: var(--gris); }
+.v nav b { color: var(--tinta); font-weight: 400; border-bottom: 1px solid var(--tinta); }
+.v .lote { color: var(--gris); }
+.v .hero { padding: 26px 18px 10px; display: grid; gap: 18px; grid-template-columns: minmax(0,1fr); }
+.v .hero .etq { font: 12px/1.3 var(--mono); color: var(--celadon); text-transform: uppercase; letter-spacing: .08em; margin: 0; }
+.v h1 { font: 600 clamp(34px, 9cqi, 76px)/.98 var(--sans); letter-spacing: -.035em; margin: 8px 0 12px; max-width: 14ch; }
+.v .hero p.bajada { margin: 0; max-width: 46ch; color: #3e4a47; }
+.v .medidas { font: 12px/1.6 var(--mono); color: var(--gris); border-top: 1px solid var(--linea); padding-top: 10px; display: grid; grid-template-columns: auto minmax(0,1fr); gap: 0 14px; align-self: end; }
+.v .medidas b { color: var(--tinta); font-weight: 400; }
+.v .modelos { display: grid; grid-template-columns: minmax(0,1fr); border-top: 1px solid var(--tinta); margin: 10px 18px 0; }
+.v .modelo { display: grid; grid-template-columns: 92px minmax(0,1fr); gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--linea); }
+.v .modelo .pieza { background: var(--blanco); border: 1px solid var(--linea); display: grid; place-items: center; padding: 10px 0; align-self: start; position: relative; }
+.v .modelo .pieza svg { width: 54px; height: auto; display: block; }
+.v .modelo .pieza small { position: absolute; left: 6px; top: 5px; font: 10px/1 var(--mono); color: var(--gris); }
+.v .modelo h2 { font: 600 22px/1.1 var(--sans); margin: 0 0 2px; letter-spacing: -.01em; }
+.v .modelo .precio { font: 18px/1.2 var(--mono); margin: 2px 0 8px; }
+.v .modelo .precio small { font-size: 12px; color: var(--gris); }
+.v .modelo ul { list-style: none; padding: 0; margin: 0; font-size: 14px; }
+.v .modelo li { padding: 3px 0; border-top: 1px dotted var(--linea); display: flex; justify-content: space-between; gap: 10px; }
+.v .modelo li span:first-child { color: var(--gris); }
+.v .modelo li span:last-child { text-align: right; }
+.v .modelo.destacado .pieza { background: var(--vidrio); }
+.v .bloques { display: grid; gap: 0; grid-template-columns: minmax(0,1fr); margin: 26px 18px 0; }
+.v .bloque { padding: 18px 0; border-top: 1px solid var(--tinta); }
+.v .bloque h3 { font: 12px/1.2 var(--mono); text-transform: uppercase; letter-spacing: .08em; margin: 0 0 12px; color: var(--celadon); }
+.v ol.pasos { margin: 0; padding: 0; list-style: none; counter-reset: p; }
+.v ol.pasos li { counter-increment: p; display: grid; grid-template-columns: 34px minmax(0,1fr); padding: 6px 0; }
+.v ol.pasos li::before { content: counter(p, decimal-leading-zero); font: 13px/1.5 var(--mono); color: var(--gris); }
+.v table { width: 100%; border-collapse: collapse; font: 13px/1.35 var(--mono); }
+.v td { padding: 5px 0; border-bottom: 1px solid var(--linea); vertical-align: top; }
+.v td:last-child { text-align: right; }
+.v td.no { color: var(--cera); }
+.v .recompra { background: var(--hondo); color: var(--cal); padding: 18px; margin-top: 6px; }
+.v .recompra h3 { color: var(--vidrio); }
+.v .recompra p { margin: 0 0 10px; }
+.v .recompra td { border-color: #ffffff22; }
+.v .recompra .btn { display: inline-block; margin-top: 6px; font: 13px/1 var(--mono); border: 1px solid var(--vidrio); color: var(--vidrio); padding: 10px 14px; }
+.v .cita { font: 400 19px/1.4 var(--sans); letter-spacing: -.01em; margin: 0; }
+.v .cita small { display: block; font: 12px/1.4 var(--mono); color: var(--gris); margin-top: 8px; }
+.v .pie { margin: 26px 18px 0; padding: 14px 0 22px; border-top: 1px solid var(--tinta); display: grid; gap: 8px; font: 11px/1.5 var(--mono); color: var(--gris); }
+.v .pie .lema { font: 600 13px/1.2 var(--sans); color: var(--tinta); letter-spacing: .04em; text-transform: uppercase; }
+@container m (min-width: 700px) {
+  .v .top { padding: 16px 28px; }
+  .v nav { display: flex; }
+  .v .lote { display: none; }
+  .v .hero { padding: 40px 28px 10px; grid-template-columns: minmax(0,1.6fr) minmax(0,1fr); gap: 28px; }
+  .v .modelos { margin: 16px 28px 0; grid-template-columns: repeat(3, minmax(0,1fr)); }
+  .v .modelo { grid-template-columns: minmax(0,1fr); padding: 0 18px 18px 0; border-bottom: 0; border-right: 1px solid var(--linea); margin-right: 18px; padding-top: 18px; }
+  .v .modelo:last-child { border-right: 0; margin-right: 0; }
+  .v .modelo .pieza { padding: 20px 0; }
+  .v .modelo .pieza svg { width: 66px; }
+  .v .bloques { margin: 30px 28px 0; grid-template-columns: repeat(2, minmax(0,1fr)); column-gap: 28px; }
+  .v .pie { margin: 30px 28px 0; grid-template-columns: minmax(0,1fr) auto; align-items: end; }
+}
+@container m (min-width: 1100px) {
+  .v .hero { padding: 56px 40px 14px; grid-template-columns: minmax(0,2fr) minmax(0,1fr) minmax(0,.7fr); }
+  .v .hero .grande { grid-column: 1; }
+  .v .modelos { margin: 20px 40px 0; }
+  .v .modelo .pieza svg { width: 78px; }
+  .v .bloques { margin: 36px 40px 0; grid-template-columns: minmax(0,1.1fr) minmax(0,1fr) minmax(0,1.1fr); }
+  .v .pie { margin: 36px 40px 0; }
+}
+
+/* ======================================================================
+   2 · HOJA DE PROCESIÓN — misal plegado con rúbricas
+   Papel crema, tinta parda, rojo de rúbrica. Columnas de libro.
+   ====================================================================== */
+.r {
+  --papel: #efe7d4; --papel2: #e6dcc4; --tinta: #26211b; --tenue: #6e6455; --rubrica: #a3271c; --filete: #b9ab8d;
+  --serif: "Alegreya", Georgia, serif; --sc: "Alegreya SC", "Alegreya", Georgia, serif;
+  background: var(--papel); color: var(--tinta); font: 16px/1.5 var(--serif);
+  background-image: radial-gradient(rgba(90,70,40,.06) 1px, transparent 1.4px); background-size: 5px 5px;
+  padding: 22px 18px 30px;
+}
+.r .cab { text-align: left; border-bottom: 1px solid var(--tinta); padding-bottom: 12px; display: grid; gap: 4px; }
+.r .cab .capilla { font: 14px/1.2 var(--sc); letter-spacing: .1em; color: var(--rubrica); margin: 0; }
+.r .cab h1 { font: 700 clamp(34px, 9.5cqi, 84px)/.95 var(--serif); margin: 4px 0; letter-spacing: -.01em; }
+.r .cab h1 em { font-weight: 400; color: var(--rubrica); }
+.r .cab .fecha { font: italic 16px/1.3 var(--serif); color: var(--tenue); margin: 0; }
+.r .rub { color: var(--rubrica); font-style: italic; }
+.r .rubricas { margin: 14px 0; padding: 10px 0 10px 14px; border-left: 3px solid var(--rubrica); }
+.r .rubricas p { margin: 0 0 6px; }
+.r .cuerpo { display: grid; gap: 22px; grid-template-columns: minmax(0,1fr); }
+.r h2 { font: 700 15px/1.2 var(--sc); letter-spacing: .12em; margin: 0 0 8px; padding-bottom: 4px; border-bottom: 1px solid var(--filete); }
+.r h2::before { content: "✠ "; color: var(--rubrica); }
+.r .horario { margin: 0; padding: 0; list-style: none; }
+.r .horario li { display: grid; grid-template-columns: 58px minmax(0,1fr); padding: 4px 0; border-bottom: 1px dotted var(--filete); }
+.r .horario b { font: 700 15px/1.5 var(--sc); color: var(--rubrica); }
+.r .mapa { background: var(--papel2); border: 1px solid var(--filete); }
+.r .mapa svg { display: block; width: 100%; height: auto; }
+.r .responsos p { margin: 0 0 10px; padding-left: 26px; text-indent: -26px; }
+.r .responsos .v1::first-letter { font: 700 1.7em/1 var(--serif); color: var(--rubrica); }
+.r .responsos .rr { display: block; text-indent: 0; padding-left: 0; font-style: italic; }
+.r .responsos .rr::before { content: "℟ "; color: var(--rubrica); font-style: normal; }
+.r .nombres { columns: 1; margin: 0; padding: 0; list-style: none; font-size: 15px; }
+.r .nombres li { break-inside: avoid; padding: 3px 0; display: flex; justify-content: space-between; gap: 8px; border-bottom: 1px dotted var(--filete); }
+.r .nombres li span { color: var(--tenue); font-style: italic; text-align: right; }
+.r .edicto { border: 1px solid var(--tinta); padding: 14px; background: #f5efe0; }
+.r .edicto h2 { border-bottom-color: var(--tinta); }
+.r .edicto table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.r .edicto td { padding: 5px 0; border-bottom: 1px dotted var(--filete); vertical-align: top; }
+.r .edicto td:first-child { font-weight: 700; padding-right: 10px; }
+.r .edicto td:last-child { font-style: italic; color: var(--tenue); }
+.r .edicto .nota { font-size: 14px; margin: 10px 0 0; }
+.r .pie { margin-top: 22px; padding-top: 10px; border-top: 1px solid var(--tinta); display: flex; flex-wrap: wrap; gap: 6px 16px; justify-content: space-between; font: italic 14px/1.4 var(--serif); color: var(--tenue); }
+.r .pie b { font: 700 13px/1.4 var(--sc); color: var(--rubrica); font-style: normal; letter-spacing: .08em; }
+@container m (min-width: 700px) {
+  .r { padding: 34px 34px 36px; }
+  .r .cuerpo { grid-template-columns: minmax(0,1fr) minmax(0,1fr); column-gap: 30px; }
+  .r .mapa-b { grid-column: 1 / -1; }
+  .r .nombres { columns: 2; column-gap: 24px; }
+}
+@container m (min-width: 1100px) {
+  .r { padding: 44px 56px 44px; }
+  .r .cab { grid-template-columns: minmax(0,1fr) auto; align-items: end; column-gap: 40px; }
+  .r .cab .capilla, .r .cab h1 { grid-column: 1; }
+  .r .cab .fecha { grid-column: 2; grid-row: 1 / span 2; text-align: right; max-width: 22ch; }
+  .r .cuerpo { grid-template-columns: minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr); column-gap: 36px; }
+  .r .cuerpo > section { align-self: start; }
+  .r .mapa-b { grid-column: 2; grid-row: 1; }
+  .r .col-hor { grid-column: 1; grid-row: 1; }
+  .r .col-res { grid-column: 3; grid-row: 1 / span 2; }
+  .r .col-nom { grid-column: 1; grid-row: 2; }
+  .r .col-edi { grid-column: 2; grid-row: 2; }
+  .r .nombres { columns: 1; }
+}
+
+/* ======================================================================
+   3 · INSTRUMENTO CONSAGRADO N.º 112 — consola de la Puerta de la Ceniza
+   Tinta índigo, sebo, verdín de sello. App de guardia.
+   ====================================================================== */
+.c {
+  --fondo: #11162b; --panel: #182040; --panel2: #1e2850; --borde: #2c3768; --sebo: #ebe5d5; --tenue: #8f96b3; --verdin: #6fa595; --rojo: #d0262c; --ambar-no: #c9b98a;
+  --mono: "Martian Mono", ui-monospace, monospace; --sans: "Inter Tight", "Segoe UI", sans-serif;
+  background: var(--fondo); color: var(--sebo); font: 14px/1.45 var(--sans);
+}
+.c .sello-sup { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; padding: 8px 14px; border-bottom: 1px solid var(--borde); font: 300 10.5px/1.4 var(--mono); color: var(--tenue); letter-spacing: .02em; }
+.c .sello-sup b { color: var(--verdin); font-weight: 400; }
+.c .cab { padding: 14px; display: grid; grid-template-columns: auto minmax(0,1fr); gap: 12px; align-items: center; }
+.c .cab svg { width: 46px; height: 46px; }
+.c .cab h1 { font: 700 20px/1.1 var(--sans); margin: 0; letter-spacing: -.01em; }
+.c .cab p { margin: 2px 0 0; font: 300 11px/1.4 var(--mono); color: var(--tenue); }
+.c .cifras { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1px; background: var(--borde); border-block: 1px solid var(--borde); }
+.c .cifra { background: var(--fondo); padding: 10px 14px; }
+.c .cifra small { display: block; font: 300 10px/1.3 var(--mono); color: var(--tenue); text-transform: uppercase; letter-spacing: .06em; }
+.c .cifra b { font: 400 24px/1.2 var(--mono); }
+.c .cifra.alerta b { color: var(--rojo); }
+.c .zona { display: grid; grid-template-columns: minmax(0,1fr); }
+.c .cola h2, .c .det h2, .c .puertas h2 { font: 400 11px/1.2 var(--mono); text-transform: uppercase; letter-spacing: .1em; color: var(--tenue); margin: 0; padding: 14px 14px 8px; display: flex; justify-content: space-between; }
+.c .fila { display: grid; grid-template-columns: 46px minmax(0,1fr) auto; gap: 10px; padding: 10px 14px; border-top: 1px solid var(--borde); align-items: start; }
+.c .fila .h { font: 300 11px/1.6 var(--mono); color: var(--tenue); }
+.c .fila .n { font-weight: 600; }
+.c .fila .d { font-size: 12.5px; color: var(--tenue); display: block; }
+.c .fila.sel { background: var(--panel); box-shadow: inset 3px 0 0 var(--verdin); }
+.c .est { font: 400 10px/1 var(--mono); padding: 5px 7px; border: 1px solid currentColor; white-space: nowrap; letter-spacing: .04em; }
+.c .est.ok { color: var(--verdin); }
+.c .est.cub { color: var(--sebo); background: #ebe5d51a; }
+.c .est.no { color: var(--rojo); }
+.c .est.rev { color: var(--ambar-no); border-style: dashed; }
+.c .delta { color: var(--sebo); font: 600 12px/1 var(--mono); margin-left: 4px; }
+.c .det { background: var(--panel); border-top: 1px solid var(--borde); padding-bottom: 14px; }
+.c .det .tit { padding: 0 14px; font: 700 18px/1.2 var(--sans); margin: 0 0 10px; }
+.c .chk { margin: 0 14px; padding: 0; list-style: none; border: 1px solid var(--borde); }
+.c .chk li { display: grid; grid-template-columns: 20px minmax(0,1fr) auto; gap: 8px; padding: 9px 10px; border-bottom: 1px solid var(--borde); font-size: 13px; }
+.c .chk li:last-child { border-bottom: 0; }
+.c .chk i { font-style: normal; font: 700 13px/1.4 "Segoe UI Symbol", var(--sans); }
+.c .chk .si { color: var(--verdin); }
+.c .chk .x { color: var(--ambar-no); }
+.c .chk em { font-style: normal; font: 300 11px/1.5 var(--mono); color: var(--tenue); text-align: right; }
+.c .vidrios { display: flex; gap: 8px; padding: 12px 14px 0; align-items: end; }
+.c .vidrios div { flex: 1; text-align: center; font: 300 10px/1.3 var(--mono); color: var(--tenue); }
+.c .vidrios svg { width: 100%; max-width: 46px; height: auto; display: block; margin: 0 auto 4px; }
+.c .acciones { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 6px; padding: 14px 14px 0; }
+.c .acciones span { text-align: center; padding: 11px 4px; font: 600 12px/1 var(--sans); border: 1px solid var(--borde); background: var(--panel2); }
+.c .acciones span.p { background: var(--sebo); color: var(--fondo); border-color: var(--sebo); }
+.c .puertas { border-top: 1px solid var(--borde); padding-bottom: 6px; }
+.c .puertas ul { list-style: none; margin: 0; padding: 0 14px; display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 6px; }
+.c .puertas li { border: 1px solid var(--borde); padding: 8px; font-size: 12.5px; }
+.c .puertas li b { display: block; font: 400 10px/1.4 var(--mono); text-transform: uppercase; letter-spacing: .05em; }
+.c .puertas li.ab b { color: var(--verdin); }
+.c .puertas li.ce b { color: var(--rojo); }
+.c .puertas li.pr b { color: var(--ambar-no); }
+.c .aviso { margin: 12px 14px 16px; padding: 10px 12px; border-left: 2px solid var(--sebo); font-size: 13px; background: #ffffff08; }
+.c .aviso small { display: block; font: 300 10px/1.4 var(--mono); color: var(--tenue); margin-bottom: 4px; }
+@container m (min-width: 700px) {
+  .c .cab { padding: 18px 22px; }
+  .c .cifras { grid-template-columns: repeat(4, minmax(0,1fr)); }
+  .c .zona { grid-template-columns: minmax(0,1.15fr) minmax(0,1fr); }
+  .c .det { border-top: 0; border-left: 1px solid var(--borde); }
+  .c .puertas { grid-column: 1 / -1; }
+  .c .puertas ul { grid-template-columns: repeat(3, minmax(0,1fr)); padding: 0 22px; }
+  .c .aviso { margin: 12px 22px 18px; }
+}
+@container m (min-width: 1100px) {
+  .c .zona { grid-template-columns: minmax(0,1.2fr) minmax(0,1fr) minmax(0,.62fr); }
+  .c .puertas { grid-column: auto; border-top: 0; border-left: 1px solid var(--borde); }
+  .c .puertas ul { grid-template-columns: minmax(0,1fr); padding: 0 14px; }
+  .c .aviso { margin: 12px 14px 16px; }
+}
+</style>
+</head>
+<body>
+<header class="barra">
+  <h1>The Soul <small>· propuestas de página</small></h1>
+  <div class="grupo" id="estilos" role="group" aria-label="Propuesta"></div>
+  <div class="grupo" id="anchos" role="group" aria-label="Tamaño de pantalla">
+    <button type="button" data-ancho="390">Teléfono</button>
+    <button type="button" data-ancho="820">Tablet</button>
+    <button type="button" data-ancho="1280">Desktop</button>
+    <button type="button" data-ancho="auto">Ajustar</button>
+  </div>
+</header>
+
+<section class="ficha" id="ficha" aria-live="polite"></section>
+<div class="escenario">
+  <p class="medida" id="medida"></p>
+  <div class="marco" id="marco"></div>
+</div>
+
+<script>
+(() => {
+  /* ---------- dibujos ---------- */
+  // Preservador: cilindro de vidrio con tapa y sello. nivel 0..1 = niebla dentro.
+  const preservador = (tapa, nivel, sello) => `<svg viewBox="0 0 60 140" aria-hidden="true">
+    <rect x="12" y="6" width="36" height="12" rx="2" fill="${tapa}"/>
+    <rect x="9" y="16" width="42" height="6" fill="${tapa}" opacity=".75"/>
+    <rect x="11" y="22" width="38" height="108" rx="6" fill="#ffffff" fill-opacity=".55" stroke="#6f9a8a" stroke-width="1.4"/>
+    <rect x="13" y="${24 + 104 * (1 - nivel)}" width="34" height="${104 * nivel}" rx="5" fill="#cfe0d8" opacity=".9"/>
+    <path d="M17 30 v88" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity=".9"/>
+    <circle cx="30" cy="112" r="7" fill="${sello}"/>
+    <rect x="8" y="128" width="44" height="6" rx="1" fill="${tapa}"/>
+  </svg>`;
+  const llama = (c1, c2) => `<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="${c1}" stroke-width="1.6"/><path d="M20 2v36M2 20h36" stroke="${c1}" stroke-width=".8" opacity=".5"/><path d="M20 9c3 5 7 7 7 13a7 7 0 0 1-14 0c0-3 2-5 3-6 0 3 1 4 2 4-1-4 0-8 2-11z" fill="${c2}"/></svg>`;
+  const mapa = () => `<svg viewBox="0 0 560 360" role="img" aria-label="Recorrido de la procesión por el Nido">
+    <rect width="560" height="360" fill="#e6dcc4"/>
+    <g stroke="#b9ab8d" stroke-width="1" fill="none">
+      ${Array.from({ length: 9 }, (_, i) => `<path d="M0 ${30 + i * 38} Q280 ${18 + i * 40} 560 ${34 + i * 37}"/>`).join("")}
+      ${Array.from({ length: 12 }, (_, i) => `<path d="M${20 + i * 48} 0 L${10 + i * 50} 360"/>`).join("")}
+    </g>
+    <path d="M30 330 C120 300 140 250 140 200 S180 120 300 110 S470 90 520 30" stroke="#26211b" stroke-width="3" fill="none" stroke-dasharray="1 0"/>
+    <circle cx="300" cy="180" r="150" fill="none" stroke="#26211b" stroke-width="1.2" stroke-dasharray="6 5" opacity=".5"/>
+    <path d="M78 318 C150 300 120 230 160 190 C190 160 230 170 262 150 C300 126 352 156 380 128 C404 104 436 120 452 150" stroke="#a3271c" stroke-width="4" fill="none" stroke-linecap="round" stroke-dasharray="10 7"/>
+    <g fill="#26211b" font-family="Alegreya, serif" font-size="14">
+      <circle cx="78" cy="318" r="7" fill="#a3271c"/><text x="92" y="322">Catedral del Último Aliento · 22:00</text>
+      <circle cx="160" cy="190" r="5"/><text x="40" y="176">Plaza de las Ceras · 22:40</text>
+      <circle cx="262" cy="150" r="5"/><rect x="246" y="96" width="34" height="26" fill="none" stroke="#26211b"/><text x="196" y="88">Museo Guertena · 23:30</text>
+      <circle cx="380" cy="128" r="5"/><text x="372" y="190">Atrio de los Nombres · 00:10</text>
+      <circle cx="452" cy="150" r="7" fill="#a3271c"/><text x="404" y="226">Puerta de la Ceniza</text><text x="404" y="243" font-style="italic" fill="#6e6455">no se cruza</text>
+      <text x="420" y="350" font-size="11" fill="#6e6455">muralla del Nido - - -</text>
+    </g>
+  </svg>`;
+  const vidrio = (ok) => `<svg viewBox="0 0 40 60" aria-hidden="true"><rect x="6" y="4" width="28" height="52" rx="4" fill="none" stroke="#8f96b3" stroke-width="1.2"/>${ok ? `<ellipse cx="20" cy="30" rx="10" ry="13" fill="#ebe5d5" opacity=".35"/>` : `<path d="M12 14 l16 32" stroke="#c9b98a" stroke-width="1" opacity=".6"/>`}</svg>`;
+
+  /* ---------- las tres propuestas ---------- */
+  const P = [
+    {
+      id: "catalogo", nombre: "1 · Catálogo de Preservadores",
+      que: "El catálogo con el que The Soul vende Preservadores de Alma a los otros once sectores. Es la cara comercial: precios, plazos de sellado, envíos por WARP Train y una sección de recompra de alientos.",
+      autor: "La Oficina de Envíos de la Catedral del Último Aliento. Escribe como una casa de vidrios finos: medidas, plazos, condiciones. No dice nunca «muerte».",
+      mesa: "Un precio para cada bolsillo: sirve para los contratos de Preservadores robados, falsos o vacíos. La tabla de envíos muestra a qué sectores no venden. La recompra deja la puerta abierta a «ciertos alientos».",
+      secreto: "<b>Cómo se llega:</b> tocar tres veces el vidrio del modelo Votivo. <b>Qué revela:</b> una ficha de control interna: «Lote 7-0412 · contenido medido: 0,0 ml · envasado en Pasaje Albo 40, Barrio de los Remiendos». Los Votivos baratos no se sellan en la Catedral, y algunos salen vacíos. Engancha con el contrato 6 del sector.",
+      paleta: [["#f3f4f0", "cal"], ["#d5e4dd", "vidrio"], ["#6f9a8a", "celadón"], ["#2f4a42", "hondo"], ["#1d2624", "tinta"], ["#b3322b", "cera"]],
+      tipos: "Instrument Sans (títulos y texto) · Fragment Mono (medidas, precios y lotes)",
+      estilo: "Hoja de muestras de laboratorio: fondo de cal, filetes finos, piezas dibujadas como en un catálogo técnico. Sin dorado, sin velas: vende vidrio.",
+      html: () => `<div class="v">
+        <header class="top"><span class="marca">${llama("#2f4a42", "#6f9a8a")}The Soul · Preservadores</span>
+          <nav><b>Modelos</b><span>Sellado</span><span>Envíos</span><span>Recompra</span></nav>
+          <span class="lote">Temporada 7 d.F.</span></header>
+        <section class="hero">
+          <div class="grande"><p class="etq">Catálogo para los sectores · temporada 7 d.F.</p>
+            <h1>Lo que queda de alguien entra en 23,5 cm de vidrio.</h1>
+            <p class="bajada">Cada Preservador se sella en la Catedral del Último Aliento, en el Nido del Sector 7. Enviamos a once sectores por WARP Train, con el vidrio envuelto en lana y la cera intacta.</p></div>
+          <div class="medidas"><span>Alto</span><b>23,5 cm</b><span>Diámetro</span><b>10,6 cm</b><span>Peso</span><b>640 g vacío</b><span>Vidrio</span><b>soplado en el Nido</b><span>Cierre</span><b>cera blanca, con nombre</b></div>
+        </section>
+        <section class="modelos">
+          <article class="modelo"><div class="pieza"><small>V-1</small>${preservador("#9aa39f", .35, "#e8e4da")}</div>
+            <div><h2>Votivo</h2><p class="precio">38.000 <small>ahn</small></p>
+            <ul><li><span>Vidrio</span><span>simple, 2 mm</span></li><li><span>Tapa</span><span>estaño</span></li><li><span>Sellado</span><span>por lote, sin familia</span></li><li><span>Plazo</span><span>3 días</span></li></ul></div></article>
+          <article class="modelo destacado"><div class="pieza"><small>F-2</small>${preservador("#c7ccd0", .6, "#ffffff")}</div>
+            <div><h2>Familiar</h2><p class="precio">140.000 <small>ahn</small></p>
+            <ul><li><span>Vidrio</span><span>doble, 4 mm</span></li><li><span>Tapa</span><span>plata</span></li><li><span>Sellado</span><span>con la familia presente</span></li><li><span>Incluye</span><span>estante de nogal</span></li><li><span>Plazo</span><span>9 días</span></li></ul></div></article>
+          <article class="modelo"><div class="pieza"><small>C-3</small>${preservador("#2f4a42", .82, "#ffffff")}</div>
+            <div><h2>Catedral</h2><p class="precio">1.200.000 <small>ahn</small></p>
+            <ul><li><span>Vidrio</span><span>de la Catedral</span></li><li><span>Anillo</span><span>plata, nombre grabado</span></li><li><span>Lugar</span><span>Atrio de los Nombres, 50 años</span></li><li><span>Plazo</span><span>lista de espera</span></li></ul></div></article>
+        </section>
+        <section class="bloques">
+          <div class="bloque"><h3>Cómo se sella</h3><ol class="pasos">
+            <li>Pida turno en la ventanilla de apoderados. La fila de las familias del Nido empieza antes del amanecer; los otros sectores tienen ventanilla propia.</li>
+            <li>El difunto llega a la Catedral antes de las 72 horas.</li>
+            <li>Un oficiante toma el último aliento. La familia espera en silencio en la nave lateral.</li>
+            <li>Se lacra el vidrio y se anota en el Libro de la Catedral. El número de asiento va grabado en la base.</li></ol></div>
+          <div class="bloque"><h3>Envíos por WARP Train</h3><table>
+            <tr><td>Sector 4</td><td>2 días · 4.000 ahn</td></tr>
+            <tr><td>Sector 5</td><td>2 días · 4.000 ahn</td></tr>
+            <tr><td>Sector 6</td><td>1 día · 3.000 ahn</td></tr>
+            <tr><td>Sector 8</td><td>3 días · 6.500 ahn</td></tr>
+            <tr><td>Sector 9</td><td class="no">sin envío</td></tr>
+            <tr><td>Sector 11</td><td>4 días · 9.000 ahn</td></tr>
+            <tr><td>Sector 12</td><td>6 días · 12.000 ahn</td></tr>
+            <tr><td>Las Afueras</td><td class="no">sin envío</td></tr></table></div>
+          <div class="bloque recompra"><h3>Recompra de alientos</h3>
+            <p>The Soul compra Preservadores sellados. Se paga según el estado del vidrio, la edad del sello y la procedencia.</p>
+            <table><tr><td>Sello del Nido, con asiento</td><td>hasta 60 %</td></tr><tr><td>Sello de otro sector</td><td>hasta 25 %</td></tr><tr><td>Procedencia no declarada</td><td>consultar</td></tr></table>
+            <span class="btn">Pedir tasación · 48 h</span></div>
+        </section>
+        <section class="bloques"><div class="bloque" style="grid-column:1/-1"><p class="cita">«Lo tengo en el estante de la entrada. Cuando llego, lo saludo. El vidrio se empaña un poco.»<small>Irma Castell · Distrito 4-9 · cliente desde el año 3</small></p></div></section>
+        <footer class="pie"><div><p class="lema">El alma es un mero recurso.</p>No vendemos a constructos ni a sus apoderados. Las prótesis de combate no entran al salón de entrega. Oficina de Envíos, Catedral del Último Aliento, Nido del Sector 7.</div><span>Registro de Comercio de La Cabeza · 7-0003</span></footer>
+      </div>`,
+    },
+    {
+      id: "procesion", nombre: "2 · Hoja de la Procesión",
+      que: "La hoja que reparte la capilla antes de cada Procesión del Silencio: recorrido, horario, responsos, los alientos que salen a la calle esa noche y el edicto de la semana con los declarados desalmados.",
+      autor: "La Capilla del Tercer Cirio, en el Nido. La escribe un sacristán con tono de misal: indicaciones en rojo (las rúbricas), texto en tinta parda, frases cortas para leer en voz baja.",
+      mesa: "Un mapa con horas exactas del Nido para planear una entrada o un robo durante la procesión, cuando las calles están llenas y nadie habla. El edicto muestra el castigo con nombres propios: los jugadores con prótesis se ven en esa lista.",
+      secreto: "<b>Cómo se llega:</b> leer en orden las iniciales rojas de los responsos: S·A·L·A·O·C·H·O. La hoja ya da la pista: «Siete salas, siete velas». <b>Qué revela:</b> el Museo Guertena tiene una octava sala que no figura en el plano; los grupos de visita son de siete porque el octavo no vuelve. Sirve de gancho para el contrato 3 (la pintura que apareció en otro sector).",
+      paleta: [["#efe7d4", "papel"], ["#e6dcc4", "papel 2"], ["#26211b", "tinta parda"], ["#6e6455", "tenue"], ["#a3271c", "rúbrica"], ["#b9ab8d", "filete"]],
+      tipos: "Alegreya (texto y títulos) · Alegreya SC (versalitas de rúbrica y horas)",
+      estilo: "Misal plegado: columnas de libro, capitulares rojas, signos de responso (℟), mapa grabado a pluma. Claro y de papel: lo opuesto a una pantalla.",
+      html: () => `<div class="r">
+        <header class="cab"><p class="capilla">Capilla del Tercer Cirio · Nido del Sector 7</p>
+          <h1>Procesión <em>del Silencio</em></h1>
+          <p class="fecha">Noche del jueves 14, mes de la poda. Año 7 d.F.</p></header>
+        <div class="rubricas">
+          <p class="rub">Se camina sin hablar desde la primera campana hasta la última.</p>
+          <p class="rub">Quien lleve prótesis la cubre con tela blanca. La capilla entrega tela en la puerta.</p>
+          <p class="rub">Los niños van de la mano de un adulto. Los Preservadores se llevan con las dos manos, a la altura del pecho.</p>
+        </div>
+        <div class="cuerpo">
+          <section class="col-hor"><h2>Horario</h2><ul class="horario">
+            <li><b>22:00</b>Salida desde la Catedral del Último Aliento. Primera campana.</li>
+            <li><b>22:40</b>Plaza de las Ceras. Se encienden las velas de los que caminan por primera vez.</li>
+            <li><b>23:30</b>Frente al Museo Guertena. Las puertas quedan cerradas. Siete salas, siete velas.</li>
+            <li><b>00:10</b>Atrio de los Nombres. Se leen los nombres de la semana.</li>
+            <li><b>00:50</b>Puerta de la Ceniza. No se cruza. Se da la vuelta en silencio.</li>
+            <li><b>01:30</b>Regreso a la Catedral. Última campana.</li></ul></section>
+          <section class="mapa-b"><h2>Recorrido</h2><div class="mapa">${mapa()}</div></section>
+          <section class="col-res"><h2>Responsos</h2><div class="responsos">
+            <p class="v1">Sobre el vidrio queda su nombre.<span class="rr">Y en el nombre, su aliento.</span></p>
+            <p class="v1">Al que se fue no se lo llama.<span class="rr">Se lo guarda.</span></p>
+            <p class="v1">La vela no habla.<span class="rr">Por eso alumbra.</span></p>
+            <p class="v1">Alma que pesa no se pierde.<span class="rr">Se cuenta.</span></p>
+            <p class="v1">Oímos sin abrir la boca.<span class="rr">Y la boca queda limpia.</span></p>
+            <p class="v1">Cada casa tiene su estante.<span class="rr">Cada estante, su luto blanco.</span></p>
+            <p class="v1">Hierro no reza.<span class="rr">Hierro no muere.</span></p>
+            <p class="v1">Otro paso, y otro.<span class="rr">Hasta la última campana.</span></p></div></section>
+          <section class="col-nom"><h2>Caminan esta noche</h2><ul class="nombres">
+            <li>Aurelio Brandt <span>64, vidriero</span></li><li>Mirta Saenz <span>81, partera</span></li>
+            <li>Joaquín Ilar <span>9</span></li><li>Hanne Volk <span>47, cerera</span></li>
+            <li>Teodoro Lucas <span>33, guardia de muralla</span></li><li>Rosa Etcheverry <span>70, maestra</span></li>
+            <li>Benno Faraldo <span>52, carrero</span></li><li>Leda Ost <span>28, copista</span></li></ul></section>
+          <section class="col-edi edicto"><h2>Edicto de la semana</h2>
+            <p class="rub" style="margin:0 0 8px">Declarados sin espíritu. No se les da pan ni techo dentro del Nido. Su palabra no vale ante el tribunal de la Catedral.</p>
+            <table>
+              <tr><td>Oreste Vaill</td><td>41, tornero. Brazo de combate no declarado.</td></tr>
+              <tr><td>Nadia Fersen</td><td>19. No cubrió la prótesis en el templo.</td></tr>
+              <tr><td>Serie 7-K-209</td><td>Constructo. No se registra nombre.</td></tr>
+              <tr><td>Iván Corral</td><td>56. Reparó una máquina sin consagrar.</td></tr></table>
+            <p class="nota">Quien les dé refugio responde ante la capilla.</p></section>
+        </div>
+        <footer class="pie"><span>Esta hoja se quema al volver. No se guarda en la casa.</span><b>El alma es un mero recurso</b></footer>
+      </div>`,
+    },
+    {
+      id: "puerta", nombre: "3 · Consola de la Puerta",
+      que: "La pantalla de la guardia en la Puerta de la Ceniza, una de las entradas a la muralla del Nido. Es una de las pocas máquinas permitidas adentro: está «consagrada» y lo dice arriba de todo. Controla quién entra, qué prótesis trae y si figura en el Registro de Desalmados.",
+      autor: "Nadie la escribe: la llenan los guardias de turno. Textos cortos de formulario, estados en mayúsculas, notas de la Catedral que bajan una vez por día.",
+      mesa: "Es lo que pasa cuando los jugadores llegan al Nido. Muestra las reglas de entrada con números: dos prótesis civiles como máximo, las de combate se cubren, se dejan las armas en la garita, prueba del aliento sobre vidrio. El máster puede poner a los jugadores en la cola.",
+      secreto: "<b>Cómo se llega:</b> mantener apretado el «Δ» que aparece junto a un nombre de la cola; la consola no lo explica en ningún lado. <b>Qué revela:</b> «Δ · aliento de interés. No rechazar. Demorar en la garita hasta que llegue un oficiante de la Catedral.» The Soul marca a ciertos visitantes por su aliento. El máster puede poner la Δ junto al nombre de un jugador.",
+      paleta: [["#11162b", "tinta índigo"], ["#182040", "panel"], ["#ebe5d5", "sebo"], ["#8f96b3", "tenue"], ["#6fa595", "verdín"], ["#d0262c", "rojo"]],
+      tipos: "Inter Tight (nombres y botones) · Martian Mono (horas, estados y sellos)",
+      estilo: "App de guardia sobria, azul tinta y blanco sebo. El único adorno es el sello de consagración en verdín. Lista de cola, ficha del grupo en revisión y estado de las puertas.",
+      html: () => `<div class="c">
+        <div class="sello-sup"><span><b>✠ CONSAGRADO</b> · Instrumento N.º 112 · Catedral del Último Aliento</span><span>Bendición vigente hasta el día 212</span></div>
+        <header class="cab">${llama("#6fa595", "#ebe5d5")}<div><h1>Puerta de la Ceniza · Ingreso</h1><p>Vigilia de madrugada · 05:12 · Guardia H. Lerat · Puesto 2</p></div></header>
+        <div class="cifras">
+          <div class="cifra"><small>Ingresos hoy</small><b>1.208</b></div>
+          <div class="cifra"><small>Prótesis cubiertas</small><b>87</b></div>
+          <div class="cifra alerta"><small>Rechazos</small><b>14</b></div>
+          <div class="cifra"><small>En garita</small><b>2</b></div>
+        </div>
+        <div class="zona">
+          <section class="cola"><h2><span>Cola</span><span>6 en espera</span></h2>
+            <div class="fila"><span class="h">05:09</span><div><span class="n">Dalia Moreau</span><span class="d">Sector 7 · sin prótesis · vela de luto</span></div><span class="est ok">ADMITIDA</span></div>
+            <div class="fila"><span class="h">05:10</span><div><span class="n">Pell Ostrander</span><span class="d">Sector 5 · brazo derecho de combate</span></div><span class="est cub">CUBRIR</span></div>
+            <div class="fila"><span class="h">05:11</span><div><span class="n">Sin nombre</span><span class="d">Sector 9 · 4 prótesis, 2 de combate</span></div><span class="est no">RECHAZADO</span></div>
+            <div class="fila"><span class="h">05:11</span><div><span class="n">Ilse Navarro</span><span class="d">Registro de Desalmados desde el día 140</span></div><span class="est no">RECHAZADA</span></div>
+            <div class="fila sel"><span class="h">05:12</span><div><span class="n">Grupo de 4</span><span class="d">Oficina de fixers · licencias grado 9 · Sector 12</span></div><span class="est rev">REVISIÓN</span></div>
+            <div class="fila"><span class="h">05:12</span><div><span class="n">Tomás Rehn<span class="delta">Δ</span></span><span class="d">Sector 11 · sin prótesis · viene solo</span></div><span class="est rev">ESPERA</span></div>
+          </section>
+          <section class="det"><h2><span>Ficha</span><span>05:12</span></h2>
+            <p class="tit">Grupo de 4 · oficina de fixers</p>
+            <ul class="chk">
+              <li><i class="si">✓</i>Licencias del Registro de Fixers<em>4 / 4</em></li>
+              <li><i class="x">!</i>Armas: quedan en la garita<em>6 piezas</em></li>
+              <li><i class="x">!</i>Prótesis civil, pierna izquierda: cubrir<em>1</em></li>
+              <li><i class="si">✓</i>Sin constructos en el grupo<em>prueba del aliento</em></li>
+              <li><i class="si">✓</i>Ninguno en el Registro de Desalmados<em>consultado</em></li>
+            </ul>
+            <div class="vidrios"><div>${vidrio(1)}1</div><div>${vidrio(1)}2</div><div>${vidrio(1)}3</div><div>${vidrio(1)}4</div></div>
+            <div class="acciones"><span class="p">Admitir</span><span>Garita</span><span>Rechazar</span></div>
+          </section>
+          <section class="puertas"><h2><span>Puertas del Nido</span></h2><ul>
+            <li class="ab"><b>Abierta</b>Ceniza</li>
+            <li class="ab"><b>Abierta</b>Cera · apoderados</li>
+            <li class="pr"><b>Procesión</b>Novicios · desde 22:00</li>
+            <li class="ab"><b>Abierta</b>Molinos</li>
+            <li class="ce"><b>Cerrada</b>Remiendos · desde el año 5</li>
+            <li class="ce"><b>Cerrada</b>Del Río · obra</li></ul>
+            <div class="aviso"><small>Nota de la Catedral · 04:00</small>Los apoderados de otros sectores entran por la Puerta de la Cera. A los forjados con registro de Black Judge se los demora hasta que confirme un oficiante.</div>
+          </section>
+        </div>
+      </div>`,
+    },
+  ];
+
+  /* ---------- controles ---------- */
+  const $ = (s) => document.querySelector(s);
+  const q = new URLSearchParams(location.search);
+  let actual = Math.max(0, P.findIndex((p) => p.id === (q.get("p") || location.hash.slice(1))));
+  let ancho = q.get("ancho") || "auto";
+  $("#estilos").innerHTML = P.map((p, i) => `<button type="button" data-i="${i}">${p.nombre}</button>`).join("");
+
+  function pintar() {
+    const p = P[actual];
+    $("#ficha").innerHTML = `<div><h2>${p.nombre}</h2><p class="que">${p.que}</p>
+        <dl><dt>Estilo</dt><dd>${p.estilo}</dd></dl></div>
+      <dl><dt>Quién la escribe</dt><dd>${p.autor}</dd><dt>Qué le aporta a la mesa</dt><dd>${p.mesa}</dd></dl>
+      <dl><dt>Secreto posible</dt><dd class="secreto">${p.secreto}</dd>
+        <dt>Paleta</dt><dd class="chips">${p.paleta.map((c) => `<span class="chip"><i style="background:${c[0]}"></i>${c[1]} ${c[0]}</span>`).join("")}</dd>
+        <dt>Tipografías</dt><dd>${p.tipos}</dd></dl>`;
+    $("#marco").innerHTML = p.html();
+    document.querySelectorAll("#estilos button").forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.i === actual)));
+    document.querySelectorAll("#anchos button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.ancho === ancho)));
+    const m = $("#marco");
+    m.dataset.ancho = ancho;
+    m.style.setProperty("--ancho", ancho === "auto" ? "100%" : ancho + "px");
+    $("#medida").textContent = ancho === "auto" ? "Ancho de esta ventana" : `${ancho} px · ${{ 390: "teléfono", 820: "tablet", 1280: "desktop" }[ancho]}`;
+  }
+  $("#estilos").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; actual = +b.dataset.i; history.replaceState(null, "", "#" + P[actual].id); pintar(); });
+  $("#anchos").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; ancho = b.dataset.ancho; pintar(); });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowRight") { actual = (actual + 1) % P.length; pintar(); }
+    if (e.key === "ArrowLeft") { actual = (actual + P.length - 1) % P.length; pintar(); }
+  });
+  pintar();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,823 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Black Judge · Propuestas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Archivo+Narrow:wght@500;600;700&family=Spline+Sans+Mono:wght@400;600&family=Big+Shoulders+Display:wght@600;700;800;900&family=Overpass+Mono:wght@400;600;700&family=Anton&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Courier+Prime:wght@400;700&display=swap">
+<style>
+/* ======================================================================
+   Herramienta de comparación (neutral)
+   ====================================================================== */
+:root {
+  --ui-bg: #1b1d1f; --ui-panel: #232629; --ui-borde: #34383c; --ui-fg: #e6e8ea; --ui-tenue: #9aa1a7; --ui-acento: #9fc4e8;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--ui-bg); color: var(--ui-fg); font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; overflow-x: hidden; }
+.barra {
+  position: sticky; top: 0; z-index: 50; background: rgba(27,29,31,.96); backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--ui-borde);
+  padding: 10px max(16px, env(safe-area-inset-right, 0px)) 10px max(16px, env(safe-area-inset-left, 0px));
+  display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center;
+}
+.barra h1 { font-size: 15px; margin: 0; font-weight: 650; letter-spacing: .02em; }
+.barra h1 small { color: var(--ui-tenue); font-weight: 400; }
+.grupo { display: flex; gap: 4px; flex-wrap: wrap; }
+.grupo button {
+  font: inherit; color: var(--ui-tenue); background: var(--ui-panel); border: 1px solid var(--ui-borde);
+  padding: 7px 11px; border-radius: 8px; cursor: pointer;
+}
+.grupo button[aria-pressed="true"] { color: #1b1d1f; background: var(--ui-acento); border-color: var(--ui-acento); font-weight: 650; }
+.grupo button:focus-visible { outline: 2px solid var(--ui-acento); outline-offset: 2px; }
+.ficha {
+  padding: 16px max(16px, env(safe-area-inset-right, 0px)) 6px max(16px, env(safe-area-inset-left, 0px));
+  display: grid; gap: 10px 28px; grid-template-columns: minmax(0, 1fr); max-width: 1320px; margin: 0 auto;
+}
+@media (min-width: 900px) { .ficha { grid-template-columns: 1.1fr 1fr 1fr; } }
+.ficha h2 { margin: 0; font-size: 22px; }
+.ficha p { margin: 4px 0 0; color: var(--ui-tenue); }
+.ficha dl { margin: 0; display: grid; gap: 4px; min-width: 0; }
+.ficha dt { font-size: 11px; text-transform: uppercase; letter-spacing: .12em; color: var(--ui-acento); margin-top: 6px; }
+.ficha dd { margin: 0; }
+.ficha .secreto { border-left: 3px solid #c0503a; padding-left: 10px; }
+.muestras { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
+.muestras span { display: inline-flex; align-items: center; gap: 6px; font: 12px/1 ui-monospace, Consolas, monospace; color: var(--ui-tenue); }
+.muestras i { width: 18px; height: 18px; border-radius: 3px; border: 1px solid #0006; display: inline-block; }
+.escenario { padding: 16px 0 60px; overflow-x: auto; }
+.marco {
+  container: m / inline-size;
+  margin: 0 auto; width: var(--ancho, 100%); max-width: none;
+  box-shadow: 0 0 0 1px var(--ui-borde), 0 20px 60px rgba(0,0,0,.5);
+  overflow: hidden; transition: width .35s ease;
+}
+.marco[data-ancho="390"] { border-radius: 26px; }
+.medida { text-align: center; color: var(--ui-tenue); font-size: 12px; margin-bottom: 8px; }
+.marco p, .marco h1, .marco h2, .marco h3, .marco h4, .marco dd, .marco td { overflow-wrap: anywhere; }
+
+/* ======================================================================
+   1 · CONSULTA DEL REGISTRO — portal público de licencias
+   Papel de acta blanco, tinta azul de sello, guilloche de documento.
+   ====================================================================== */
+.p1 {
+  --papel: #f6f5f0; --blanco: #fff; --tinta: #16203f; --azul: #2437a6; --azul-claro: #dfe3f5; --gris: #6a6f7d; --regla: #c9cbd3;
+  --baja: #b4321f; --vigente: #23704a;
+  --tit: "Archivo Narrow", "Arial Narrow", sans-serif; --txt: "Archivo", system-ui, sans-serif; --num: "Spline Sans Mono", Consolas, monospace;
+  background: var(--papel); color: var(--tinta); font: 15px/1.5 var(--txt);
+}
+.p1 .tope { display: flex; flex-wrap: wrap; gap: 4px 16px; justify-content: space-between; padding: 6px 16px; font: 500 11px/1.3 var(--num); color: var(--gris); border-bottom: 1px solid var(--regla); }
+.p1 .cab { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 14px; align-items: end; padding: 18px 16px 14px; background: var(--blanco); border-bottom: 1px solid var(--regla); position: relative; overflow: hidden; }
+.p1 .cab::after { /* guilloche */
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .5;
+  background: repeating-radial-gradient(circle at 110% -20%, transparent 0 9px, var(--azul-claro) 9px 10px);
+}
+.p1 .cab > * { position: relative; z-index: 1; }
+.p1 .cab img { width: 52px; height: 52px; filter: grayscale(1) contrast(1.4) brightness(.8); mix-blend-mode: multiply; }
+.p1 .cab small { font: 600 11px/1.2 var(--num); color: var(--azul); letter-spacing: .08em; }
+.p1 .cab h1 { margin: 4px 0 0; font: 700 clamp(28px, 7cqi, 54px)/.92 var(--tit); letter-spacing: -.01em; }
+.p1 .cab h1 em { font-style: normal; color: var(--azul); }
+.p1 .pestanas { display: flex; overflow-x: auto; scrollbar-width: none; border-bottom: 2px solid var(--tinta); background: var(--blanco); }
+.p1 .pestanas a { flex: none; padding: 10px 14px; font: 600 14px/1 var(--tit); letter-spacing: .03em; color: var(--gris); text-decoration: none; border-right: 1px solid var(--regla); }
+.p1 .pestanas a.on { background: var(--tinta); color: var(--blanco); }
+.p1 .cuerpo { display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px; padding: 20px 16px 28px; }
+.p1 .rot { font: 600 11px/1 var(--num); letter-spacing: .1em; color: var(--azul); text-transform: uppercase; display: block; margin-bottom: 8px; }
+.p1 h2 { margin: 0 0 10px; font: 700 26px/1 var(--tit); }
+.p1 .buscar { display: grid; grid-template-columns: minmax(0, 1fr) auto; border: 2px solid var(--tinta); background: var(--blanco); }
+.p1 .buscar span { font: 600 17px/1 var(--num); padding: 13px 12px; letter-spacing: .04em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.p1 .buscar button { border: 0; background: var(--azul); color: #fff; font: 700 15px/1 var(--tit); letter-spacing: .06em; padding: 0 18px; }
+.p1 .nota { font-size: 13px; color: var(--gris); margin: 8px 0 0; }
+.p1 .lic { margin-top: 18px; background: var(--blanco); border: 1px solid var(--regla); display: grid; grid-template-columns: minmax(0, 1fr); }
+.p1 .lic-num { padding: 14px 16px; border-bottom: 1px dashed var(--regla); display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; justify-content: space-between; }
+.p1 .lic-num b { font: 600 clamp(20px, 5cqi, 30px)/1 var(--num); letter-spacing: .02em; }
+.p1 .estado { font: 700 12px/1 var(--num); letter-spacing: .1em; padding: 5px 8px; border: 2px solid currentColor; }
+.p1 .estado.v { color: var(--vigente); } .p1 .estado.b { color: var(--baja); }
+.p1 .lic dl { margin: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.p1 .lic dl div { padding: 9px 16px; border-bottom: 1px solid #ecedf1; min-width: 0; }
+.p1 .lic dt { font: 600 10.5px/1 var(--num); color: var(--gris); letter-spacing: .08em; text-transform: uppercase; margin-bottom: 4px; }
+.p1 .lic dd { margin: 0; font-size: 15px; font-weight: 500; }
+.p1 .historia { padding: 12px 16px 16px; }
+.p1 .historia h3 { margin: 0 0 6px; font: 700 15px/1 var(--tit); letter-spacing: .04em; }
+.p1 .historia ol { list-style: none; margin: 0; padding: 0; }
+.p1 .historia li { display: grid; grid-template-columns: 108px minmax(0, 1fr); gap: 10px; padding: 6px 0; border-top: 1px solid #ecedf1; font-size: 14px; }
+.p1 .historia time { font: 400 12px/1.7 var(--num); white-space: nowrap; color: var(--gris); }
+.p1 .historia .s { color: var(--baja); }
+.p1 .lado { display: grid; gap: 18px; align-content: start; }
+.p1 .caja { border-top: 4px solid var(--tinta); background: var(--blanco); padding: 14px 16px; }
+.p1 table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.p1 th { text-align: left; font: 600 10.5px/1 var(--num); color: var(--gris); letter-spacing: .08em; text-transform: uppercase; padding: 0 6px 6px 0; border-bottom: 1px solid var(--tinta); }
+.p1 td { padding: 7px 6px 7px 0; border-bottom: 1px solid #ecedf1; vertical-align: top; }
+.p1 td.n { font: 400 12.5px/1.5 var(--num); white-space: nowrap; }
+.p1 .cifra { font: 700 44px/1 var(--tit); color: var(--azul); }
+.p1 .pasos { margin: 0; padding: 0; list-style: none; counter-reset: p; }
+.p1 .pasos li { counter-increment: p; display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 8px; padding: 7px 0; border-bottom: 1px solid #ecedf1; font-size: 14px; }
+.p1 .pasos li::before { content: counter(p) "."; font: 600 13px/1.5 var(--num); color: var(--azul); }
+.p1 .pie { padding: 14px 16px; font: 400 11.5px/1.5 var(--num); color: var(--gris); border-top: 1px solid var(--regla); }
+@container m (min-width: 700px) {
+  .p1 .cuerpo { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); padding: 26px 24px 34px; gap: 28px; }
+  .p1 .cab { padding: 22px 24px 16px; grid-template-columns: 64px minmax(0, 1fr); }
+  .p1 .cab img { width: 64px; height: 64px; }
+  .p1 .lic dl { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@container m (min-width: 1100px) {
+  .p1 .cuerpo { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr) minmax(0, .85fr); }
+  .p1 .lado.dos { grid-column: 3; }
+}
+
+/* ======================================================================
+   2 · TABLERO DE AUDIENCIAS — vestíbulo de una torre tribunal
+   Chapa esmaltada verde petróleo, letra crema de pantógrafo, reloj de 11 minutos.
+   ====================================================================== */
+.p2 {
+  --chapa: #103532; --chapa2: #0b2826; --filete: #2a5a55; --crema: #efe7cf; --tenue: #8fb0a9; --cobre: #d98a4a; --rojo: #e2553f; --menta: #7fd9b9;
+  --tit: "Big Shoulders Display", "Arial Narrow", sans-serif; --num: "Overpass Mono", Consolas, monospace;
+  background: var(--chapa); color: var(--crema); font: 14px/1.4 var(--num);
+  background-image: linear-gradient(180deg, rgba(255,255,255,.035) 0 1px, transparent 1px 100%); background-size: 100% 5px;
+}
+.p2 .cab { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 16px; align-items: end; padding: 16px 14px 12px; border-bottom: 3px double var(--filete); }
+.p2 .cab small { color: var(--tenue); font-size: 11px; letter-spacing: .18em; text-transform: uppercase; display: block; }
+.p2 .cab h1 { margin: 4px 0 0; font: 900 clamp(32px, 9cqi, 72px)/.85 var(--tit); text-transform: uppercase; letter-spacing: .02em; }
+.p2 .reloj { text-align: right; }
+.p2 .reloj b { font: 800 clamp(30px, 8cqi, 60px)/.9 var(--tit); letter-spacing: .04em; display: block; }
+.p2 .reloj span { font-size: 11px; color: var(--tenue); letter-spacing: .1em; }
+.p2 .contador .solo-d { display: none; }
+.p2 .contador { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-bottom: 1px solid var(--filete); }
+.p2 .contador div { padding: 10px 14px; border-right: 1px solid var(--filete); min-width: 0; }
+.p2 .contador div:last-child { border-right: 0; }
+.p2 .contador b { font: 800 clamp(22px, 5.5cqi, 40px)/1 var(--tit); display: block; }
+.p2 .contador span { font-size: 10.5px; color: var(--tenue); letter-spacing: .08em; text-transform: uppercase; }
+.p2 .tabla { padding: 4px 0 8px; }
+.p2 .encab, .p2 .fila { display: grid; grid-template-columns: 44px minmax(0, 1fr) 82px; gap: 4px 10px; padding: 9px 14px; align-items: center; }
+.p2 .encab { font-size: 10.5px; color: var(--tenue); letter-spacing: .12em; text-transform: uppercase; border-bottom: 1px solid var(--filete); }
+.p2 .encab .c-causa, .p2 .encab .c-hora, .p2 .fila .c-causa, .p2 .fila .c-hora { display: none; }
+.p2 .fila { border-bottom: 1px solid rgba(143,176,169,.18); }
+.p2 .fila:nth-child(even) { background: rgba(0,0,0,.12); }
+.p2 .sala { font: 800 26px/1 var(--tit); }
+.p2 .det b { display: block; font-weight: 600; font-size: 14px; }
+.p2 .det span { color: var(--tenue); font-size: 12px; }
+.p2 .det i { font-style: normal; color: var(--tenue); font-size: 11.5px; display: block; }
+.p2 .est { font: 700 11px/1.1 var(--num); letter-spacing: .06em; text-align: right; }
+.p2 .est.curso { color: var(--menta); }
+.p2 .est.dict { color: var(--crema); }
+.p2 .est.esp { color: var(--cobre); }
+.p2 .est.reb { color: var(--rojo); }
+.p2 .barra11 { height: 4px; background: var(--chapa2); margin-top: 6px; position: relative; }
+.p2 .barra11 span { position: absolute; inset: 0 auto 0 0; background: var(--menta); }
+.p2 .bajo { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; border-top: 3px double var(--filete); }
+.p2 .bajo section { padding: 14px; border-bottom: 1px solid var(--filete); min-width: 0; }
+.p2 .bajo h2 { margin: 0 0 8px; font: 800 20px/1 var(--tit); text-transform: uppercase; letter-spacing: .06em; color: var(--cobre); }
+.p2 .bajo p { margin: 0 0 6px; font-size: 13px; }
+.p2 .bajo ul { margin: 0; padding: 0; list-style: none; }
+.p2 .bajo li { padding: 5px 0; border-bottom: 1px dotted var(--filete); font-size: 13px; display: grid; grid-template-columns: 58px minmax(0, 1fr); gap: 8px; }
+.p2 .bajo li b { color: var(--cobre); font-weight: 600; }
+.p2 .corre { overflow: hidden; white-space: nowrap; background: var(--crema); color: var(--chapa); font: 700 13px/1 var(--num); padding: 9px 0; }
+.p2 .corre span { display: inline-block; padding-left: 14px; animation: p2corre 60s linear infinite; }
+@keyframes p2corre { to { transform: translateX(-50%); } }
+.p2 .pie { padding: 10px 14px 14px; font-size: 11px; color: var(--tenue); }
+@container m (min-width: 700px) {
+  .p2 .encab, .p2 .fila { grid-template-columns: 56px 128px minmax(0, 1fr) 64px 110px; padding: 10px 20px; }
+  .p2 .encab .c-causa, .p2 .encab .c-hora, .p2 .fila .c-causa, .p2 .fila .c-hora { display: block; }
+  .p2 .fila .c-causa { font-size: 12.5px; color: var(--tenue); }
+  .p2 .fila .c-hora { font: 700 18px/1 var(--tit); letter-spacing: .04em; }
+  .p2 .det i { display: none; }
+  .p2 .sala { font-size: 32px; }
+  .p2 .cab, .p2 .contador div { padding-left: 20px; padding-right: 20px; }
+  .p2 .bajo { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .p2 .bajo section { border-right: 1px solid var(--filete); padding: 16px 20px; }
+}
+@container m (min-width: 1100px) {
+  .p2 .bajo { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .p2 .contador { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .p2 .contador .solo-d { display: block; }
+}
+
+/* ======================================================================
+   3 · BOLETÍN DE REQUISITORIAS — pliego semanal pegado en estaciones
+   Papel salmón de diario, tinta negra, número bermellón, tramado de foto.
+   ====================================================================== */
+.p3 {
+  --salmon: #f0d5c4; --salmon2: #e7c3ad; --negro: #1d1714; --gris: #5d4c43; --bermellon: #d1361b; --azul: #26407a;
+  --tit: "Anton", "Impact", sans-serif; --txt: "Newsreader", Georgia, serif; --maq: "Courier Prime", Consolas, monospace;
+  background: var(--salmon); color: var(--negro); font: 16px/1.45 var(--txt);
+}
+.p3 .tope { display: flex; flex-wrap: wrap; gap: 4px 14px; justify-content: space-between; padding: 8px 14px; border-bottom: 1px solid var(--negro); font: 400 12px/1.3 var(--maq); }
+.p3 .mancheta { padding: 14px 14px 10px; border-bottom: 6px solid var(--negro); display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; }
+.p3 .mancheta h1 { margin: 0; font: 400 clamp(44px, 15cqi, 128px)/.86 var(--tit); text-transform: uppercase; letter-spacing: -.005em; }
+.p3 .mancheta p { margin: 0; font: italic 400 15px/1.3 var(--txt); }
+.p3 .mancheta .nro { font: 700 13px/1 var(--maq); color: var(--bermellon); }
+.p3 .aviso { margin: 12px 14px 0; padding: 10px 12px; border: 2px solid var(--negro); font: 400 14px/1.45 var(--txt); background: var(--salmon2); }
+.p3 .aviso b { font-family: var(--maq); }
+.p3 .grilla { align-items: start; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; padding: 6px 14px 18px; }
+.p3 .req { padding: 14px 0; border-bottom: 1px solid var(--negro); display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 12px; min-width: 0; }
+.p3 .foto { aspect-ratio: 3 / 4; background-color: var(--salmon2); position: relative; overflow: hidden; border: 1px solid var(--negro);
+  background-image: radial-gradient(circle, var(--negro) 1.1px, transparent 1.3px); background-size: 4px 4px; }
+.p3 .foto svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.p3 .foto span { position: absolute; left: 0; right: 0; bottom: 0; background: var(--negro); color: var(--salmon); font: 700 10px/1 var(--maq); padding: 3px 4px; letter-spacing: .04em; }
+.p3 .req h2 { margin: 0; font: 400 26px/.95 var(--tit); text-transform: uppercase; }
+.p3 .req .alias { font: italic 400 14px/1.2 var(--txt); color: var(--gris); margin: 2px 0 6px; }
+.p3 .req p { margin: 0 0 6px; font-size: 14.5px; }
+.p3 .req dl { margin: 6px 0 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 2px 8px; font: 400 12.5px/1.35 var(--maq); }
+.p3 .req dt { color: var(--gris); }
+.p3 .req dd { margin: 0; }
+.p3 .premio { display: inline-block; margin-top: 8px; font: 400 22px/1 var(--tit); color: var(--bermellon); letter-spacing: .01em; }
+.p3 .premio small { font: 700 11px/1 var(--maq); color: var(--negro); letter-spacing: .04em; margin-left: 4px; }
+.p3 .req.grande { grid-template-columns: minmax(0, 1fr); }
+.p3 .req.grande .foto { aspect-ratio: 4 / 3; }
+.p3 .req.grande h2 { font-size: clamp(30px, 8cqi, 52px); }
+.p3 .sello-cap { display: inline-block; font: 700 12px/1 var(--maq); color: var(--azul); border: 2px solid var(--azul); padding: 4px 6px; transform: rotate(-4deg); margin-top: 6px; }
+.p3 .columna { padding: 14px; border-top: 6px solid var(--negro); display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.p3 .columna h3 { margin: 0 0 6px; font: 400 22px/1 var(--tit); text-transform: uppercase; }
+.p3 .columna p { margin: 0 0 6px; font-size: 14.5px; }
+.p3 .columna ul { margin: 0; padding-left: 18px; font-size: 14.5px; }
+.p3 .linea { font: 400 clamp(30px, 7cqi, 46px)/1 var(--tit); color: var(--bermellon); }
+.p3 .pie { padding: 10px 14px 16px; font: 400 11.5px/1.45 var(--maq); border-top: 1px solid var(--negro); }
+@container m (min-width: 700px) {
+  .p3 .mancheta { grid-template-columns: minmax(0, 1fr) auto; align-items: end; padding: 18px 22px 12px; }
+  .p3 .mancheta .der { text-align: right; }
+  .p3 .grilla { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; padding: 6px 22px 22px; }
+  .p3 .req.grande { grid-column: 1 / -1; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 20px; }
+  .p3 .req.grande .foto { aspect-ratio: 4 / 3; }
+  .p3 .aviso { margin: 14px 22px 0; }
+  .p3 .columna { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 16px 22px; gap: 24px; }
+  .p3 .tope, .p3 .pie { padding-left: 22px; padding-right: 22px; }
+}
+@container m (min-width: 1100px) {
+  .p3 .grilla { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .p3 .req.grande { grid-column: 1 / 3; grid-template-columns: minmax(0, .9fr) minmax(0, 1fr); }
+  .p3 .req.grande .foto { aspect-ratio: 4 / 3; }
+  .p3 .columna { grid-template-columns: 1.3fr 1fr 1fr; }
+}
+
+/* ======================================================================
+   Vistas /sinners/ (El Juez y Los Abogados) y enlaces a ellas
+   ====================================================================== */
+.vista-link { cursor: pointer; }
+
+/* organigrama común: cada propuesta le pone sus colores y letras */
+.org { padding: 18px 16px; display: grid; gap: 0; }
+.org .o-juez { border: 2px solid var(--o-borde); background: var(--o-juezbg); color: var(--o-juezfg); padding: 12px 14px; }
+.org .o-juez b { display: flex; align-items: center; gap: 12px; font: var(--o-tit); text-transform: uppercase; letter-spacing: .03em; }
+.org .o-juez small { display: block; font-size: 12.5px; opacity: .85; margin-top: 3px; }
+.org .o-sello { display: inline-block; width: 22px; height: 22px; border-radius: 50%; background: #000; box-shadow: 0 0 0 3px var(--o-juezbg), 0 0 0 4px currentColor; flex: none; }
+.org .o-nivel { position: relative; margin-left: 14px; padding: 14px 0 2px 18px; border-left: 2px solid var(--o-linea); }
+.org .o-rot { display: block; font: 700 11px/1.3 var(--o-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--o-acento); margin-bottom: 8px; }
+.org ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.org li { position: relative; border: 1px solid var(--o-borde); background: var(--o-cajabg); padding: 7px 10px; min-width: 0; }
+.org li::before { content: ""; position: absolute; left: -20px; top: 50%; width: 19px; border-top: 2px solid var(--o-linea); }
+.org li b { display: block; font: var(--o-nom); }
+.org li small { display: block; font: 400 11.5px/1.3 var(--o-mono); color: var(--o-tenue); }
+.org li i { font-style: normal; font: 700 11px/1 var(--o-mono); color: var(--o-acento); }
+.org li.vac { border-style: dashed; background: transparent; }
+.org li.vac b { color: var(--o-tenue); }
+@container m (min-width: 700px) {
+  .org { justify-items: center; padding: 24px; }
+  .org .o-juez { text-align: center; min-width: 300px; }
+  .org .o-juez b { justify-content: center; }
+  .org .o-nivel { margin: 0; padding: 20px 0 0; border-left: 0; width: 100%; display: grid; justify-items: center; }
+  .org .o-nivel::before { content: ""; position: absolute; top: 0; left: 50%; height: 20px; border-left: 2px solid var(--o-linea); }
+  .org .o-rot { position: relative; border: 1px solid var(--o-linea); padding: 5px 10px; margin-bottom: 14px; background: var(--o-rotbg); text-align: center; }
+  .org .o-rot::after { content: ""; position: absolute; top: 100%; left: 50%; height: 14px; border-left: 2px solid var(--o-linea); }
+  .org ol { width: 100%; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 2px solid var(--o-linea); padding-top: 14px; gap: 14px 10px; }
+  .org .o-rangos ol { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .org li { text-align: center; }
+  .org li::before { left: 50%; top: -16px; width: 0; height: 14px; border-top: 0; border-left: 2px solid var(--o-linea); }
+  .org .o-abog li:nth-child(n+5)::before { display: none; }
+}
+@container m (min-width: 1100px) {
+  .org .o-abog ol { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+  .org .o-abog li:nth-child(n+5)::before { display: block; }
+}
+
+/* 1 · Registro */
+.p1 .org { --o-linea: var(--azul); --o-borde: var(--regla); --o-cajabg: var(--blanco); --o-rotbg: var(--papel); --o-juezbg: var(--tinta); --o-juezfg: #fff; --o-acento: var(--azul); --o-tenue: var(--gris);
+  --o-tit: 700 24px/1 var(--tit); --o-nom: 700 16px/1.1 var(--tit); --o-mono: var(--num); background: var(--papel); border-bottom: 1px solid var(--regla); }
+.p1 .pestanas a.sm { color: var(--azul); }
+.p1 .pestanas a.sm.on { color: var(--blanco); }
+.p1 .firma { display: block; font: 400 11.5px/1.4 var(--num); color: var(--gris); margin-top: 2px; }
+.p1 .a-sala { display: inline-block; margin-top: 12px; font: 600 13px/1 var(--num); color: var(--azul); border-bottom: 1px solid var(--azul); text-decoration: none; }
+.p1 .doctrina { background: var(--tinta); color: var(--blanco); padding: 20px 16px; position: relative; overflow: hidden; }
+.p1 .doctrina::after { content: ""; position: absolute; inset: 0; opacity: .14; pointer-events: none;
+  background: repeating-radial-gradient(circle at -10% 120%, transparent 0 9px, #fff 9px 10px); }
+.p1 .doctrina q { display: block; font: 700 clamp(28px, 7cqi, 52px)/.98 var(--tit); quotes: "«" "»"; position: relative; }
+.p1 .doctrina p { margin: 10px 0 0; max-width: 62ch; font-size: 14px; color: #c9cee6; position: relative; }
+.p1 .jueces { border-top: 2px solid var(--tinta); }
+.p1 .juez { display: grid; grid-template-columns: 54px minmax(0, 1fr); gap: 4px 12px; padding: 12px 0; border-bottom: 1px solid var(--regla); }
+.p1 .juez .cod { grid-row: span 4; font: 700 20px/1 var(--tit); color: var(--azul); padding-top: 2px; }
+.p1 .juez h3 { margin: 0; font: 700 20px/1.05 var(--tit); }
+.p1 .juez h3 small { display: block; font: 600 12px/1.3 var(--num); color: var(--azul); letter-spacing: .02em; }
+.p1 .juez .comp { font-size: 14px; font-weight: 600; }
+.p1 .juez .linea { font-size: 13.5px; color: var(--gris); }
+.p1 .juez .cond { font: 400 12px/1.45 var(--num); color: var(--baja); }
+.p1 .juez .cond b { color: var(--gris); font-weight: 600; }
+.p1 .juez.vacia .linea, .p1 .juez.vacia .cond { color: var(--regla); }
+.p1 .juez.vacia { background: repeating-linear-gradient(-45deg, transparent 0 8px, #eceef4 8px 9px); }
+.p1 .umbral td.n { font: 700 18px/1.2 var(--tit); color: var(--azul); }
+@container m (min-width: 700px) {
+  .p1 .doctrina { padding: 26px 24px; }
+  .p1 .juez { grid-template-columns: 64px minmax(0, .9fr) minmax(0, 1.3fr); }
+  .p1 .juez .cod { grid-row: auto; }
+  .p1 .juez .comp, .p1 .juez .linea, .p1 .juez .cond { grid-column: 3; }
+  .p1 .juez h3 { grid-row: span 3; }
+}
+
+/* 2 · Tablero */
+.p2 .org { --o-linea: var(--cobre); --o-borde: var(--filete); --o-cajabg: rgba(0,0,0,.18); --o-rotbg: var(--chapa); --o-juezbg: var(--crema); --o-juezfg: var(--chapa); --o-acento: var(--cobre); --o-tenue: var(--tenue);
+  --o-tit: 900 30px/1 var(--tit); --o-nom: 800 19px/1 var(--tit); --o-mono: var(--num); border-bottom: 3px double var(--filete); }
+.p2 .abg { display: block; color: var(--cobre); font-size: 11.5px; letter-spacing: .04em; }
+.p2 .pec { color: var(--crema); font-weight: 700; }
+.p2 .ir-sala { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 10px 14px; background: var(--chapa2); border-bottom: 1px solid var(--filete); color: var(--crema); text-decoration: none; }
+.p2 .ir-sala b { font: 800 20px/1 var(--tit); letter-spacing: .06em; text-transform: uppercase; }
+.p2 .ir-sala span { font-size: 11.5px; color: var(--tenue); display: block; margin-top: 3px; }
+.p2 .ir-sala em { font-style: normal; font: 700 12px/1 var(--num); color: var(--chapa); background: var(--cobre); padding: 7px 9px; }
+.p2 .umbrales { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.p2 .umbrales div { border-bottom: 1px solid var(--filete); }
+.p2 .umbrales span { text-transform: none; letter-spacing: .02em; font-size: 11.5px; color: var(--crema); }
+.p2 .umbrales .u5 b { color: var(--cobre); } .p2 .umbrales .u8 b { color: var(--rojo); }
+.p2 .puertas { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; border-bottom: 3px double var(--filete); }
+.p2 .puerta { padding: 14px; border-bottom: 1px solid var(--filete); min-width: 0; display: grid; gap: 4px; align-content: start; }
+.p2 .puerta .nro { font: 900 40px/.85 var(--tit); color: var(--filete); }
+.p2 .puerta h2 { margin: 0; font: 800 26px/.95 var(--tit); text-transform: uppercase; letter-spacing: .02em; }
+.p2 .puerta .sala-n { font-size: 11.5px; color: var(--cobre); letter-spacing: .08em; text-transform: uppercase; }
+.p2 .puerta p { margin: 0; font-size: 12.5px; }
+.p2 .puerta .tenue { color: var(--tenue); }
+.p2 .puerta .cuenta { font: 800 15px/1.2 var(--tit); letter-spacing: .06em; text-transform: uppercase; color: var(--crema); }
+.p2 .puerta .luz { font: 700 11px/1 var(--num); letter-spacing: .08em; display: inline-flex; gap: 7px; align-items: center; margin-top: 6px; }
+.p2 .puerta .luz::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: currentColor; box-shadow: 0 0 8px currentColor; }
+.p2 .luz.curso { color: var(--menta); } .p2 .luz.esp { color: var(--cobre); } .p2 .luz.rec { color: var(--tenue); }
+.p2 .puerta.vacia { background: repeating-linear-gradient(-45deg, transparent 0 9px, rgba(0,0,0,.18) 9px 10px); }
+.p2 .puerta.vacia h2 { color: var(--tenue); }
+.p2 .puerta.vacia .luz { color: var(--filete); }
+.p2 .puerta.vacia .luz::before { box-shadow: none; }
+.p2 .puerta.doct { background: var(--crema); color: var(--chapa); }
+.p2 .puerta.doct q { font: 900 clamp(28px, 6cqi, 40px)/.92 var(--tit); text-transform: uppercase; quotes: "«" "»"; }
+.p2 .agenda { padding: 6px 0 8px; }
+.p2 .agenda .fila, .p2 .agenda .encab { grid-template-columns: 54px minmax(0, 1fr) 96px; }
+.p2 .titulo-sec { margin: 0; padding: 14px 14px 0; font: 800 20px/1 var(--tit); text-transform: uppercase; letter-spacing: .06em; color: var(--cobre); }
+@container m (min-width: 700px) {
+  .p2 .puertas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .p2 .puerta { border-right: 1px solid var(--filete); padding: 16px 20px; }
+  .p2 .ir-sala { padding: 12px 20px; }
+  .p2 .titulo-sec { padding: 16px 20px 0; }
+  .p2 .umbrales { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .p2 .agenda .fila, .p2 .agenda .encab { grid-template-columns: 64px 150px minmax(0, 1fr) 160px; }
+}
+@container m (min-width: 1100px) {
+  .p2 .puertas { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* 3 · Boletín */
+.p3 .org { --o-linea: var(--negro); --o-borde: var(--negro); --o-cajabg: var(--salmon2); --o-rotbg: var(--salmon); --o-juezbg: var(--negro); --o-juezfg: var(--salmon); --o-acento: var(--bermellon); --o-tenue: var(--gris);
+  --o-tit: 400 34px/1 var(--tit); --o-nom: 400 19px/1 var(--tit); --o-mono: var(--maq); margin: 0 14px; padding-left: 0; padding-right: 0; border-bottom: 1px solid var(--negro); }
+.p3 .org li b { text-transform: uppercase; }
+.p3 .firma { display: block; margin-top: 6px; font: 700 11.5px/1.35 var(--maq); color: var(--azul); }
+.p3 .caza { display: block; font: 700 11.5px/1.35 var(--maq); color: var(--bermellon); }
+.p3 .a-sala { color: var(--bermellon); font: 700 13px/1 var(--maq); text-decoration: underline; text-underline-offset: 3px; }
+.p3 .doctrina { margin: 12px 14px 0; padding: 14px 0 12px; border-top: 2px solid var(--negro); border-bottom: 2px solid var(--negro); display: grid; gap: 6px; }
+.p3 .doctrina q { font: 400 clamp(30px, 8.5cqi, 66px)/.92 var(--tit); text-transform: uppercase; quotes: "«" "»"; }
+.p3 .doctrina p { margin: 0; font: italic 400 15px/1.4 var(--txt); max-width: 70ch; }
+.p3 .req .lin { font-style: italic; color: var(--gris); }
+.p3 .req .cuenta { display: inline-block; margin-top: 6px; font: 400 20px/1 var(--tit); color: var(--bermellon); }
+.p3 .req.vacia h2, .p3 .req.vacia .alias { color: var(--gris); }
+.p3 .req.vacia .foto { background-image: none; background: var(--salmon); border-style: dashed; }
+.p3 .req.vacia .foto svg { display: none; }
+.p3 .dicho { font: 400 clamp(26px, 6cqi, 40px)/1 var(--tit); text-transform: uppercase; }
+.p3 .req.dichobox { grid-template-columns: minmax(0, 1fr); align-self: stretch; background: var(--negro); color: var(--salmon); padding: 18px 16px; border-bottom: 0; margin: 14px 0; }
+.p3 .dichobox .nro-d { font: 700 12px/1 var(--maq); color: var(--bermellon); letter-spacing: .06em; text-transform: uppercase; }
+.p3 .dichobox .dicho { margin: 8px 0; font: 400 clamp(32px, 7cqi, 56px)/.95 var(--tit); }
+.p3 .umb { width: 100%; border-collapse: collapse; font: 400 13px/1.35 var(--maq); }
+.p3 .umb td { padding: 5px 6px 5px 0; border-bottom: 1px solid var(--negro); vertical-align: top; }
+.p3 .umb td:first-child { font: 400 20px/1 var(--tit); color: var(--bermellon); white-space: nowrap; }
+@container m (min-width: 700px) {
+  .p3 .doctrina { margin: 14px 22px 0; }
+  .p3 .org { margin: 0 22px; }
+}
+@container m (min-width: 1100px) { .p3 .req.dichobox { grid-column: span 2; } }
+</style>
+</head>
+<body>
+<header class="barra">
+  <h1>Black Judge <small>· propuestas de página</small></h1>
+  <div class="grupo" id="estilos" role="group" aria-label="Propuesta"></div>
+  <div class="grupo" id="vistas" role="group" aria-label="Vista">
+    <button type="button" data-v="inicio">Inicio</button>
+    <button type="button" data-v="sinners">/sinners/</button>
+  </div>
+  <div class="grupo" id="anchos" role="group" aria-label="Ancho">
+    <button type="button" data-ancho="auto">Ventana</button>
+    <button type="button" data-ancho="390">Teléfono 390</button>
+    <button type="button" data-ancho="820">Tablet 820</button>
+    <button type="button" data-ancho="1280">Desktop 1280</button>
+  </div>
+</header>
+<section class="ficha" id="ficha" aria-live="polite"></section>
+<main class="escenario">
+  <div class="medida" id="medida"></div>
+  <div class="marco" id="marco"></div>
+</main>
+<script>
+(() => {
+  const EMBLEMA = "../Black%20Judge.png";
+  const SINNERS = "/sinners/";
+
+  /* silueta de foto de requisitoria */
+  const silueta = (cap) => `<svg viewBox="0 0 90 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <rect width="90" height="120" fill="#f0d5c4" opacity=".55"/>
+      <g fill="#1d1714" opacity=".88"><ellipse cx="45" cy="44" rx="17" ry="21"/><path d="M8 120 C10 88 26 74 45 74 C64 74 80 88 82 120 Z"/></g>
+      ${cap ? '<path d="M24 34 Q45 10 66 34 L66 44 Q45 30 24 44 Z" fill="#1d1714"/>' : ""}
+      <g stroke="#1d1714" stroke-width=".6" opacity=".5"><path d="M0 20 H90 M0 40 H90 M0 60 H90 M0 80 H90 M0 100 H90"/></g>
+    </svg>`;
+
+  /* Black Judge por dentro: solo lo público */
+  const JUEZ = { t: "El Juez", d: "Nadie le vio la cara. Firma con un sello negro." };
+  const A = [
+    { n: "Dante", norma: "1.ª", ley: "Lo patentado se usa con licencia.", linea: "«El que robó». Habla poco y mira las manos de todos.", pecado: "Ladrón de contratos. Su cabeza valía 140.000 ahn.", cuenta: 11 },
+    { n: "Calem", norma: "2.ª", ley: "Nadie entra al Sector 1 sin pase de The Hand.", linea: "Tiefling con laúd. Abre cada audiencia con una canción corta.", pecado: "Robo y mendicidad en el Sector 11. Nunca negó nada.", cuenta: 8 },
+    { n: "Varek Ankonam", norma: "3.ª", ley: "Las corps no se hacen la guerra: contratos, abogados y fixers.", linea: "Sable negro y cicatriz en el ojo. Sentencia de pie.", pecado: "Mató a su maestro en un duelo dentro de la academia de Black Judge.", cuenta: 9 },
+    { n: "Kimi Morgunson", norma: "4.ª", ley: "Las ruinas de Entropy Corp son de La Cabeza. Lo que se saca se declara.", linea: "Joven, con un reloj de bolsillo. Sus audiencias duran menos de lo que marca el reloj de la sala.", pecado: "Saqueo de ruinas del Sector 1.", cuenta: 14 },
+    { n: "Lilith", norma: "5.ª", ley: "Sobre La Fuga circula una sola versión: la oficial.", linea: "«La Santa». Le dejan flores en la puerta.", pecado: "Una cadena de muertes con una rosa como firma. Las confesó.", cuenta: 13 },
+    { n: "Kael", norma: "6.ª", ley: "Nadie crea una mente artificial.", vacia: true },
+    { n: "Nous", norma: "7.ª", ley: "Ningún arma de fuego sin licencia de La Cabeza.", linea: "Forjado casi todo de metal. El único que no se sienta.", pecado: "Soldado de alquiler, con muertes que nunca se contaron.", cuenta: 31 },
+  ];
+  const R = [
+    ["Fiscal", "Hein", "Acusa. Va en persona desde los 8 pecados."],
+    ["Oficial de Justicia", "Miranda", "Cumple las sentencias."],
+    ["Alguacil", "Landamea", "Caza desde los 5 pecados. No avisa."],
+    ["Secretario", "Nornerius", "Lleva la cuenta de pecados."],
+    ["Mediador", "", "Conmutaba pecados por ahn. Vacante."],
+  ];
+  const UMB = [
+    ["0", "Limpio. Solo a quien no tiene pecados El Juez le ofrece encargos.", ""],
+    ["1–4", "Causa abierta. La toma el Abogado de esa Norma. Te pueden citar.", ""],
+    ["5 o más", "Te busca el Alguacil. No avisa.", "u5"],
+    ["8 o más", "Va en persona el Fiscal.", "u8"],
+  ];
+  const DOCTRINA = "Solo litiga quien fue juzgado.";
+  const DOCTRINA_TXT = "Cada vez que alguien rompe una Norma de La Cabeza, el Secretario le anota un pecado. La cuenta no prescribe y no se borra cambiando de sector. Los siete Abogados fueron Pecadores: los cazaron, los llevaron ante El Juez y El Juez los tomó en vez de sentenciarlos. Por eso en la calle los llaman los Sinners.";
+  /* causas del día 318: hora, quién firma, causa, detalle, clase, estado */
+  const HOY = [
+    ["09:00", "Fiscal · Hein", "5-0090-01", "Pecador con 9 pecados (3.ª y 7.ª). Entregado por la Oficial de Justicia.", "dict", "SELLO NEGRO"],
+    ["10:20", "Varek · 3.ª", "FX-05-7702-118", "Oficina Fin de Mano. Contrato roto entre el Sector 5 y el 8. 2 pecados.", "dict", "SUSPENSIÓN · 1 AÑO"],
+    ["11:05", "Nous · 7.ª", "11-0089-02", "«Tornillo». Constructos y armas sin registro. 6 pecados.", "reb", "LO BUSCA EL ALGUACIL"],
+    ["12:40", "Dante · 1.ª", "8-0002-01", "Uso de una patente sin licencia en una casa de juego. 3 pecados.", "esp", "CITADO"],
+    ["14:00", "Lilith · 5.ª", "5-3310-77", "Contó en un andén una versión de la Fuga que no es la oficial. 1 pecado.", "curso", "EN AUDIENCIA"],
+    ["15:30", "Kimi · 4.ª", "4-0000-19", "Material sacado de ruinas de Entropy Corp sin declarar. 3 pecados.", "esp", "EN ESPERA"],
+    ["16:10", "Calem · 2.ª", "2-0112-40", "Intento de entrar al Sector 1 sin pase. 1 pecado.", "esp", "CITADO"],
+  ];
+
+  const org = () => `<div class="org" role="img" aria-label="Organigrama de Black Judge">
+      <div class="o-juez"><b><span class="o-sello"></span>${JUEZ.t}</b><small>${JUEZ.d}</small></div>
+      <div class="o-nivel o-abog"><span class="o-rot">Los Abogados · «los Sinners» · uno por Norma</span>
+        <ol>${A.map((a) => `<li class="${a.vacia ? "vac" : ""}"><i>${a.norma} Norma</i><b>${a.n}</b></li>`).join("")}</ol></div>
+      <div class="o-nivel o-rangos"><span class="o-rot">Por debajo de los Abogados</span>
+        <ol>${R.map(([c, n, d]) => `<li class="${n ? "" : "vac"}"><i>${c}</i><b>${n || "Vacante"}</b><small>${d}</small></li>`).join("")}</ol></div>
+    </div>`;
+
+  const P = [
+    /* ------------------------------------------------------------------ 1 */
+    {
+      id: "registro",
+      nombre: "1 · Consulta del Registro",
+      idea: "El portal público del Registro de Fixers. Cualquiera escribe un número de licencia y ve grado, oficina, estado, sanciones y cuenta de pecados. Es lo que mira un cliente antes de firmar un contrato.",
+      quien: "La Oficina del Registro de Fixers (Nido del Sector 2). Textos de mesa de entradas: secos, con números de resolución y plazos.",
+      mesa: "Una herramienta real para la mesa: los jugadores buscan su propia licencia (grado 9, Light House) o la de un fixer rival antes de confiar en él. Explica de un vistazo cómo se asciende de grado y qué hace falta para un permiso de portación.",
+      secreto: "Se llega con un número de licencia que los jugadores encuentran en una placa o un contrato (por ejemplo, el del fixer que les ofrece «ayuda» en el 11). La consulta devuelve BAJA POR FALLECIMIENTO hace siete meses: alguien está trabajando con la licencia de un muerto. Se arma como el código del chat: el número es el nombre del archivo.",
+      sinners: "La ficha de cada licencia muestra la cuenta de pecados con la Norma de cada uno y el Abogado que firmó. Los jugadores pueden consultar la suya: el máster la actualiza entre sesiones (pecados por portar en la Trastienda, por no declarar lo que saquen de la subestación, por repetir lo de la terminal). Las sanciones por conflictos con una corp las firma Varek (3.ª). /sinners/ es un expediente: doctrina, organigrama en azul de sello, los siete con su Norma y la cuenta con la que los tomaron, umbrales y causas del día.",
+      secretoSala: "El organigrama tiene a El Juez arriba con un sello negro. Si un jugador consulta su licencia con 0 pecados, la ficha suma una línea: «Apto para encargos de El Juez · 1 encargo pendiente de aceptación», con el sello negro. Es la puerta a los encargos que paga El Juez. Desaparece en cuanto el jugador suma un pecado.",
+      paleta: [["#f6f5f0", "papel"], ["#16203f", "tinta"], ["#2437a6", "azul sello"], ["#23704a", "vigente"], ["#b4321f", "baja"]],
+      tipos: "Archivo Narrow (títulos), Archivo (texto), Spline Sans Mono (números de licencia, fechas, resoluciones).",
+      html: (v) => `<div class="p1">
+        <div class="tope"><span>La Cabeza · Sector 2 · Nido · Torre del Registro</span><span>Consulta abierta 24 h · año 7 d.F.</span></div>
+        <header class="cab"><img src="${EMBLEMA}" alt=""><div><small>BLACK JUDGE · ${v === "sinners" ? "EL JUEZ Y LOS ABOGADOS" : "OFICINA DEL REGISTRO DE FIXERS"}</small><h1>${v === "sinners" ? "Los Sinners <em>· Black Judge</em>" : "Consulta pública <em>de licencias</em>"}</h1></div></header>
+        <nav class="pestanas"><a class="vista-link ${v === "sinners" ? "" : "on"}" data-v="inicio">Consultar licencia</a><a class="vista-link sm ${v === "sinners" ? "on" : ""}" data-v="sinners" href="${SINNERS}">Los Sinners · ${SINNERS}</a><a>Sanciones de la semana</a><a>Permisos de portación</a></nav>
+        ${v === "sinners" ? `
+        <section class="doctrina"><q>${DOCTRINA}</q><p>${DOCTRINA_TXT}</p></section>
+        ${org()}
+        <div class="cuerpo">
+          <section>
+            <span class="rot">Los Abogados · una Norma cada uno</span>
+            <h2>Quién litiga cada Norma</h2>
+            <div class="jueces">
+              ${A.map((a) => a.vacia ? `<article class="juez vacia"><span class="cod">${a.norma}</span>
+                <h3>${a.n}<small>Abogado de la ${a.norma} Norma</small></h3>
+                <span class="comp">${a.ley}</span><span class="linea">—</span>
+                <span class="cond"><b>Causas:</b> ninguna.</span></article>` : `<article class="juez"><span class="cod">${a.norma}</span>
+                <h3>${a.n}<small>Abogado de la ${a.norma} Norma</small></h3>
+                <span class="comp">${a.ley}</span><span class="linea">${a.linea}</span>
+                <span class="cond"><b>Su pecado:</b> ${a.pecado} <b>Lo tomaron con ${a.cuenta} pecados.</b></span></article>`).join("")}
+            </div>
+          </section>
+          <div class="lado">
+            <section class="caja umbral">
+              <span class="rot">La cuenta de pecados</span>
+              <table><thead><tr><th>Pecados</th><th>Qué pasa</th></tr></thead><tbody>
+                ${UMB.map(([n, d]) => `<tr><td class="n">${n}</td><td>${d}</td></tr>`).join("")}
+              </tbody></table>
+              <p class="nota">Un pecado por cada Norma rota. No prescribe.</p>
+            </section>
+          </div>
+          <div class="lado dos">
+            <section class="caja">
+              <span class="rot">Causas · día 318</span>
+              <table><thead><tr><th>Hora</th><th>Firma · causa</th></tr></thead><tbody>
+                ${HOY.map(([h, j, c, d, , e]) => `<tr><td class="n">${h}</td><td><b>${j}</b> · <span class="n">${c}</span><br>${d}<span class="firma">${e}</span></td></tr>`).join("")}
+              </tbody></table>
+            </section>
+          </div>
+        </div>
+        <footer class="pie">Las órdenes de El Juez y de los Abogados no se apelan. Las denuncias se reciben en cualquier oficina del Registro.</footer>` : `
+        <div class="cuerpo">
+          <section>
+            <span class="rot">Paso 1 · Número de licencia</span>
+            <h2>¿Con quién va a firmar?</h2>
+            <div class="buscar"><span>FX-12-0093-417</span><button type="button">Consultar</button></div>
+            <p class="nota">El número está grabado en la placa del fixer y en todo contrato válido. Un fixer que no lo muestra no tiene licencia.</p>
+            <article class="lic">
+              <div class="lic-num"><b>FX-12-0093-417</b><span class="estado v">VIGENTE</span></div>
+              <dl>
+                <div><dt>Titular</dt><dd>Brisa Ocampo</dd></div>
+                <div><dt>Grado</dt><dd>7</dd></div>
+                <div><dt>Oficina</dt><dd>Tres Puentes (S12)</dd></div>
+                <div><dt>Pecados</dt><dd>1 · 3.ª Norma</dd></div>
+                <div><dt>Contratos cerrados</dt><dd>212</dd></div>
+                <div><dt>Portación</dt><dd>No habilitada</dd></div>
+              </dl>
+              <div class="historia">
+                <h3>Historial en el Registro</h3>
+                <ol>
+                  <li><time>año 7 · d.112</time><span>Ascenso a grado 7. Resolución R-2-77810.</span></li>
+                  <li><time>año 6 · d.290</time><span class="s">Contrato entre el Sector 12 y el 10 entregado 3 días fuera de plazo. 1 pecado. Multa de 40.000 ahn, pagada.<span class="firma">Firma: Varek Ankonam, Abogado de la 3.ª Norma</span></span></li>
+                  <li><time>año 5 · d.019</time><span>Ascenso a grado 8.</span></li>
+                  <li><time>año 3 · d.041</time><span>Alta como fixer grado 9. Examen aprobado en la sede del Sector 12.</span></li>
+                </ol>
+              </div>
+            </article>
+          </section>
+          <div class="lado">
+            <section class="caja">
+              <span class="rot">Esta semana</span>
+              <div class="cifra">340</div>
+              <p class="nota" style="margin-top:2px">licencias suspendidas por incumplir contratos con La Cabeza. Cada una suma un pecado en la 3.ª Norma.</p>
+              <table>
+                <thead><tr><th>Licencia</th><th>Motivo</th></tr></thead>
+                <tbody>
+                  <tr><td class="n">FX-08-2210-006</td><td>Deuda con casa de juego declarada como garantía</td></tr>
+                  <tr><td class="n">FX-11-0451-390</td><td>Contrato sin registrar</td></tr>
+                  <tr><td class="n">FX-05-7702-118</td><td>Contrato roto entre dos sectores</td></tr>
+                  <tr><td class="n">FX-09-0034-871</td><td>Portación sin permiso vigente (7.ª)</td></tr>
+                </tbody>
+              </table>
+              <a class="a-sala vista-link" data-v="sinners" href="${SINNERS}">El Juez y los Abogados →</a>
+            </section>
+          </div>
+          <div class="lado dos">
+            <section class="caja">
+              <span class="rot">Trámite</span>
+              <h2 style="font-size:20px">Permiso de portación</h2>
+              <ol class="pasos">
+                <li>Licencia grado 6 o superior, con 0 pecados.</li>
+                <li>Arma inscripta por un taller autorizado. El número de serie va en la solicitud.</li>
+                <li>Arancel anual: 300.000 ahn. No se devuelve si se rechaza.</li>
+                <li>Entrevista en la torre del Registro. Turno en 9 a 30 días.</li>
+              </ol>
+              <p class="nota">La licencia de fixer no habilita a portar. Portar sin permiso es un pecado de la 7.ª Norma.</p>
+            </section>
+          </div>
+        </div>
+        <footer class="pie">Black Judge no responde por contratos firmados con licencias suspendidas o dadas de baja. Consultá antes de pagar el anticipo.</footer>`}
+      </div>`,
+    },
+
+    /* ------------------------------------------------------------------ 2 */
+    {
+      id: "audiencias",
+      nombre: "2 · Tablero de audiencias",
+      idea: "La pantalla del vestíbulo de una torre tribunal: salas, causas, minuto a minuto. Cada juicio menor tiene una barra de 11 minutos. Público para familiares, abogados y testigos citados.",
+      quien: "El sistema de la Torre Tribunal 9 del Nido. Nadie la escribe a mano: textos automáticos, cortos, en mayúsculas de chapa.",
+      mesa: "Muestra la escala de Black Judge sin explicarla: miles de sentencias por día, juicios de once minutos, rebeldías. Sirve si los jugadores van a declarar como testigos, buscan a alguien detenido o necesitan saber cuándo sale un juicio.",
+      secreto: "Con baja probabilidad (≈10 %) aparece una fila más: «SALA 0 · CAUSA SIN NÚMERO · IMPUTADO: OFICINA LIGHT HOUSE · EN ESPERA». No tiene hora. Si los jugadores preguntan en la torre, nadie conoce una Sala 0. El máster decide qué es (una auditoría pendiente, una denuncia de Black Knives por meterse en el 11). Se puede forzar con ?sala0.",
+      sinners: "Cada fila muestra la cuenta de pecados del imputado y quién lo lleva: el Abogado de su Norma (1–4), «LO BUSCA EL ALGUACIL» en cobre (5+) o «FISCAL» en rojo (8+). Los jugadores aprenden los umbrales mirando el tablero. /sinners/ es la planta alta: El Juez y el organigrama en líneas de cobre, los umbrales como contadores grandes, siete puertas con luz de estado y la agenda. La puerta de Kael está apagada.",
+      secretoSala: "En el organigrama, la caja del Mediador dice «Vacante». A veces se enciende (se podría forzar con ?mediador) un segundo con «EN FUNCIONES · VENTANILLA 13» y se apaga. La torre no tiene ventanilla 13. Es el rumor de los Callejones: alguien sigue cobrando por conmutar pecados.",
+      paleta: [["#103532", "chapa"], ["#efe7cf", "crema"], ["#8fb0a9", "tenue"], ["#d98a4a", "cobre"], ["#7fd9b9", "en curso"], ["#e2553f", "fiscal"]],
+      tipos: "Big Shoulders Display (salas, títulos, cifras), Overpass Mono (todo lo demás).",
+      html: (v) => v === "sinners" ? `<div class="p2">
+        <header class="cab">
+          <div><small>Black Judge · Torre Tribunal · Planta alta · ${SINNERS}</small><h1>Los Sinners</h1></div>
+          <div class="reloj"><b>14:37</b><span>DÍA 318 · AÑO 7</span></div>
+        </header>
+        <a class="ir-sala vista-link" data-v="inicio" href="./"><div><b>← Planta de audiencias</b><span>38 salas · juicios menores</span></div><em>VOLVER</em></a>
+        ${org()}
+        <h2 class="titulo-sec">La cuenta de pecados</h2>
+        <div class="contador umbrales">${UMB.map(([n, d, c]) => `<div class="${c}"><b>${n}</b><span>${d}</span></div>`).join("")}</div>
+        <div class="puertas">
+          ${A.map((a, i) => {
+            const est = [["esp", "CITACIÓN 12:40"], ["esp", "CITACIÓN 16:10"], ["rec", "RECESO"], ["esp", "EN ESPERA · 15:30"], ["curso", "EN AUDIENCIA"], ["", "SIN CAUSAS"], ["esp", "ORDEN AL ALGUACIL"]][i];
+            return a.vacia ? `<section class="puerta vacia"><span class="nro">${a.norma}</span><span class="sala-n">Abogado de la ${a.norma} Norma</span><h2>${a.n}</h2>
+              <p class="tenue">${a.ley}</p><p class="tenue">—</p><span class="luz">${est[1]}</span></section>`
+            : `<section class="puerta"><span class="nro">${a.norma}</span><span class="sala-n">Abogado de la ${a.norma} Norma</span><h2>${a.n}</h2>
+              <p>${a.ley}</p><p class="tenue">${a.linea}</p><span class="cuenta">Tomado con ${a.cuenta} pecados</span><span class="luz ${est[0]}">${est[1]}</span></section>`;
+          }).join("")}
+          <section class="puerta doct"><q>${DOCTRINA}</q><p>Cada Abogado fue un Pecador. El Juez lo tomó en vez de sentenciarlo.</p></section>
+        </div>
+        <div class="tabla agenda">
+          <div class="encab"><span>Hora</span><span class="c-causa">Firma</span><span>Causa</span><span style="text-align:right">Estado</span></div>
+          ${HOY.map(([h, j, c, d, e, et]) => `<div class="fila"><span class="sala" style="font-size:20px">${h}</span><span class="c-causa">${j}</span>
+              <div class="det"><b>${c}</b><span>${d}</span><i>${j}</i></div><span class="est ${e}">${et}</span></div>`).join("")}
+        </div>
+        <div class="corre"><span>${("SOLO LITIGA QUIEN FUE JUZGADO · LA PLANTA ALTA NO ADMITE PÚBLICO SIN CITACIÓN · LAS FLORES PARA LA 5.ª NORMA SE DEJAN EN PLANTA 0 · ").repeat(2)}</span></div>
+        <footer class="pie">Planta alta. Las órdenes de El Juez y de los Abogados no se apelan. Se publican impresas en ventanilla 6.</footer>
+      </div>` : `<div class="p2">
+        <header class="cab">
+          <div><small>Black Judge · Torre Tribunal 9 · Planta de audiencias</small><h1>Audiencias en curso</h1></div>
+          <div class="reloj"><b>14:37</b><span>DÍA 318 · AÑO 7</span></div>
+        </header>
+        <div class="contador">
+          <div><b>21.904</b><span>Sentencias hoy</span></div>
+          <div><b>11:00</b><span>Juicio menor</span></div>
+          <div><b>38</b><span>Salas abiertas</span></div>
+          <div class="solo-d"><b>6/7</b><span>Abogados con causa hoy</span></div>
+        </div>
+        <a class="ir-sala vista-link" data-v="sinners" href="${SINNERS}"><div><b>Los Sinners · planta alta</b><span>El Juez · Los Abogados · cuenta de pecados</span></div><em>${SINNERS}</em></a>
+        <div class="tabla">
+          <div class="encab"><span>Sala</span><span class="c-causa">Causa</span><span>Imputado · cargo</span><span class="c-hora">Hora</span><span style="text-align:right">Estado</span></div>
+          ${[
+            ["12", "2-0417-88", "Ivo Saldaña", "Portación sin permiso.", "14:30", "curso", "EN SALA", 64, "Nous, Abogado de la 7.ª · <span class=\"pec\">2 pecados</span>"],
+            ["07", "5-2203-14", "Mara Quintero (forjada)", "Conversión sin registro en Black Judge.", "14:26", "dict", "DICTADA · 2 AÑOS", 0, "Juez de turno · <span class=\"pec\">0 pecados</span>"],
+            ["—", "11-0089-02", "Desconocido «Tornillo»", "Constructos y armas sin registro. Sector 11.", "14:41", "esp", "LO BUSCA EL ALGUACIL", 0, "Nous, Abogado de la 7.ª · <span class=\"pec\">6 pecados</span>"],
+            ["03", "8-6610-73", "Oficina Fin de Mano", "Contrato roto entre el Sector 5 y el 8.", "14:44", "esp", "EN ESPERA", 0, "Varek, Abogado de la 3.ª · <span class=\"pec\">2 pecados</span>"],
+            ["15", "12-1180-45", "Tadeo Brun", "Evasión de condena.", "14:19", "reb", "FISCAL", 0, "Fiscal · <span class=\"pec\">8 pecados</span>"],
+            ["09", "4-0302-91", "Celia Ortúzar", "Luz encendida en ventana. Ordenanza 4-17.", "14:33", "curso", "EN SALA", 36, "Juez de turno · <span class=\"pec\">0 pecados</span>"],
+          ].map(([s, c, n, cargo, h, e, et, pct, abg]) => `<div class="fila">
+              <span class="sala">${s}</span><span class="c-causa">${c}</span>
+              <div class="det"><b>${n}</b><span>${cargo}</span><span class="abg">${abg}</span><i>Causa ${c} · ${h}</i>${pct ? `<div class="barra11"><span style="width:${pct}%"></span></div>` : ""}</div>
+              <span class="c-hora">${h}</span><span class="est ${e}">${et}</span></div>`).join("")}
+          ${SALA0 ? `<div class="fila"><span class="sala">0</span><span class="c-causa">—</span><div class="det"><b>Oficina Light House</b><span>Sin cargo publicado.</span><i>Causa sin número</i></div><span class="c-hora">—</span><span class="est esp">EN ESPERA</span></div>` : ""}
+        </div>
+        <div class="bajo">
+          <section><h2>Testigos citados</h2>
+            <p>Presentarse en planta 2 con la citación y documento. El testigo que no llega en 4 minutos se registra como ausente. Faltar a una citación suma un pecado.</p>
+            <ul><li><b>S.21</b><span>Testigo 11-0089-02/T1 · llamada final</span></li><li><b>P.A</b><span>Representante de oficina citado por la 3.ª</span></li></ul>
+          </section>
+          <section><h2>Familiares</h2>
+            <p>Las sentencias se retiran en ventanilla 6, impresas. No se informa por teléfono. Visitas a detenidos: martes y viernes, con turno del Registro.</p>
+          </section>
+          <section><h2>Planta</h2>
+            <ul><li><b>P.0</b><span>Ingreso, control y depósito de armas</span></li><li><b>P.1</b><span>Salas 01–20</span></li><li><b>P.2</b><span>Salas 21–38 · testigos</span></li><li><b>P.A</b><span>Los Abogados · solo con citación</span></li></ul>
+          </section>
+        </div>
+        <div class="corre"><span>${("RÉCORD DEL TRIMESTRE: 2.000.000 DE CAUSAS RESUELTAS · EL DEPÓSITO DE ARMAS DE PLANTA 0 NO GUARDA MUNICIÓN · CADA NORMA ROTA ES UN PECADO · CON 5 PECADOS TE BUSCA EL ALGUACIL · ").repeat(2)}</span></div>
+        <footer class="pie">Tablero informativo. El estado oficial de cada causa es el que figura en la sentencia impresa.</footer>
+      </div>`,
+    },
+
+    /* ------------------------------------------------------------------ 3 */
+    {
+      id: "requisitorias",
+      nombre: "3 · Boletín de Requisitorias",
+      idea: "Pliego semanal que Black Judge pega en estaciones, andenes del WARP Train y oficinas de fixers de todos los sectores. Prófugos, recompensas en ahn, cómo denunciar. Es la versión web del papel.",
+      quien: "Black Judge, sección de Prófugos. Redacción de edicto: fichas con señas, cargos y recompensa; nunca adjetivos.",
+      mesa: "Fuente de contratos secundarios y de rumores: los jugadores pueden cobrar una recompensa o reconocer a alguien que vieron. Una de las fichas apunta al contrato actual (constructos y armas sin registro en el Sector 11) y le da a la mesa una vía legal para enfrentar a Sangre de Silicio.",
+      secreto: "La ficha de «Tornillo» lista sus señas; en la versión impresa que los jugadores levantan de un andén, alguien escribió a mano en el margen «antenas −1» (el mercado viejo de las antenas, nivel −1, donde está el taller). En la web, la misma ficha tiene una línea más solo si se abre con el número de causa como código: «Última denuncia: puerta de carga, tres golpes». Ninguna de las dos cosas está en el texto público.",
+      sinners: "Cada requisitoria dice la Norma, la cuenta de pecados, qué Abogado firmó y quién caza: con 5 o más, el Alguacil; con 8 o más, el Fiscal. Tornillo: 7.ª, firma Nous, 6 pecados, lo busca el Alguacil. El aviso dice que cobrar rompiendo una Norma suma un pecado, así que la recompensa tienta a ensuciar la cuenta. /sinners/ es una edición especial: doctrina de titular, organigrama en tinta, umbrales, los siete como fichas con silueta y la cuenta con la que los tomaron. La de Kael va en blanco.",
+      secretoSala: "En la edición impresa, el organigrama tiene una octava caja bajo Los Abogados, sin nombre y sin Norma, con la leyenda «reservado». En la web no está. Insinúa que El Juez puede volver a tomar a alguien. El máster puede poner ahí, a mano, el nombre del jugador con la cuenta más alta.",
+      paleta: [["#f0d5c4", "salmón"], ["#e7c3ad", "salmón oscuro"], ["#1d1714", "tinta"], ["#d1361b", "bermellón"], ["#26407a", "sello azul"]],
+      tipos: "Anton (mancheta, nombres, recompensas), Newsreader (texto de edicto), Courier Prime (señas, causas, números).",
+      html: (v) => v === "sinners" ? `<div class="p3">
+        <div class="tope"><span>Edición especial · día 318 · año 7 d.F.</span><a class="a-sala vista-link" data-v="inicio" href="./">← Requisitorias de la semana</a></div>
+        <header class="mancheta">
+          <div><span class="nro">BLACK JUDGE · ${SINNERS}</span><h1>Los Sinners</h1></div>
+          <div class="der"><p>El Juez, Los Abogados y quién caza a quién.</p></div>
+        </header>
+        <section class="doctrina"><q>${DOCTRINA}</q><p>${DOCTRINA_TXT}</p></section>
+        ${org()}
+        <div class="grilla">
+          ${A.map((a) => a.vacia ? `<article class="req vacia">
+            <div class="foto">${silueta(false)}<span>${a.norma} NORMA</span></div>
+            <div><h2>${a.n}</h2><p class="alias">Abogado de la ${a.norma} Norma</p>
+              <p style="font-size:14px">${a.ley}</p>
+              <dl><dt>Pecado</dt><dd>—</dd><dt>Causas</dt><dd>—</dd></dl></div>
+          </article>` : `<article class="req">
+            <div class="foto">${silueta(a.n.length % 2 === 0)}<span>${a.norma} NORMA</span></div>
+            <div><h2>${a.n}</h2><p class="alias">Abogado de la ${a.norma} Norma</p>
+              <p style="font-size:14px">${a.ley}</p>
+              <dl><dt>Pecado</dt><dd>${a.pecado}</dd></dl>
+              <span class="cuenta">Tomado con ${a.cuenta} pecados</span>
+              <p class="lin" style="font-size:13.5px;margin-top:6px">${a.linea}</p></div>
+          </article>`).join("")}
+          <article class="req dichobox"><div><span class="nro-d">En los Callejones se dice</span><p class="dicho">«Te tocó un Sinner.»</p><p>Una mala suerte sin vuelta. «Te tomó El Juez» no se sabe si es peor.</p></div></article>
+        </div>
+        <section class="columna">
+          <div><h3>La cuenta de pecados</h3>
+            <table class="umb">${UMB.map(([n, d]) => `<tr><td>${n}</td><td>${d}</td></tr>`).join("")}</table></div>
+          <div><h3>Causas del día</h3>
+            <ul>${HOY.map(([h, j, c, , , et]) => `<li><b>${h}</b> · ${j} · ${c}: ${et.toLowerCase()}.</li>`).join("")}</ul></div>
+          <div><h3>Comparecer</h3>
+            <p>Los Abogados no reciben público sin citación. La citación llega impresa a la oficina o al domicilio registrado. Faltar suma un pecado.</p></div>
+        </section>
+        <footer class="pie">Edición especial. No reemplaza al pliego del lunes. Black Judge · La seguridad y el orden, a su servicio.</footer>
+      </div>` : `<div class="p3">
+        <div class="tope"><span>Edición 318 · año 7 d.F.</span><span>Se pega en los 12 sectores · <a class="a-sala vista-link" data-v="sinners" href="${SINNERS}">Los Sinners: ${SINNERS}</a></span></div>
+        <header class="mancheta">
+          <div><span class="nro">BLACK JUDGE · SECCIÓN PRÓFUGOS</span><h1>Requisitorias</h1></div>
+          <div class="der"><p>Toda persona que tenga noticia del paradero de estas personas debe informarlo.</p></div>
+        </header>
+        <p class="aviso">Las recompensas se pagan en la oficina del Registro de cualquier sector, contra entrega o contra datos que lleven a la captura. <b>Quien rompe una Norma para cobrarla suma un pecado.</b></p>
+        <div class="grilla">
+          <article class="req grande">
+            <div class="foto">${silueta(true)}<span>CAUSA 11-0089-02 · SIN FOTO DE FRENTE</span></div>
+            <div>
+              <h2>«Tornillo»</h2>
+              <p class="alias">Nombre real sin registrar. Artífice.</p>
+              <p>Fabrica y repara constructos sin registro de Black Judge. Se lo vincula con un grupo llegado del Sector 9 y con armas de fuego sin licencia.</p>
+              <dl><dt>Señas</dt><dd>1,70 m. Antebrazo izquierdo de metal, sin piel sintética. Quemaduras de soldadura en el cuello.</dd>
+                <dt>Visto</dt><dd>Sector 11, zona del Canal. Hace 9 días.</dd>
+                <dt>Cargo</dt><dd>7.ª Norma. Constructos y armas sin registro. 6 pecados.</dd></dl>
+              <span class="premio">1.800.000 ahn<small>CON VIDA</small></span>
+              <span class="firma">Firma: Nous, Abogado de la 7.ª Norma</span><span class="caza">Lo busca el Alguacil</span>
+            </div>
+          </article>
+          <article class="req">
+            <div class="foto">${silueta(false)}<span>2-5530-17</span></div>
+            <div><h2>Nadia Ferro</h2><p class="alias">«La Contadora»</p>
+              <dl><dt>Cargo</dt><dd>3.ª Norma. Licencias de fixer falsas para contratos entre sectores (31 placas). 5 pecados.</dd><dt>Visto</dt><dd>Sector 8, casino Doble As.</dd></dl>
+              <span class="premio">900.000 ahn</span><span class="firma">Firma: Varek Ankonam, Abogado de la 3.ª</span><span class="caza">La busca el Alguacil</span></div>
+          </article>
+          <article class="req">
+            <div class="foto">${silueta(false)}<span>2-0071-90</span></div>
+            <div><h2>Hugo Lerner</h2><p class="alias">Prófugo del Sector 2</p>
+              <dl><dt>Cargo</dt><dd>Evasión de prisión de máxima seguridad, Sector 2. 9 pecados.</dd><dt>Visto</dt><dd>Ruta 9, rumbo al Sector 12.</dd></dl>
+              <span class="premio">350.000 ahn</span><span class="firma">Lo pide el Fiscal</span><span class="caza">Va el Fiscal en persona</span></div>
+          </article>
+          <article class="req">
+            <div class="foto">${silueta(true)}<span>10-4418-03</span></div>
+            <div><h2>Oficina Lámpara Fría</h2><p class="alias">3 fixers, licencias suspendidas</p>
+              <dl><dt>Cargo</dt><dd>7.ª Norma. Portación sin permiso, disparos en zona habitada. 5 pecados c/u.</dd><dt>Visto</dt><dd>Sector 10, frontera con el 12.</dd></dl>
+              <span class="premio">600.000 ahn<small>C/U</small></span><span class="firma">Firma: Nous, Abogado de la 7.ª</span><span class="caza">Los busca el Alguacil</span></div>
+          </article>
+          <article class="req">
+            <div class="foto">${silueta(false)}<span>12-1180-45</span></div>
+            <div><h2>Tadeo Brun</h2><p class="alias">Capturado</p>
+              <dl><dt>Cargo</dt><dd>Evasión de condena. 8 pecados.</dd></dl>
+              <span class="sello-cap">CAPTURADO · OFICINA LOCAL DEL S12</span></div>
+          </article>
+        </div>
+        <section class="columna">
+          <div><h3>Cómo denunciar</h3>
+            <p>En persona, en cualquier oficina del Registro. Por línea, las 24 horas. Se pide número de causa, lugar y hora del avistaje.</p>
+            <div class="linea">LÍNEA 2-000-2</div></div>
+          <div><h3>Para fixers</h3>
+            <ul><li>La captura cuenta como contrato cerrado en tu historial.</li><li>Entregá al prófugo con vida. Muerto, la recompensa baja a la mitad.</li><li>Con 5 pecados el prófugo es del Alguacil; con 8, del Fiscal. Cobrás igual si llegás antes.</li></ul></div>
+          <div><h3>Quién firma</h3>
+            <p>Cada requisitoria la firma el Abogado de la Norma rota. Arriba de los siete está El Juez. Lo que firman no se apela.</p>
+            <p><a class="a-sala vista-link" data-v="sinners" href="${SINNERS}">Los Sinners: ${SINNERS} →</a></p></div>
+        </section>
+        <footer class="pie">Retirar o tapar este pliego antes del lunes es una falta. Black Judge · La seguridad y el orden, a su servicio.</footer>
+      </div>`,
+    },
+  ];
+
+  /* ---------- controles ---------- */
+  const $ = (s) => document.querySelector(s);
+  const qs = new URLSearchParams(location.search);
+  var SALA0 = qs.has("sala0") || Math.random() < 0.1;
+  let actual = 0, ancho = "auto", vista = qs.get("v") === "sinners" ? "sinners" : "inicio";
+  const elegir = (id) => Math.max(0, P.findIndex((p) => p.id === id));
+  try { actual = elegir(qs.get("p") || location.hash.slice(1)); ancho = localStorage.getItem("bj-prop-ancho") || "auto"; } catch (e) {}
+  if (qs.get("ancho")) ancho = qs.get("ancho");
+  $("#estilos").innerHTML = P.map((p, i) => `<button type="button" data-i="${i}">${p.nombre}</button>`).join("");
+
+  function url() {
+    const u = new URLSearchParams(location.search);
+    u.set("p", P[actual].id);
+    if (vista === "sinners") u.set("v", "sinners"); else u.delete("v");
+    history.replaceState(null, "", "?" + u.toString());
+  }
+  function pintar() {
+    const p = P[actual];
+    $("#ficha").innerHTML = `<div><h2>${p.nombre}</h2><p>${p.idea}</p>
+        <dl><dt>Quién la escribe</dt><dd>${p.quien}</dd><dt>Qué le aporta a la mesa</dt><dd>${p.mesa}</dd></dl></div>
+      <dl><dt>Cuenta de pecados y Sinners</dt><dd>${p.sinners}</dd><dt>Secreto posible</dt><dd class="secreto">${p.secreto}</dd><dt>Secreto del organigrama</dt><dd class="secreto">${p.secretoSala}</dd></dl>
+      <dl><dt>Paleta</dt><dd><div class="muestras">${p.paleta.map(([c, n]) => `<span><i style="background:${c}"></i>${c} ${n}</span>`).join("")}</div></dd><dt>Tipografías</dt><dd>${p.tipos}</dd></dl>`;
+    $("#marco").innerHTML = p.html(vista);
+    document.querySelectorAll("#estilos button").forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.i === actual)));
+    document.querySelectorAll("#vistas button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.v === vista)));
+    document.querySelectorAll("#anchos button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.ancho === ancho)));
+    const m = $("#marco");
+    m.dataset.ancho = ancho;
+    m.style.setProperty("--ancho", ancho === "auto" ? "100%" : ancho + "px");
+    $("#medida").textContent = (vista === "sinners" ? "/sinners/ · " : "Inicio · ") + (ancho === "auto" ? "ancho de esta ventana" : `${ancho} px · ${{ 390: "teléfono", 820: "tablet", 1280: "desktop" }[ancho]}`);
+  }
+  $("#estilos").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; actual = +b.dataset.i; url(); pintar(); });
+  $("#vistas").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; vista = b.dataset.v; url(); pintar(); });
+  $("#marco").addEventListener("click", (e) => { const a = e.target.closest("[data-v]"); if (!a) return; e.preventDefault(); vista = a.dataset.v; url(); pintar(); window.scrollTo(0, 0); });
+  $("#anchos").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; ancho = b.dataset.ancho; try { localStorage.setItem("bj-prop-ancho", ancho); } catch (e) {} pintar(); });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowRight") { actual = (actual + 1) % P.length; url(); pintar(); }
+    if (e.key === "ArrowLeft") { actual = (actual + P.length - 1) % P.length; url(); pintar(); }
+  });
+  pintar();
+})();
+</script>
+</body>
+</html>

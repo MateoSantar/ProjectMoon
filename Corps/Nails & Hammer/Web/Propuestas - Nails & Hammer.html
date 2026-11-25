@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nails &amp; Hammer · Propuestas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@400;600&family=Pirata+One&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap">
+<style>
+/* ======================================================================
+   Herramienta de comparación (neutral)
+   ====================================================================== */
+:root {
+  --ui-bg: #1b1d1f; --ui-panel: #232629; --ui-borde: #34383c; --ui-fg: #e6e8ea; --ui-tenue: #9aa1a7; --ui-acento: #9fc4e8;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--ui-bg); color: var(--ui-fg); font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; overflow-x: hidden; }
+.barra {
+  position: sticky; top: 0; z-index: 50; background: rgba(27,29,31,.96); backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--ui-borde);
+  padding: 10px max(16px, env(safe-area-inset-right, 0px)) 10px max(16px, env(safe-area-inset-left, 0px));
+  display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center;
+}
+.barra h1 { font-size: 15px; margin: 0; font-weight: 650; letter-spacing: .02em; }
+.barra h1 small { color: var(--ui-tenue); font-weight: 400; }
+.grupo { display: flex; gap: 4px; flex-wrap: wrap; }
+.grupo button {
+  font: inherit; color: var(--ui-tenue); background: var(--ui-panel); border: 1px solid var(--ui-borde);
+  padding: 7px 11px; border-radius: 8px; cursor: pointer;
+}
+.grupo button[aria-pressed="true"] { color: #1b1d1f; background: var(--ui-acento); border-color: var(--ui-acento); font-weight: 650; }
+.grupo button:focus-visible { outline: 2px solid var(--ui-acento); outline-offset: 2px; }
+.ficha {
+  padding: 16px max(16px, env(safe-area-inset-right, 0px)) 6px max(16px, env(safe-area-inset-left, 0px));
+  display: grid; gap: 10px 28px; grid-template-columns: minmax(0, 1fr); max-width: 1320px; margin: 0 auto;
+}
+@media (min-width: 900px) { .ficha { grid-template-columns: 1.1fr 1fr 1fr; } }
+.ficha h2 { margin: 0; font-size: 22px; }
+.ficha p { margin: 4px 0 0; color: var(--ui-tenue); }
+.ficha dl { margin: 0; display: grid; gap: 4px; min-width: 0; }
+.ficha dt { font-size: 11px; text-transform: uppercase; letter-spacing: .12em; color: var(--ui-acento); margin-top: 6px; }
+.ficha dd { margin: 0; }
+.ficha .secreto { border-left: 3px solid #c0503a; padding-left: 10px; }
+.muestras { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
+.muestras span { display: inline-flex; align-items: center; gap: 6px; font: 12px/1 ui-monospace, Consolas, monospace; color: var(--ui-tenue); }
+.muestras i { width: 18px; height: 18px; border-radius: 3px; border: 1px solid #0006; display: inline-block; }
+.escenario { padding: 16px 0 60px; overflow-x: auto; }
+.marco {
+  container: m / inline-size;
+  margin: 0 auto; width: var(--ancho, 100%); max-width: none;
+  box-shadow: 0 0 0 1px var(--ui-borde), 0 20px 60px rgba(0,0,0,.5);
+  overflow: hidden; transition: width .35s ease;
+}
+.marco[data-ancho="390"] { border-radius: 26px; }
+.medida { text-align: center; color: var(--ui-tenue); font-size: 12px; margin-bottom: 8px; }
+.marco p, .marco h1, .marco h2, .marco h3, .marco h4 { overflow-wrap: anywhere; }
+
+/* ======================================================================
+   1 · VENTANILLA DEL REGISTRO DE PUREZA — portal estatal de trámites
+   Capa: cemento claro, tinta azul de formulario, naranja de seguridad industrial.
+   ====================================================================== */
+.p1 {
+  --cemento: #e4e1d9; --hoja: #f4f2ec; --tinta: #1c2733; --gris: #66707a; --linea: #b9b6ad;
+  --senal: #d9541e; --sello: #b3261e; --ok: #2f6b3f;
+  --tit: "Barlow Condensed", "Arial Narrow", sans-serif; --txt: "Barlow", system-ui, sans-serif; --num: "IBM Plex Mono", Consolas, monospace;
+  background: var(--cemento); color: var(--tinta); font: 15px/1.5 var(--txt);
+}
+.p1 .franja { background: var(--tinta); color: var(--hoja); font: 600 12px/1 var(--txt); letter-spacing: .06em; padding: 7px 16px; display: flex; gap: 14px; flex-wrap: wrap; justify-content: space-between; }
+.p1 .franja b { color: var(--senal); }
+.p1 .cab { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 12px; align-items: center; padding: 16px; border-bottom: 4px solid var(--tinta); background: var(--hoja); }
+.p1 .cab img { width: 56px; height: 56px; filter: grayscale(1) contrast(1.3); mix-blend-mode: multiply; }
+.p1 .cab small { font: 600 11px/1.2 var(--txt); letter-spacing: .14em; text-transform: uppercase; color: var(--gris); }
+.p1 .cab h1 { font: 800 clamp(26px, 6.4cqi, 46px)/.95 var(--tit); text-transform: uppercase; margin: 2px 0 0; letter-spacing: .01em; }
+.p1 .nav { display: flex; overflow-x: auto; gap: 0; background: var(--hoja); border-bottom: 1px solid var(--linea); scrollbar-width: none; }
+.p1 .nav a { flex: none; padding: 10px 14px; font: 600 14px/1 var(--tit); text-transform: uppercase; letter-spacing: .06em; color: var(--gris); text-decoration: none; border-bottom: 3px solid transparent; }
+.p1 .nav a.on { color: var(--tinta); border-color: var(--senal); }
+.p1 .cuerpo { display: grid; gap: 18px; padding: 18px 16px 30px; grid-template-columns: minmax(0, 1fr); }
+.p1 .paso { font: 600 11px/1 var(--num); color: var(--senal); letter-spacing: .1em; }
+.p1 h2 { font: 700 28px/1 var(--tit); text-transform: uppercase; margin: 4px 0 10px; }
+.p1 h3 { font: 700 18px/1.1 var(--tit); text-transform: uppercase; letter-spacing: .04em; margin: 0 0 8px; }
+.p1 .form { background: var(--hoja); border: 1px solid var(--linea); border-top: 6px solid var(--tinta); padding: 16px; }
+.p1 label { display: block; font: 600 12px/1.2 var(--txt); letter-spacing: .08em; text-transform: uppercase; color: var(--gris); margin-bottom: 6px; }
+.p1 .campo { display: grid; grid-template-columns: minmax(0, 1fr) auto; border: 2px solid var(--tinta); }
+.p1 .campo span { font: 600 18px/1 var(--num); padding: 12px; background: #fff; letter-spacing: .06em; overflow: hidden; white-space: nowrap; }
+.p1 .campo button { font: 700 15px/1 var(--tit); text-transform: uppercase; letter-spacing: .08em; background: var(--senal); color: #fff; border: 0; padding: 0 16px; }
+.p1 .ayuda { font-size: 13px; color: var(--gris); margin: 8px 0 0; }
+.p1 .resultado { margin-top: 16px; border: 2px solid var(--tinta); background: #fff; position: relative; }
+.p1 .resultado .r-cab { background: var(--ok); color: #fff; font: 700 15px/1 var(--tit); letter-spacing: .1em; text-transform: uppercase; padding: 8px 12px; }
+.p1 .resultado dl { margin: 0; display: grid; grid-template-columns: minmax(0, auto) minmax(0, 1fr); }
+.p1 .resultado dt, .p1 .resultado dd { margin: 0; padding: 7px 12px; border-bottom: 1px solid #e3e0d8; font-size: 14px; }
+.p1 .resultado dt { color: var(--gris); font-weight: 600; }
+.p1 .resultado dd { font-family: var(--num); font-size: 13px; }
+.p1 .sello { position: absolute; right: 10px; bottom: 10px; transform: rotate(-9deg); border: 3px double var(--sello); color: var(--sello); font: 800 15px/1 var(--tit); letter-spacing: .1em; padding: 6px 8px; text-transform: uppercase; opacity: .82; background: #fff8; }
+.p1 .lado { display: grid; gap: 18px; align-content: start; }
+.p1 .bloque { background: var(--hoja); border: 1px solid var(--linea); padding: 14px; }
+.p1 table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.p1 th { text-align: left; font: 600 11px/1 var(--txt); letter-spacing: .1em; text-transform: uppercase; color: var(--gris); padding: 0 6px 6px 0; border-bottom: 2px solid var(--tinta); }
+.p1 td { padding: 7px 6px 7px 0; border-bottom: 1px solid var(--linea); vertical-align: top; }
+.p1 td.n { font-family: var(--num); font-size: 13px; white-space: nowrap; }
+.p1 .lleno { color: var(--sello); font-weight: 600; }
+.p1 .aviso { display: grid; grid-template-columns: 6px minmax(0, 1fr); gap: 10px; margin-bottom: 12px; }
+.p1 .aviso::before { content: ""; background: var(--senal); }
+.p1 .aviso p { margin: 0; font-size: 14px; }
+.p1 .aviso time { font: 600 11px/1 var(--num); color: var(--gris); display: block; margin-bottom: 3px; }
+.p1 .req { margin: 0; padding-left: 0; list-style: none; counter-reset: r; }
+.p1 .req li { counter-increment: r; display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 8px; padding: 6px 0; border-bottom: 1px solid var(--linea); font-size: 14px; }
+.p1 .req li::before { content: counter(r, decimal-leading-zero); font: 600 12px/1.6 var(--num); color: var(--senal); }
+.p1 .pie { background: var(--tinta); color: #b8c0c8; font-size: 12px; padding: 14px 16px; display: flex; flex-wrap: wrap; gap: 6px 18px; justify-content: space-between; }
+@container m (min-width: 700px) {
+  .p1 .cab { padding: 20px 28px; grid-template-columns: 72px minmax(0, 1fr); }
+  .p1 .cab img { width: 72px; height: 72px; }
+  .p1 .franja, .p1 .pie { padding-inline: 28px; }
+  .p1 .nav { padding-inline: 14px; }
+  .p1 .cuerpo { padding: 24px 28px 36px; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 24px; }
+}
+@container m (min-width: 1100px) {
+  .p1 .cuerpo { grid-template-columns: 220px minmax(0, 1.4fr) minmax(0, 1fr); }
+  .p1 .rail { display: block !important; }
+}
+.p1 .rail { display: none; border-right: 1px solid var(--linea); padding-right: 18px; }
+.p1 .rail ol { margin: 0; padding: 0; list-style: none; }
+.p1 .rail li { padding: 10px 0; border-bottom: 1px solid var(--linea); font: 600 15px/1.2 var(--tit); text-transform: uppercase; letter-spacing: .04em; color: var(--gris); }
+.p1 .rail li b { display: block; font: 600 11px/1 var(--num); color: var(--senal); margin-bottom: 4px; }
+.p1 .rail li.on { color: var(--tinta); }
+
+/* ======================================================================
+   2 · EL YUNQUE — hoja semanal de la Catedral del Clavo
+   Capa: papel de imprenta crudo, tinta negra y minio. Columna de misal.
+   ====================================================================== */
+.p2 {
+  --papel: #ece4d2; --papel2: #e3d9c3; --tinta: #221d19; --minio: #b4321c; --tenue: #6b6155;
+  --gotica: "Pirata One", "Old English Text MT", serif; --txt: "Libre Caslon Text", Georgia, serif;
+  background: var(--papel); color: var(--tinta); font: 16px/1.55 var(--txt);
+  background-image: radial-gradient(rgba(60,40,20,.06) 1px, transparent 1.4px), linear-gradient(90deg, rgba(0,0,0,.025), transparent 30%, transparent 70%, rgba(0,0,0,.04));
+  background-size: 5px 5px, 100% 100%;
+  padding: 18px 18px 34px;
+}
+.p2 .cab { display: grid; grid-template-columns: minmax(0, 1fr); border-bottom: 3px solid var(--tinta); padding-bottom: 6px; }
+.p2 .cab .arriba { display: flex; justify-content: space-between; gap: 10px; font: 400 12px/1.3 var(--txt); letter-spacing: .12em; text-transform: uppercase; border-bottom: 1px solid var(--tinta); padding-bottom: 6px; flex-wrap: wrap; }
+.p2 .nombre { font: 400 clamp(64px, 20cqi, 190px)/.82 var(--gotica); margin: 8px 0 0; letter-spacing: -.01em; }
+.p2 .nombre em { font-style: normal; color: var(--minio); }
+.p2 .sub { font-style: italic; margin: 6px 0 0; font-size: 15px; }
+.p2 .regla2 { border-top: 1px solid var(--tinta); margin-top: 3px; }
+.p2 .grilla { display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px; margin-top: 18px; }
+.p2 h2 { font: 400 40px/1 var(--gotica); margin: 0 0 6px; }
+.p2 h3 { font: 700 13px/1.2 var(--txt); letter-spacing: .18em; text-transform: uppercase; margin: 0 0 10px; color: var(--minio); border-bottom: 1px solid var(--minio); padding-bottom: 5px; }
+.p2 .sermon p { margin: 0 0 10px; text-align: left; hyphens: auto; }
+@container m (min-width: 700px) { .p2 .sermon p { text-align: justify; } }
+.p2 .sermon p:first-of-type::first-letter { font: 400 4.2em/.8 var(--gotica); float: left; margin: 4px 8px 0 0; color: var(--minio); }
+.p2 .firma { font-style: italic; text-align: right; }
+.p2 .orden { margin: 0; padding: 0; list-style: none; }
+.p2 .orden li { display: grid; grid-template-columns: 54px minmax(0, 1fr); gap: 8px; padding: 6px 0; border-bottom: 1px dotted var(--tenue); }
+.p2 .orden li span { font: 700 14px/1.5 var(--txt); color: var(--minio); }
+.p2 .orden li small { display: block; color: var(--tenue); font-style: italic; font-size: 13px; }
+.p2 .golpes { border: 3px solid var(--tinta); padding: 12px; text-align: left; background: var(--papel2); }
+.p2 .golpes .num { font: 400 72px/.9 var(--gotica); color: var(--minio); }
+.p2 .golpes p { margin: 4px 0 0; font-size: 14px; }
+.p2 .marcas { display: flex; flex-wrap: wrap; gap: 3px; margin-top: 8px; }
+.p2 .marcas i { width: 3px; height: 16px; background: var(--tinta); }
+.p2 .marcas i:nth-child(5n) { background: var(--minio); }
+.p2 .fe li { margin-bottom: 8px; }
+.p2 .fe { padding-left: 18px; margin: 0; }
+.p2 .fe li::marker { content: "✚ "; color: var(--minio); font-size: 12px; }
+.p2 .avisos p { margin: 0 0 10px; font-size: 15px; padding-left: 12px; border-left: 2px solid var(--tinta); }
+.p2 .avisos p b { font-variant: small-caps; letter-spacing: .04em; }
+.p2 .lema { margin-top: 26px; border-top: 3px solid var(--tinta); padding-top: 10px; display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 12px; align-items: center; font-style: italic; font-size: 14px; }
+.p2 .lema svg { width: 40px; height: 40px; }
+@container m (min-width: 700px) {
+  .p2 { padding: 26px 34px 40px; }
+  .p2 .grilla { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); column-gap: 30px; }
+  .p2 .sermon { grid-row: span 2; border-right: 1px solid var(--tinta); padding-right: 30px; }
+}
+@container m (min-width: 1100px) {
+  .p2 { padding: 34px 60px 48px; }
+  .p2 .grilla { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr) minmax(0, 1fr); }
+  .p2 .sermon { grid-row: span 2; }
+  .p2 .avisos { grid-column: 2 / span 2; }
+  .p2 .cab { grid-template-columns: minmax(0, 1fr) 260px; column-gap: 30px; align-items: end; }
+  .p2 .cab .arriba { grid-column: 1 / -1; }
+  .p2 .cab .golpes { grid-row: 2 / span 2; grid-column: 2; margin-bottom: 8px; }
+}
+.p2 .cab .golpes { display: none; }
+@container m (min-width: 1100px) { .p2 .cab .golpes { display: block; } .p2 .grilla .golpes { display: none; } }
+
+/* ======================================================================
+   3 · MARTILLO — terminal de mano del inspector, Puesto de Control de Hierro
+   Capa: acero oscuro, tiza, verde de alta visibilidad; rojo solo para DERIVAR.
+   ====================================================================== */
+.p3 {
+  --acero: #1d2226; --panel: #283036; --panel2: #313a41; --borde: #45505a; --tiza: #e9ece4; --tenue: #93a0a8;
+  --vis: #c8ef3a; --purga: #e0402e; --azulado: #7fb2d6;
+  --tit: "Chakra Petch", "Arial Narrow", sans-serif; --mono: "JetBrains Mono", Consolas, monospace;
+  background: var(--acero); color: var(--tiza); font: 14px/1.45 var(--mono);
+  background-image: repeating-linear-gradient(135deg, rgba(255,255,255,.018) 0 2px, transparent 2px 7px);
+}
+.p3 .estado { display: flex; justify-content: space-between; gap: 10px; padding: 6px 14px; font-size: 11px; color: var(--tenue); background: #14181b; flex-wrap: wrap; }
+.p3 .estado b { color: var(--vis); font-weight: 600; }
+.p3 .cab { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 12px 14px; border-bottom: 2px solid var(--vis); }
+.p3 .logo { width: 34px; height: 34px; background: var(--vis); color: var(--acero); display: grid; place-items: center; clip-path: polygon(0 0, 100% 0, 100% 70%, 70% 100%, 0 100%); }
+.p3 .logo svg { width: 22px; height: 22px; }
+.p3 .cab h1 { font: 700 20px/1 var(--tit); letter-spacing: .14em; margin: 0; }
+.p3 .cab small { display: block; font: 500 11px/1.2 var(--mono); color: var(--tenue); letter-spacing: 0; margin-top: 3px; }
+.p3 .turno { font: 600 12px/1.2 var(--mono); text-align: right; color: var(--tenue); }
+.p3 .turno b { display: block; color: var(--tiza); font-size: 16px; }
+.p3 .app { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; padding: 14px; }
+.p3 .t { font: 600 12px/1 var(--tit); letter-spacing: .18em; text-transform: uppercase; color: var(--tenue); margin: 0 0 8px; display: flex; justify-content: space-between; gap: 8px; }
+.p3 .t b { color: var(--vis); }
+.p3 .cola { display: grid; gap: 6px; }
+.p3 .viajero { display: grid; grid-template-columns: 40px minmax(0, 1fr) auto; gap: 8px; align-items: center; background: var(--panel); padding: 8px 10px; border-left: 4px solid var(--borde); }
+.p3 .viajero.sel { border-left-color: var(--vis); background: var(--panel2); }
+.p3 .viajero .pos { font: 700 18px/1 var(--tit); color: var(--tenue); }
+.p3 .viajero .nom { font-size: 13px; }
+.p3 .viajero .nom small { display: block; color: var(--tenue); font-size: 11px; }
+.p3 .chip { font: 700 10px/1 var(--mono); letter-spacing: .08em; padding: 4px 6px; border: 1px solid currentColor; text-transform: uppercase; white-space: nowrap; }
+.p3 .chip.ok { color: var(--vis); } .p3 .chip.rev { color: var(--azulado); } .p3 .chip.der { color: var(--purga); } .p3 .chip.esp { color: var(--tenue); }
+.p3 .ficha-v { background: var(--panel); border: 1px solid var(--borde); }
+.p3 .ficha-v .top { display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 12px; padding: 12px; border-bottom: 1px solid var(--borde); }
+.p3 .silueta { width: 74px; height: 92px; background: #11151a; border: 1px solid var(--borde); }
+.p3 .ficha-v h2 { font: 700 22px/1.05 var(--tit); margin: 0 0 4px; letter-spacing: .02em; }
+.p3 .ficha-v .dato { font-size: 12px; color: var(--tenue); margin: 0; }
+.p3 .ficha-v .dato b { color: var(--tiza); font-weight: 600; }
+.p3 .prueba { list-style: none; margin: 0; padding: 4px 12px 8px; }
+.p3 .prueba li { display: grid; grid-template-columns: 22px minmax(0, 1fr) auto; gap: 8px; padding: 8px 0; border-bottom: 1px dashed var(--borde); align-items: start; font-size: 13px; }
+.p3 .prueba li:last-child { border-bottom: 0; }
+.p3 .caja { width: 16px; height: 16px; border: 2px solid var(--tenue); margin-top: 2px; display: grid; place-items: center; font-size: 11px; line-height: 1; }
+.p3 .hecho .caja { background: var(--vis); border-color: var(--vis); color: var(--acero); font-weight: 700; }
+.p3 .prueba small { color: var(--tenue); display: block; font-size: 11px; }
+.p3 .prueba .v { font-size: 11px; color: var(--tenue); white-space: nowrap; }
+.p3 .prueba .alerta .v { color: var(--azulado); }
+.p3 .botones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--borde); }
+.p3 .botones button { font: 700 15px/1 var(--tit); letter-spacing: .12em; padding: 16px 4px; border: 0; background: var(--panel2); color: var(--tiza); border-right: 1px solid var(--borde); }
+.p3 .botones .apto { background: var(--vis); color: var(--acero); }
+.p3 .botones .der { color: var(--purga); border-right: 0; }
+.p3 .bitacora { background: #171b1f; border: 1px solid var(--borde); padding: 10px 12px; }
+.p3 .bitacora p { margin: 0; padding: 6px 0; border-bottom: 1px solid #262d33; font-size: 12px; display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 8px; }
+.p3 .bitacora p:last-child { border-bottom: 0; }
+.p3 .bitacora time { color: var(--tenue); }
+.p3 .bitacora .der { color: var(--purga); }
+.p3 .bitacora .msj { color: var(--azulado); }
+.p3 .cifras { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-bottom: 14px; }
+.p3 .cifras div { background: var(--panel); padding: 8px; }
+.p3 .cifras b { display: block; font: 700 26px/1 var(--tit); }
+.p3 .cifras span { font-size: 10px; color: var(--tenue); text-transform: uppercase; letter-spacing: .08em; }
+.p3 .cifras .r b { color: var(--purga); }
+.p3 .pie { padding: 10px 14px 16px; font-size: 11px; color: var(--tenue); border-top: 1px solid var(--borde); }
+@container m (min-width: 700px) {
+  .p3 .app { grid-template-columns: minmax(0, .9fr) minmax(0, 1.2fr); padding: 18px; gap: 18px; }
+  .p3 .col-der { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 18px; align-items: start; }
+  .p3 .cab, .p3 .estado, .p3 .pie { padding-inline: 18px; }
+}
+@container m (min-width: 1100px) {
+  .p3 .app { grid-template-columns: minmax(0, .9fr) minmax(0, 1.15fr) minmax(0, 1fr); }
+  .p3 .col-der { grid-column: auto; display: block; }
+}
+</style>
+</head>
+<body>
+
+<header class="barra">
+  <h1>Nails &amp; Hammer <small>· propuestas de web</small></h1>
+  <div class="grupo" id="estilos" role="group" aria-label="Propuesta"></div>
+  <div class="grupo" id="anchos" role="group" aria-label="Tamaño de pantalla">
+    <button type="button" data-ancho="390">Teléfono</button>
+    <button type="button" data-ancho="820">Tablet</button>
+    <button type="button" data-ancho="1280">Desktop</button>
+    <button type="button" data-ancho="auto">Ajustar</button>
+  </div>
+</header>
+
+<section class="ficha" id="ficha" aria-live="polite"></section>
+<div class="escenario">
+  <p class="medida" id="medida"></p>
+  <div class="marco" id="marco"></div>
+</div>
+
+<script>
+(() => {
+  /* ---------- piezas gráficas ---------- */
+  const clavo = (c = "currentColor") => `<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="5" width="28" height="6" fill="${c}"/><path d="M17 11h6v18l-3 8-3-8z" fill="${c}"/></svg>`;
+  const martillo = () => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h13l3 3v3h-5v-3H9v3H3z" fill="currentColor"/><rect x="9.5" y="11" width="4" height="11" fill="currentColor"/></svg>`;
+  const silueta = () => `<svg class="silueta" viewBox="0 0 74 92" aria-hidden="true"><path d="M37 16c-11 0-18 8-18 19 0 7 3 12 7 15l-1 6c-12 3-19 10-21 36h66c-2-26-9-33-21-36l-1-6c4-3 7-8 7-15 0-11-7-19-18-19z" fill="#3a444d"/><path d="M15 34c2-16 12-24 22-24s20 8 22 24c-6-6-13-9-22-9s-16 3-22 9z" fill="#5b6670"/><text x="37" y="86" fill="#93a0a8" font-size="7" text-anchor="middle" font-family="monospace">CAPUCHA PUESTA</text></svg>`;
+
+  /* ---------- propuestas ---------- */
+  const P = [
+    {
+      id: "ventanilla", nombre: "1 · Ventanilla del Registro",
+      idea: "El portal público del Registro de Pureza del Sector 10: el sitio donde cualquiera consulta si un certificado es válido, saca turno para la Prueba del Martillo y lee los avisos de la oficina.",
+      quien: "La Oficina del Registro de Pureza, en la planta baja de la Catedral del Clavo. Texto de empleado público: seco, con números de trámite y artículos.",
+      mesa: "Da un trámite concreto para resolver en juego: falsificar, verificar o comprar un certificado. Los turnos y requisitos le dicen a la mesa cuánto tarda y qué piden en el control.",
+      secreto: "<b>Cómo se llega:</b> los jugadores consultan el número del certificado falso que les vendieron (dicho en la mesa, ej. <code>10-0417-6</code>). <b>Qué revela:</b> sale «VÁLIDO», emitido en la Ventanilla 6. La oficina tiene cinco ventanillas: el falsificador más buscado trabaja dentro del Registro.",
+      paleta: [["#e4e1d9", "cemento"], ["#f4f2ec", "hoja"], ["#1c2733", "tinta"], ["#d9541e", "señal"], ["#b3261e", "sello"], ["#2f6b3f", "válido"]],
+      tipos: "Barlow Condensed (títulos de cartelería vial) · Barlow (texto) · IBM Plex Mono (números de trámite)",
+      html: () => `<div class="p1">
+        <div class="franja"><span>Sector 10 · Oficina del Registro de Pureza</span><span>Atención: <b>06:00 a 14:00</b> · después de la misa de forja</span></div>
+        <header class="cab"><img src="../Nails%20%26%20Hammer.png" alt=""><div><small>Nails &amp; Hammer · Trámites</small><h1>Registro de Pureza</h1></div></header>
+        <nav class="nav"><a class="on">Consultar certificado</a><a>Turnos</a><a>Requisitos</a><a>Avisos</a><a>Denuncias</a></nav>
+        <div class="cuerpo">
+          <aside class="rail"><ol>
+            <li class="on"><b>01</b>Consultar certificado</li>
+            <li><b>02</b>Turno para la Prueba del Martillo</li>
+            <li><b>03</b>Renovar certificado</li>
+            <li><b>04</b>Certificado de recién nacido</li>
+            <li><b>05</b>Hacer una denuncia</li>
+          </ol></aside>
+          <section>
+            <p class="paso">TRÁMITE 01 · SIN COSTO</p>
+            <h2>Consultar un certificado</h2>
+            <div class="form">
+              <label>Número de certificado</label>
+              <div class="campo"><span>10-0417-6</span><button type="button">Consultar</button></div>
+              <p class="ayuda">Formato: sector, número y ventanilla. Está grabado en el reverso, debajo del clavo.</p>
+              <div class="resultado">
+                <div class="r-cab">Certificado válido</div>
+                <dl>
+                  <dt>Titular</dt><dd>VARGAS, Aurelio T.</dd>
+                  <dt>Emitido</dt><dd>Año 6 d.F. · día 211</dd>
+                  <dt>Ventanilla</dt><dd>6</dd>
+                  <dt>Prueba</dt><dd>Aprobada · inspector 0388</dd>
+                  <dt>Vence</dt><dd>Año 8 d.F. · día 211</dd>
+                </dl>
+                <span class="sello">Puro</span>
+              </div>
+            </div>
+          </section>
+          <div class="lado">
+            <section class="bloque">
+              <h3>Turnos para la Prueba del Martillo</h3>
+              <table>
+                <tr><th>Día</th><th>Puesto</th><th>Libres</th></tr>
+                <tr><td class="n">Lun 14</td><td>Control de Hierro</td><td class="n lleno">0</td></tr>
+                <tr><td class="n">Mar 15</td><td>Control de Hierro</td><td class="n">12</td></tr>
+                <tr><td class="n">Mar 15</td><td>Fundición 3, Callejón Norte</td><td class="n">40</td></tr>
+                <tr><td class="n">Jue 17</td><td>Catedral, Ventanilla 2</td><td class="n">6</td></tr>
+              </table>
+            </section>
+            <section class="bloque">
+              <h3>Avisos</h3>
+              <div class="aviso"><div><time>DÍA 318</time><p>Desde el lunes, la capucha se retira en el control y se vuelve a poner después del sello. No antes.</p></div></div>
+              <div class="aviso"><div><time>DÍA 316</time><p>Los certificados con borde gris son del año 4 y ya no valen. Renovalos antes del día 340.</p></div></div>
+              <div class="aviso"><div><time>DÍA 309</time><p>Quien denuncie un certificado falso con pruebas recibe 20.000 ahn y una mención en la misa del domingo.</p></div></div>
+            </section>
+            <section class="bloque">
+              <h3>Para renovar traé</h3>
+              <ol class="req">
+                <li>Certificado anterior, sin raspaduras.</li>
+                <li>Clavo de nacimiento colgado al cuello.</li>
+                <li>Dos vecinos que firmen por vos.</li>
+                <li>4.000 ahn. Sin cambio.</li>
+              </ol>
+            </section>
+          </div>
+        </div>
+        <footer class="pie"><span>Pureza y fe, para la humanidad.</span><span>Consultas registradas por el Registro. Toda consulta queda asentada con fecha y hora.</span></footer>
+      </div>`,
+    },
+    {
+      id: "yunque", nombre: "2 · El Yunque",
+      idea: "La hoja semanal de la Catedral del Clavo: se imprime en papel crudo, se reparte en la misa de forja y se cuelga en la web de la Catedral tal cual, escaneada. Sermón, orden de la misa, actos de fe de la semana y avisos.",
+      quien: "La imprenta de la Catedral. El sermón lo firma un predicador; los avisos los dictan los fieles. Tono de parroquia: amable con los suyos y frío con todo lo demás.",
+      mesa: "Muestra cómo se vive la fe por dentro: señalar a un vecino aparece como un acto agradecido. Los avisos son ganchos de aventura (un clavo robado, una fundición en huelga, un aprendiz que no volvió).",
+      secreto: "<b>Cómo se llega:</b> leyendo con atención los avisos. Uno pide devolver un clavo «grabado con una liebre» a la Calle Seis, después de la misa. <b>Qué revela:</b> la liebre es la seña de la red que saca a los descubiertos; la Calle Seis es la de la sastrería sin cartel. Quien vaya con ese aviso consigue el contacto.",
+      paleta: [["#ece4d2", "papel"], ["#e3d9c3", "papel 2"], ["#221d19", "tinta"], ["#b4321c", "minio"], ["#6b6155", "lápiz"]],
+      tipos: "Pirata One (gótica de imprenta para la cabecera y títulos) · Libre Caslon Text (texto de misal)",
+      html: () => {
+        const golpes = `<aside class="golpes"><h3>Golpes de la semana</h3><div class="num">1.412</div><p>Martillazos dados en las siete misas de forja. Faltan 88 para el millar del mes.</p><div class="marcas">${"<i></i>".repeat(30)}</div></aside>`;
+        return `<div class="p2">
+        <header class="cab">
+          <div class="arriba"><span>Catedral del Clavo · Sector 10</span><span>Hoja n.º 361 · Semana 46 · Año 7 d.F.</span></div>
+          <h1 class="nombre">El <em>Yunque</em></h1>
+          <p class="sub">Hoja de la misa de forja. Leela, doblala, pasala.</p>
+          ${golpes}
+        </header>
+        <div class="regla2"></div>
+        <div class="grilla">
+          <article class="sermon">
+            <h2>Del clavo que sobresale</h2>
+            <p>El herrero no odia al clavo torcido. Lo mira, lo mide y lo vuelve a poner en la viga. Si no entra, lo saca. Así se sostiene un techo.</p>
+            <p>Esta semana la Inspección del Control de Hierro registró 9 certificados falsos. Nueve familias que vivían entre nosotros con un papel prestado. No las nombramos acá: ya están en manos de quien corresponde.</p>
+            <p>A los que señalaron, gracias. A los que dudaron antes de hacerlo, también: la duda es humana. Lo que no se perdona es callar.</p>
+            <p>El domingo vamos a golpear por el aprendiz Tomé Arrieta, de la Fundición 3, que salió del turno de la noche del día 312 y no llegó a su casa.</p>
+            <p class="firma">Predicador Anselmo Cuña, Púlpito Norte</p>
+          </article>
+          ${golpes}
+          <section>
+            <h3>Orden de la misa de forja</h3>
+            <ol class="orden">
+              <li><span>05:40</span><div>Se cierran las puertas<small>Quien llegue tarde escucha desde el atrio.</small></div></li>
+              <li><span>05:45</span><div>Primer golpe del Martillo Mayor</div></li>
+              <li><span>05:50</span><div>Canto 12, «La viga y el peso»</div></li>
+              <li><span>06:05</span><div>Sermón</div></li>
+              <li><span>06:20</span><div>Entrega de clavos de nacimiento<small>Cuatro esta semana.</small></div></li>
+              <li><span>06:30</span><div>Golpe de cierre. Capuchas puestas.</div></li>
+            </ol>
+          </section>
+          <section>
+            <h3>Actos de fe de la semana</h3>
+            <ul class="fe">
+              <li>Una vecina de la Calle Fundición, por su atención.</li>
+              <li>Dos hermanos del Callejón Norte, que no dudaron.</li>
+              <li>El capataz de la Fundición 5, por revisar a su cuadrilla.</li>
+            </ul>
+          </section>
+          <section class="avisos">
+            <h3>Avisos de los fieles</h3>
+            <p><b>Se perdió</b> un clavo de nacimiento grabado con una liebre. Quien lo encuentre, que lo lleve a la Calle Seis después de la misa. Se agradece sin preguntas.</p>
+            <p><b>Fundición 3.</b> El turno de la noche sigue parado. Los capataces piden a los fieles que no lleven comida a la puerta.</p>
+            <p><b>Se busca</b> herrero con certificado vigente para el taller de la Calle del Riel. Paga semanal, 30.000 ahn.</p>
+            <p><b>Coro.</b> Faltan voces graves para el canto 12. Ensayo el jueves a las 19:00, en la nave lateral.</p>
+          </section>
+        </div>
+        <footer class="lema">${clavo("#b4321c")}<span>La humanidad es el martillo. Pureza y fe, para la humanidad.</span></footer>
+      </div>`;
+      },
+    },
+    {
+      id: "martillo", nombre: "3 · MARTILLO (terminal del inspector)",
+      idea: "La app del equipo de mano que usan los inspectores en el Puesto de Control de Hierro, el paso hacia el WARP: cola de viajeros, la planilla de la Prueba del Martillo y tres botones (APTO, REVISAR, DERIVAR).",
+      quien: "Nadie la «escribe»: la carga el sistema de la Inspección. Lo único humano son las notas cortas que los inspectores se dejan entre turnos.",
+      mesa: "Es la escena del control vista del otro lado. Si los jugadores roban, compran o prestan un equipo, el máster les muestra quién pasó, quién fue derivado y adónde. Sirve también para infiltrarse como inspector.",
+      secreto: "<b>Cómo se llega:</b> el equipo pide el PIN del inspector, que es el número de su clavo de nacimiento (se ve si le sacan el clavo). <b>Qué revela:</b> los derivados se mandan al «Andén 0», que no figura en ningún horario del WARP, y el inspector 0388 aprueba sin hacer la prueba a quien lleva capucha gris con costura roja: es parte de la red.",
+      paleta: [["#1d2226", "acero"], ["#283036", "panel"], ["#e9ece4", "tiza"], ["#c8ef3a", "alta visibilidad"], ["#7fb2d6", "revisar"], ["#e0402e", "derivar"]],
+      tipos: "Chakra Petch (rótulos de maquinaria) · JetBrains Mono (todo el resto)",
+      html: () => `<div class="p3">
+        <div class="estado"><span>EQ-0412 · batería <b>61%</b></span><span>Red de la Inspección · <b>en línea</b></span><span>Martes 15 · 07:42</span></div>
+        <header class="cab"><div class="logo">${martillo()}</div><div><h1>MARTILLO</h1><small>Puesto de Control de Hierro · Carril 3</small></div><div class="turno">Inspector<b>0412</b></div></header>
+        <div class="app">
+          <section>
+            <p class="t"><span>Cola · tren 07:30</span><b>14 en espera</b></p>
+            <div class="cola">
+              <div class="viajero"><span class="pos">01</span><span class="nom">Ferrando, Lía<small>Sector 4 · obrera</small></span><span class="chip ok">Apto</span></div>
+              <div class="viajero"><span class="pos">02</span><span class="nom">Sin nombre<small>Sin certificado · menor</small></span><span class="chip der">Derivado</span></div>
+              <div class="viajero sel"><span class="pos">03</span><span class="nom">Ocampo, Bruno<small>Sector 10 · fundidor</small></span><span class="chip esp">En prueba</span></div>
+              <div class="viajero"><span class="pos">04</span><span class="nom">Oficina «Cuatro Vientos»<small>Licencia de fixer · 4 pers.</small></span><span class="chip esp">Espera</span></div>
+              <div class="viajero"><span class="pos">05</span><span class="nom">Quiroga, Ema<small>Sector 12 · comerciante</small></span><span class="chip esp">Espera</span></div>
+            </div>
+          </section>
+          <section class="ficha-v">
+            <div class="top">${silueta()}<div><p class="t" style="margin-bottom:4px"><span>Viajero 03</span></p><h2>Ocampo, Bruno</h2>
+              <p class="dato">Certificado <b>10-2291-2</b> · vigente</p><p class="dato">Destino <b>Sector 9</b> · motivo: trabajo</p><p class="dato">Clavo de nacimiento <b>sí, a la vista</b></p></div></div>
+            <ol class="prueba">
+              <li class="hecho"><span class="caja">✓</span><span>Certificado leído y cotejado<small>Ventanilla 2, año 6</small></span><span class="v">OK</span></li>
+              <li class="hecho"><span class="caja">✓</span><span>Capucha retirada<small>Cabeza, orejas, frente</small></span><span class="v">OK</span></li>
+              <li class="hecho alerta"><span class="caja">✓</span><span>Altura y proporción<small>1,58 m declarados · 1,52 m medidos</small></span><span class="v">−6 cm</span></li>
+              <li><span class="caja"></span><span>Clavo frío en la palma, 10 s<small>Observar la mano y la cara</small></span><span class="v">pendiente</span></li>
+              <li><span class="caja"></span><span>Oración del martillo, completa<small>Sin trabarse en la tercera línea</small></span><span class="v">pendiente</span></li>
+            </ol>
+            <div class="botones"><button type="button" class="apto">APTO</button><button type="button">REVISAR</button><button type="button" class="der">DERIVAR</button></div>
+          </section>
+          <section class="col-der">
+            <div>
+              <p class="t"><span>Turno 06:00–14:00</span></p>
+              <div class="cifras"><div><b>38</b><span>Aptos</span></div><div><b>5</b><span>Revisar</span></div><div class="r"><b>2</b><span>Derivados</span></div></div>
+            </div>
+            <div>
+              <p class="t"><span>Bitácora del carril</span></p>
+              <div class="bitacora">
+                <p><time>07:31</time><span class="der">Viajero 02 derivado. Traslado: Andén 0.</span></p>
+                <p><time>07:12</time><span>Tren 07:00 cerrado. 41 aptos, 1 derivado.</span></p>
+                <p><time>06:58</time><span class="msj">Nota de 0388: «Dejé el carril 2 sin sellar. El de la costura roja ya pasó.»</span></p>
+                <p><time>06:40</time><span>Recordatorio: la capucha se retira antes del sello.</span></p>
+                <p><time>06:02</time><span>Inicio de turno. Inspector 0412, carril 3.</span></p>
+              </div>
+            </div>
+          </section>
+        </div>
+        <footer class="pie">Uso exclusivo de la Inspección de Nails &amp; Hammer. Cada decisión queda firmada con tu número.</footer>
+      </div>`,
+    },
+  ];
+
+  /* ---------- controles ---------- */
+  const $ = (s) => document.querySelector(s);
+  const qs = new URLSearchParams(location.search);
+  let actual = 0, ancho = "auto";
+  const elegir = (id) => Math.max(0, P.findIndex((p) => p.id === id));
+  try { actual = elegir(qs.get("p") || location.hash.slice(1)); ancho = localStorage.getItem("nh-prop-ancho") || "auto"; } catch (e) {}
+  if (qs.get("ancho")) ancho = qs.get("ancho");
+  $("#estilos").innerHTML = P.map((p, i) => `<button type="button" data-i="${i}">${p.nombre}</button>`).join("");
+
+  function pintar() {
+    const p = P[actual];
+    $("#ficha").innerHTML = `<div><h2>${p.nombre}</h2><p>${p.idea}</p>
+        <dl><dt>Quién la escribe</dt><dd>${p.quien}</dd></dl></div>
+      <dl><dt>Qué le aporta a la mesa</dt><dd>${p.mesa}</dd><dt>Secreto posible</dt><dd class="secreto">${p.secreto}</dd></dl>
+      <dl><dt>Paleta</dt><dd><div class="muestras">${p.paleta.map(([c, n]) => `<span><i style="background:${c}"></i>${c} ${n}</span>`).join("")}</div></dd><dt>Tipografías</dt><dd>${p.tipos}</dd></dl>`;
+    $("#marco").innerHTML = p.html();
+    document.querySelectorAll("#estilos button").forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.i === actual)));
+    document.querySelectorAll("#anchos button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.ancho === ancho)));
+    const m = $("#marco");
+    m.dataset.ancho = ancho;
+    m.style.setProperty("--ancho", ancho === "auto" ? "100%" : ancho + "px");
+    $("#medida").textContent = ancho === "auto" ? "Ancho de esta ventana" : `${ancho} px · ${{ 390: "teléfono", 820: "tablet", 1280: "desktop" }[ancho]}`;
+  }
+  $("#estilos").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; actual = +b.dataset.i; history.replaceState(null, "", "#" + P[actual].id); pintar(); });
+  $("#anchos").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; ancho = b.dataset.ancho; try { localStorage.setItem("nh-prop-ancho", ancho); } catch (e) {} pintar(); });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowRight") { actual = (actual + 1) % P.length; pintar(); }
+    if (e.key === "ArrowLeft") { actual = (actual + P.length - 1) % P.length; pintar(); }
+  });
+  pintar();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,277 @@
+/* El Yunque · hoja de la Catedral del Clavo
+   La pantalla es la viga de acero de la Catedral; cada hoja está clavada en ella. */
+
+@font-face { font-family: "yunque-gotica"; src: url("fuentes/yunque-gotica.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "yunque-texto"; src: url("fuentes/yunque-texto.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "yunque-texto"; src: url("fuentes/yunque-texto-it.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "yunque-texto"; src: url("fuentes/yunque-texto-bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "yunque-lapiz"; src: url("fuentes/yunque-lapiz.woff2") format("woff2"); font-display: swap; }
+
+:root {
+  /* viga */
+  --acero: #25282b; --acero2: #31353a; --acero-luz: #4a5058; --remache: #5c636b; --tiza: #d9dbd6; --tiza-tenue: #9aa0a6;
+  /* papel e imprenta */
+  --papel: #ece4d2; --papel2: #e2d8c1; --tinta: #221d19; --minio: #b4321c; --tenue: #6b6155;
+  --censor: #4a3d8c; --lapiz: #4b4a48;
+  --gotica: "yunque-gotica", "Old English Text MT", serif;
+  --texto: "yunque-texto", Georgia, "Times New Roman", serif;
+  --mano: "yunque-lapiz", "Segoe Print", cursive;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  min-height: 100vh; overflow-x: hidden;
+  font: 16px/1.55 var(--texto); color: var(--tinta);
+  background-color: var(--acero);
+  background-image:
+    radial-gradient(circle at 50% 50%, var(--remache) 0 3px, #1b1d1f 3.5px, transparent 4.5px),
+    linear-gradient(90deg, rgba(0,0,0,.35), transparent 6%, transparent 94%, rgba(0,0,0,.35)),
+    repeating-linear-gradient(180deg, rgba(255,255,255,.015) 0 2px, transparent 2px 5px);
+  background-size: 64px 64px, 100% 100%, 100% 100%;
+  background-position: 22px 22px, 0 0, 0 0;
+}
+a { color: inherit; }
+.oculto { display: none !important; }
+
+/* ---------- viga (encabezado) ---------- */
+.viga {
+  position: sticky; top: 0; z-index: 20;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 16px;
+  padding: 8px max(14px, env(safe-area-inset-right)) 8px max(14px, env(safe-area-inset-left));
+  background: linear-gradient(180deg, var(--acero-luz), var(--acero2) 45%, #1e2124);
+  border-bottom: 3px solid #121315; box-shadow: 0 4px 14px rgba(0,0,0,.5);
+  color: var(--tiza);
+}
+.viga-marca { display: flex; align-items: center; gap: 8px; text-decoration: none; font: 700 12px/1 var(--texto); letter-spacing: .2em; text-transform: uppercase; }
+.viga-marca img { width: 30px; height: 30px; border-radius: 50%; filter: contrast(1.3) brightness(1.15); }
+.viga-nav { display: flex; flex-wrap: wrap; gap: 4px; }
+.viga-nav a {
+  text-decoration: none; font: 700 12px/1 var(--texto); letter-spacing: .14em; text-transform: uppercase;
+  padding: 8px 10px; color: var(--tiza-tenue);
+  border: 1px solid #15171a; background: linear-gradient(180deg, #3a3f45, #2a2e32);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.08);
+}
+.viga-nav a[aria-current="page"] { color: #1c1a17; background: linear-gradient(180deg, #e9e1cf, #d4c9b0); }
+.viga-nav a:focus-visible { outline: 2px solid var(--minio); outline-offset: 2px; }
+
+.mesa { padding: 30px 10px 50px; }
+.pie-viga { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 14px 16px 22px; color: var(--tiza-tenue); font-size: 12px; letter-spacing: .06em; }
+
+/* ---------- la hoja de papel ---------- */
+.hoja {
+  position: relative; max-width: 1060px; margin: 0 auto;
+  background-color: var(--papel); color: var(--tinta);
+  padding: 30px 18px 30px;
+  background-image:
+    linear-gradient(180deg, transparent calc(50% - 1px), rgba(60,40,20,.16) 50%, rgba(255,255,255,.35) calc(50% + 1px), transparent calc(50% + 6px)),
+    radial-gradient(rgba(60,40,20,.07) 1px, transparent 1.4px),
+    radial-gradient(ellipse at 15% 10%, rgba(255,250,235,.55), transparent 55%),
+    radial-gradient(ellipse at 85% 90%, rgba(120,90,50,.13), transparent 60%);
+  background-size: 100% 100%, 5px 5px, 100% 100%, 100% 100%;
+  box-shadow: 0 1px 0 #fff4 inset, 0 18px 40px rgba(0,0,0,.55), 0 2px 4px rgba(0,0,0,.4);
+  transform: rotate(-.35deg);
+  clip-path: polygon(0 0.4%, 6% 0, 21% 0.3%, 38% 0, 55% 0.25%, 72% 0, 89% 0.3%, 100% 0, 99.8% 25%, 100% 52%, 99.7% 79%, 100% 100%, 82% 99.7%, 61% 100%, 40% 99.75%, 19% 100%, 0 99.7%, 0.25% 70%, 0 40%);
+}
+.hoja.ancha { max-width: 1060px; }
+/* el clavo que la sostiene */
+.clavado { position: relative; max-width: 1060px; margin: 0 auto; }
+.clavado::before {
+  content: ""; position: absolute; z-index: 3; left: 50%; top: -9px; width: 26px; height: 26px; margin-left: -13px; border-radius: 50%;
+  background: radial-gradient(circle at 38% 34%, #9aa1a8, #5a6068 45%, #2b2f33 70%);
+  box-shadow: 0 3px 5px rgba(0,0,0,.6), inset 0 -2px 3px rgba(0,0,0,.4);
+}
+.clavado::after { /* arruga que deja el clavo */
+  content: ""; position: absolute; z-index: 2; left: 50%; top: 4px; width: 90px; height: 50px; margin-left: -45px;
+  background: radial-gradient(ellipse at 50% 0, rgba(60,40,20,.18), transparent 70%); pointer-events: none;
+}
+.clavado.dos::before { left: 14%; }
+.clavado.dos::after { left: 14%; }
+
+/* ---------- cabecera de la hoja ---------- */
+.arriba { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; border-bottom: 1px solid var(--tinta); padding-bottom: 6px; }
+.cabecera { display: grid; grid-template-columns: minmax(0, 1fr); align-items: end; gap: 10px 30px; }
+.nombre { font: 400 clamp(64px, 19vw, 188px)/.82 var(--gotica); margin: 10px 0 0; filter: url(#tinta); letter-spacing: -.01em; }
+.nombre em { font-style: normal; color: var(--minio); position: relative; left: 2px; top: 1px; text-shadow: -2px -1px 0 rgba(180,50,28,.18); }
+.sub { font-style: italic; margin: 6px 0 0; font-size: 15px; }
+.doble { border-top: 3px solid var(--tinta); margin-top: 8px; }
+.doble::after { content: ""; display: block; border-top: 1px solid var(--tinta); margin-top: 3px; }
+
+.grilla { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; margin-top: 20px; }
+.hoja h2 { font: 400 clamp(34px, 8vw, 46px)/1 var(--gotica); margin: 0 0 10px; filter: url(#tinta); }
+.hoja h3 {
+  font: 700 13px/1.2 var(--texto); letter-spacing: .18em; text-transform: uppercase; margin: 0 0 10px;
+  color: var(--minio); border-bottom: 1px solid var(--minio); padding-bottom: 5px;
+  position: relative; left: 1px; top: 1px; /* registro corrido del minio */
+}
+.sermon p { margin: 0 0 11px; hyphens: auto; }
+.sermon p:first-of-type::first-letter { font: 400 4.3em/.8 var(--gotica); float: left; margin: 5px 8px 0 0; color: var(--minio); }
+.firma { font-style: italic; text-align: right; }
+.orden { margin: 0; padding: 0; list-style: none; }
+.orden li { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 8px; padding: 6px 0; border-bottom: 1px dotted var(--tenue); }
+.orden li > span { font-weight: 700; font-size: 14px; color: var(--minio); }
+.orden small { display: block; color: var(--tenue); font-style: italic; font-size: 13px; line-height: 1.35; }
+
+.golpes { border: 3px solid var(--tinta); padding: 12px; background: var(--papel2); text-decoration: none; display: block; }
+.golpes .num { font: 400 74px/.9 var(--gotica); color: var(--minio); filter: url(#tinta); }
+.golpes p { margin: 4px 0 0; font-size: 14px; }
+.golpes .tuyos { font-style: italic; color: var(--tenue); }
+.marcas { display: flex; flex-wrap: wrap; gap: 3px; margin-top: 8px; }
+.marcas i { width: 3px; height: 16px; background: var(--tinta); }
+.marcas i:nth-child(5n) { background: var(--minio); transform: rotate(-24deg); margin: 0 3px 0 -14px; width: 2px; height: 20px; }
+.golpes .ir { display: inline-block; margin-top: 8px; font-size: 13px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+
+.cruces { padding-left: 0; margin: 0; list-style: none; }
+.cruces li { margin-bottom: 8px; padding-left: 20px; position: relative; }
+.cruces li::before { content: ""; position: absolute; left: 2px; top: .5em; width: 10px; height: 10px;
+  background: linear-gradient(var(--minio), var(--minio)) center/2px 100% no-repeat, linear-gradient(var(--minio), var(--minio)) center/100% 2px no-repeat; }
+.clavos-lista { font-style: italic; margin: 0; }
+.avisos .aviso { margin: 0 0 11px; font-size: 15px; padding-left: 12px; border-left: 2px solid var(--tinta); }
+.avisos .aviso b { font-variant: small-caps; letter-spacing: .04em; }
+.avisos .retirado { position: relative; padding: 4px 0 4px 12px; border-left: 2px solid var(--tinta); margin-bottom: 11px; }
+.avisos .retirado span { display: block; height: 11px; background: #1b1816; margin: 5px 0; border-radius: 1px; }
+.avisos .retirado span:nth-child(2) { width: 82%; } .avisos .retirado span:nth-child(3) { width: 55%; }
+.avisos .retirado em { font-size: 12px; color: var(--censor); letter-spacing: .06em; text-transform: uppercase; font-style: normal; }
+.nota-pie { font-size: 13px; font-style: italic; color: var(--tenue); margin: 0; }
+
+.lema { margin-top: 26px; border-top: 3px solid var(--tinta); padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; font-style: italic; font-size: 14px; }
+.lema svg { width: 30px; height: 30px; color: var(--minio); flex: none; }
+.lema .precio { margin-left: auto; font-style: normal; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+
+/* sello del Censor: tinta violeta, redondo, mal entintado */
+.sello {
+  position: absolute; z-index: 2; right: 26px; bottom: 86px; width: 112px; height: 112px; border-radius: 50%;
+  border: 3px solid var(--censor); color: var(--censor); display: grid; place-items: center; text-align: center;
+  font: 700 10px/1.25 var(--texto); letter-spacing: .12em; text-transform: uppercase;
+  transform: rotate(-14deg); opacity: .72; mix-blend-mode: multiply; filter: url(#tinta);
+  -webkit-mask-image: radial-gradient(circle at 30% 70%, #000 45%, rgba(0,0,0,.55) 75%);
+          mask-image: radial-gradient(circle at 30% 70%, #000 45%, rgba(0,0,0,.55) 75%);
+  pointer-events: none;
+}
+.sello::before { content: ""; position: absolute; inset: 6px; border: 1px solid var(--censor); border-radius: 50%; }
+.sello b { display: block; font-size: 15px; letter-spacing: .2em; }
+
+.lapiz-marca { position: absolute; right: 16px; bottom: 10px; font: 400 22px/1 var(--mano); color: var(--lapiz); text-decoration: none; transform: rotate(-4deg); opacity: .8; }
+
+/* ---------- archivo ---------- */
+.titulo-hoja { font: 400 clamp(46px, 13vw, 104px)/.9 var(--gotica); margin: 6px 0 4px; filter: url(#tinta); }
+.titulo-hoja em { font-style: normal; color: var(--minio); }
+.buscar { display: grid; grid-template-columns: minmax(0, 1fr) auto; margin: 16px 0 8px; border: 2px solid var(--tinta); background: #f6f1e4; }
+.buscar input { font: italic 17px/1.2 var(--texto); padding: 11px 12px; border: 0; background: transparent; color: var(--tinta); min-width: 0; }
+.buscar input:focus { outline: 2px solid var(--minio); outline-offset: -4px; }
+.buscar span { font: 700 12px/1 var(--texto); letter-spacing: .14em; text-transform: uppercase; padding: 0 12px; display: grid; place-items: center; background: var(--tinta); color: var(--papel); }
+.ayuda { font-size: 13px; color: var(--tenue); margin: 0 0 18px; font-style: italic; }
+.pila { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; }
+.numero {
+  display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 4px 14px; align-items: start;
+  text-decoration: none; padding: 14px 14px 12px; background: var(--papel2);
+  border: 1px solid rgba(34,29,25,.35); box-shadow: 2px 3px 0 rgba(34,29,25,.18);
+  background-image: linear-gradient(90deg, transparent calc(50% - 1px), rgba(60,40,20,.14) 50%, transparent calc(50% + 4px));
+  transform: rotate(var(--r, 0deg));
+}
+.numero:hover, .numero:focus-visible { background-color: #f3ecdc; outline: none; box-shadow: 3px 5px 0 rgba(180,50,28,.35); }
+.numero .n { font: 400 54px/.85 var(--gotica); color: var(--minio); grid-row: span 3; }
+.numero .f { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
+.numero .t { font: 400 26px/1.05 var(--gotica); }
+.numero .g { font-size: 13px; color: var(--tenue); font-style: italic; }
+.actual-cinta { font: 700 10px/1 var(--texto); letter-spacing: .16em; text-transform: uppercase; color: var(--papel); background: var(--minio); padding: 3px 6px; margin-left: 6px; vertical-align: 2px; }
+.hallazgos { margin: 0 0 22px; padding: 0; list-style: none; }
+.hallazgos li { padding: 10px 0; border-bottom: 1px dotted var(--tenue); }
+.hallazgos a { font-weight: 700; color: var(--minio); text-decoration: none; }
+.hallazgos p { margin: 3px 0 0; font-size: 15px; }
+.hallazgos mark { background: rgba(180,50,28,.2); color: inherit; padding: 0 1px; }
+
+/* ---------- la misa ---------- */
+.semana { width: 100%; border-collapse: collapse; font-size: 15px; }
+.semana td { padding: 7px 8px 7px 0; border-bottom: 1px dotted var(--tenue); vertical-align: top; }
+.semana td:first-child { font-weight: 700; color: var(--minio); white-space: nowrap; }
+.semana td:nth-child(2) { font-style: italic; }
+.semana tr.hoy td { background: rgba(180,50,28,.09); }
+.canto { margin-bottom: 22px; }
+.canto h4 { font: 400 28px/1 var(--gotica); margin: 0 0 8px; }
+.canto h4 span { color: var(--minio); }
+.canto p { margin: 0; font-style: italic; }
+.canto p:empty { height: 12px; }
+.oracion { margin-bottom: 24px; border: 3px double var(--tinta); padding: 14px 16px; background: var(--papel2); font-size: 17px; }
+.oracion p { margin: 0 0 4px; }
+.oracion small { display: block; margin-top: 8px; font-size: 13px; color: var(--tenue); font-style: italic; }
+.golpe-lista p { margin: 0 0 10px; }
+
+/* ---------- el yunque ---------- */
+.yunque-zona { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; margin-top: 14px; }
+.yunque-btn {
+  position: relative; display: block; width: 100%; padding: 16px 10px 8px; cursor: pointer; touch-action: manipulation;
+  background: radial-gradient(ellipse at 50% 90%, rgba(34,29,25,.12), transparent 60%); border: 2px dashed rgba(34,29,25,.35);
+  color: var(--tinta); -webkit-tap-highlight-color: transparent; user-select: none;
+}
+.yunque-btn:focus-visible { outline: 3px solid var(--minio); outline-offset: 3px; }
+.yunque-btn svg { display: block; width: min(100%, 420px); height: auto; margin: 0 auto; }
+.yunque-btn .martillo { transform-origin: 78% 18%; transform: rotate(-28deg); transition: transform .08s ease-in; }
+.yunque-btn.golpe .martillo { transform: rotate(0deg); }
+.yunque-btn .chispa { opacity: 0; }
+.yunque-btn.golpe .chispa { opacity: 1; }
+.yunque-btn .leyenda { display: block; text-align: center; font: 700 12px/1.2 var(--texto); letter-spacing: .18em; text-transform: uppercase; margin-top: 6px; }
+.contador { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.contador div { border: 2px solid var(--tinta); padding: 10px; background: var(--papel2); }
+.contador b { display: block; font: 400 46px/.95 var(--gotica); color: var(--minio); }
+.contador span { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; }
+.tandas { min-height: 64px; border-top: 1px solid var(--tinta); border-bottom: 1px solid var(--tinta); padding: 10px 0; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
+.tandas .t { display: inline-flex; gap: 3px; align-items: center; }
+.tandas .t i { width: 3px; height: 22px; background: var(--tinta); }
+.tandas .t i:nth-child(5n) { background: var(--minio); }
+.tandas .vacio { font-style: italic; color: var(--tenue); font-size: 14px; }
+.eco { min-height: 1.6em; font-style: italic; margin: 0; }
+.eco.abre { color: var(--minio); font-style: normal; font-weight: 700; }
+.dar-vuelta { display: inline-block; margin-top: 8px; font: 400 26px/1 var(--mano); color: var(--lapiz); }
+.sonido { font: 13px/1.2 var(--texto); background: none; border: 1px solid var(--tenue); color: var(--tenue); padding: 6px 10px; cursor: pointer; }
+
+/* ---------- el dorso (lápiz) ---------- */
+.dorso {
+  background-color: #e6dcc6;
+  background-image:
+    linear-gradient(180deg, transparent calc(50% - 1px), rgba(60,40,20,.18) 50%, rgba(255,255,255,.3) calc(50% + 1px), transparent calc(50% + 6px)),
+    radial-gradient(rgba(60,40,20,.08) 1px, transparent 1.4px);
+  background-size: 100% 100%, 5px 5px;
+  transform: rotate(.5deg);
+}
+.dorso .calco { /* la tinta del frente que se transparenta, al revés */
+  position: absolute; inset: 20px 18px auto; font: 400 clamp(64px, 19vw, 188px)/.82 var(--gotica); color: rgba(34,29,25,.07);
+  transform: scaleX(-1); text-align: right; pointer-events: none; white-space: nowrap; overflow: hidden;
+}
+.dorso .escrito { position: relative; font: 400 25px/1.25 var(--mano); color: var(--lapiz); padding-top: 70px; }
+.dorso .escrito h2 { font: 400 40px/1 var(--mano); filter: none; margin: 0 0 18px; transform: rotate(-1.5deg); color: #2f2e2c; }
+.dorso .escrito p { margin: 0 0 14px; }
+.dorso .escrito p:nth-child(odd) { transform: rotate(-.4deg); }
+.dorso .escrito p:nth-child(even) { transform: rotate(.35deg); margin-left: 8px; }
+.dorso .escrito .fuerte { color: #262524; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.dorso .escrito .tachado { text-decoration: line-through; text-decoration-thickness: 3px; color: #7a776f; }
+.dorso .firma-l { display: flex; align-items: end; gap: 10px; justify-content: flex-end; margin-top: 10px; }
+.dorso .firma-l svg { width: 120px; height: auto; color: #3d3c3a; }
+.dorso .ps { font-size: 21px; color: #6b6964; }
+
+/* ---------- anchos ---------- */
+@media (min-width: 700px) {
+  .mesa { padding: 40px 24px 60px; }
+  .hoja { padding: 36px 34px 34px; }
+  .grilla { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); column-gap: 30px; }
+  .grilla .avisos { grid-column: 1 / -1; }
+  .grilla .sermon { grid-row: span 3; border-right: 1px solid var(--tinta); padding-right: 30px; }
+  .sermon p { text-align: justify; }
+  .pila { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .misa-grilla { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 30px; }
+  .yunque-zona { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: start; }
+}
+@media (min-width: 1100px) {
+  .hoja { padding: 42px 60px 44px; }
+  .cabecera { grid-template-columns: minmax(0, 1fr) 260px; }
+  .grilla { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr) minmax(0, 1fr); }
+  .grilla .avisos { grid-column: 2 / span 2; }
+  .grilla .golpes-en-grilla { display: none; }
+  .pila { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .dorso .escrito { columns: 2; column-gap: 50px; }
+  .dorso .escrito h2 { column-span: all; }
+  .dorso .escrito p { break-inside: avoid; }
+}
+@media (max-width: 1099px) { .cabecera .golpes { display: none; } }
+@media (max-width: 699px) { .sello { width: 92px; height: 92px; bottom: 80px; right: 10px; font-size: 9px; } .sello b { font-size: 13px; } }
+.sin-anim * { transition: none !important; animation: none !important; }

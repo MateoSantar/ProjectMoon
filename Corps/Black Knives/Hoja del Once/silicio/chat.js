@@ -21,35 +21,6 @@
     return r.json();
   }
 
-  /* ---------- croquis del taller (lo manda Arco) ---------- */
-  const croquis = () => `<svg class="croquis" viewBox="0 0 320 220" role="img" aria-label="Croquis del taller bajo el mercado viejo de las antenas">
-    <rect width="320" height="220" fill="#e9e4d8"/>
-    <g stroke="#2a2f33" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M10 40 H310" stroke-dasharray="5 4"/>
-      ${[30, 80, 130, 180, 230, 280].map((x) => `<path d="M${x} 36 V12 M${x - 6} 18 L${x} 12 L${x + 6} 18"/>`).join("")}
-      <path d="M14 54 H120 V96 M14 54 V200 H306 V54 H160"/>
-      <path d="M120 96 H150 V140"/>
-      <path d="M150 140 H306"/>
-      <path d="M222 140 V200"/>
-      <path d="M8 76 H40" stroke="#b0281f" stroke-width="2.4"/><path d="M32 70 L40 76 L32 82" stroke="#b0281f" stroke-width="2.4"/>
-      ${[0, 1, 2, 3, 4].map((i) => `<path d="M${232 + i * 14} 156 v26"/><circle cx="${232 + i * 14}" cy="152" r="3"/>`).join("")}
-      <path d="M128 100 h16 M128 108 h16 M128 116 h16 M128 124 h16 M128 132 h16" stroke-width="1"/>
-      <path d="M262 64 l26 26 M288 64 l-26 26" stroke="#b0281f" stroke-width="2"/>
-    </g>
-    <g font-family="hoja-mono, ui-monospace, monospace" font-size="10" fill="#2a2f33">
-      <text x="16" y="49" font-size="8">nivel 0 · puestos y antenas</text>
-      <text x="44" y="72" fill="#b0281f">puerta de carga</text>
-      <text x="44" y="84" font-size="8.5">3 golpes · 1</text>
-      <text x="40" y="160">TALLER</text>
-      <text x="40" y="172" font-size="8.5">(celdas, soldadura)</text>
-      <text x="154" y="120" font-size="8.5">escalera</text>
-      <text x="230" y="196" font-size="8.5">hermanos</text>
-      <text x="254" y="108" fill="#b0281f">el fondo</text>
-      <text x="170" y="72" font-size="8.5">depósito</text>
-    </g>
-    <text x="300" y="212" text-anchor="end" font-family="hoja-mono, monospace" font-size="8" fill="#6b6f72">-A.</text>
-  </svg>`;
-
   const miniMapa = () => `<svg viewBox="0 0 240 110" class="mini-mapa" aria-hidden="true">
     <rect width="240" height="110" fill="#1d2629"/>
     <g stroke="#34464b" stroke-width="7"><path d="M0 30 H240 M0 80 H240 M60 0 V110 M170 0 V110"/></g>
@@ -126,8 +97,9 @@
           <p class="transcripcion"><span>Transcripción automática</span>${esc(m.texto)}</p>`;
       } else if (m.ubicacion) {
         cuerpo = `<div class="ubicacion">${miniMapa()}<b>${esc(m.ubicacion)}</b><small>${esc(m.detalle || "")}</small></div>`;
-      } else if (m.croquis) {
-        cuerpo = `<figure class="adjunto">${croquis()}<figcaption>croquis.jpg · 214 KB</figcaption></figure>`;
+      } else if (typeof m.croquis === "string") {
+        // El dibujo viaja dentro del hilo: sin el código, no está en ningún archivo público.
+        cuerpo = `<figure class="adjunto">${m.croquis}<figcaption>croquis.jpg · 214 KB</figcaption></figure>`;
       } else {
         cuerpo = `<p>${esc(m.texto)}</p>`;
       }

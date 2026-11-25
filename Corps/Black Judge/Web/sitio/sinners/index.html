@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Judge · Planta alta · Los Abogados</title>
+<link rel="icon" href="../img/emblema.png">
+<link rel="stylesheet" href="../estilos.css">
+<link rel="stylesheet" href="sinners.css">
+</head>
+<body class="planta-alta">
+<div class="torre">
+  <header class="cabecera">
+    <div class="cab-linea"><span>La Cabeza · Sector 2 · Nido</span><span id="reloj-cab">—</span></div>
+    <a class="cab-marca" href="../">
+      <img src="../img/emblema.png" alt="" width="64" height="64">
+      <span class="cab-txt"><span class="cab-sub">Torre Tribunal 9 · Planta alta</span><span class="cab-nombre">BLACK JUDGE</span></span>
+    </a>
+  </header>
+  <nav class="ascensor" aria-label="Plantas de la torre">
+    <span class="asc-rotulo">Plantas</span>
+    <a href="./" class="activa"><b>PA</b><span>Abogados</span></a>
+    <a href="../#/audiencias"><b>P2</b><span>Audiencias</span></a>
+    <a href="../#/registro"><b>P1</b><span>Registro</span></a>
+    <a href="../#/requisitorias"><b>P0</b><span>Requisitorias</span></a>
+    <a href="../" class="asc-hall"><b>H</b><span>Vestíbulo</span></a>
+  </nav>
+  <main id="vista"></main>
+  <footer class="pie">
+    <p class="pie-doctrina">«Solo litiga quien fue juzgado.»</p>
+    <p>Planta alta: solo con citación. Las órdenes de El Juez y de los Abogados son absolutas.</p>
+  </footer>
+</div>
+<div class="ficha-fondo" id="ficha" hidden>
+  <article class="ficha" role="dialog" aria-modal="true" aria-labelledby="ficha-titulo">
+    <button class="ficha-cerrar" id="ficha-cerrar" type="button" aria-label="Cerrar">×</button>
+    <div id="ficha-cuerpo"></div>
+  </article>
+</div>
+<script>window.BJ_RAIZ = "../";</script>
+<script src="../datos.js"></script>
+<script src="abogados.js"></script>
+<script src="../comun.js"></script>
+<script src="sinners.js"></script>
+</body>
+</html>

@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Body · Propuestas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;800;900&family=Barlow+Condensed:wght@400;500;700&family=Spline+Sans+Mono:wght@400;600&family=Saira+Condensed:wght@400;600;800&family=Azeret+Mono:wght@400;600&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=DM+Mono:wght@400;500&display=swap">
+<style>
+/* ======================================================================
+   Herramienta de comparación (neutral)
+   ====================================================================== */
+:root { --ui-bg:#1b1d1f; --ui-panel:#232629; --ui-borde:#34383c; --ui-fg:#e6e8ea; --ui-tenue:#9aa1a7; --ui-acento:#7fb6c9; color-scheme:dark; }
+* { box-sizing:border-box; }
+html, body { margin:0; }
+body { background:var(--ui-bg); color:var(--ui-fg); font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif; overflow-x:hidden; }
+.barra { position:sticky; top:0; z-index:50; background:rgba(27,29,31,.96); border-bottom:1px solid var(--ui-borde);
+  padding:10px max(14px,env(safe-area-inset-right,0px)) 10px max(14px,env(safe-area-inset-left,0px));
+  display:flex; flex-wrap:wrap; gap:8px 18px; align-items:center; }
+.barra h1 { font-size:15px; margin:0; font-weight:650; }
+.barra h1 small { color:var(--ui-tenue); font-weight:400; }
+.grupo { display:flex; gap:4px; flex-wrap:wrap; }
+.grupo button { font:inherit; color:var(--ui-tenue); background:var(--ui-panel); border:1px solid var(--ui-borde); padding:7px 11px; border-radius:8px; cursor:pointer; }
+.grupo button[aria-pressed="true"] { color:#111; background:var(--ui-acento); border-color:var(--ui-acento); font-weight:650; }
+.grupo button:focus-visible { outline:2px solid var(--ui-acento); outline-offset:2px; }
+.ficha { padding:16px 14px 8px; display:grid; gap:10px 28px; grid-template-columns:minmax(0,1fr); max-width:1320px; margin:0 auto; }
+@media (min-width:760px) { .ficha { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (min-width:1100px) { .ficha { grid-template-columns:1.1fr 1fr 1fr; } }
+.ficha h2 { margin:0; font-size:22px; }
+.ficha p { margin:4px 0 0; color:var(--ui-tenue); }
+.ficha dl { margin:0; display:grid; gap:4px; min-width:0; align-content:start; }
+.ficha dt { font-size:11px; text-transform:uppercase; letter-spacing:.12em; color:var(--ui-acento); }
+.ficha dd { margin:0 0 6px; }
+.ficha .secreto { border-left:3px solid #c9573c; padding-left:10px; }
+.muestras { display:flex; flex-wrap:wrap; gap:6px; margin-top:4px; }
+.muestras span { display:inline-flex; align-items:center; gap:6px; font:12px/1 ui-monospace,Consolas,monospace; color:var(--ui-tenue); }
+.muestras i { width:18px; height:18px; border-radius:4px; border:1px solid #0006; display:inline-block; }
+.escenario { padding:14px 0 50px; overflow-x:auto; }
+.medida { text-align:center; color:var(--ui-tenue); font-size:12px; margin-bottom:8px; }
+.marco { container:m / inline-size; margin:0 auto; width:var(--ancho,100%); box-shadow:0 0 0 1px var(--ui-borde),0 20px 60px rgba(0,0,0,.5); overflow:hidden; }
+.marco[data-ancho="390"] { border-radius:26px; }
+.marco * { min-width:0; }
+
+/* ======================================================================
+   1 · CARTELERA DEL GRAN COLISEO — afiche de hormigón y naranja señal
+   ====================================================================== */
+.c1 { --hormigon:#cfcac0; --tinta:#141210; --senal:#ff5a1f; --polvo:#857f74; --blanco:#f4f1ea;
+  --disp:"Big Shoulders Display","Arial Narrow",sans-serif; --cond:"Barlow Condensed","Arial Narrow",sans-serif; --mono:"Spline Sans Mono",Consolas,monospace;
+  background:var(--hormigon); color:var(--tinta); font:17px/1.4 var(--cond);
+  background-image:radial-gradient(rgba(0,0,0,.06) 1px,transparent 1.4px),radial-gradient(rgba(255,255,255,.18) 1px,transparent 1.6px);
+  background-size:5px 5px,9px 9px; background-position:0 0,2px 3px; }
+.c1 .top { display:flex; align-items:center; gap:12px; padding:12px 16px; background:var(--tinta); color:var(--hormigon); }
+.c1 .top img { width:42px; height:42px; filter:grayscale(1) contrast(1.3) brightness(1.2); border-radius:50%; }
+.c1 .top b { font:800 20px/1 var(--disp); letter-spacing:.04em; text-transform:uppercase; }
+.c1 .top small { display:block; font:11px/1.3 var(--mono); color:var(--polvo); letter-spacing:.08em; }
+.c1 nav { display:none; margin-left:auto; gap:18px; font:500 16px/1 var(--cond); text-transform:uppercase; letter-spacing:.06em; }
+.c1 nav a { color:inherit; text-decoration:none; } .c1 nav a.on { color:var(--senal); }
+.c1 .hero { padding:18px 16px 6px; position:relative; }
+.c1 .rot { font:600 12px/1 var(--mono); letter-spacing:.14em; text-transform:uppercase; }
+.c1 .rot.n { color:var(--senal); }
+.c1 h2 { font:900 clamp(58px,19cqi,210px)/.82 var(--disp); text-transform:uppercase; margin:10px 0 0; letter-spacing:-.01em; }
+.c1 h2 span { color:var(--senal); display:block; }
+.c1 .hora { display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-top:12px; border-top:5px solid var(--tinta); padding-top:8px; }
+.c1 .hora strong { font:900 clamp(48px,13cqi,120px)/.9 var(--disp); }
+.c1 .hora em { font:500 18px/1.2 var(--cond); font-style:normal; text-transform:uppercase; }
+.c1 .causa { margin:14px 16px 0; background:var(--tinta); color:var(--blanco); padding:14px; display:grid; gap:12px; }
+.c1 .causa p { margin:0; }
+.c1 .partes { display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); gap:10px; align-items:start; }
+.c1 .parte h3 { font:800 clamp(24px,6cqi,44px)/.95 var(--disp); text-transform:uppercase; margin:4px 0; }
+.c1 .parte small { font:12px/1.3 var(--mono); color:#b9b2a5; display:block; }
+.c1 .parte.d { text-align:right; }
+.c1 .vs { font:900 clamp(30px,8cqi,64px)/1 var(--disp); color:var(--senal); padding-top:10px; }
+.c1 .monto { font:12px/1.4 var(--mono); color:#b9b2a5; border-top:1px solid #3b3631; padding-top:8px; }
+.c1 .monto b { color:var(--senal); font-weight:600; }
+.c1 .cuerpo { display:grid; gap:18px; padding:20px 16px 0; grid-template-columns:minmax(0,1fr); }
+.c1 h4 { font:800 26px/1 var(--disp); text-transform:uppercase; margin:0 0 8px; display:flex; justify-content:space-between; gap:8px; border-bottom:3px solid var(--tinta); padding-bottom:4px; }
+.c1 h4 small { font:12px/2 var(--mono); color:var(--polvo); text-transform:none; }
+.c1 .fila { display:grid; grid-template-columns:5.2ch minmax(0,1fr); gap:4px 12px; padding:8px 0; border-bottom:1px solid #a9a397; }
+.c1 .fila .d { font:800 22px/1 var(--disp); }
+.c1 .fila .d small { display:block; font:11px/1.3 var(--mono); color:var(--polvo); }
+.c1 .fila b { font-weight:700; text-transform:uppercase; }
+.c1 .tag { font:600 11px/1 var(--mono); text-transform:uppercase; letter-spacing:.08em; padding:3px 5px; border:1.5px solid var(--tinta); margin-right:6px; display:inline-block; }
+.c1 .tag.j { background:var(--senal); border-color:var(--senal); color:var(--tinta); }
+.c1 .campeona { background:var(--blanco); border:3px solid var(--tinta); padding:14px; position:relative; }
+.c1 .campeona .nom { font:900 clamp(40px,10cqi,66px)/.85 var(--disp); text-transform:uppercase; margin:6px 0 2px; }
+.c1 .rec { font:900 clamp(64px,17cqi,120px)/.85 var(--disp); color:var(--senal); -webkit-text-stroke:2px var(--tinta); margin:10px 0 4px; letter-spacing:-.02em; }
+.c1 .rec small { display:block; margin-top:6px; font:600 14px/1 var(--mono); -webkit-text-stroke:0; color:var(--tinta); letter-spacing:0; }
+.c1 .letrachica { font:10.5px/1.35 var(--mono); color:var(--polvo); margin:8px 0 0; }
+.c1 .precios { width:100%; border-collapse:collapse; font:16px/1.2 var(--cond); }
+.c1 .precios td { padding:7px 0; border-bottom:1px dashed #8f897d; }
+.c1 .precios td:last-child { text-align:right; font:600 14px/1 var(--mono); }
+.c1 .regla { margin:0; padding:0; list-style:none; counter-reset:r; }
+.c1 .regla li { counter-increment:r; padding:6px 0 6px 34px; position:relative; border-bottom:1px solid #a9a397; }
+.c1 .regla li::before { content:counter(r,upper-roman); position:absolute; left:0; top:6px; font:800 18px/1 var(--disp); color:var(--senal); }
+.c1 .pie { margin-top:22px; padding:12px 16px; background:var(--senal); color:var(--tinta); font:600 13px/1.35 var(--mono); display:flex; flex-wrap:wrap; gap:6px 20px; justify-content:space-between; }
+@container m (min-width:700px) {
+  .c1 nav { display:flex; }
+  .c1 .hero, .c1 .cuerpo { padding-left:28px; padding-right:28px; }
+  .c1 .causa { margin:16px 28px 0; padding:18px 20px; }
+  .c1 .cuerpo { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .c1 .cartel { grid-column:1 / -1; }
+}
+@container m (min-width:1100px) {
+  .c1 .arriba { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); align-items:end; gap:0 28px; padding-right:28px; }
+  .c1 .causa { margin:0 0 6px; }
+  .c1 h2 { font-size:clamp(58px,9.5cqi,130px); }
+  .c1 .cuerpo { grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr); }
+  .c1 .cartel { grid-column:1; grid-row:1 / span 2; }
+}
+
+/* ======================================================================
+   2 · TABLERO DE COLADA — panel de planta, esmalte verde y cobre
+   ====================================================================== */
+.c2 { --esmalte:#2c4a3e; --esmalte2:#365a4b; --linea:#1d342b; --crema:#e9e2cc; --cobre:#d27a3f; --alarma:#ff4b36; --vidrio:#0e1714; --lectura:#f1e7c4;
+  --lab:"Saira Condensed","Arial Narrow",sans-serif; --mono:"Azeret Mono",Consolas,monospace;
+  background:var(--esmalte); color:var(--crema); font:15px/1.4 var(--lab); padding:12px;
+  background-image:linear-gradient(90deg,rgba(0,0,0,.08) 1px,transparent 1px); background-size:46px 100%; }
+.c2 .placa { background:var(--esmalte2); border:2px solid var(--linea); box-shadow:inset 0 1px 0 rgba(255,255,255,.08); padding:12px; position:relative; }
+.c2 .placa::before, .c2 .placa::after { content:""; position:absolute; top:6px; width:7px; height:7px; border-radius:50%; background:radial-gradient(circle at 35% 35%,#8aa597,#2a4438); }
+.c2 .placa::before { left:6px; } .c2 .placa::after { right:6px; }
+.c2 .cab { display:grid; gap:10px; }
+.c2 .cab .t small { font:600 11px/1 var(--mono); letter-spacing:.16em; color:var(--cobre); text-transform:uppercase; }
+.c2 .cab h2 { font:800 clamp(30px,8cqi,58px)/.95 var(--lab); text-transform:uppercase; margin:4px 0 2px; letter-spacing:.01em; }
+.c2 .cab p { margin:0; font:13px/1.35 var(--mono); color:#b9c3b4; }
+.c2 .baja { display:flex; align-items:center; gap:10px; }
+.c2 .baja span { font:600 11px/1.2 var(--lab); text-transform:uppercase; letter-spacing:.08em; max-width:10ch; }
+.c2 .flip { display:flex; gap:3px; }
+.c2 .flip b { background:var(--vidrio); color:var(--lectura); font:600 30px/1 var(--mono); padding:6px 5px; border-radius:3px; position:relative; }
+.c2 .flip b::after { content:""; position:absolute; left:0; right:0; top:50%; height:1px; background:#000; }
+.c2 .grilla { display:grid; gap:10px; margin-top:10px; grid-template-columns:minmax(0,1fr); }
+.c2 h3 { font:800 15px/1 var(--lab); text-transform:uppercase; letter-spacing:.14em; margin:0 0 10px; color:var(--cobre); display:flex; justify-content:space-between; gap:8px; padding-left:10px; }
+.c2 h3 small { font:400 11px/1.4 var(--mono); color:#9fb0a6; letter-spacing:0; text-transform:none; }
+.c2 .hornos { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+.c2 .horno { background:var(--vidrio); border:1px solid #000; padding:8px; display:grid; gap:2px; }
+.c2 .horno svg { width:100%; height:auto; display:block; }
+.c2 .horno .n { display:flex; justify-content:space-between; font:600 12px/1 var(--lab); text-transform:uppercase; letter-spacing:.08em; color:#9fb0a6; }
+.c2 .horno .v { font:600 22px/1 var(--mono); color:var(--lectura); }
+.c2 .horno .v small { font-size:12px; color:#9fb0a6; }
+.c2 .est { font:600 11px/1 var(--mono); text-transform:uppercase; }
+.c2 .est.c { color:var(--cobre); } .c2 .est.f { color:#7d9a8c; } .c2 .est.a { color:var(--alarma); animation:c2-t 1.2s steps(2) infinite; }
+@keyframes c2-t { 50% { opacity:.35; } }
+.c2 .cuota { display:grid; gap:10px; }
+.c2 .cuota .f { display:grid; gap:4px; }
+.c2 .cuota .f div { display:flex; justify-content:space-between; gap:8px; font:500 15px/1.2 var(--lab); }
+.c2 .cuota .f b { font:600 14px/1 var(--mono); color:var(--lectura); }
+.c2 .riel { height:12px; background:var(--vidrio); border:1px solid #000; position:relative; }
+.c2 .riel i { position:absolute; inset:1px auto 1px 1px; background:repeating-linear-gradient(90deg,var(--cobre) 0 6px,transparent 6px 8px); }
+.c2 .riel u { position:absolute; top:-3px; bottom:-3px; width:2px; background:var(--crema); }
+.c2 table { width:100%; border-collapse:collapse; font:13px/1.25 var(--mono); }
+.c2 th { text-align:left; font:600 11px/1 var(--lab); letter-spacing:.1em; text-transform:uppercase; color:#9fb0a6; padding:0 6px 6px 0; }
+.c2 td { padding:7px 6px 7px 0; border-top:1px solid var(--linea); vertical-align:top; }
+.c2 td.ok { color:#a8d5b4; } .c2 td.no { color:var(--alarma); }
+.c2 tr.anulado td { color:#7d9a8c; text-decoration:line-through; text-decoration-color:var(--alarma); }
+.c2 .ocultar { display:none; }
+.c2 .cuadrilla { list-style:none; margin:0; padding:0; display:grid; gap:0; }
+.c2 .cuadrilla li { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:8px; padding:6px 0; border-top:1px solid var(--linea); }
+.c2 .cuadrilla span { font:11px/1.6 var(--mono); color:#9fb0a6; }
+.c2 .cuadrilla .aj { color:var(--cobre); }
+.c2 .aviso { background:var(--crema); color:#1c2420; padding:12px 14px; border-left:8px solid var(--cobre); font:500 15px/1.35 var(--lab); }
+.c2 .aviso b { display:block; font:800 13px/1 var(--lab); text-transform:uppercase; letter-spacing:.12em; margin-bottom:6px; }
+.c2 .aviso p { margin:0 0 6px; }
+.c2 .pie { margin-top:10px; font:11px/1.4 var(--mono); color:#9fb0a6; display:flex; flex-wrap:wrap; gap:4px 16px; justify-content:space-between; }
+@container m (min-width:700px) {
+  .c2 { padding:16px; }
+  .c2 .cab { grid-template-columns:minmax(0,1fr) auto; align-items:center; }
+  .c2 .grilla { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .c2 .hornos { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .c2 .g-hornos, .c2 .g-despachos { grid-column:1 / -1; }
+}
+@container m (min-width:1100px) {
+  .c2 .grilla { grid-template-columns:repeat(12,minmax(0,1fr)); }
+  .c2 .g-hornos { grid-column:1 / span 8; }
+  .c2 .hornos { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .c2 .g-cuota { grid-column:9 / span 4; }
+  .c2 .g-despachos { grid-column:1 / span 8; }
+  .c2 .g-lado { grid-column:9 / span 4; display:grid; gap:10px; align-content:start; }
+  .c2 .ocultar { display:table-cell; }
+}
+
+/* ======================================================================
+   3 · LIBRETA DE COMBATE — app del ciudadano, tiza, carbón y ocre
+   ====================================================================== */
+.c3 { --tiza:#ece6da; --carbon:#1f1c19; --ocre:#c27a2c; --cicatriz:#b3322a; --venda:#fbf8f1; --tenue:#776e63; --linea:#d4ccbd;
+  --sans:"Bricolage Grotesque",system-ui,sans-serif; --mono:"DM Mono",Consolas,monospace;
+  background:var(--tiza); color:var(--carbon); font:15px/1.45 var(--sans); }
+.c3 .app { display:grid; grid-template-columns:minmax(0,1fr); }
+.c3 .lat { display:none; }
+.c3 .barra3 { display:flex; align-items:center; justify-content:space-between; padding:14px 16px 10px; }
+.c3 .barra3 b { font:800 18px/1 var(--sans); letter-spacing:-.01em; }
+.c3 .barra3 small { font:12px/1 var(--mono); color:var(--tenue); }
+.c3 .icono { width:32px; height:32px; border-radius:8px; overflow:hidden; background:var(--carbon); }
+.c3 .icono img { width:100%; height:100%; object-fit:cover; filter:sepia(.6) saturate(1.4); }
+.c3 .col { display:grid; gap:14px; padding:0 16px 16px; align-content:start; }
+.c3 .perfil { background:var(--carbon); color:var(--tiza); padding:16px; border-radius:4px 22px 4px 4px; display:grid; gap:12px; }
+.c3 .perfil .q small { font:12px/1.3 var(--mono); color:#a79d8f; display:block; }
+.c3 .perfil h2 { font:800 clamp(30px,8.5cqi,46px)/.95 var(--sans); margin:4px 0; letter-spacing:-.02em; }
+.c3 .rango { display:inline-flex; gap:8px; align-items:center; font:500 13px/1 var(--mono); background:var(--ocre); color:var(--carbon); padding:6px 8px; }
+.c3 .record { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border-top:1px solid #4a433c; padding-top:10px; }
+.c3 .record div { display:grid; }
+.c3 .record b { font:800 34px/1 var(--sans); }
+.c3 .record span { font:11px/1.3 var(--mono); color:#a79d8f; text-transform:uppercase; }
+.c3 .record .g b { color:var(--ocre); }
+.c3 .prox { font:13px/1.4 var(--mono); color:#d9cfbf; }
+.c3 .prox .riel { height:6px; background:#3a342e; margin-top:6px; position:relative; }
+.c3 .prox .riel i { position:absolute; inset:0 auto 0 0; width:57%; background:var(--ocre); }
+.c3 h3 { font:800 20px/1 var(--sans); margin:4px 0 0; display:flex; justify-content:space-between; align-items:baseline; gap:8px; }
+.c3 h3 small { font:12px/1 var(--mono); color:var(--tenue); font-weight:400; }
+.c3 .desafio { background:var(--venda); border:2px solid var(--carbon); padding:14px; display:grid; gap:8px; position:relative; }
+.c3 .desafio .sello { position:absolute; top:-11px; left:12px; background:var(--cicatriz); color:var(--venda); font:500 11px/1 var(--mono); padding:5px 7px; text-transform:uppercase; letter-spacing:.08em; }
+.c3 .desafio p { margin:0; }
+.c3 .desafio .q { font:600 18px/1.25 var(--sans); }
+.c3 .desafio dl { margin:0; display:grid; grid-template-columns:auto minmax(0,1fr); gap:3px 12px; font:13px/1.35 var(--mono); }
+.c3 .desafio dt { color:var(--tenue); }
+.c3 .desafio dd { margin:0; }
+.c3 .botones { display:flex; gap:8px; flex-wrap:wrap; }
+.c3 .botones span { font:600 15px/1 var(--sans); padding:11px 14px; border:2px solid var(--carbon); }
+.c3 .botones .si { background:var(--carbon); color:var(--tiza); }
+.c3 .mapa { display:grid; grid-template-columns:minmax(0,120px) minmax(0,1fr); gap:12px; align-items:start; background:var(--venda); padding:12px; border-left:4px solid var(--ocre); }
+.c3 .mapa svg { width:100%; height:auto; display:block; }
+.c3 .cics { list-style:none; margin:0; padding:0; font:13px/1.35 var(--sans); }
+.c3 .cics li { display:grid; grid-template-columns:22px minmax(0,1fr); gap:6px; padding:6px 0; border-bottom:1px solid var(--linea); }
+.c3 .cics b { font:500 12px/18px var(--mono); background:var(--cicatriz); color:var(--venda); text-align:center; border-radius:50%; width:18px; height:18px; }
+.c3 .cics small { display:block; font:11px/1.35 var(--mono); color:var(--tenue); }
+.c3 .cics li.sin b { background:none; color:var(--cicatriz); border:1.5px dashed var(--cicatriz); line-height:15px; }
+.c3 .lista { list-style:none; margin:0; padding:0; }
+.c3 .lista li { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:4px 10px; padding:10px 0; border-bottom:1px solid var(--linea); }
+.c3 .lista small { grid-column:1; font:12px/1.35 var(--mono); color:var(--tenue); }
+.c3 .lista .m { font:500 14px/1.2 var(--mono); text-align:right; }
+.c3 .lista .m.r { color:var(--cicatriz); }
+.c3 .aviso { font:13px/1.45 var(--mono); padding:12px; background:#e2dacb; }
+.c3 .aviso b { font-family:var(--sans); font-size:14px; }
+.c3 .tabs { position:sticky; bottom:0; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); background:var(--carbon); color:#a79d8f; font:11px/1.2 var(--mono); text-align:center; text-transform:uppercase; }
+.c3 .tabs span { padding:12px 2px 14px; border-top:3px solid transparent; }
+.c3 .tabs .on { color:var(--tiza); border-top-color:var(--ocre); }
+@container m (min-width:700px) {
+  .c3 .app { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .c3 .barra3 { grid-column:1 / -1; padding:18px 22px 12px; }
+  .c3 .col { padding:0 22px 22px; }
+  .c3 .col.a { padding-right:8px; } .c3 .col.b { padding-left:8px; }
+  .c3 .mapa { grid-template-columns:minmax(0,140px) minmax(0,1fr); }
+}
+@container m (min-width:1100px) {
+  .c3 .app { grid-template-columns:200px repeat(2,minmax(0,1fr)); min-height:100%; }
+  .c3 .barra3 { grid-column:2 / -1; }
+  .c3 .lat { display:grid; grid-row:1 / span 2; background:var(--carbon); color:#a79d8f; padding:22px 18px; gap:4px; align-content:start; font:13px/1.2 var(--mono); }
+  .c3 .lat b { color:var(--tiza); font:800 20px/1.05 var(--sans); margin:12px 0 18px; }
+  .c3 .lat span { padding:9px 0; border-bottom:1px solid #3a342e; }
+  .c3 .lat .on { color:var(--ocre); }
+  .c3 .lat img { width:64px; height:64px; filter:sepia(.6) saturate(1.4); }
+  .c3 .tabs { display:none; }
+  .c3 .mapa { grid-template-columns:minmax(0,170px) minmax(0,1fr); }
+}
+</style>
+</head>
+<body>
+<header class="barra">
+  <h1>The Body <small>· propuestas de página</small></h1>
+  <div class="grupo" id="propuestas" role="group" aria-label="Propuesta"></div>
+  <div class="grupo" id="anchos" role="group" aria-label="Ancho">
+    <button type="button" data-ancho="390">Teléfono</button>
+    <button type="button" data-ancho="820">Tablet</button>
+    <button type="button" data-ancho="1280">Desktop</button>
+    <button type="button" data-ancho="auto">Ajustar</button>
+  </div>
+</header>
+<section class="ficha" id="ficha" aria-live="polite"></section>
+<div class="escenario">
+  <div class="medida" id="medida"></div>
+  <div class="marco" id="marco"></div>
+</div>
+<script>
+(() => {
+  /* ---------- piezas de dibujo ---------- */
+  const aguja = (pct, alarma) => {
+    const a = Math.PI * (1 - pct), x = 50 + 36 * Math.cos(a), y = 50 - 36 * Math.sin(a);
+    const marcas = Array.from({ length: 11 }, (_, i) => { const b = Math.PI * (1 - i / 10); return `<line x1="${50 + 40 * Math.cos(b)}" y1="${50 - 40 * Math.sin(b)}" x2="${50 + 44 * Math.cos(b)}" y2="${50 - 44 * Math.sin(b)}" stroke="#9fb0a6" stroke-width="${i % 5 ? 1 : 2}"/>`; }).join("");
+    return `<svg viewBox="0 0 100 56" aria-hidden="true"><path d="M8 50 A42 42 0 0 1 92 50" fill="none" stroke="#1d342b" stroke-width="6"/><path d="M78.5 18.5 A42 42 0 0 1 92 50" fill="none" stroke="#ff4b36" stroke-width="6" opacity=".7"/>${marcas}<line x1="50" y1="50" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="${alarma ? "#ff4b36" : "#f1e7c4"}" stroke-width="2.4" stroke-linecap="round"/><circle cx="50" cy="50" r="4" fill="#d27a3f"/></svg>`;
+  };
+  const cuerpo = () => `<svg viewBox="0 0 120 230" aria-hidden="true">
+    <g fill="#e2dacb" stroke="#1f1c19" stroke-width="2" stroke-linejoin="round">
+      <circle cx="60" cy="22" r="15"/>
+      <path d="M38 44 H82 L90 118 L78 120 L74 74 L72 124 H48 L46 74 L42 120 L30 118 Z"/>
+      <path d="M38 46 L18 104 L28 108 L44 66 Z"/><path d="M82 46 L102 104 L92 108 L76 66 Z"/>
+      <path d="M48 124 L44 218 H58 L60 140 L62 218 H76 L72 124 Z"/>
+    </g>
+    <g stroke="#b3322a" stroke-width="3" stroke-linecap="round" fill="none">
+      <path d="M22 90 l8 6"/><path d="M53 12 l10 4"/><path d="M66 60 l10 -2"/><path d="M52 176 l-4 12"/>
+    </g>
+    <path d="M47 92 l-6 10" stroke="#b3322a" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 3"/>
+    <g font-family="DM Mono, monospace" font-size="10" fill="#1f1c19"><text x="4" y="88">1</text><text x="68" y="10">2</text><text x="82" y="58">3</text><text x="30" y="106">4</text><text x="34" y="186">5</text></g>
+  </svg>`;
+
+  /* ---------- propuestas ---------- */
+  const P = [
+    {
+      id: "coliseo", nombre: "1 · Cartelera del Coliseo",
+      que: "El portal público del Gran Coliseo, en el Nido del Sector 5: la cartelera de la semana con los Juicios de Carne del mediodía, la campeona vigente, el precio de las tribunas y el reglamento de la arena.",
+      quien: "La Secretaría de Arena de The Body. Lo publica como un afiche: datos duros, nombres de las partes y la hora. Nadie firma.",
+      mesa: "Muestra cómo funciona la justicia en el Sector 5 sin explicarla: causa, monto y campeón. Da ganchos de contrato directos (ser campeón de alguien, la invicta de siete años) y fija precios y horarios para la mesa.",
+      secreto: "<b>Cómo se llega:</b> la letra chica bajo el récord de la campeona dice «Juicios resueltos por incomparecencia: 41». Tocarla tres veces abre la lista. <b>Qué revela:</b> los 41 rivales desistieron la noche anterior al juicio, y en 38 casos el último registro de entrada es el Foso de Cobre. El Puño les cobra a los rivales antes de que suban; The Body paga la cuenta.",
+      paleta: [["#cfcac0", "hormigón"], ["#141210", "tinta"], ["#ff5a1f", "naranja señal"], ["#857f74", "polvo"], ["#f4f1ea", "blanco cal"]],
+      tipos: "Big Shoulders Display (titulares de afiche) · Barlow Condensed (texto) · Spline Sans Mono (datos y letra chica)",
+      html: () => `<div class="c1">
+        <header class="top"><img src="../The Body.png" alt=""><div><b>Gran Coliseo</b><small>NIDO · SECTOR 5 · SECRETARÍA DE ARENA</small></div>
+          <nav><a class="on">Juicios</a><a>Cartelera</a><a>Campeones</a><a>Tribunas</a><a>Reglamento</a></nav></header>
+        <div class="arriba">
+          <section class="hero">
+            <p class="rot n">Causa 5-0773 · Juicio de Carne</p>
+            <h2>Forja Dren<span>contra</span>Molk</h2>
+            <div class="hora"><strong>12:00</strong><em>Martes 14 · Arena mayor<br>Puertas a las 10:30</em></div>
+          </section>
+          <section class="causa">
+            <p class="rot">Las partes</p>
+            <div class="partes">
+              <div class="parte"><small>Actora · por campeón</small><h3>Hask Muro-de-Sal</h3><small>Semiorco · 41-3 · categoría Carne</small></div>
+              <div class="vs">c/</div>
+              <div class="parte d"><small>Demandada · en persona</small><h3>Iver Molk</h3><small>Humano · 2-0 · capataz de cuadrilla</small></div>
+            </div>
+            <p class="monto">Incumplimiento de contrato de colada. Reclamo: <b>2.400.000 ahn</b>. Si gana la parte actora, la cuadrilla de Molk trabaja 90 días en la Forja Dren sin paga.</p>
+          </section>
+        </div>
+        <div class="cuerpo">
+          <section class="cartel">
+            <h4>Cartelera de la semana <small>año 7 d.F.</small></h4>
+            <div class="fila"><div class="d">LUN<small>13</small></div><div><span class="tag j">Juicio</span>12:00 · <b>Tesk c/ Cooperativa de Canteras 5-9</b><br>Deuda de 310.000 ahn. Por la cooperativa pelea su presidenta.</div></div>
+            <div class="fila"><div class="d">MAR<small>14</small></div><div><span class="tag j">Juicio</span>12:00 · <b>Forja Dren c/ Molk</b><br>Ver arriba. Tribunas casi llenas.</div></div>
+            <div class="fila"><div class="d">MIÉ<small>15</small></div><div><span class="tag">Ritual</span>09:00 · <b>Primeros combates de los doce años</b><br>Distritos 5-1 a 5-14. Sin armas. Solo familias.</div></div>
+            <div class="fila"><div class="d">JUE<small>16</small></div><div><span class="tag">Exhibición</span>20:00 · <b>Categoría Ajustada</b><br>Seis combates con prótesis de combate. Revisión técnica a las 18:00.</div></div>
+            <div class="fila"><div class="d">SÁB<small>18</small></div><div><span class="tag j">Juicio</span>12:00 · <b>Bruna Ossek defiende el título</b><br>Rival por sorteo, se anuncia el viernes a medianoche.</div></div>
+          </section>
+          <section class="campeona">
+            <p class="rot n">Campeona vigente</p>
+            <p class="nom">Bruna Ossek</p>
+            <p class="rot">«La Cantera» · orca · Distrito 5-3</p>
+            <p class="rec">312–0 <small>en 7 años</small></p>
+            <p style="margin:0">Peleó su primer Juicio a los diecinueve, por la casa de su padre. No volvió a perder.</p>
+            <p class="letrachica">Récord homologado por la Secretaría de Arena. Juicios resueltos por incomparecencia: 41. Las incomparecencias cuentan como victoria a todo efecto.</p>
+          </section>
+          <section>
+            <h4>Tribunas <small>precio por día</small></h4>
+            <table class="precios">
+              <tr><td>Tribuna Cantera, de pie</td><td>200 ahn</td></tr>
+              <tr><td>Tribuna Forja, sentado</td><td>1.500 ahn</td></tr>
+              <tr><td>Palco de cuadrilla, 12 lugares</td><td>40.000 ahn</td></tr>
+              <tr><td>Partes y familiares directos</td><td>sin cargo</td></tr>
+            </table>
+            <h4 style="margin-top:18px">Reglamento</h4>
+            <ol class="regla">
+              <li>Armas de impacto y de filo, de la armería del Coliseo.</li>
+              <li>Prótesis de combate: categoría Ajustada. Se declaran antes.</li>
+              <li>Armas de fuego: nunca. Séptima Norma.</li>
+              <li>Quien no se presenta, pierde.</li>
+            </ol>
+          </section>
+        </div>
+        <footer class="pie"><span>Los Juicios son al mediodía para que nadie tenga excusa de no verlos.</span><span>Seguridad de tribunas: El Puño, por contrato.</span></footer>
+      </div>`,
+    },
+    {
+      id: "forjas", nombre: "2 · Tablero de Colada",
+      que: "El tablero de planta de la Nave 7 de las Forjas de Varn: temperatura de los hornos, cuota del turno, despachos con su custodia y la cuadrilla. Está colgado en la pared de la nave y repetido en las tablets de los capataces.",
+      quien: "El sistema de la planta, con avisos que agrega la jefatura de nave. Seco y numérico. Lo único humano son los avisos en papel crema.",
+      mesa: "Una pantalla que los fixers ven si los contratan para proteger una forja (contrato típico n.º 5) o si se meten de noche. Da nombres de capataces, horarios de turno y qué sale de Varn y hacia dónde: armas de impacto para medio continente.",
+      secreto: "<b>Cómo se llega:</b> el despacho 7-B-0412 figura tachado como «anulado». En desktop se ve la columna de custodia; en teléfono hay que tocar la fila. <b>Qué revela:</b> 40 placas de choque que sí salieron, con destino Sector 11, Canal; retiró una cuadrilla sin registro, pagó en efectivo y la custodia fue de El Puño. Al máster le sirve para atar el blindaje de Sangre de Silicio a una forja del Sector 5, o para dejarlo como contrabando suelto.",
+      paleta: [["#2c4a3e", "esmalte de máquina"], ["#0e1714", "vidrio"], ["#f1e7c4", "lectura"], ["#d27a3f", "cobre"], ["#ff4b36", "alarma"], ["#e9e2cc", "papel de aviso"]],
+      tipos: "Saira Condensed (rótulos de chapa) · Azeret Mono (lecturas y remitos)",
+      html: () => `<div class="c2">
+        <header class="placa cab">
+          <div class="t"><small>Forjas de Varn · The Body</small><h2>Nave 7 · Turno B</h2><p>14:00 a 22:00 · Capataz: Orsa Venk · lectura 17:42</p></div>
+          <div class="baja"><span>Días sin baja en la nave</span><div class="flip"><b>0</b><b>0</b><b>3</b></div></div>
+        </header>
+        <div class="grilla">
+          <section class="placa g-hornos"><h3>Hornos <small>°C · límite 1.650</small></h3>
+            <div class="hornos">
+              <div class="horno"><div class="n"><span>H-1</span><span class="est c">colando</span></div>${aguja(.82)}<div class="v">1.538 <small>°C</small></div></div>
+              <div class="horno"><div class="n"><span>H-2</span><span class="est c">colando</span></div>${aguja(.8)}<div class="v">1.512 <small>°C</small></div></div>
+              <div class="horno"><div class="n"><span>H-3</span><span class="est a">sobretemp.</span></div>${aguja(.96, true)}<div class="v">1.641 <small>°C</small></div></div>
+              <div class="horno"><div class="n"><span>H-4</span><span class="est c">cargando</span></div>${aguja(.48)}<div class="v">904 <small>°C</small></div></div>
+              <div class="horno"><div class="n"><span>H-5</span><span class="est f">frío</span></div>${aguja(.03)}<div class="v">41 <small>°C</small></div></div>
+              <div class="horno"><div class="n"><span>H-6</span><span class="est f">revisión</span></div>${aguja(.12)}<div class="v">212 <small>°C</small></div></div>
+            </div>
+          </section>
+          <section class="placa g-cuota"><h3>Cuota del turno <small>meta · 22:00</small></h3>
+            <div class="cuota">
+              <div class="f"><div><span>Mazas de impacto M-12</span><b>418 / 600</b></div><div class="riel"><i style="width:69%"></i><u style="left:76%"></u></div></div>
+              <div class="f"><div><span>Placas de choque</span><b>92 / 120</b></div><div class="riel"><i style="width:76%"></i><u style="left:76%"></u></div></div>
+              <div class="f"><div><span>Cabezas de ariete</span><b>6 / 8</b></div><div class="riel"><i style="width:75%"></i><u style="left:76%"></u></div></div>
+              <div class="f"><div><span>Nudilleras de colada</span><b>1.210 / 1.000</b></div><div class="riel"><i style="width:99%"></i><u style="left:76%"></u></div></div>
+            </div>
+            <p style="margin:10px 0 0;font:11px/1.4 var(--mono);color:#9fb0a6">La raya blanca marca dónde tendría que estar el turno a esta hora.</p>
+          </section>
+          <section class="placa g-despachos"><h3>Despachos de hoy <small>salen por el portón 3</small></h3>
+            <table>
+              <tr><th>Remito</th><th>Destino</th><th>Carga</th><th class="ocultar">Custodia</th><th>Estado</th></tr>
+              <tr><td>7-B-0407</td><td>S5 · Gran Coliseo</td><td>60 mazas de práctica</td><td class="ocultar">propia</td><td class="ok">salió 15:10</td></tr>
+              <tr><td>7-B-0408</td><td>S9 · depósito 9-41</td><td>300 mazas M-12</td><td class="ocultar">El Puño</td><td class="ok">salió 16:02</td></tr>
+              <tr><td>7-B-0410</td><td>S6 · Academia, armería</td><td>24 cabezas de ariete</td><td class="ocultar">propia</td><td>en carga</td></tr>
+              <tr class="anulado"><td>7-B-0412</td><td>—</td><td>40 placas de choque</td><td class="ocultar">—</td><td>anulado</td></tr>
+              <tr><td>7-B-0413</td><td>S12 · ruta 9, km 210</td><td>8 cabezas de ariete</td><td class="ocultar">El Puño</td><td class="no">demorado</td></tr>
+            </table>
+          </section>
+          <div class="g-lado">
+            <section class="placa"><h3>Cuadrilla en planta <small>11 / 12</small></h3>
+              <ul class="cuadrilla">
+                <li>Orsa Venk, capataz <span>Carne · 19 años</span></li>
+                <li>Dum Harrok, colada <span>Carne</span></li>
+                <li>Teo Albar, colada <span class="aj">Ajustada · brazo izq.</span></li>
+                <li>Kesh Nur, grúa <span>Carne</span></li>
+                <li>Pila Ostra, moldes <span>Carne</span></li>
+                <li>Iván Grode, moldes <span class="aj">ausente · Juicio</span></li>
+              </ul>
+            </section>
+            <section class="aviso"><b>Aviso de jefatura</b>
+              <p>Prohibido pelear en la nave. Las diferencias se arreglan en el patio, al terminar el turno, con el capataz de testigo.</p>
+              <p>Iván Grode pelea el martes en el Coliseo. Quien quiera ir, avisa antes del lunes.</p></section>
+          </div>
+        </div>
+        <footer class="pie"><span>FORJAS DE VARN · 214 naves · Sector 5, meseta de Varn</span><span>Si suena la sirena, se sale por el portón 1.</span></footer>
+      </div>`,
+    },
+    {
+      id: "libreta", nombre: "3 · Libreta de Combate",
+      que: "La app que The Body le da a cada habitante del Sector 5: rango dentro de la corp, récord oficial, mapa de cicatrices, desafíos recibidos y deudas que se pueden saldar a golpes. Acá se ve la libreta de un ciudadano cualquiera.",
+      quien: "The Body: es el registro oficial. El usuario no escribe nada; acepta, paga o rechaza. Los médicos de arena cargan cada cicatriz.",
+      mesa: "Pone las costumbres del sector en las manos de los jugadores: las cicatrices como currículum, el rango que se gana peleando, las deudas a golpes. El máster puede usarla como pantalla de un NPC (alguien que contrata a los fixers) o dársela a un jugador con trasfondo de Peleador de arena.",
+      secreto: "<b>Cómo se llega:</b> la cicatriz 4 aparece con borde punteado y dice «sin combate registrado». Tocarla abre el parte médico. <b>Qué revela:</b> la cargó un médico del Foso de Cobre, a las 02:10, en plena Noche y en los Callejones. Doran peleó en el foso clandestino y le debe una pelea arreglada a El Puño. El desafío del jueves de un «remitente reservado» es el cobro.",
+      paleta: [["#ece6da", "tiza"], ["#1f1c19", "carbón"], ["#c27a2c", "ocre de meseta"], ["#b3322a", "cicatriz"], ["#fbf8f1", "venda"]],
+      tipos: "Bricolage Grotesque (interfaz y cifras) · DM Mono (datos, fechas y partes)",
+      html: () => `<div class="c3"><div class="app">
+        <aside class="lat"><img src="../The Body.png" alt=""><b>Libreta de Combate</b><span class="on">Mi libreta</span><span>Desafíos (2)</span><span>Deudas</span><span>Cicatrices</span><span>Cartelera</span><span>Ajustes</span></aside>
+        <header class="barra3"><div style="display:flex;gap:10px;align-items:center"><div class="icono"><img src="../The Body.png" alt=""></div><div><b>Mi libreta</b><br><small>The Body · registro oficial</small></div></div><small>17:42 · 5-31</small></header>
+        <div class="col a">
+          <section class="perfil">
+            <div class="q"><small>Libreta n.º 5-31-004 812</small><h2>Doran Kesh</h2><small>Semiorco · 26 años · Distrito 5-31 · colada, Forjas de Varn</small></div>
+            <span class="rango">Rango 4 de 9 · Puño de Cuadrilla</span>
+            <div class="record"><div class="g"><b>23</b><span>ganados</span></div><div><b>4</b><span>perdidos</span></div><div><b>1</b><span>empate</span></div></div>
+            <div class="prox">Faltan 3 victorias homologadas para Puño de Tropa.<div class="riel"><i></i></div></div>
+          </section>
+          <h3>Cicatrices <small>5 registradas</small></h3>
+          <section class="mapa">${cuerpo()}
+            <ol class="cics">
+              <li><b>1</b><div>Antebrazo derecho<small>Exhibición, Coliseo · año 5 · maza</small></div></li>
+              <li><b>2</b><div>Ceja izquierda<small>Ritual de los doce · 7 a.F. · puño</small></div></li>
+              <li><b>3</b><div>Clavícula<small>Juicio 5-0412, campeón de su tío · año 6</small></div></li>
+              <li class="sin"><b>4</b><div>Costado izquierdo<small>sin combate registrado</small></div></li>
+              <li><b>5</b><div>Pierna izquierda<small>Patio de la Nave 7 · año 7 · sin testigo</small></div></li>
+            </ol>
+          </section>
+        </div>
+        <div class="col b">
+          <h3>Desafíos <small>2 abiertos</small></h3>
+          <section class="desafio"><span class="sello">Vence en 2 días</span>
+            <p class="q">Valka Duro te desafía para saldar una deuda.</p>
+            <dl><dt>Deuda</dt><dd>14.000 ahn, préstamo del año 6</dd><dt>Lugar</dt><dd>Arena menor 5-31</dd><dt>Hora</dt><dd>jueves 16 · 18:00</dd><dt>Si ganás</dt><dd>deuda saldada</dd><dt>Si perdés</dt><dd>deuda saldada y 1 derrota</dd></dl>
+            <div class="botones"><span class="si">Aceptar</span><span>Pagar 14.000</span></div>
+          </section>
+          <section class="desafio"><span class="sello">Remitente reservado</span>
+            <p class="q">Te desafían a un combate sin categoría.</p>
+            <dl><dt>Lugar</dt><dd>se informa el día</dd><dt>Hora</dt><dd>jueves 16 · a confirmar</dd><dt>Motivo</dt><dd>«Ya sabés.»</dd></dl>
+            <div class="botones"><span class="si">Aceptar</span><span>Rechazar</span></div>
+          </section>
+          <h3>Deudas</h3>
+          <ul class="lista">
+            <li><span>Valka Duro</span><span class="m r">−14.000</span><small>acepta saldar a golpes</small></li>
+            <li><span>Cooperativa de Canteras 5-9</span><span class="m r">−2.300</span><small>cuota de herramientas · solo en ahn</small></li>
+            <li><span>Pila Ostra</span><span class="m">+800</span><small>apuesta del Juicio del martes</small></li>
+          </ul>
+          <p class="aviso"><b>Artículo 3.</b> Las cicatrices no se tapan en edificios de la corporación. Quien las tape será revisado en la entrada.</p>
+        </div>
+      </div>
+      <nav class="tabs"><span class="on">Libreta</span><span>Desafíos</span><span>Deudas</span><span>Cartelera</span></nav></div>`,
+    },
+  ];
+
+  /* ---------- controles ---------- */
+  const $ = (s) => document.querySelector(s);
+  const q = new URLSearchParams(location.search);
+  let actual = Math.max(0, P.findIndex((p) => p.id === (q.get("p") || location.hash.slice(1))));
+  let ancho = q.get("ancho") || "auto";
+  $("#propuestas").innerHTML = P.map((p, i) => `<button type="button" data-i="${i}">${p.nombre}</button>`).join("");
+
+  function pintar() {
+    const p = P[actual];
+    $("#ficha").innerHTML = `<div><h2>${p.nombre}</h2><dl style="margin-top:8px"><dt>Qué es</dt><dd>${p.que}</dd><dt>Quién la escribe</dt><dd>${p.quien}</dd></dl></div>
+      <dl><dt>Qué le aporta a la mesa</dt><dd>${p.mesa}</dd><dt>Paleta</dt><dd class="muestras">${p.paleta.map(([c, n]) => `<span><i style="background:${c}"></i>${c} ${n}</span>`).join("")}</dd><dt>Tipografías</dt><dd>${p.tipos}</dd></dl>
+      <dl class="secreto"><dt>Secreto posible (solo máster)</dt><dd>${p.secreto}</dd></dl>`;
+    $("#marco").innerHTML = p.html();
+    document.querySelectorAll("#propuestas button").forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.i === actual)));
+    document.querySelectorAll("#anchos button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.ancho === ancho)));
+    const m = $("#marco");
+    m.dataset.ancho = ancho;
+    m.style.setProperty("--ancho", ancho === "auto" ? "100%" : ancho + "px");
+    $("#medida").textContent = ancho === "auto" ? "Ancho de esta ventana" : `${ancho} px · ${{ 390: "teléfono", 820: "tablet", 1280: "desktop" }[ancho]}`;
+  }
+  $("#propuestas").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; actual = +b.dataset.i; history.replaceState(null, "", "#" + P[actual].id); pintar(); });
+  $("#anchos").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; ancho = b.dataset.ancho; pintar(); });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowRight") { actual = (actual + 1) % P.length; pintar(); }
+    if (e.key === "ArrowLeft") { actual = (actual + P.length - 1) % P.length; pintar(); }
+  });
+  pintar();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "_nota": "Claves que habilitan la Torre 9 («Lo que se enciende a los dieciocho»). Se comparan normalizadas: minúsculas, sin tildes ni signos, espacios simples. Después de editar, corré: python secretos/sellar.py",
+  "respuestas": {
+    "bombilla": "Tensión restablecida. Hay un registro sin leer.",
+    "la bombilla": "Tensión restablecida. Hay un registro sin leer.",
+    "una bombilla": "Tensión restablecida. Hay un registro sin leer.",
+    "tu bombilla": "Tensión restablecida. Hay un registro sin leer.",
+    "mi bombilla": "Tensión restablecida. Hay un registro sin leer.",
+    "su bombilla": "Tensión restablecida. Hay un registro sin leer.",
+    "bombita": "Tensión restablecida. Hay un registro sin leer.",
+    "la bombita": "Tensión restablecida. Hay un registro sin leer.",
+    "bombillo": "Tensión restablecida. Hay un registro sin leer.",
+    "lamparita": "Tensión restablecida. Hay un registro sin leer.",
+    "la lamparita": "Tensión restablecida. Hay un registro sin leer.",
+    "foco": "Tensión restablecida. Hay un registro sin leer.",
+    "el foco": "Tensión restablecida. Hay un registro sin leer."
+  }
+}

@@ -107,6 +107,8 @@ a { color: inherit; text-decoration: none; }
 .marquesina { margin: 10px 0 0; background: #050505; border: 2px solid var(--borde); border-radius: 6px; overflow: hidden; white-space: nowrap; padding: 8px 0; }
 .marquesina-pista .led { display: inline-flex; gap: 28px; padding-right: 28px; animation: desliza 34s linear infinite; font-size: 18px; }
 .marquesina:hover .led { animation-play-state: paused; }
+.marquesina .senal { color: #8fd3ff; text-shadow: 2px 0 rgba(255,68,51,.7), -2px 0 rgba(143,211,255,.7); animation: senal-tiembla .2s steps(2) infinite; }
+@keyframes senal-tiembla { 50% { transform: translateX(1px); opacity: .7; } }
 .marquesina .baja { color: var(--rojo); text-shadow: 0 0 6px rgba(255,68,51,.6); }
 @keyframes desliza { to { transform: translateX(-50%); } }
 

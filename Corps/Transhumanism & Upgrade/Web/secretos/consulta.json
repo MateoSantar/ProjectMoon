@@ -1,0 +1,9 @@
+{
+  "_nota": "Números que abren el legajo de la Serie P en la consulta de Familias. Se comparan normalizados: minúsculas, solo letras y números (T9-P-H03 = t9ph03). Después de editar, corré: python secretos/sellar.py",
+  "respuestas": {
+    "t9ph03": { "unidad": "H-03", "eco": "Serie P · unidad H-03 · consulta restringida. Su número de aspirante quedó registrado." },
+    "ph03":   { "unidad": "H-03", "eco": "Serie P · unidad H-03 · consulta restringida. Su número de aspirante quedó registrado." },
+    "t9pa01": { "unidad": "A-01", "eco": "Serie P · unidad A-01 · consulta restringida. Su número de aspirante quedó registrado." },
+    "pa01":   { "unidad": "A-01", "eco": "Serie P · unidad A-01 · consulta restringida. Su número de aspirante quedó registrado." }
+  }
+}

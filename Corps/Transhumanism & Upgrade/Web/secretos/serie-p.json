@@ -1,0 +1,64 @@
+{
+  "codigo": "LEGAJO PE-6 · USO INTERNO",
+  "titulo": "Serie P",
+  "sub": "Prototipos de conversión acelerada · Oficina de Programas Especiales · discontinuada el día 203 del año 6",
+  "bloques": [
+    {
+      "tipo": "texto", "titulo": "Qué es",
+      "parrafos": [
+        "Conversión completa en 21 días, en lugar de los 140 de la serie M-5.",
+        "Origen de las unidades: Depósito de Bajas 9-D. Candidatos dados de baja por rechazo de mejora, por cuestionar una orden o por fuga.",
+        "Consentimiento: no corresponde. Según el reglamento 9-R, la unidad en reasignación es material del Programa.",
+        "Registro ante Black Judge: no se tramitó. Las unidades no figuran como personas ni como forjados."
+      ]
+    },
+    {
+      "tipo": "texto", "titulo": "Observaciones de la técnica a cargo",
+      "parrafos": [
+        "Alimentación: celda húmeda. Dos cajones por semana alcanzan para las 14 unidades.",
+        "Sin carga, la unidad se detiene de pie y con los ojos abiertos. No es una baja: se reactiva al cargar.",
+        "Algunas unidades conservan frases de antes de la conversión. H-03 repite un aviso de llegada a su casa. No afecta el rendimiento.",
+        "A-01 recibió el módulo de mando. Se le retiraron las cuerdas vocales y habla por un parlante en la garganta. Las demás unidades lo obedecen sin el N-4."
+      ]
+    },
+    {
+      "tipo": "tabla", "titulo": "Unidades",
+      "columnas": ["Unidad", "Motivo de la baja original", "Estado"],
+      "filas": [
+        ["A-01", "Cuestionó una orden. Tres veces.", "Sin localizar"],
+        ["A-02", "Unidad disuelta, sobrante", "Sin localizar"],
+        ["B-01", "Rechazo de C-3", "Sin localizar"],
+        ["B-02", "Rechazo de C-3", "Sin localizar"],
+        ["B-03", "Fuga del depósito", "Sin localizar"],
+        ["B-04", "Obsoleto", "Sin localizar"],
+        ["F-01", "Rechazo de L-2", "Sin localizar"],
+        ["F-02", "Cuestionó una orden", "Sin localizar"],
+        ["F-03", "Unidad disuelta, sobrante", "Sin localizar"],
+        ["F-04", "Rechazo de T-3", "Sin localizar"],
+        ["H-01", "Fuga del depósito", "Sin localizar"],
+        ["H-02", "Obsoleto", "Sin localizar"],
+        ["H-03", "Rechazo de B-2. Diecisiete años.", "Sin localizar"],
+        ["H-04", "Cuestionó una orden", "Sin localizar"]
+      ]
+    },
+    {
+      "tipo": "texto", "titulo": "Pérdida",
+      "parrafos": [
+        "Día 201 del año 6: la técnica a cargo, artífice T9-0930-017, sale del Cuartel de Programas Especiales con las 14 unidades, los planos de la celda húmeda y el camión 9-C-17.",
+        "La técnica había pedido la baja voluntaria en el año 5. No se aceptó.",
+        "Última lectura de código: Ruta 9, rumbo al Sector 11, día 203.",
+        "El día 203 la serie se declara discontinuada. Las unidades pasan a figurar como material extraviado."
+      ]
+    },
+    {
+      "tipo": "orden", "titulo": "Orden vigente",
+      "parrafos": [
+        "Recuperar las 14 unidades. Se pagan 800.000 ahn por unidad entera y 250.000 por núcleo.",
+        "La técnica se busca por robo de material del Programa. No mencionar las unidades.",
+        "Civiles en poder de las unidades: no es asunto del Programa.",
+        "Si una oficina externa encuentra a las unidades, ofrecerle el pago y pedirle silencio. Si no acepta, avisar al comando."
+      ]
+    }
+  ],
+  "pie": "Consulta registrada a nombre del aspirante {aspirante}. Este legajo no existe."
+}

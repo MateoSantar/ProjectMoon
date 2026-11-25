@@ -1,0 +1,9 @@
+{
+  "_nota": "Claves de turno que abren el registro de la tapada (corte al revés del mazo). Se comparan normalizadas: minúsculas, sin tildes ni signos, espacios simples. Después de editar, corré: python secretos/sellar.py",
+  "respuestas": {
+    "cuatro hojas": "—Turno confirmado. El registro no se imprime.",
+    "de cuatro hojas": "—Turno confirmado. El registro no se imprime.",
+    "trebol de cuatro hojas": "—Turno confirmado. El registro no se imprime.",
+    "un trebol de cuatro hojas": "—Turno confirmado. El registro no se imprime."
+  }
+}

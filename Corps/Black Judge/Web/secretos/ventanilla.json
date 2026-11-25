@@ -1,0 +1,33 @@
+{
+  "_nota": "Secreto del organigrama: la Ventanilla 13 del Mediador. Las respuestas se comparan normalizadas (minúsculas, sin tildes, solo letras, números y espacios). Después de editar, corré: python secretos/sellar.py",
+  "respuestas": {
+    "todo pecado tiene precio": "—Todo. Pasá.",
+    "todo pecado tiene su precio": "—Todo. Pasá.",
+    "cada pecado tiene precio": "—Cada uno. Pasá.",
+    "cada pecado tiene su precio": "—Cada uno. Pasá."
+  },
+  "contenido": {
+    "titular": "Sin nombre en el Registro",
+    "estado": "En funciones · Ventanilla 13",
+    "titulo": "Ventanilla 13 · Conmutación",
+    "lineas": [
+      "Un pecado por visita. En efectivo. Sin recibo.",
+      "Callejón 2-31, debajo de la Torre Tribunal 9. La puerta sin número.",
+      "Atiende de 02:00 a 02:30. A las 02:33 la puerta está cerrada.",
+      "Traé el número de licencia y el número del pecado que querés conmutar."
+    ],
+    "tarifas": [
+      ["1.ª", "400.000 ahn"],
+      ["2.ª", "250.000 ahn"],
+      ["3.ª", "90.000 ahn"],
+      ["4.ª", "300.000 ahn"],
+      ["5.ª", "150.000 ahn"],
+      ["6.ª", "No."],
+      ["7.ª", "200.000 ahn y el arma"]
+    ],
+    "pie": [
+      "Con 5 o más no se atiende. Landamea sabe dónde queda la puerta.",
+      "Lo que se conmuta no se borra. El Secretario lo tacha con una línea. El Juez lee las tachadas."
+    ]
+  }
+}

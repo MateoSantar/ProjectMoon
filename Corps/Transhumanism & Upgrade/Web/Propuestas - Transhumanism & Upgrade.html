@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Transhumanism &amp; Upgrade · Propuestas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Martian+Mono:wght@400;600&family=Oxanium:wght@500;700;800&family=Fragment+Mono&family=Silkscreen:wght@400;700&family=Sometype+Mono:wght@400;600;700&display=swap">
+<style>
+/* ======================================================================
+   Herramienta de comparación (neutral)
+   ====================================================================== */
+:root { --ui-bg:#1b1d1f; --ui-panel:#232629; --ui-borde:#34383c; --ui-fg:#e6e8ea; --ui-tenue:#9aa1a7; --ui-acento:#9db8d8; color-scheme:dark; }
+* { box-sizing:border-box; }
+html, body { margin:0; }
+body { background:var(--ui-bg); color:var(--ui-fg); font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif; overflow-x:hidden; }
+.barra { position:sticky; top:0; z-index:50; background:rgba(27,29,31,.96); border-bottom:1px solid var(--ui-borde);
+  padding:10px max(14px,env(safe-area-inset-right,0px)) 10px max(14px,env(safe-area-inset-left,0px));
+  display:flex; flex-wrap:wrap; gap:8px 18px; align-items:center; }
+.barra h1 { font-size:15px; margin:0; font-weight:650; }
+.barra h1 small { color:var(--ui-tenue); font-weight:400; }
+.grupo { display:flex; gap:4px; flex-wrap:wrap; }
+.grupo button { font:inherit; color:var(--ui-tenue); background:var(--ui-panel); border:1px solid var(--ui-borde); padding:7px 11px; border-radius:8px; cursor:pointer; }
+.grupo button[aria-pressed="true"] { color:#111; background:var(--ui-acento); border-color:var(--ui-acento); font-weight:650; }
+.grupo button:focus-visible { outline:2px solid var(--ui-acento); outline-offset:2px; }
+.ficha { padding:16px 14px 8px; display:grid; gap:10px 28px; grid-template-columns:minmax(0,1fr); max-width:1320px; margin:0 auto; }
+@media (min-width:760px) { .ficha { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (min-width:1100px) { .ficha { grid-template-columns:1.1fr 1fr 1fr; } }
+.ficha h2 { margin:0; font-size:22px; }
+.ficha dl { margin:0; display:grid; gap:4px; min-width:0; align-content:start; }
+.ficha dt { font-size:11px; text-transform:uppercase; letter-spacing:.12em; color:var(--ui-acento); }
+.ficha dd { margin:0 0 6px; }
+.ficha .secreto { border-left:3px solid #c9573c; padding-left:10px; }
+.muestras { display:flex; flex-wrap:wrap; gap:6px 10px; margin-top:4px; }
+.muestras span { display:inline-flex; align-items:center; gap:6px; font:12px/1 ui-monospace,Consolas,monospace; color:var(--ui-tenue); }
+.muestras i { width:18px; height:18px; border-radius:4px; border:1px solid #0006; display:inline-block; }
+.escenario { padding:14px 0 50px; overflow-x:auto; }
+.medida { text-align:center; color:var(--ui-tenue); font-size:12px; margin-bottom:8px; }
+.marco { container:m / inline-size; margin:0 auto; width:var(--ancho,100%); box-shadow:0 0 0 1px var(--ui-borde),0 20px 60px rgba(0,0,0,.5); overflow:hidden; }
+.marco[data-ancho="390"] { border-radius:26px; }
+.marco * { min-width:0; }
+
+/* ======================================================================
+   1 · PROGRAMA DE MEJORA — portal de alistamiento, hoja técnica clínica
+   Blanco de quirófano, tinta, azul de instrumental, rojo solo para «baja».
+   ====================================================================== */
+.t1 { --blanco:#f2f3ef; --tinta:#0f1316; --azul:#1849d6; --acero:#8b939a; --linea:#c9cdc8; --rojo:#d0262c;
+  --disp:"Archivo","Arial Narrow",sans-serif; --mono:"Martian Mono",Consolas,monospace;
+  background:var(--blanco); color:var(--tinta); font:16px/1.45 var(--disp); font-stretch:100%; }
+.t1 .top { display:flex; align-items:center; gap:10px; padding:12px 16px; border-bottom:1px solid var(--tinta); }
+.t1 .top img { width:34px; height:34px; filter:grayscale(1) contrast(1.4); mix-blend-mode:multiply; }
+.t1 .top b { font:800 15px/1.05 var(--disp); font-stretch:125%; text-transform:uppercase; letter-spacing:.02em; }
+.t1 .top small { display:block; font:400 10px/1.3 var(--mono); color:var(--acero); letter-spacing:.04em; }
+.t1 nav { display:none; margin-left:auto; gap:22px; font:500 13px/1 var(--mono); }
+.t1 nav a { color:inherit; text-decoration:none; } .t1 nav a.on { color:var(--azul); border-bottom:2px solid var(--azul); padding-bottom:3px; }
+.t1 .alistar { display:none; margin-left:auto; background:var(--azul); color:#fff; font:600 11px/1 var(--mono); padding:9px 10px; white-space:nowrap; }
+.t1 .hero { padding:22px 16px 18px; border-bottom:1px solid var(--tinta); }
+.t1 .rot { font:600 11px/1.3 var(--mono); letter-spacing:.06em; text-transform:uppercase; color:var(--azul); margin:0; }
+.t1 .hero h2 { font:900 clamp(44px,12.5cqi,132px)/.86 var(--disp); font-stretch:62%; text-transform:uppercase; margin:12px 0 14px; letter-spacing:-.01em; }
+.t1 .hero h2 span { color:var(--azul); display:block; }
+.t1 .hero p.baj { max-width:46ch; margin:0; }
+.t1 .cifras { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border-bottom:1px solid var(--tinta); }
+.t1 .cifras div { padding:12px 10px 14px 16px; border-right:1px solid var(--linea); }
+.t1 .cifras div:last-child { border-right:0; }
+.t1 .cifras strong { display:block; font:800 clamp(26px,7cqi,58px)/1 var(--disp); font-stretch:75%; }
+.t1 .cifras small { font:400 10px/1.3 var(--mono); color:var(--acero); }
+.t1 .series { padding:18px 16px 6px; }
+.t1 .series h3, .t1 .lado h3 { font:800 13px/1 var(--mono); letter-spacing:.08em; text-transform:uppercase; margin:0 0 10px; display:flex; justify-content:space-between; gap:8px; }
+.t1 .series h3 small, .t1 .lado h3 small { color:var(--acero); font-weight:400; }
+.t1 .serie { display:grid; grid-template-columns:64px minmax(0,1fr); gap:4px 12px; padding:12px 0; border-top:1px solid var(--linea); }
+.t1 .serie .cod { font:900 34px/.9 var(--disp); font-stretch:62%; grid-row:span 3; color:var(--tinta); }
+.t1 .serie.conv .cod { color:var(--azul); }
+.t1 .serie b { font:700 17px/1.15 var(--disp); }
+.t1 .serie p { margin:0; font-size:14px; }
+.t1 .serie .dat { font:400 11px/1.4 var(--mono); color:var(--acero); }
+.t1 .serie .dat em { font-style:normal; color:var(--azul); font-weight:600; }
+.t1 .escalon { padding:6px 16px 18px; }
+.t1 .escalon svg { display:block; width:100%; height:auto; }
+.t1 .lado { padding:16px; border-top:1px solid var(--tinta); display:grid; gap:20px; }
+.t1 .testim { margin:0; font:600 20px/1.25 var(--disp); }
+.t1 .testim cite { display:block; margin-top:8px; font:400 11px/1.4 var(--mono); color:var(--acero); font-style:normal; }
+.t1 ol.req { margin:0; padding:0; list-style:none; counter-reset:r; font-size:14px; }
+.t1 ol.req li { counter-increment:r; display:grid; grid-template-columns:28px minmax(0,1fr); padding:7px 0; border-top:1px solid var(--linea); }
+.t1 ol.req li::before { content:counter(r,decimal-leading-zero); font:600 11px/1.6 var(--mono); color:var(--azul); }
+.t1 .pie { background:var(--tinta); color:#c9ccc6; padding:16px; display:grid; gap:12px; font:400 11px/1.5 var(--mono); }
+.t1 .pie svg { width:100%; max-width:300px; height:46px; display:block; }
+.t1 .pie .baja { color:#ff6a6e; }
+@container m (min-width:700px) {
+  .t1 .alistar { display:inline-block; margin-left:auto; }
+  .t1 .hero { padding:34px 28px 26px; display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); gap:24px; align-items:end; }
+  .t1 .hero .rot { grid-column:1 / -1; }
+  .t1 .hero h2 { margin:0; }
+  .t1 .cifras div { padding:16px 20px 18px 28px; }
+  .t1 .series { padding:24px 28px 8px; }
+  .t1 .serie { grid-template-columns:96px minmax(0,1.3fr) minmax(0,1fr); align-items:baseline; }
+  .t1 .serie .cod { font-size:48px; grid-row:span 2; }
+  .t1 .serie .dat { grid-column:3; grid-row:1 / span 2; text-align:right; }
+  .t1 .escalon { padding:8px 28px 24px; }
+  .t1 .lado { padding:22px 28px; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px; }
+  .t1 .pie { padding:18px 28px; grid-template-columns:minmax(0,300px) minmax(0,1fr); align-items:center; }
+}
+@container m (min-width:1000px) { .t1 nav { display:flex; } .t1 .alistar { margin-left:18px; } }
+@container m (min-width:1100px) {
+  .t1 .cuerpo { display:grid; grid-template-columns:minmax(0,1.6fr) minmax(0,1fr); }
+  .t1 .cuerpo .izq { border-right:1px solid var(--tinta); }
+  .t1 .lado { border-top:0; grid-template-columns:minmax(0,1fr); align-content:start; padding:24px 28px; }
+  .t1 .hero { grid-template-columns:minmax(0,2fr) minmax(0,1fr); } .t1 .hero h2 { font-size:128px; }
+}
+
+/* ======================================================================
+   2 · TABLERO DEL DEPÓSITO DE BAJAS — pantalla de inventario de una nave
+   Oliva de chapa militar, caqui de rótulo, tiza; rojo para lo que falta.
+   ====================================================================== */
+.t2 { --oliva:#191d15; --chapa:#232a1d; --linea:#3a4430; --caqui:#c3b98a; --tiza:#e9e7d6; --tenue:#7f8770; --rojo:#d0262c; --acero:#7d9bb0;
+  --disp:"Oxanium","Arial Narrow",sans-serif; --mono:"Fragment Mono",Consolas,monospace;
+  background:var(--oliva); color:var(--tiza); font:14px/1.45 var(--mono); }
+.t2 .top { display:flex; flex-wrap:wrap; align-items:center; gap:6px 14px; padding:10px 14px; background:var(--caqui); color:var(--oliva); }
+.t2 .top b { font:800 16px/1 var(--disp); letter-spacing:.06em; text-transform:uppercase; }
+.t2 .top span { font-size:11px; }
+.t2 .top .reloj { margin-left:auto; font:700 16px/1 var(--disp); }
+.t2 .kpis { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1px; background:var(--linea); border-bottom:1px solid var(--linea); }
+.t2 .kpi { background:var(--oliva); padding:12px 14px; }
+.t2 .kpi small { display:block; font-size:10px; letter-spacing:.12em; text-transform:uppercase; color:var(--tenue); }
+.t2 .kpi strong { display:block; font:800 clamp(30px,8cqi,54px)/1 var(--disp); color:var(--caqui); margin-top:4px; }
+.t2 .kpi em { font-style:normal; font-size:11px; color:var(--tenue); }
+.t2 .kpi.mal strong { color:var(--rojo); }
+.t2 .bloque { padding:14px; border-bottom:1px solid var(--linea); }
+.t2 h3 { font:700 12px/1 var(--disp); letter-spacing:.16em; text-transform:uppercase; color:var(--caqui); margin:0 0 10px; display:flex; justify-content:space-between; gap:8px; }
+.t2 h3 small { color:var(--tenue); font:400 10px/1 var(--mono); letter-spacing:.04em; text-transform:none; }
+.t2 .naves { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:6px; }
+.t2 .nave { background:var(--chapa); border-left:3px solid var(--caqui); padding:7px 8px 8px; }
+.t2 .nave b { font:800 20px/1 var(--disp); display:block; }
+.t2 .nave span { font-size:10px; color:var(--tenue); display:block; }
+.t2 .nave i { display:block; height:5px; margin-top:6px; background:linear-gradient(90deg,var(--caqui) var(--o),#38412e var(--o)); }
+.t2 .nave.sin { border-left-color:var(--rojo); }
+.t2 .nave.sin i { background:repeating-linear-gradient(135deg,var(--rojo) 0 4px,transparent 4px 8px); }
+.t2 .nave.sin span { color:#e26a5c; }
+.t2 .fila { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:2px 10px; padding:9px 0; border-top:1px solid var(--linea); }
+.t2 .fila .ser { font-weight:400; color:var(--tiza); letter-spacing:.02em; }
+.t2 .fila .mot { grid-column:1; color:var(--caqui); font-size:13px; }
+.t2 .fila .meta { grid-column:1; color:var(--tenue); font-size:11px; }
+.t2 .fila .dest { grid-column:2; grid-row:1 / span 3; align-self:center; font:700 12px/1.1 var(--disp); text-transform:uppercase; letter-spacing:.06em; text-align:right; color:var(--tiza); border:1px solid var(--linea); padding:6px 7px; }
+.t2 .fila .dest.r { color:var(--acero); border-color:var(--acero); }
+.t2 .fila .dest.x { color:var(--rojo); border-color:var(--rojo); }
+.t2 .encab { display:none; }
+.t2 .piezas { display:grid; gap:7px; }
+.t2 .pz { display:grid; grid-template-columns:minmax(0,1fr) 40px; gap:8px; align-items:center; font-size:12px; }
+.t2 .pz div { height:8px; background:#2c3424; position:relative; }
+.t2 .pz div::after { content:""; position:absolute; inset:0 auto 0 0; width:var(--v); background:var(--acero); }
+.t2 .pz span { grid-column:1 / -1; color:var(--tenue); font-size:11px; margin-bottom:-4px; }
+.t2 .pz b { text-align:right; font:700 14px/1 var(--disp); }
+.t2 .orden { border:1px dashed var(--caqui); padding:10px 12px; margin-top:10px; }
+.t2 .orden p { margin:4px 0 0; }
+.t2 .orden .prio { font:700 11px/1 var(--disp); letter-spacing:.14em; text-transform:uppercase; color:var(--caqui); }
+.t2 .aviso { padding:10px 14px; background:repeating-linear-gradient(135deg,#232a1d 0 10px,#1e2418 10px 20px); color:var(--caqui); font-size:12px; }
+.t2 .aviso b { color:var(--tiza); }
+@container m (min-width:700px) {
+  .t2 .kpis { grid-template-columns:repeat(4,minmax(0,1fr)); }
+  .t2 .naves { grid-template-columns:repeat(8,minmax(0,1fr)); }
+  .t2 .grid { display:grid; grid-template-columns:minmax(0,1.7fr) minmax(0,1fr); }
+  .t2 .grid > .bloque:first-child { border-right:1px solid var(--linea); grid-row:span 2; }
+  .t2 .bloque { padding:16px 20px; }
+  .t2 .top { padding:12px 20px; }
+  .t2 .kpi { padding:14px 20px; }
+}
+@container m (min-width:1100px) {
+  .t2 .tablero { display:grid; grid-template-columns:230px minmax(0,1fr); }
+  .t2 .lat { border-right:1px solid var(--linea); }
+  .t2 .lat .naves { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .t2 .lat .bloque { border-bottom:0; }
+  .t2 .encab { display:grid; grid-template-columns:150px minmax(0,1.3fr) 80px 70px 150px; gap:10px; font-size:10px; letter-spacing:.12em; text-transform:uppercase; color:var(--tenue); padding-bottom:6px; }
+  .t2 .fila { grid-template-columns:150px minmax(0,1.3fr) 80px 70px 150px; gap:10px; align-items:center; }
+  .t2 .fila .mot { grid-column:2; grid-row:1; }
+  .t2 .fila .meta { display:contents; }
+  .t2 .fila .ser { grid-column:1; grid-row:1; }
+  .t2 .fila .meta span { grid-row:1; grid-column:3; }
+  .t2 .fila .meta span + span { grid-column:4; }
+  .t2 .fila .dest { grid-column:5; grid-row:1; }
+  .t2 .grid { grid-template-columns:minmax(0,2fr) minmax(0,1fr); }
+}
+.t2 .meta span + span::before { content:" · "; }
+@container m (min-width:1100px) { .t2 .meta span + span::before { content:""; } }
+
+/* ======================================================================
+   3 · CADENCIA — app del enlistado en la pantalla reflectiva del equipo
+   LCD gris verdoso sin luz propia, segmentos oscuros, un rojo de servicio.
+   ====================================================================== */
+.t3 { --lcd:#c4c9bd; --lcd2:#b4baac; --seg:#1c231f; --fantasma:rgba(28,35,31,.10); --tenue:#56604f; --rojo:#b3201f; --caja:#2a2e2b;
+  --px:"Silkscreen",ui-monospace,monospace; --mono:"Sometype Mono",Consolas,monospace;
+  background:var(--caja); padding:12px; color:var(--seg); font:14px/1.45 var(--mono); }
+.t3 .pantalla { background:var(--lcd); background-image:linear-gradient(rgba(0,0,0,.035) 1px,transparent 1px); background-size:100% 3px;
+  border:2px solid #0d0f0e; box-shadow:inset 0 0 0 4px #9fa597, inset 0 10px 30px rgba(0,0,0,.12); padding:12px; }
+.t3 .estado { display:flex; flex-wrap:wrap; justify-content:space-between; gap:6px 8px; white-space:nowrap; font:400 11px/1 var(--px); padding-bottom:8px; border-bottom:2px solid var(--seg); }
+.t3 .estado .bat { letter-spacing:-1px; }
+.t3 .id { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:2px 10px; padding:10px 0; border-bottom:1px dashed var(--seg); }
+.t3 .id .num { font:700 22px/1 var(--px); letter-spacing:.02em; overflow-wrap:anywhere; }
+.t3 .id small { font-size:11px; color:var(--tenue); grid-column:1; }
+.t3 .id .rango { grid-column:2; grid-row:1 / span 2; align-self:center; background:var(--seg); color:var(--lcd); font:700 11px/1 var(--px); padding:6px 7px; }
+.t3 .modulo { padding:10px 0; border-bottom:1px dashed var(--seg); }
+.t3 h3 { font:700 11px/1 var(--px); margin:0 0 8px; display:flex; justify-content:space-between; gap:8px; letter-spacing:.04em; }
+.t3 h3 small { font:400 10px/1 var(--px); color:var(--tenue); }
+.t3 .bin { display:grid; grid-template-columns:52px minmax(0,1fr); gap:3px 10px; padding:5px 0; align-items:start; }
+.t3 .bin .h { font:700 12px/1.3 var(--px); }
+.t3 .bin .bits { display:flex; flex-wrap:wrap; gap:3px 6px; }
+.t3 .bin .bits span { display:inline-flex; gap:1px; }
+.t3 .bin .bits i { width:4px; height:11px; background:var(--seg); }
+.t3 .bin .bits i.o { background:var(--fantasma); }
+.t3 .bin .tr { grid-column:2; font-size:13px; }
+.t3 .bin.mudo .tr { color:var(--tenue); }
+.t3 .metro { display:grid; grid-template-columns:auto minmax(0,1fr); gap:6px 14px; align-items:center; }
+.t3 .metro .bpm { font:700 52px/.9 var(--px); letter-spacing:-.02em; }
+.t3 .metro .bpm small { display:block; font-size:10px; letter-spacing:0; }
+.t3 .pasos { display:grid; grid-template-columns:repeat(8,minmax(0,1fr)); gap:3px; }
+.t3 .pasos i { height:16px; background:var(--fantasma); border:1px solid rgba(28,35,31,.25); }
+.t3 .pasos i.on { background:var(--seg); }
+.t3 .pasos i.ac { background:var(--seg); box-shadow:0 -4px 0 var(--seg); }
+.t3 .metro p { grid-column:1 / -1; margin:0; font-size:12px; color:var(--tenue); }
+.t3 .integ { display:grid; grid-template-columns:repeat(20,minmax(0,1fr)); gap:2px; margin:4px 0 6px; }
+.t3 .integ i { height:22px; background:var(--seg); }
+.t3 .integ i.c { background:var(--fantasma); border:1px solid var(--seg); }
+.t3 .leyenda { display:flex; justify-content:space-between; gap:8px; font-size:12px; }
+.t3 .leyenda b { font:700 16px/1 var(--px); }
+.t3 .cita { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:4px 10px; }
+.t3 .cita b { font:700 14px/1.2 var(--px); }
+.t3 .cita p { margin:0; font-size:13px; }
+.t3 .cita .monto { grid-column:2; grid-row:1 / span 3; align-self:center; text-align:right; font:700 18px/1 var(--px); }
+.t3 .cita .monto small { display:block; font-size:9px; color:var(--tenue); }
+.t3 .avisos p { margin:0; padding:6px 0; border-top:1px solid rgba(28,35,31,.25); font-size:13px; }
+.t3 .avisos p:first-of-type { border-top:0; }
+.t3 .avisos .h { font:700 11px/1 var(--px); margin-right:6px; }
+.t3 .avisos .r { color:var(--rojo); }
+.t3 .teclas { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:6px; margin-top:12px; }
+.t3 .teclas span { background:#3a3f3b; color:#c8ccc4; border-bottom:3px solid #111; font:700 10px/1 var(--px); text-align:center; padding:10px 2px; }
+.t3 .teclas span.on { background:var(--rojo); color:#f3e9e4; }
+@container m (min-width:700px) {
+  .t3 { padding:22px; }
+  .t3 .pantalla { padding:16px 20px; }
+  .t3 .cols { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:0 24px; }
+  .t3 .cols .b { border-left:2px solid var(--seg); padding-left:20px; }
+  .t3 .id .num { font-size:30px; }
+  .t3 .teclas { max-width:520px; margin:14px auto 0; }
+}
+@container m (min-width:1100px) {
+  .t3 { padding:34px 60px; }
+  .t3 .cols { grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr); }
+  .t3 .cols .c { border-left:2px solid var(--seg); padding-left:20px; }
+  .t3 .pantalla { padding:20px 26px; }
+}
+</style>
+</head>
+<body>
+<header class="barra">
+  <h1>Transhumanism &amp; Upgrade <small>· propuestas de página</small></h1>
+  <div class="grupo" id="propuestas" role="group" aria-label="Propuesta"></div>
+  <div class="grupo" id="anchos" role="group" aria-label="Ancho">
+    <button type="button" data-ancho="390">Teléfono</button>
+    <button type="button" data-ancho="820">Tablet</button>
+    <button type="button" data-ancho="1280">Desktop</button>
+    <button type="button" data-ancho="auto">Ajustar</button>
+  </div>
+</header>
+<section class="ficha" id="ficha" aria-live="polite"></section>
+<div class="escenario">
+  <div class="medida" id="medida"></div>
+  <div class="marco" id="marco"></div>
+</div>
+<script>
+(() => {
+  /* ---------- piezas de dibujo ---------- */
+  const EMBLEMA = "../Transhumanism &amp; Upgrade.png";
+
+  // Código de barras determinístico (el de la nuca, en el pie del portal).
+  const barras = (semilla) => {
+    let x = 0, s = semilla, out = "";
+    while (x < 296) { s = (s * 9301 + 49297) % 233280; const w = 1 + (s % 4); if ((s >> 3) % 3) out += `<rect x="${x}" y="0" width="${w}" height="38" fill="currentColor"/>`; x += w + 1; }
+    return `<svg viewBox="0 0 300 46" aria-hidden="true" style="color:#e9ebe6">${out}<text x="0" y="46" font-family="Martian Mono,monospace" font-size="7" fill="#8b939a">T9-0000-000 · REG. 9-R</text></svg>`;
+  };
+
+  // Escalón de salario por grado de mejora.
+  const escalon = () => {
+    const pasos = [[0, "Base", 38], [1, "V-1", 47], [2, "B-2", 61], [3, "C-3", 79], [4, "N-4", 105], [5, "M-5", 165]];
+    const X = (i) => 30 + i * 108, Y = (v) => 150 - v * .78;
+    let d = `M${X(0)} ${Y(38)}`;
+    pasos.forEach(([i, , v], k) => { if (k) d += ` H${X(i)} V${Y(v)}`; });
+    d += ` H${X(5) + 70}`;
+    const marcas = pasos.map(([i, n, v]) => `<circle cx="${X(i)}" cy="${Y(v)}" r="3.5" fill="${i === 5 ? "#1849d6" : "#0f1316"}"/><text x="${X(i)}" y="172" font-size="11" text-anchor="middle" font-family="Martian Mono,monospace" fill="#0f1316">${n}</text><text x="${X(i) + 6}" y="${Y(v) - 8}" font-size="11" font-family="Martian Mono,monospace" fill="${i === 5 ? "#1849d6" : "#59616a"}">${v}k</text>`).join("");
+    return `<svg viewBox="0 0 640 180" aria-label="Salario mensual por grado de mejora, en miles de ahn">
+      <line x1="20" y1="150" x2="640" y2="150" stroke="#c9cdc8"/>
+      <path d="${d}" fill="none" stroke="#0f1316" stroke-width="2.5"/>${marcas}
+    </svg>`;
+  };
+
+  // Binario de Guerra: grupos de 5 bits.
+  const bits = (grupos) => grupos.split(" ").map((g) => `<span>${[...g].map((b) => `<i class="${b === "1" ? "" : "o"}"></i>`).join("")}</span>`).join("");
+
+  /* ---------- propuestas ---------- */
+  const P = [
+    {
+      id: "mejora", nombre: "1 · Programa de Mejora",
+      que: "El portal público de alistamiento de T&U: la escalera de mejoras del Programa, cuánto sube el salario con cada una y cómo se pide turno en el Cuartel Central de Mejora. Es la cara que el Sector 9 le muestra a los chicos de dieciséis.",
+      quien: "La Oficina de Alistamiento. Escribe como una hoja técnica de repuestos: códigos de serie, kilos, días de recuperación y montos. Las personas aparecen por número; nadie firma con nombre.",
+      mesa: "Fija precios y costumbres del sector de un vistazo (salarios, el código de barras, el «se entra de a uno»). Sirve de ficha para el trasfondo Soldado descartado y abre contratos: alguien que quiere salir del Programa a mitad de camino, un turno de M-5 que nadie pidió.",
+      secreto: "<b>Cómo se llega:</b> el código de barras del pie se lee en la mesa con el lector de un PJ o tocándolo cinco veces. <b>Qué revela:</b> una ficha interna de la «Serie P, discontinuada año 6»: 14 unidades, estado «sin localizar», última lectura de código en la Ruta hacia el Sector 11. Son los constructos que hoy forman Sangre de Silicio, y T&U los sigue buscando.",
+      paleta: [["#f2f3ef", "blanco quirófano"], ["#0f1316", "tinta"], ["#1849d6", "azul instrumental"], ["#8b939a", "acero"], ["#d0262c", "rojo baja"]],
+      tipos: "Archivo (ancho variable: estrecha para titulares, expandida para la marca) · Martian Mono (datos, códigos y letra chica)",
+      html: () => `<div class="t1">
+        <header class="top"><img src="${EMBLEMA}" alt=""><div><b>Transhumanism &amp; Upgrade</b><small>Oficina de Alistamiento · Nido del Sector 9</small></div>
+          <nav><a class="on">Programa</a><a>Series</a><a>Salarios</a><a>Requisitos</a><a>Turnos</a></nav><span class="alistar">Pedir turno</span></header>
+        <section class="hero">
+          <p class="rot">Ciclo 7 · alistamiento abierto · Cuartel Central de Mejora</p>
+          <h2>La carne humana<span>es debilidad.</span></h2>
+          <p class="baj">Cada mejora sube tu salario. El Programa te la instala, te la mantiene y te la paga. Turnos de 06:00 a 22:00, de a una persona por box.</p>
+        </section>
+        <div class="cifras">
+          <div><strong>+38 %</strong><small>salario promedio por mejora</small></div>
+          <div><strong>11 días</strong><small>recuperación media en el cuartel</small></div>
+          <div><strong>0,8 %</strong><small>rechazos en el ciclo 6</small></div>
+        </div>
+        <div class="cuerpo"><div class="izq">
+          <section class="series">
+            <h3>Series del Programa <small>vigentes en el ciclo 7</small></h3>
+            <div class="serie"><span class="cod">V-1</span><b>Vigía</b><p>Ojo óptico. Visión en penumbra a 60 metros y lectura de códigos de serie a distancia.</p><span class="dat">Salario <em>+9.000 ahn/mes</em><br>6 meses de servicio · 4 días</span></div>
+            <div class="serie"><span class="cod">B-2</span><b>Brazo de Carga</b><p>Antebrazo hidráulico. Levanta 180 kg. Se instala sobre el hombro original.</p><span class="dat">Salario <em>+14.000 ahn/mes</em><br>V-1 previa · 9 días</span></div>
+            <div class="serie"><span class="cod">C-3</span><b>Columna</b><p>Refuerzo vertebral para marchas de 40 km con equipo completo.</p><span class="dat">Salario <em>+18.000 ahn/mes</em><br>B-2 previa · 16 días</span></div>
+            <div class="serie"><span class="cod">N-4</span><b>Nuca</b><p>Receptor de órdenes en Binario de Guerra, directo al oído interno. Se coloca bajo el código de barras.</p><span class="dat">Salario <em>+26.000 ahn/mes</em><br>Tres series previas · 12 días</span></div>
+            <div class="serie conv"><span class="cod">M-5</span><b>Conversión</b><p>Pasaje completo a forjado. Plazas por ciclo: 40. Registro ante Black Judge incluido.</p><span class="dat">Salario <em>+60.000 ahn/mes</em><br>Aprobación del comando · sin fecha de alta</span></div>
+          </section>
+          <section class="escalon">${escalon()}</section>
+        </div>
+        <aside class="lado">
+          <div><h3>Lo dice un enlistado</h3><blockquote class="testim">«Entré con diecinueve años y dos brazos de carne. Hoy cobro el triple y no me canso.»<cite>T9-2210-004 · sargento · V-1, B-2, C-3</cite></blockquote></div>
+          <div><h3>Requisitos <small>reglamento 9-A</small></h3>
+            <ol class="req">
+              <li>Dieciséis años cumplidos. La fecha de alistamiento pasa a ser tu cumpleaños.</li>
+              <li>El primer día se tatúa el código de barras en la nuca.</li>
+              <li>El apellido civil queda en el archivo. En el cuartel se usa el número.</li>
+              <li>Las mejoras son propiedad del Programa durante el servicio.</li>
+              <li>Armería con licencia de La Cabeza Nº 9-004. Ningún enlistado porta fuego sin permiso de Black Judge.</li>
+            </ol></div>
+        </aside></div>
+        <footer class="pie">${barras(91)}<div>Las unidades que dejan de servir se reasignan según el reglamento 9-R. Las mejoras vuelven al pañol.<br><span class="baja">Series discontinuadas: P (año 6).</span> Consultas: Distrito 9-1, Cuartel Central, puerta norte.</div></footer>
+      </div>`,
+    },
+    {
+      id: "deposito", nombre: "2 · Tablero del Depósito",
+      que: "La pantalla de inventario del Depósito de Bajas 9-D, en los galpones de las afueras del Nido: cuántas unidades ingresan, en qué nave esperan, por qué las dieron de baja y adónde van. Se ve en las garitas y en la oficina del capataz.",
+      quien: "El sistema de inventario del depósito, con notas del capataz de turno. Trata a los soldados como stock: «unidad», «ingreso», «piezas devueltas». Nunca dice «muerto».",
+      mesa: "Es el lugar donde terminan los descartados y donde empieza más de un contrato del sector (buscar a alguien, sacar a alguien, recuperar una prótesis). Las órdenes de recuperación de equipo cuelgan del tablero: cualquier PJ con el trasfondo Soldado descartado puede encontrar la suya.",
+      secreto: "<b>Cómo se llega:</b> el tablero marca 18 unidades «sin lectura» y la Nave 6 no tiene ocupación. Tocar la Nave 6 pide la clave del capataz, que está escrita en la libreta que se le cae a un guardia. <b>Qué revela:</b> la Nave 6 no es una nave: es la entrada al «Programa Cadencia». Los que cuestionaron una orden o se escaparon van ahí. El programa de prototipos no terminó: cambió de nombre.",
+      paleta: [["#191d15", "oliva de chapa"], ["#c3b98a", "caqui de rótulo"], ["#e9e7d6", "tiza"], ["#7d9bb0", "acero"], ["#d0262c", "rojo de falta"]],
+      tipos: "Oxanium (cifras y rótulos, como plantilla de chapa) · Fragment Mono (inventario y notas)",
+      html: () => `<div class="t2">
+        <header class="top"><b>Depósito de Bajas 9-D</b><span>Tablero de reasignación · turno noche · capataz T9-0612-090</span><span class="reloj">21:40</span></header>
+        <div class="kpis">
+          <div class="kpi"><small>Ingresos hoy</small><strong>41</strong><em>de 6 cuarteles</em></div>
+          <div class="kpi"><small>En reasignación</small><strong>1.284</strong><em>capacidad 1.300</em></div>
+          <div class="kpi"><small>Reasignados hoy</small><strong>37</strong><em>salida por nave 8</em></div>
+          <div class="kpi mal"><small>Sin lectura</small><strong>18</strong><em>diferencia de inventario</em></div>
+        </div>
+        <div class="tablero">
+          <div class="lat"><section class="bloque"><h3>Naves <small>ocupación</small></h3>
+            <div class="naves">
+              ${[[1, 96], [2, 100], [3, 88], [4, 99], [5, 100], [7, 92], [8, 41]].map(([n, o]) => `<div class="nave" style="--o:${o}%"><b>${n}</b><span>${o} %</span><i></i></div>`).join("").replace('<div class="nave" style="--o:92%"><b>7</b>', '<div class="nave sin"><b>6</b><span>sin lectura</span><i></i></div><div class="nave" style="--o:92%"><b>7</b>')}
+            </div></section></div>
+          <div class="grid">
+            <section class="bloque"><h3>Ingresos del turno <small>últimos 5 de 41</small></h3>
+              <div class="encab"><span>Serie</span><span>Motivo de baja</span><span>Mejoras</span><span>Unidad</span><span>Destino</span></div>
+              <div class="fila"><span class="ser">T9-0388-112</span><span class="mot">Rechazo de mejora (C-3)</span><span class="meta"><span>3 mejoras</span><span>Unidad 14</span></span><span class="dest">Nave 2</span></div>
+              <div class="fila"><span class="ser">T9-1907-045</span><span class="mot">Cuestionó una orden</span><span class="meta"><span>1 mejora</span><span>Unidad 31</span></span><span class="dest x">Nave 6</span></div>
+              <div class="fila"><span class="ser">T9-0071-300</span><span class="mot">Obsoleto. La versión nueva lleva su número</span><span class="meta"><span>5 mejoras</span><span>Unidad 02</span></span><span class="dest r">Recuperar piezas</span></div>
+              <div class="fila"><span class="ser">T9-2554-019</span><span class="mot">Unidad disuelta, sobrante</span><span class="meta"><span>2 mejoras</span><span>Unidad 22</span></span><span class="dest">Nave 4</span></div>
+              <div class="fila"><span class="ser">T9-0447-221</span><span class="mot">Fuga del depósito. Recapturado en 9-14</span><span class="meta"><span>4 mejoras</span><span>Unidad 31</span></span><span class="dest x">Nave 6</span></div>
+            </section>
+            <section class="bloque"><h3>Piezas devueltas al pañol <small>hoy</small></h3>
+              <div class="piezas">
+                <div class="pz"><span>Ojos V-1</span><div style="--v:76%"></div><b>19</b></div>
+                <div class="pz"><span>Brazos B-2</span><div style="--v:28%"></div><b>7</b></div>
+                <div class="pz"><span>Columnas C-3</span><div style="--v:12%"></div><b>3</b></div>
+                <div class="pz"><span>Receptores N-4</span><div style="--v:4%"></div><b>1</b></div>
+              </div></section>
+            <section class="bloque"><h3>Órdenes de recuperación <small>abiertas: 212</small></h3>
+              <div class="orden"><span class="prio">Prioridad media</span><p>T9-1140-077. Baja del año 5, no ingresó al depósito. Recuperar placa, uniforme y prótesis B-2. Se autoriza fixer externo: hasta 400.000 ahn.</p></div>
+              <div class="orden"><span class="prio">Prioridad alta</span><p>Serie P, 14 unidades. No ingresaron. Ver archivo de alistamiento. No contratar fixers del Sector 11.</p></div>
+            </section>
+          </div>
+        </div>
+        <p class="aviso"><b>Altavoces:</b> la marcha suena en continuo en las naves 1 a 8. No apagar. Si una nave queda en silencio, avisar a la garita.</p>
+      </div>`,
+    },
+    {
+      id: "cadencia", nombre: "3 · Cadencia (app del enlistado)",
+      que: "La aplicación que corre en el equipo de muñeca de cada enlistado: su número, la orden del día en Binario de Guerra con la traducción, el metrónomo de la marcha, cuánto le queda de carne y el turno de su próxima mejora.",
+      quien: "El comando de unidad la carga cada madrugada. Los avisos de la unidad los escribe el sistema y, a veces, el cabo. Tono de manual: horas, cifras y verbos en infinitivo.",
+      mesa: "Muestra cómo vive un soldado de T&U por dentro. Es un objeto que los PJ pueden quitarle a un enemigo y leer en la mesa: horarios de la unidad, a quién dieron de baja, dónde va a estar mañana. Da material para el contrato «traducir órdenes en Binario de Guerra».",
+      secreto: "<b>Cómo se llega:</b> la última línea de la orden del día no tiene traducción («sin orden»). El Binario de Guerra es de 5 bits por letra (A = 00001). Con la tabla que el máster da en la mesa se lee: <b>NO VOLVER</b>. <b>Qué revela:</b> alguien con acceso al comando de la unidad 31 está avisando a los suyos. Es el contacto que buscan los que se fueron al Sector 11, y la próxima orden del día lleva una hora y un lugar.",
+      paleta: [["#c4c9bd", "LCD reflectivo"], ["#1c231f", "segmento"], ["#56604f", "gris de reposo"], ["#2a2e2b", "carcasa"], ["#b3201f", "rojo de servicio"]],
+      tipos: "Silkscreen (rótulos y cifras de pantalla de cristal líquido) · Sometype Mono (texto de las órdenes)",
+      html: () => `<div class="t3"><div class="pantalla">
+        <div class="estado"><span>CADENCIA 4.2</span><span>UNIDAD 31 · LLANURA 9-C</span><span class="bat">▮▮▮▯ 05:12</span></div>
+        <div class="id"><span class="num">T9-0447-218</span><small>Alistamiento: día 112 del año 1 d.F. Hoy cumplís 6 años.</small><span class="rango">CABO</span></div>
+        <div class="cols">
+          <div class="a">
+            <section class="modulo"><h3>ORDEN DEL DÍA <small>BINARIO DE GUERRA</small></h3>
+              <div class="bin"><span class="h">06:00</span><span class="bits">${bits("00110 01111 10010 01101 00001 10010")}</span><span class="tr">Formar en el patio 3 con equipo completo.</span></div>
+              <div class="bin"><span class="h">06:40</span><span class="bits">${bits("01101 00001 10010 00011 01000 00001")}</span><span class="tr">Marcha a la Llanura 9-C. 32 km. Paso 112.</span></div>
+              <div class="bin"><span class="h">14:00</span><span class="bits">${bits("10010 00101 10110 01001 10011 00001 10010")}</span><span class="tr">Revisión de implantes en la tienda de campaña 2.</span></div>
+              <div class="bin"><span class="h">22:00</span><span class="bits">${bits("00100 01111 10010 01101 01001 10010")}</span><span class="tr">Silencio en la carpa. Equipo cargando.</span></div>
+              <div class="bin mudo"><span class="h">--:--</span><span class="bits">${bits("01110 01111 00000 10110 01111 01100 10110 00101 10010")}</span><span class="tr">sin orden</span></div>
+            </section>
+          </div>
+          <div class="b">
+            <section class="modulo"><h3>MARCHA <small>METRÓNOMO</small></h3>
+              <div class="metro"><span class="bpm">112<small>PASOS/MIN</small></span>
+                <div class="pasos">${[1, 0, 1, 0, 1, 0, 1, 1].map((v, i) => `<i class="${i === 2 ? "ac" : v ? "on" : ""}"></i>`).join("")}</div>
+                <p>Automaton Cadence March, compás de desfile. Quien pierde el paso, lo anota el cabo.</p></div>
+            </section>
+            <section class="modulo"><h3>INTEGRIDAD <small>CARNE / MEJORA</small></h3>
+              <div class="integ">${Array.from({ length: 20 }, (_, i) => `<i class="${i < 8 ? "c" : ""}"></i>`).join("")}</div>
+              <div class="leyenda"><span>Carne <b>38 %</b></span><span>Mejora <b>62 %</b></span></div>
+            </section>
+          </div>
+          <div class="c">
+            <section class="modulo"><h3>PRÓXIMA MEJORA</h3>
+              <div class="cita"><b>N-4 · NUCA</b><p>Cuartel Central, box 12.</p><p>Jueves 07:10. Ayuno desde las 22:00.</p><span class="monto">+26.000<small>AHN/MES</small></span></div>
+            </section>
+            <section class="modulo avisos"><h3>AVISOS DE LA UNIDAD</h3>
+              <p><span class="h">04:58</span>T9-0447-221 dado de baja. Su equipo vuelve al pañol.</p>
+              <p><span class="h">04:58</span>Litera 14 libre. Se reasigna el sábado.</p>
+              <p class="r"><span class="h">03:30</span>Fuera de la carpa durante la Noche: sanción de 3 días de salario.</p>
+            </section>
+          </div>
+        </div>
+      </div>
+      <div class="teclas"><span class="on">ORDEN</span><span>MARCHA</span><span>CUERPO</span><span>UNIDAD</span></div>
+      </div>`,
+    },
+  ];
+
+  /* ---------- controles ---------- */
+  const $ = (s) => document.querySelector(s);
+  const q = new URLSearchParams(location.search);
+  let actual = Math.max(0, P.findIndex((p) => p.id === (q.get("p") || location.hash.slice(1))));
+  let ancho = q.get("ancho") || "auto";
+  $("#propuestas").innerHTML = P.map((p, i) => `<button type="button" data-i="${i}">${p.nombre}</button>`).join("");
+
+  function pintar() {
+    const p = P[actual];
+    $("#ficha").innerHTML = `<div><h2>${p.nombre}</h2><dl style="margin-top:8px"><dt>Qué es</dt><dd>${p.que}</dd><dt>Quién la escribe</dt><dd>${p.quien}</dd></dl></div>
+      <dl><dt>Qué le aporta a la mesa</dt><dd>${p.mesa}</dd><dt>Paleta</dt><dd class="muestras">${p.paleta.map(([c, n]) => `<span><i style="background:${c}"></i>${c} ${n}</span>`).join("")}</dd><dt>Tipografías</dt><dd>${p.tipos}</dd></dl>
+      <dl class="secreto"><dt>Secreto posible (solo máster)</dt><dd>${p.secreto}</dd></dl>`;
+    $("#marco").innerHTML = p.html();
+    document.querySelectorAll("#propuestas button").forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.i === actual)));
+    document.querySelectorAll("#anchos button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.ancho === ancho)));
+    const m = $("#marco");
+    m.dataset.ancho = ancho;
+    m.style.setProperty("--ancho", ancho === "auto" ? "100%" : ancho + "px");
+    $("#medida").textContent = ancho === "auto" ? "Ancho de esta ventana" : `${ancho} px · ${{ 390: "teléfono", 820: "tablet", 1280: "desktop" }[ancho]}`;
+  }
+  $("#propuestas").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; actual = +b.dataset.i; history.replaceState(null, "", "#" + P[actual].id); pintar(); });
+  $("#anchos").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; ancho = b.dataset.ancho; pintar(); });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowRight") { actual = (actual + 1) % P.length; pintar(); }
+    if (e.key === "ArrowLeft") { actual = (actual + P.length - 1) % P.length; pintar(); }
+  });
+  pintar();
+})();
+</script>
+</body>
+</html>

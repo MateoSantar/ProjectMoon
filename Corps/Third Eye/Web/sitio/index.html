@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#172b63">
+<title>Biblia Azul · Ejemplar 0412</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<div class="lomo" aria-hidden="true">
+  <svg class="lomo-ojo" viewBox="0 0 60 60"><path d="M30 5 L55 51 H5 Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M15 36 Q30 23 45 36 Q30 47 15 36 Z" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="30" cy="36" r="4.5" fill="currentColor"/></svg>
+  <span>Biblia Azul · Reglamento del cadete · Third Eye</span>
+</div>
+
+<div class="libro">
+  <header class="cabeza">
+    <a class="marca" href="#/">
+      <b>Biblia Azul</b>
+      <small>Ejemplar <span id="num-ej">0412</span> · reasignado</small>
+    </a>
+    <nav class="menu" aria-label="Secciones">
+      <a href="#/indice" data-r="indice">Índice</a>
+      <a href="#/buscar" data-r="buscar">Buscar</a>
+      <a href="#/anuncio" data-r="anuncio">Anuncio</a>
+      <a href="#/avisos" data-r="avisos">Hojas sueltas</a>
+    </nav>
+  </header>
+
+  <main id="vista" tabindex="-1"></main>
+
+  <footer class="pie">
+    <span id="pagina">Pág. 1</span>
+    <span>Propiedad de Third Eye · Prohibida su venta</span>
+  </footer>
+</div>
+
+<div class="aviso-goma" id="goma" role="status" hidden></div>
+
+<script src="biblia.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

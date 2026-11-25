@@ -1,0 +1,621 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Mind · Propuestas web</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Martian+Mono:wght@400;600&family=Archivo+Narrow:wght@400;500;700&family=Reenie+Beanie&family=Atkinson+Hyperlegible:wght@400;700&family=Red+Hat+Mono:wght@400;500;700&display=swap">
+<style>
+/* ======================================================================
+   Herramienta de comparación (neutral)
+   ====================================================================== */
+:root {
+  --ui-bg: #1b1d1f; --ui-panel: #232629; --ui-borde: #34383c; --ui-fg: #e6e8ea; --ui-tenue: #9aa1a7; --ui-acento: #8fc7ff;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--ui-bg); color: var(--ui-fg); font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; overflow-x: hidden; }
+.barra {
+  position: sticky; top: 0; z-index: 50; background: rgba(27,29,31,.96); backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--ui-borde);
+  padding: 10px max(16px, env(safe-area-inset-right, 0px)) 10px max(16px, env(safe-area-inset-left, 0px));
+  display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center;
+}
+.barra h1 { font-size: 15px; margin: 0; font-weight: 650; letter-spacing: .02em; display: flex; align-items: center; gap: 8px; }
+.barra h1 img { width: 26px; height: 26px; border-radius: 4px; }
+.barra h1 small { color: var(--ui-tenue); font-weight: 400; }
+.grupo { display: flex; gap: 4px; flex-wrap: wrap; }
+.grupo button {
+  font: inherit; color: var(--ui-tenue); background: var(--ui-panel); border: 1px solid var(--ui-borde);
+  padding: 7px 11px; border-radius: 8px; cursor: pointer;
+}
+.grupo button[aria-pressed="true"] { color: #1b1d1f; background: var(--ui-acento); border-color: var(--ui-acento); font-weight: 650; }
+.grupo button:focus-visible { outline: 2px solid var(--ui-acento); outline-offset: 2px; }
+
+.ficha {
+  padding: 18px max(16px, env(safe-area-inset-right, 0px)) 4px max(16px, env(safe-area-inset-left, 0px));
+  display: grid; gap: 10px 28px; grid-template-columns: minmax(0, 1fr); max-width: 1320px; margin: 0 auto;
+}
+@media (min-width: 760px) { .ficha { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .ficha { grid-template-columns: 1.15fr 1fr 1fr; } }
+.ficha h2 { margin: 0; font-size: 22px; }
+.ficha .tipo { margin: 2px 0 6px; color: var(--ui-acento); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
+.ficha p { margin: 4px 0 0; color: var(--ui-tenue); }
+.ficha dl { margin: 0; display: grid; gap: 4px; align-content: start; }
+.ficha dt { font-size: 11px; text-transform: uppercase; letter-spacing: .12em; color: var(--ui-acento); margin-top: 6px; }
+.ficha dd { margin: 0; color: #cfd3d6; }
+.ficha dd b { color: var(--ui-fg); }
+.paleta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.paleta span { display: inline-flex; align-items: center; gap: 6px; font: 12px/1 ui-monospace, Consolas, monospace; color: var(--ui-tenue); background: var(--ui-panel); border: 1px solid var(--ui-borde); padding: 4px 8px 4px 4px; border-radius: 6px; }
+.paleta i { width: 16px; height: 16px; border-radius: 3px; display: block; box-shadow: inset 0 0 0 1px rgba(255,255,255,.18); }
+
+.escenario { padding: 14px 0 60px; }
+.marco {
+  container: m / inline-size;
+  margin: 0 auto; width: var(--ancho, 100%); max-width: 100%;
+  box-shadow: 0 0 0 1px var(--ui-borde), 0 20px 60px rgba(0,0,0,.5);
+  overflow: hidden; transition: width .35s ease;
+}
+.marco[data-ancho="390"] { border-radius: 26px; }
+.medida { text-align: center; color: var(--ui-tenue); font-size: 12px; margin: 0 0 8px; }
+
+/* ======================================================================
+   1 · LÁMINA DE ADMISIÓN — portal de convocatorias
+   Blanco de laboratorio, grafito y un solo azul cobalto. Grilla suiza
+   asimétrica, cifras enormes, filetes finos. Nada redondeado.
+   ====================================================================== */
+.p1 {
+  --hueso: #f3f4f1; --grafito: #15181b; --cobalto: #1d3fd0; --gris: #737a81; --linea: #cfd3d1; --rojo: #d0262c;
+  --disp: "Inter Tight", "Arial Narrow", sans-serif; --mono: "IBM Plex Mono", Consolas, monospace;
+  background: var(--hueso); color: var(--grafito); font: 15px/1.5 var(--disp);
+}
+.p1 .cab { display: flex; align-items: center; gap: 12px 20px; flex-wrap: wrap; padding: 14px 16px; border-bottom: 1px solid var(--grafito); }
+.p1 .marca { display: flex; align-items: center; gap: 10px; font: 800 19px/1 var(--disp); letter-spacing: .14em; text-transform: uppercase; }
+.p1 .marca svg { width: 30px; height: 30px; }
+.p1 nav { display: flex; gap: 14px; flex-wrap: wrap; font: 500 12px/1 var(--mono); text-transform: uppercase; letter-spacing: .06em; }
+.p1 nav a { color: var(--grafito); text-decoration: none; padding-bottom: 3px; }
+.p1 nav a.si { border-bottom: 2px solid var(--cobalto); color: var(--cobalto); }
+.p1 .reg { margin-left: auto; font: 11px/1.2 var(--mono); color: var(--gris); }
+.p1 .cuerpo { padding: 0 16px 28px; }
+.p1 .heroe { display: grid; gap: 18px; padding: 26px 0 22px; border-bottom: 1px solid var(--linea); }
+.p1 .kicker { font: 500 11px/1.3 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--cobalto); margin: 0; }
+.p1 h1 { font: 800 clamp(40px, 11.5cqi, 112px)/.9 var(--disp); letter-spacing: -.035em; margin: 6px 0 0; }
+.p1 h1 .num { color: var(--cobalto); display: block; font-size: 1.55em; letter-spacing: -.05em; }
+.p1 .lede { font-size: 17px; line-height: 1.45; max-width: 34em; margin: 0; }
+.p1 .lede b { font-weight: 700; }
+.p1 .cifras { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 2px solid var(--grafito); }
+.p1 .cifra { padding: 10px 10px 12px 0; border-bottom: 1px solid var(--linea); min-width: 0; }
+.p1 .cifra:nth-child(odd) { border-right: 1px solid var(--linea); }
+.p1 .cifra:nth-child(even) { padding-left: 12px; }
+.p1 .cifra b { display: block; font: 700 clamp(28px, 7cqi, 44px)/1 var(--disp); letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.p1 .cifra span { font: 11px/1.3 var(--mono); color: var(--gris); text-transform: uppercase; letter-spacing: .05em; }
+.p1 .cifra.cero b { color: var(--rojo); }
+.p1 sup.nota { font: 600 11px/1 var(--mono); color: var(--gris); cursor: pointer; vertical-align: super; padding: 0 2px; }
+.p1 h2 { font: 700 13px/1 var(--mono); text-transform: uppercase; letter-spacing: .14em; margin: 30px 0 10px; display: flex; gap: 10px; align-items: baseline; }
+.p1 h2 i { font-style: normal; color: var(--cobalto); }
+.p1 .conv { border-top: 2px solid var(--grafito); }
+.p1 .fila { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 4px 12px; padding: 12px 0; border-bottom: 1px solid var(--linea); align-items: baseline; }
+.p1 .fila .cod { font: 600 13px/1.3 var(--mono); color: var(--cobalto); }
+.p1 .fila h3 { font: 700 18px/1.2 var(--disp); margin: 0; letter-spacing: -.01em; }
+.p1 .fila .area { font: 12px/1.3 var(--mono); color: var(--gris); }
+.p1 .fila .dato { grid-column: 2; font: 13px/1.35 var(--mono); }
+.p1 .fila .dato em { font-style: normal; color: var(--gris); }
+.p1 .fila.siempre { background: linear-gradient(90deg, rgba(29,63,208,.07), transparent 70%); }
+.p1 .fila.siempre .cod { color: var(--rojo); }
+.p1 .pasos { display: grid; gap: 0; counter-reset: p; border-top: 2px solid var(--grafito); }
+.p1 .paso { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--linea); }
+.p1 .paso b { font: 800 34px/.9 var(--disp); color: var(--cobalto); letter-spacing: -.04em; }
+.p1 .paso p { margin: 0; }
+.p1 .paso strong { display: block; }
+.p1 .faq { margin: 0; border-top: 2px solid var(--grafito); }
+.p1 .faq dt { font-weight: 700; padding-top: 12px; }
+.p1 .faq dd { margin: 2px 0 0; padding-bottom: 12px; border-bottom: 1px solid var(--linea); color: #3b4147; }
+.p1 .avance { margin-top: 26px; background: var(--grafito); color: var(--hueso); padding: 18px 16px; display: grid; gap: 10px; }
+.p1 .avance small { font: 500 11px/1.3 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: #9fb0ff; }
+.p1 .avance q { font: 700 clamp(20px, 4.2cqi, 30px)/1.2 var(--disp); letter-spacing: -.015em; quotes: "«" "»"; }
+.p1 .avance cite { font: 12px/1.3 var(--mono); color: #a7adb3; font-style: normal; }
+.p1 .pie { padding: 16px; border-top: 1px solid var(--grafito); display: grid; gap: 6px; font: 11px/1.45 var(--mono); color: var(--gris); }
+.p1 .pie .lema { font: 700 14px/1 var(--disp); color: var(--grafito); letter-spacing: .02em; }
+.p1 .chica { display: none; color: var(--grafito); border-left: 3px solid var(--rojo); padding: 4px 0 4px 10px; background: #fff; }
+.p1.ver-nota .chica { display: block; }
+@container m (min-width: 700px) {
+  .p1 .cab, .p1 .cuerpo, .p1 .pie { padding-left: 28px; padding-right: 28px; }
+  .p1 .cifras { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .p1 .cifra { border-right: 1px solid var(--linea); padding-left: 12px; }
+  .p1 .cifra:first-child { padding-left: 0; }
+  .p1 .cifra:last-child { border-right: 0; }
+  .p1 .fila { grid-template-columns: 90px minmax(0, 1.6fr) minmax(0, 1fr) minmax(0, 1fr); }
+  .p1 .fila .titulo { grid-column: 2; }
+  .p1 .fila .dato { grid-column: auto; }
+  .p1 .dos { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; }
+}
+@container m (min-width: 1100px) {
+  .p1 { display: grid; grid-template-columns: 64px minmax(0, 1fr); }
+  .p1 .riel { display: flex !important; }
+  .p1 .cab, .p1 .cuerpo, .p1 .pie { grid-column: 2; padding-left: 40px; padding-right: 48px; }
+  .p1 .heroe { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 40px; align-items: end; padding: 44px 0 34px; }
+  .p1 .heroe .der { padding-bottom: 8px; }
+  .p1 .cifras { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .p1 .cifra:nth-child(2) { border-right: 0; }
+  .p1 .cifra:nth-child(3) { padding-left: 0; }
+  .p1 .tres { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 4fr) minmax(0, 4fr); gap: 40px; }
+}
+.p1 .riel {
+  display: none; grid-row: 1 / span 3; background: var(--cobalto); color: var(--hueso);
+  flex-direction: column; justify-content: space-between; align-items: center; padding: 18px 0;
+  font: 600 11px/1 var(--mono); letter-spacing: .22em; text-transform: uppercase;
+}
+.p1 .riel span { writing-mode: vertical-rl; transform: rotate(180deg); }
+
+/* ======================================================================
+   2 · BANDA DE ENSAYO — tablero de un registrador de tambor
+   Papel crema con cuadrícula rosada, tinta azul y roja, perforaciones
+   de arrastre en los bordes, notas a mano del operario.
+   ====================================================================== */
+.p2 {
+  --papel: #efe8d6; --grilla: #e2aa9d; --tinta: #23308a; --roja: #c0322b; --grafito: #2a2a28; --tenue: #7b7466;
+  --mono: "Martian Mono", Consolas, monospace; --narrow: "Archivo Narrow", "Arial Narrow", sans-serif; --mano: "Reenie Beanie", "Segoe Print", cursive;
+  background: #3a3833; color: var(--grafito); font: 15px/1.45 var(--narrow); padding: 14px 10px 28px;
+}
+.p2 .hoja {
+  position: relative; background-color: var(--papel); padding: 14px 26px 20px;
+  background-image:
+    radial-gradient(circle at 9px 50%, #3a3833 4px, transparent 4.6px),
+    radial-gradient(circle at calc(100% - 9px) 50%, #3a3833 4px, transparent 4.6px);
+  background-size: 100% 18px; background-repeat: repeat-y;
+}
+.p2 .cab { display: grid; gap: 6px; border-bottom: 2px solid var(--grafito); padding-bottom: 10px; }
+.p2 .cab .linea1 { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; font: 600 10px/1.3 var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+.p2 h1 { font: 700 clamp(26px, 7.2cqi, 54px)/.95 var(--narrow); text-transform: uppercase; margin: 4px 0 0; letter-spacing: -.01em; }
+.p2 h1 small { display: block; font: 400 12px/1.4 var(--mono); text-transform: none; color: var(--tenue); letter-spacing: 0; margin-top: 6px; }
+.p2 .meta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; border: 1.5px solid var(--grafito); margin-top: 12px; }
+.p2 .meta div { padding: 6px 8px; border-right: 1px solid var(--grafito); border-bottom: 1px solid var(--grafito); min-width: 0; }
+.p2 .meta span { display: block; font: 9px/1.2 var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--tenue); }
+.p2 .meta b { font: 600 13px/1.3 var(--mono); }
+.p2 .meta .rojo b { color: var(--roja); }
+.p2 .banda { margin-top: 14px; position: relative; border: 1.5px solid var(--grafito); background: #f6f0e1; }
+.p2 .banda svg { display: block; width: 100%; height: auto; }
+.p2 .leyenda { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 12px; margin-top: 8px; font: 11px/1.3 var(--mono); }
+.p2 .leyenda b { color: var(--tinta); }
+.p2 .leyenda .fuera b { color: var(--roja); }
+.p2 .sello {
+  position: absolute; left: 52%; top: 46%; transform: rotate(-9deg); transform-origin: 50% 50%;
+  border: 3px double var(--roja); color: var(--roja); font: 600 clamp(11px, 2.4cqi, 18px)/1.1 var(--mono); letter-spacing: .12em;
+  padding: 4px 8px; background: rgba(246,240,225,.82); cursor: pointer; text-transform: uppercase; transition: transform .4s ease;
+}
+.p2 .sello small { display: block; font-size: .7em; letter-spacing: .04em; }
+.p2 .debajo { display: none; margin: 0; border-top: 1px dashed var(--roja); font: 400 clamp(20px, 3.4cqi, 26px)/1.05 var(--mano); color: var(--tinta); padding: 6px 10px; }
+.p2.ver-nota .sello { transform: rotate(-24deg) translate(20%, -120%); opacity: .55; }
+.p2.ver-nota .debajo { display: block; }
+.p2 .mano { font: 400 22px/1 var(--mano); color: var(--tinta); }
+.p2 .bloques { display: grid; gap: 14px; margin-top: 16px; }
+.p2 h2 { font: 600 11px/1 var(--mono); text-transform: uppercase; letter-spacing: .12em; margin: 0 0 6px; padding: 5px 0; border-top: 2px solid var(--grafito); border-bottom: 1px solid var(--grafito); }
+.p2 table { width: 100%; border-collapse: collapse; font: 12px/1.35 var(--mono); }
+.p2 th { text-align: left; font-weight: 600; font-size: 9px; letter-spacing: .08em; text-transform: uppercase; color: var(--tenue); padding: 4px 4px 4px 0; border-bottom: 1px solid var(--grafito); }
+.p2 td:nth-child(-n+2) { white-space: nowrap; padding-right: 10px; }
+.p2 td { padding: 6px 4px 6px 0; border-bottom: 1px dotted var(--grafito); vertical-align: top; }
+.p2 td.est { color: var(--tinta); }
+.p2 tr.fuera td { color: var(--roja); }
+.p2 tr.fuera td:first-child { text-decoration: line-through; }
+.p2 .proxima { border: 2px solid var(--roja); padding: 10px 12px; background: #f6efdd; }
+.p2 .proxima .hora { font: 700 clamp(34px, 9cqi, 56px)/.9 var(--narrow); color: var(--roja); letter-spacing: -.01em; }
+.p2 .proxima p { margin: 6px 0 0; }
+.p2 .margen { font: 400 21px/1.05 var(--mano); color: var(--tinta); margin-top: 8px; transform: rotate(-1.5deg); }
+.p2 .notas p { margin: 0 0 6px; font: 400 22px/1.05 var(--mano); color: var(--tinta); }
+.p2 .notas p span { font: 10px/1 var(--mono); color: var(--tenue); margin-right: 6px; }
+.p2 .pie { margin-top: 14px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 14px; font: 9px/1.3 var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--tenue); border-top: 1px solid var(--grafito); padding-top: 8px; }
+@container m (min-width: 700px) {
+  .p2 { padding: 22px 22px 36px; }
+  .p2 .hoja { padding: 18px 40px 24px; }
+  .p2 .meta { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .p2 .leyenda { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .p2 .bloques { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 22px; }
+}
+@container m (min-width: 1100px) {
+  .p2 { padding: 30px 40px 46px; }
+  .p2 .hoja { padding: 22px 52px 28px; }
+  .p2 .cab { grid-template-columns: minmax(0, 1fr) auto; align-items: end; }
+  .p2 .cab .linea1 { grid-column: 1 / -1; }
+  .p2 .meta { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .p2 .bloques { grid-template-columns: minmax(0, 1.4fr) minmax(0, .8fr) minmax(0, .9fr); gap: 28px; }
+}
+
+/* ======================================================================
+   3 · CONSTANCIA — app del investigador contratado
+   Verde de sala, tinta verde profunda y un coral de aviso. Reloj de arena
+   como contador de contrato. Paneles rectos con filete grueso.
+   ====================================================================== */
+.p3 {
+  --sala: #dce5de; --panel: #f4f7f3; --tinta: #10261f; --verde: #1f5a48; --tenue: #5c7168; --coral: #e2553f; --linea: #b9c8bd;
+  --sans: "Atkinson Hyperlegible", system-ui, sans-serif; --mono: "Red Hat Mono", Consolas, monospace;
+  background: var(--sala); color: var(--tinta); font: 15px/1.45 var(--sans);
+}
+.p3 .lateral { display: none; }
+.p3 .top { display: flex; align-items: center; gap: 10px; padding: 12px 14px; background: var(--tinta); color: var(--sala); }
+.p3 .top svg { width: 22px; height: 22px; flex: none; }
+.p3 .top b { font: 700 15px/1 var(--sans); letter-spacing: .04em; }
+.p3 .top span { margin-left: auto; font: 12px/1 var(--mono); opacity: .8; }
+.p3 .main { padding: 14px; display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); }
+.p3 .panel { background: var(--panel); border-left: 5px solid var(--verde); padding: 12px 14px; min-width: 0; }
+.p3 .panel.aviso { border-left-color: var(--coral); }
+.p3 h2 { font: 700 11px/1.2 var(--mono); text-transform: uppercase; letter-spacing: .12em; color: var(--tenue); margin: 0 0 8px; display: flex; justify-content: space-between; gap: 8px; }
+.p3 h2 em { font-style: normal; color: var(--coral); }
+.p3 .quien { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 12px; align-items: center; }
+.p3 .foto { width: 56px; height: 68px; background: var(--linea); display: grid; place-items: end center; overflow: hidden; }
+.p3 .foto svg { width: 50px; }
+.p3 .quien b { font-size: 19px; display: block; line-height: 1.15; }
+.p3 .quien small { font: 12px/1.35 var(--mono); color: var(--tenue); display: block; }
+.p3 .contador { display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 14px; align-items: center; }
+.p3 .contador svg { width: 74px; height: auto; }
+.p3 .dia { font: 700 clamp(40px, 12cqi, 64px)/.9 var(--mono); letter-spacing: -.04em; font-variant-numeric: tabular-nums; }
+.p3 .de { font: 14px/1.35 var(--mono); color: var(--tenue); }
+.p3 .de s { color: var(--tenue); }
+.p3 .de b { color: var(--coral); }
+.p3 .agenda { margin: 0; padding: 0; list-style: none; }
+.p3 .agenda li { display: grid; grid-template-columns: 54px minmax(0, 1fr); gap: 10px; padding: 7px 0; border-bottom: 1px solid var(--linea); }
+.p3 .agenda li:last-child { border-bottom: 0; }
+.p3 .agenda time { font: 700 14px/1.3 var(--mono); color: var(--verde); }
+.p3 .msj { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; padding: 9px 0; border-bottom: 1px solid var(--linea); cursor: default; }
+.p3 .msj:last-child { border-bottom: 0; }
+.p3 .msj b { font-size: 15px; }
+.p3 .msj time { font: 12px/1.3 var(--mono); color: var(--tenue); }
+.p3 .msj .est { grid-column: 1 / -1; font: 12px/1.35 var(--mono); color: var(--tenue); }
+.p3 .msj .est.rev { color: var(--coral); }
+.p3 .msj.toca { cursor: pointer; }
+.p3 .fuga { display: none; grid-column: 1 / -1; margin-top: 6px; padding: 8px 10px; background: #fff; border: 1px dashed var(--coral); font-size: 14px; }
+.p3 .fuga span { background: var(--tinta); color: var(--tinta); }
+.p3.ver-nota .fuga { display: block; }
+.p3 .aviso p { margin: 0 0 8px; }
+.p3 .aviso p:last-child { margin: 0; }
+.p3 .saldo { font: 700 clamp(26px, 7cqi, 36px)/1 var(--mono); letter-spacing: -.02em; }
+.p3 .boton { margin-top: 10px; width: 100%; font: 700 15px/1 var(--sans); padding: 13px; border: 2px solid var(--linea); background: transparent; color: var(--tenue); text-align: left; }
+.p3 .boton small { display: block; font: 12px/1.3 var(--mono); margin-top: 4px; }
+.p3 .dir { margin: 0; padding: 0; list-style: none; font: 13px/1.35 var(--mono); }
+.p3 .dir li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; padding: 6px 0; border-bottom: 1px solid var(--linea); }
+.p3 .dir li span:last-child { color: var(--tenue); text-align: right; }
+.p3 .dir li.raro span:last-child { color: var(--coral); }
+.p3 .tabbar { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); background: var(--panel); border-top: 1px solid var(--linea); }
+.p3 .tabbar span { text-align: center; padding: 10px 2px 12px; font: 700 11px/1 var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--tenue); }
+.p3 .tabbar span.si { color: var(--verde); box-shadow: inset 0 3px 0 var(--verde); }
+@container m (min-width: 700px) {
+  .p3 .main { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 20px; gap: 16px; }
+  .p3 .ancho { grid-column: 1 / -1; }
+}
+@container m (min-width: 1100px) {
+  .p3 { display: grid; grid-template-columns: 220px minmax(0, 1fr); }
+  .p3 .lateral { display: flex; flex-direction: column; gap: 4px; background: var(--tinta); color: var(--sala); padding: 20px 0; grid-row: 1 / span 3; }
+  .p3 .lateral .logo { display: flex; gap: 10px; align-items: center; padding: 0 20px 20px; font: 700 17px/1 var(--sans); letter-spacing: .04em; }
+  .p3 .lateral .logo svg { width: 26px; }
+  .p3 .lateral a { color: #a9bfb4; text-decoration: none; padding: 10px 20px; font: 500 13px/1 var(--mono); text-transform: uppercase; letter-spacing: .08em; }
+  .p3 .lateral a.si { color: var(--sala); background: var(--verde); }
+  .p3 .lateral .bajo { margin-top: auto; padding: 0 20px; font: 11px/1.4 var(--mono); color: #7f978b; }
+  .p3 .top { grid-column: 2; background: transparent; color: var(--tinta); border-bottom: 1px solid var(--linea); padding: 16px 28px; }
+  .p3 .top .solo-tel { display: none; }
+  .p3 .main { grid-column: 2; grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 24px 28px; gap: 18px; }
+  .p3 .ancho { grid-column: span 2; }
+  .p3 .tabbar { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<header class="barra">
+  <h1><img src="../The Mind.png" alt="">The Mind <small>· propuestas web</small></h1>
+  <div class="grupo" id="estilos" role="group" aria-label="Propuesta"></div>
+  <div class="grupo" id="anchos" role="group" aria-label="Tamaño de pantalla">
+    <button type="button" data-ancho="390">Teléfono</button>
+    <button type="button" data-ancho="820">Tablet</button>
+    <button type="button" data-ancho="1280">Desktop</button>
+    <button type="button" data-ancho="auto">Ajustar</button>
+  </div>
+</header>
+
+<section class="ficha" id="ficha" aria-live="polite"></section>
+<div class="escenario">
+  <p class="medida" id="medida"></p>
+  <div class="marco" id="marco"></div>
+</div>
+
+<script>
+(() => {
+  /* ---------- piezas compartidas ---------- */
+  const reloj = (c1, c2) => `<svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="3" width="22" height="3" fill="${c1}"/><rect x="5" y="26" width="22" height="3" fill="${c1}"/><path d="M8 6h16L16 16z" fill="${c2}"/><path d="M16 16l8 10H8z" fill="none" stroke="${c2}" stroke-width="2"/><path d="M12.5 26L16 21l3.5 5z" fill="${c2}"/></svg>`;
+
+  /* trazas del registrador: determinísticas */
+  function traza(semilla, base, amp, fin, plano) {
+    let s = semilla, pts = [];
+    const azar = () => (s = (s * 9301 + 49297) % 233280) / 233280;
+    for (let i = 0; i <= fin; i++) {
+      const x = 40 + i * 8.8;
+      let a = amp * (plano && i > plano ? Math.max(.1, 1 - (i - plano) / 4) : 1);
+      const y = base + Math.sin(i * .9 + semilla) * a * .55 + (azar() - .5) * a;
+      pts.push(x.toFixed(1) + "," + y.toFixed(1));
+    }
+    return pts.join(" ");
+  }
+  function banda() {
+    const canales = [
+      { id: "V-0412", y: 58, sem: 3, fin: 75 },
+      { id: "V-0415", y: 118, sem: 7, fin: 75 },
+      { id: "V-0417", y: 178, sem: 11, fin: 46, plano: 40, rojo: true },
+      { id: "V-0420", y: 238, sem: 17, fin: 75 },
+    ];
+    let horas = "";
+    for (let h = 0; h <= 6; h++) { const x = 40 + h * 110; horas += `<line x1="${x}" y1="20" x2="${x}" y2="268" stroke="#c98b7e" stroke-width="1.4"/><text x="${x}" y="292" font-size="17" text-anchor="${h === 6 ? "end" : "middle"}" fill="#7b7466" font-family="Martian Mono, monospace">0${h}:00</text>`; }
+    return `<svg viewBox="0 0 720 300" role="img" aria-label="Banda del registrador, cuatro canales de pulso entre las 00:00 y las 06:00">
+      <defs><pattern id="g" width="22" height="20" patternUnits="userSpaceOnUse"><path d="M22 0H0V20" fill="none" stroke="#e2aa9d" stroke-width=".7"/></pattern></defs>
+      <rect x="40" y="20" width="660" height="248" fill="url(#g)"/>
+      ${horas}
+      ${canales.map((c) => `<text x="44" y="${c.y - 18}" font-size="14" fill="${c.rojo ? "#c0322b" : "#23308a"}" font-family="Martian Mono, monospace">${c.id}</text>
+        <polyline points="${traza(c.sem, c.y, 22, c.fin, c.plano)}" fill="none" stroke="${c.rojo ? "#c0322b" : "#23308a"}" stroke-width="1.8" stroke-linejoin="round"/>`).join("")}
+      <line x1="445" y1="160" x2="445" y2="200" stroke="#c0322b" stroke-width="2.5"/>
+    </svg>`;
+  }
+  const silueta = `<svg viewBox="0 0 50 60" aria-hidden="true"><circle cx="25" cy="22" r="11" fill="#8fa69a"/><path d="M4 60c2-16 12-22 21-22s19 6 21 22z" fill="#8fa69a"/></svg>`;
+  const relojArena = `<svg viewBox="0 0 74 110" aria-hidden="true">
+    <rect x="4" y="2" width="66" height="7" fill="#10261f"/><rect x="4" y="101" width="66" height="7" fill="#10261f"/>
+    <path d="M10 9h54L37 55z" fill="none" stroke="#10261f" stroke-width="2.5"/><path d="M37 55l27 46H10z" fill="none" stroke="#10261f" stroke-width="2.5"/>
+    <path d="M18.5 23h37L37 55z" fill="#1f5a48"/><path d="M37 82l11.5 19h-23z" fill="#1f5a48"/><line x1="37" y1="55" x2="37" y2="82" stroke="#1f5a48" stroke-width="1.5"/>
+  </svg>`;
+
+  /* ---------- propuestas ---------- */
+  const P = [
+    {
+      id: "p1",
+      nombre: "Lámina de Admisión",
+      tipo: "Portal institucional · convocatorias",
+      idea: "La página pública con la que The Mind recluta investigadores de cualquier sector. Clara, ordenada y sin una sola foto.",
+      que: "El portal de la Oficina de Admisión del Nido 3: plazas abiertas, pasos para postularse y preguntas frecuentes.",
+      quien: "La Oficina de Admisión. Tono de formulario: responde todo y no explica nada.",
+      aporta: "Gancho para entrar al Sector 3 con un contrato falso o como voluntarios de ensayo. Da un lugar (la base de la Aguja Primera), una hora (07:00) y la regla que asusta: no hay renuncia.",
+      secreto: "<b>Cómo:</b> tocar el «¹» chiquito junto a «Duración media» (en la maqueta funciona). <b>Qué revela:</b> la letra chica dice que el servicio se computa con el registro interno de cada instalación, no con el calendario de La Cabeza. Cierra con el recorte de prensa del investigador que «envejeció veinte»; el máster decide cuánto explica.",
+      paleta: [["#f3f4f1", "hueso de laboratorio"], ["#15181b", "grafito"], ["#1d3fd0", "cobalto"], ["#737a81", "gris de rótulo"], ["#d0262c", "rojo, solo el 0"]],
+      tipos: "Inter Tight 800 para cifras y titulares, IBM Plex Mono para códigos y rótulos.",
+      html: () => `<div class="p1">
+        <div class="riel"><span>The Mind · Admisión</span><span>Reg. 3-0001</span></div>
+        <header class="cab">
+          <div class="marca">${reloj("#15181b", "#1d3fd0")}The Mind</div>
+          <nav><a class="si" href="#">Convocatorias</a><a href="#">Condiciones</a><a href="#">Avances</a><a href="#">Admisión</a></nav>
+          <span class="reg">Inscripta en el Registro de La Cabeza · 3-0001</span>
+        </header>
+        <div class="cuerpo">
+          <section class="heroe">
+            <div>
+              <p class="kicker">Oficina de Admisión · Nido del Sector 3 · Convocatoria 7-B</p>
+              <h1><span class="num">212</span>plazas de investigación</h1>
+            </div>
+            <div class="der">
+              <p class="lede">Contratos de <b>2 a 6 años</b> con alojamiento en las Agujas, comida y liquidación completa al terminar. The Mind contrata gente de cualquier sector. Se postula en persona.</p>
+            </div>
+          </section>
+          <div class="cifras">
+            <div class="cifra"><b>212</b><span>plazas abiertas</span></div>
+            <div class="cifra"><b>3.904</b><span>postulantes esta semana</span></div>
+            <div class="cifra"><b>1.460</b><span>días: duración media<sup class="nota" data-nota>¹</sup></span></div>
+            <div class="cifra cero"><b>0</b><span>renuncias aceptadas desde el año 1</span></div>
+          </div>
+
+          <h2><i>01</i> Convocatorias abiertas</h2>
+          <div class="conv">
+            <div class="fila"><span class="cod">C-7.031</span><div class="titulo"><h3>Cartografía de memoria residual</h3><span class="area">Área de Registro · Aguja Primera</span></div><span class="dato">4 años <em>· cierra 30/11</em></span><span class="dato">2.400.000 ahn</span></div>
+            <div class="fila"><span class="cod">C-7.034</span><div class="titulo"><h3>Química de suspensión</h3><span class="area">Área de Sustancias · Aguja Cuarta</span></div><span class="dato">3 años <em>· cierra 02/12</em></span><span class="dato">1.750.000 ahn</span></div>
+            <div class="fila"><span class="cod">C-7.040</span><div class="titulo"><h3>Mantenimiento de ascensores de altura</h3><span class="area">Servicios · todas las Agujas</span></div><span class="dato">2 años <em>· cierra 09/12</em></span><span class="dato">980.000 ahn</span></div>
+            <div class="fila"><span class="cod">C-7.052</span><div class="titulo"><h3>Lectura de documentos de antes de la Fuga</h3><span class="area">Área de Registro · Aguja Segunda</span></div><span class="dato">5 años <em>· cierra 15/12</em></span><span class="dato">3.100.000 ahn</span></div>
+            <div class="fila siempre"><span class="cod">V-SIEMPRE</span><div class="titulo"><h3>Voluntarios de ensayo, sin estudios</h3><span class="area">Andén de carga 3-S · tandas los jueves</span></div><span class="dato">1 jornada <em>· abierta siempre</em></span><span class="dato">40.000 ahn por jornada</span></div>
+          </div>
+
+          <div class="tres">
+            <div>
+              <h2><i>02</i> Cómo postularse</h2>
+              <div class="pasos">
+                <div class="paso"><b>01</b><p><strong>Presentarse en persona.</strong>Oficina de Admisión, base de la Aguja Primera. De lunes a sábado, 07:00. Cupo de 300 por día.</p></div>
+                <div class="paso"><b>02</b><p><strong>Examen escrito.</strong>Seis horas, sin pausa. Se entrega el documento al entrar.</p></div>
+                <div class="paso"><b>03</b><p><strong>Revisión médica.</strong>Sangre, orina y vista. Quien consuma polvo de cualquier color queda afuera.</p></div>
+                <div class="paso"><b>04</b><p><strong>Firma.</strong>Desde la firma, el contrato corre completo.</p></div>
+              </div>
+            </div>
+            <div>
+              <h2><i>03</i> Preguntas</h2>
+              <dl class="faq">
+                <dt>¿Puedo renunciar?</dt><dd>No. Los contratos de The Mind se cumplen completos.</dd>
+                <dt>¿Puedo recibir visitas?</dt><dd>No durante el contrato. La correspondencia pasa por revisión.</dd>
+                <dt>¿Cuándo cobro?</dt><dd>La liquidación se paga completa el día que termina el contrato.</dd>
+                <dt>¿Qué es el Cronos?</dt><dd>Un desarrollo de The Mind. Su funcionamiento no es público.</dd>
+              </dl>
+            </div>
+            <div>
+              <h2><i>04</i> Avances</h2>
+              <div class="avance"><small>Cronos · año 7 d.F.</small><q>The Mind anuncia avances en el Cronos que reducen a la mitad el tiempo de una investigación.</q><cite>Boletín de La Cabeza</cite></div>
+            </div>
+          </div>
+        </div>
+        <footer class="pie">
+          <span class="lema">Los creadores del Cronos.</span>
+          <span>The Mind · Nido del Sector 3 · Oficina de Admisión, base de la Aguja Primera.</span>
+          <span class="chica">¹ El tiempo de servicio se computa según el registro interno de cada instalación. El calendario de La Cabeza puede no coincidir con ese registro. Cláusula 9 del contrato tipo.</span>
+        </footer>
+      </div>`,
+    },
+    {
+      id: "p2",
+      nombre: "Banda de Ensayo",
+      tipo: "Panel de instrumentos · registro de una sala",
+      idea: "La hoja que escupe el registrador de una sala de ensayo, pasada a pantalla. Trazas de pulso, datos de la sala y lo que el operario anota al costado.",
+      que: "El tablero de un ensayo del piso 212 de la Aguja Segunda: cuatro voluntarios de los suburbios, seis horas, una banda de papel.",
+      quien: "El registrador lo arma solo. Las notas a mano son de la técnica I. Varga, que escribe más de lo que debería.",
+      aporta: "Prueba concreta de lo que pasa adentro sin decirlo. Da una entrada (Andén de carga 3-S, jueves 05:10), un precio (40.000 ahn) y un desaparecido: el voluntario 0417, del Mercado de la Escalera, que figura retirado y nunca salió.",
+      secreto: "<b>Cómo:</b> tocar el sello rojo «RETIRADO» sobre la banda (en la maqueta funciona). <b>Qué revela:</b> la nota que tapa: 0417 subió al piso 214 por la escalera de servicio a las 03:52, y en el 214 no hay sala de ensayo. Segunda pista, para el que mira números: la banda corre a 2 cm/h, el ensayo duró 6 horas y se consumieron 31,4 cm. No se explica en ningún lado.",
+      paleta: [["#efe8d6", "papel de banda"], ["#e2aa9d", "cuadrícula"], ["#23308a", "tinta azul"], ["#c0322b", "tinta roja"], ["#3a3833", "carcasa"]],
+      tipos: "Martian Mono para datos y ejes, Archivo Narrow para titulares, Reenie Beanie para las notas del operario.",
+      html: () => `<div class="p2"><div class="hoja">
+        <header class="cab">
+          <div class="linea1"><span>The Mind · Aguja Segunda · Piso 212 · Sala B</span><span>Hoja 4 de 9</span></div>
+          <h1>Ensayo 3-212-B · Vigilia prolongada<small>Tanda del martes · banda a 2 cm/h · 4 canales de pulso</small></h1>
+          <span class="mano">copia para Admisión</span>
+        </header>
+        <div class="meta">
+          <div><span>Inicio</span><b>00:00</b></div>
+          <div><span>Fin</span><b>06:00</b></div>
+          <div><span>Luz de sala</span><b>apagada</b></div>
+          <div><span>Temperatura</span><b>14,2 °C</b></div>
+          <div><span>Operaria</span><b>Téc. I. Varga</b></div>
+          <div class="rojo"><span>Banda consumida</span><b>31,4 cm</b></div>
+        </div>
+        <div class="banda">
+          ${banda()}
+          <button type="button" class="sello" data-nota>Retirado<small>03:40 · sin registro de salida</small></button>
+          <p class="debajo">No retirado. Subió al 214 por la escalera de servicio, 03:52. En el 214 no hay sala de ensayo. — I.V.</p>
+        </div>
+        <div class="leyenda">
+          <span><b>V-0412</b> Suburbio Bajo</span><span><b>V-0415</b> Callejón 3-22</span><span class="fuera"><b>V-0417</b> Mercado de la Escalera</span><span><b>V-0420</b> llegó en el WARP del 12</span>
+        </div>
+        <div class="bloques">
+          <section>
+            <h2>Voluntarios de la tanda</h2>
+            <table>
+              <thead><tr><th>Código</th><th>Pago</th><th>Estado</th></tr></thead>
+              <tbody>
+                <tr><td>V-0412</td><td>40.000 ahn</td><td class="est">Completó. Cobró en el andén.</td></tr>
+                <tr><td>V-0415</td><td>40.000 ahn</td><td class="est">Completó. Pidió volver el jueves.</td></tr>
+                <tr class="fuera"><td>V-0417</td><td>—</td><td>Retirado 03:40. Sin registro de salida.</td></tr>
+                <tr><td>V-0420</td><td>40.000 ahn</td><td class="est">Completó. No recuerda la sala.</td></tr>
+              </tbody>
+            </table>
+          </section>
+          <section class="notas">
+            <h2>Notas de sala</h2>
+            <p><span>01:20</span>0412 pregunta qué hora es. Protocolo: no se le dice.</p>
+            <p><span>02:45</span>0415 cuenta en voz alta. Llega a 9.000.</p>
+            <p><span>03:12</span>0417 deja de contestar. Sigue sentado.</p>
+            <p><span>06:00</span>Se prende la luz. Tres sillas ocupadas.</p>
+          </section>
+          <section>
+            <h2>Próxima tanda</h2>
+            <div class="proxima">
+              <div class="hora">Jue · 05:10</div>
+              <p>Andén de carga 3-S, al pie de la Aguja Segunda. Se toman 12. Traer documento. Pago en efectivo al bajar.</p>
+              <p>No se acepta a quien consuma polvo blanco o azul.</p>
+            </div>
+            <p class="margen">El polvo lo venden los del Clan Shiroi Tori en la Escalera. La mitad de la fila viene de ahí.</p>
+          </section>
+        </div>
+        <footer class="pie"><span>Registrador RT-9 · Sala 212-B</span><span>Archivar con la hoja 5</span><span>The Mind · Los creadores del Cronos</span></footer>
+      </div></div>`,
+    },
+    {
+      id: "p3",
+      nombre: "Constancia",
+      tipo: "App interna · la pantalla del contratado",
+      idea: "La app que cada investigador contratado tiene en la tableta de su piso. Agenda, días de contrato, mensajes de afuera y avisos. Útil, prolija y sin salida.",
+      que: "La pantalla personal de Ezequiel Barrán, químico del piso 88 de la Aguja Cuarta, día 412 de su contrato.",
+      quien: "La administración del piso. Los avisos los firma Admisión; los mensajes de afuera llegan después de revisión.",
+      aporta: "Un NPC adentro con nombre, piso y laboratorio, que los jugadores pueden buscar o rescatar. Muestra la renovación automática, el montacargas de la cocina como entrada del polvo blanco del Clan Shiroi Tori y un nombre raro en el directorio.",
+      secreto: "<b>Cómo:</b> tocar tres veces el mensaje de «Mamá», que está en revisión (en la maqueta funciona). <b>Qué revela:</b> se filtra el comienzo: «Eze, no firmes nada que diga renovación. Tomás firmó en el año 4 y desde entonces nos llegan cartas con su letra, pero…». En el directorio, T. Barrán figura «reasignado: Aguja Quinta», y en el portal de Admisión no existe ninguna Aguja Quinta.",
+      paleta: [["#dce5de", "verde de sala"], ["#f4f7f3", "panel"], ["#10261f", "tinta verde"], ["#1f5a48", "verde de piso"], ["#e2553f", "coral de aviso"]],
+      tipos: "Atkinson Hyperlegible para todo el texto (letra de pantalla de servicio), Red Hat Mono para horas, códigos y el contador.",
+      html: () => `<div class="p3">
+        <aside class="lateral">
+          <div class="logo">${reloj("#dce5de", "#7fc4a8")}Constancia</div>
+          <a class="si" href="#">Hoy</a><a href="#">Contrato</a><a href="#">Mensajes</a><a href="#">Directorio</a><a href="#">Avisos</a>
+          <div class="bajo">Aguja Cuarta · piso 88<br>Terminal 88-C-04</div>
+        </aside>
+        <div class="top"><span class="solo-tel">${reloj("#dce5de", "#7fc4a8")}</span><b>Hoy · piso 88</b><span>Mar · 05:52</span></div>
+        <main class="main">
+          <section class="panel">
+            <h2>Contratado</h2>
+            <div class="quien"><div class="foto">${silueta}</div><div><b>Ezequiel Barrán</b><small>C-6.118 · Química de suspensión</small><small>Laboratorio 88-C · Aguja Cuarta</small></div></div>
+          </section>
+          <section class="panel">
+            <h2>Contrato <em>renovado</em></h2>
+            <div class="contador">${relojArena}<div><div class="dia">412</div><div class="de">día de <s>1.460</s> <b>2.190</b><br>faltan 1.778 días</div></div></div>
+          </section>
+          <section class="panel">
+            <h2>Hoy</h2>
+            <ul class="agenda">
+              <li><time>06:00</time><span>Turno en laboratorio 88-C</span></li>
+              <li><time>12:30</time><span>Comedor del 88. Sopa de lentejas y pan.</span></li>
+              <li><time>18:00</time><span>Fin de turno. Entregar cuaderno.</span></li>
+              <li><time>22:00</time><span>Descanso obligatorio. Se apaga el piso.</span></li>
+            </ul>
+          </section>
+          <section class="panel ancho">
+            <h2>Mensajes de afuera <em>3 en revisión</em></h2>
+            <div class="msj"><b>Oficina de Admisión</b><time>hace 2 días</time><span class="est">Entregado · «Su renovación fue procesada. Nuevo total: 2.190 días. Cláusula 14.»</span></div>
+            <div class="msj toca" data-nota><b>Mamá</b><time>hace 41 días</time><span class="est rev">En revisión</span><div class="fuga">Eze, no firmes nada que diga renovación. Tomás firmó en el año 4 y desde entonces nos llegan cartas con su letra, pero <span>████████████████</span></div></div>
+            <div class="msj"><b>Lucía B.</b><time>hace 63 días</time><span class="est rev">En revisión</span></div>
+            <div class="msj"><b>Correo del 4</b><time>hace 70 días</time><span class="est">Retenido · prensa de otro sector</span></div>
+          </section>
+          <section class="panel aviso">
+            <h2>Avisos del piso <em>Admisión</em></h2>
+            <p>Se detectó polvo blanco en 14 investigadores del piso 88. Entra por el montacargas de la cocina. Lo vende el Clan Shiroi Tori en los suburbios. Quien consuma pierde la liquidación.</p>
+            <p>El ascensor de salida no está habilitado para contratos en curso.</p>
+          </section>
+          <section class="panel">
+            <h2>Liquidación</h2>
+            <div class="saldo">1.012.000 ahn</div>
+            <div class="de">acumulados · se pagan el día 2.190</div>
+            <button class="boton" type="button" disabled>Solicitar salida<small>No disponible para contratos en curso.</small></button>
+          </section>
+          <section class="panel ancho">
+            <h2>Directorio · apellido Barrán</h2>
+            <ul class="dir">
+              <li><span>E. Barrán · C-6.118</span><span>piso 88 · en curso</span></li>
+              <li class="raro"><span>T. Barrán · C-4.077</span><span>reasignado: Aguja Quinta</span></li>
+            </ul>
+          </section>
+        </main>
+        <nav class="tabbar"><span class="si">Hoy</span><span>Contrato</span><span>Mensajes</span><span>Avisos</span></nav>
+      </div>`,
+    },
+  ];
+
+  /* ---------- controles ---------- */
+  const $ = (s) => document.querySelector(s);
+  const qs = new URLSearchParams(location.search);
+  let actual = 0, ancho = "auto", toques = 0;
+  try { ancho = localStorage.getItem("mind-prop-ancho") || "auto"; } catch (e) {}
+  const pedida = location.hash.slice(1) || qs.get("p");
+  actual = Math.max(0, P.findIndex((p) => p.id === pedida || p.id === "p" + pedida));
+  if (qs.get("ancho")) ancho = qs.get("ancho");
+  $("#estilos").innerHTML = P.map((p, i) => `<button type="button" data-i="${i}">${i + 1} · ${p.nombre}</button>`).join("");
+
+  function pintar() {
+    const p = P[actual];
+    toques = 0;
+    $("#ficha").innerHTML = `<div><h2>${p.nombre}</h2><p class="tipo">${p.tipo}</p><p>${p.idea}</p>
+        <dl><dt>Paleta</dt><dd class="paleta">${p.paleta.map(([c, n]) => `<span><i style="background:${c}"></i>${c} ${n}</span>`).join("")}</dd><dt>Tipografías</dt><dd>${p.tipos}</dd></dl></div>
+      <dl><dt>Qué es</dt><dd>${p.que}</dd><dt>Quién la escribe</dt><dd>${p.quien}</dd><dt>Qué le aporta a la mesa</dt><dd>${p.aporta}</dd></dl>
+      <dl><dt>Secreto posible</dt><dd>${p.secreto}</dd></dl>`;
+    $("#marco").innerHTML = p.html();
+    if (qs.has("nota")) $("#marco").firstElementChild.classList.add("ver-nota");
+    document.querySelectorAll("#estilos button").forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.i === actual)));
+    document.querySelectorAll("#anchos button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.ancho === ancho)));
+    const m = $("#marco");
+    m.dataset.ancho = ancho;
+    m.style.setProperty("--ancho", ancho === "auto" ? "100%" : ancho + "px");
+    $("#medida").textContent = ancho === "auto" ? "Ancho de esta ventana" : `${ancho} px · ${{ 390: "teléfono", 820: "tablet", 1280: "desktop" }[ancho]}`;
+  }
+  $("#marco").addEventListener("click", (e) => {
+    const t = e.target.closest("[data-nota]");
+    if (!t) return;
+    const raiz = $("#marco").firstElementChild;
+    if (P[actual].id === "p3" && ++toques < 3) return;
+    raiz.classList.toggle("ver-nota");
+    toques = 0;
+  });
+  $("#estilos").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; actual = +b.dataset.i; history.replaceState(null, "", "#" + P[actual].id); pintar(); });
+  $("#anchos").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; ancho = b.dataset.ancho; try { localStorage.setItem("mind-prop-ancho", ancho); } catch (e) {} pintar(); });
+  document.addEventListener("keydown", (e) => {
+    if (e.target.closest("input, textarea")) return;
+    if (e.key === "ArrowRight") { actual = (actual + 1) % P.length; pintar(); }
+    if (e.key === "ArrowLeft") { actual = (actual + P.length - 1) % P.length; pintar(); }
+  });
+  pintar();
+})();
+</script>
+</body>
+</html>

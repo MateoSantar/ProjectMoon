@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#c9ccc8">
+<title>Tablero de Cumplimiento · La Cabeza</title>
+<link rel="icon" href="img/emblema.png">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<div class="cinta" aria-hidden="true"><span id="cinta-texto"></span></div>
+<header class="cabecera">
+  <a class="marca" href="#/">
+    <img src="img/emblema.png" alt="" width="56" height="56">
+    <span>
+      <small>La Cabeza · The Hand · Secretaría de Cumplimiento</small>
+      <b>Tablero de Cumplimiento</b>
+    </span>
+  </a>
+  <dl class="corte" id="corte"></dl>
+</header>
+<nav class="menu" id="menu" aria-label="Secciones">
+  <a href="#/" data-v="tablero">Tablero</a>
+  <a href="#/resoluciones" data-v="resoluciones">Resoluciones</a>
+  <a href="#/presupuestos" data-v="presupuestos">Presupuestos</a>
+  <a href="#/normas" data-v="normas">Normas</a>
+  <a href="#/consulta" data-v="consulta">Consulta y reclamos</a>
+</nav>
+<main id="vista" tabindex="-1"></main>
+<footer class="pie">
+  <span>Las cifras de este tablero son definitivas.</span>
+  <span>Las apelaciones se presentan en el Sector 1, con pase.</span>
+  <span id="pie-folio"></span>
+</footer>
+<script src="datos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

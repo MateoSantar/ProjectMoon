@@ -19,7 +19,46 @@
 
   // ?cerrar olvida la trastienda en este dispositivo
   if (params.has("cerrar")) localStorage.removeItem("hoja-trastienda");
-  const trastiendaAbierta = () => localStorage.getItem("hoja-trastienda") === "1";
+  const llaveTrastienda = () => { const v = localStorage.getItem("hoja-trastienda") || ""; return /^[0-9a-f]{24}$/.test(v) ? v : null; };
+  const trastiendaAbierta = () => !!llaveTrastienda();
+  /* SHA-256 propio: en http:// (sin https) el navegador no ofrece crypto.subtle. */
+  const huella = (() => {
+    const K = [], H = [];
+    const frac = (x) => ((x - Math.floor(x)) * 0x100000000) | 0;
+    for (let n = 2, c = 0; c < 64; n++) {
+      let primo = true;
+      for (let d = 2; d * d <= n; d++) if (n % d === 0) { primo = false; break; }
+      if (!primo) continue;
+      if (c < 8) H[c] = frac(Math.pow(n, 1 / 2));
+      K[c++] = frac(Math.pow(n, 1 / 3));
+    }
+    const rot = (x, n) => (x >>> n) | (x << (32 - n));
+    return (texto) => {
+      const b = new TextEncoder().encode(texto);
+      const nw = (((b.length + 8) >> 6) + 1) * 16;
+      const w = new Array(nw).fill(0);
+      for (let i = 0; i < b.length; i++) w[i >> 2] |= b[i] << (24 - (i % 4) * 8);
+      w[b.length >> 2] |= 0x80 << (24 - (b.length % 4) * 8);
+      w[nw - 1] = b.length * 8;
+      const h = H.slice();
+      for (let j = 0; j < nw; j += 16) {
+        const W = w.slice(j, j + 16);
+        let [a, bb, c, d, e, f, g, hh] = h;
+        for (let i = 0; i < 64; i++) {
+          if (i >= 16) {
+            const x = W[i - 15], y = W[i - 2];
+            W[i] = (W[i - 16] + (rot(x, 7) ^ rot(x, 18) ^ (x >>> 3)) + W[i - 7] + (rot(y, 17) ^ rot(y, 19) ^ (y >>> 10))) | 0;
+          }
+          const t1 = (hh + (rot(e, 6) ^ rot(e, 11) ^ rot(e, 25)) + ((e & f) ^ (~e & g)) + K[i] + W[i]) | 0;
+          const t2 = ((rot(a, 2) ^ rot(a, 13) ^ rot(a, 22)) + ((a & bb) ^ (a & c) ^ (bb & c))) | 0;
+          hh = g; g = f; f = e; e = (d + t1) | 0; d = c; c = bb; bb = a; a = (t1 + t2) | 0;
+        }
+        [a, bb, c, d, e, f, g, hh].forEach((v, i) => { h[i] = (h[i] + v) | 0; });
+      }
+      return h.map((x) => (x >>> 0).toString(16).padStart(8, "0")).join("");
+    };
+  })();
+
 
   /* ---------- ilustraciones (SVG, estilo foto de diario) ---------- */
   const trama = (id) => `<defs>
@@ -149,7 +188,8 @@
   const flecha = { sube: "▲", baja: "▼", igual: "■" };
   function pintarCriptos() {
     const item = (c) => `<span class="${variacion(c)}">${esc(c.simbolo)} ${ahn(c.precio)} ${flecha[variacion(c)]}${c.renombrada ? " ·RENOMBRADA·" : ""}</span>`;
-    const fila = criptos.map(item).join("");
+    const senal = Math.random() < 0.15 ? `<span class="senal">${decodeURIComponent(escape(atob("4paTIEXCtzc2MiDilpMgTklWRUwg4oiSNCDilpM=")))}</span>` : "";
+    const fila = criptos.map(item).join("") + senal;
     $("#cinta").innerHTML = `<div class="led">${fila}${fila}</div>`;
     document.querySelectorAll(".tabla-criptos").forEach((t) => {
       t.innerHTML = criptos.map((c) => `<tr class="${variacion(c)}${c.renombrada ? " renombrada" : ""}"><th scope="row">${esc(c.nombre)} <small>${esc(c.simbolo)}</small></th><td>${ahn(c.precio)}</td><td aria-hidden="true">${flecha[variacion(c)]}</td></tr>`).join("");
@@ -332,13 +372,14 @@
     return new Promise((ok, mal) => {
       if (window.TRASTIENDA) return ok();
       const s = document.createElement("script");
-      s.src = "trastienda.js"; s.onload = ok; s.onerror = mal;
+      s.src = `t/${llaveTrastienda()}.js`; s.onload = ok; s.onerror = mal;
       document.head.appendChild(s);
     });
   }
   async function vistaTrastienda() {
     if (!trastiendaAbierta()) { location.hash = "#/"; return; }
-    await cargarTrastienda();
+    try { await cargarTrastienda(); }
+    catch { localStorage.removeItem("hoja-trastienda"); location.hash = "#/"; return; }
     const T = window.TRASTIENDA;
     document.body.classList.add("en-trastienda");
     $("#contenido").innerHTML = `
@@ -423,13 +464,18 @@
       "—Otra vez. Y esta vez, pensalo como alguien del Once.",
     ];
     let intentos = 0;
-    $("#puerta-form").addEventListener("submit", (e) => {
+    // La página no sabe la respuesta: calcula la huella de lo escrito y pregunta si existe ese archivo.
+    $("#puerta-form").addEventListener("submit", async (e) => {
       e.preventDefault();
-      const r = $("#puerta-resp").value.trim().toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z ]/g, "").replace(/\s+/g, " ");
-      const buenas = ["", "nadie", "de nadie", "ningun lado", "de ningun lado", "ninguna parte", "de ninguna parte", "nadie pregunta", "no se pregunta", "eso no se pregunta"];
-      if (buenas.includes(r)) {
-        localStorage.setItem("hoja-trastienda", "1");
-        $("#puerta-eco").textContent = r ? "—Bien. Pasá." : "—Bien. Acá nadie pregunta. Pasá.";
+      const r = $("#puerta-resp").value.trim().toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z ]/g, "").replace(/\s+/g, " ").trim();
+      let pase = null;
+      try {
+        const resp = await fetch(`puerta/${huella("hoja-del-once|puerta|" + r)}.json`, { cache: "no-store" });
+        if (resp.ok) pase = await resp.json();
+      } catch { /* sin red: cuenta como mal */ }
+      if (pase && pase.t) {
+        localStorage.setItem("hoja-trastienda", pase.t);
+        $("#puerta-eco").textContent = pase.eco || "";
         setTimeout(() => { cerrarPuerta(); location.hash = "#/trastienda"; ruta(); }, 900);
       } else {
         $("#puerta-eco").textContent = malas[intentos++ % malas.length];

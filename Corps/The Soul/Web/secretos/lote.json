@@ -1,0 +1,8 @@
+{
+  "_nota": "Números que abren la hoja de control desde el Libro (#/libro). Se comparan normalizados: minúsculas, sin tildes, solo letras y números («7-0412», «L 7-0412» y «lote 7 0412» quedan como abajo). Después de editar, corré: python secretos/sellar.py",
+  "respuestas": {
+    "70412": "Lote 7-0412. El Libro adjuntó una hoja de uso interno que no debía estar acá.",
+    "l70412": "Lote 7-0412. El Libro adjuntó una hoja de uso interno que no debía estar acá.",
+    "lote70412": "Lote 7-0412. El Libro adjuntó una hoja de uso interno que no debía estar acá."
+  }
+}

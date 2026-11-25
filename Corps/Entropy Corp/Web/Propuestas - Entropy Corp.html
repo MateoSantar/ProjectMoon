@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Entropy Corp · Propuestas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;600&family=Big+Shoulders+Display:wght@700;900&family=Libre+Franklin:ital,wght@0,400;0,600;1,400&family=Cutive+Mono&family=Pixelify+Sans:wght@400;600&family=Silkscreen&family=Saira+Condensed:wght@500;700&family=Reenie+Beanie&display=swap">
+<style>
+/* ======================================================================
+   Herramienta de comparación (neutral)
+   ====================================================================== */
+:root { --ui-bg: #1b1d1f; --ui-panel: #232629; --ui-borde: #34383c; --ui-fg: #e6e8ea; --ui-tenue: #9aa1a7; --ui-acento: #e8b04a; color-scheme: dark; }
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--ui-bg); color: var(--ui-fg); font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; overflow-x: hidden; }
+.barra { position: sticky; top: 0; z-index: 50; background: rgba(27,29,31,.96); border-bottom: 1px solid var(--ui-borde); padding: 10px 16px; display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; }
+.barra h1 { font-size: 15px; margin: 0; font-weight: 650; }
+.barra h1 small { color: var(--ui-tenue); font-weight: 400; }
+.grupo { display: flex; gap: 4px; flex-wrap: wrap; }
+.grupo button { font: inherit; color: var(--ui-tenue); background: var(--ui-panel); border: 1px solid var(--ui-borde); padding: 7px 11px; border-radius: 8px; cursor: pointer; }
+.grupo button[aria-pressed="true"] { color: #1b1d1f; background: var(--ui-acento); border-color: var(--ui-acento); font-weight: 650; }
+.grupo button:focus-visible { outline: 2px solid var(--ui-acento); outline-offset: 2px; }
+.ficha { padding: 18px 16px 6px; display: grid; gap: 14px 28px; grid-template-columns: minmax(0, 1fr); max-width: 1320px; margin: 0 auto; }
+@media (min-width: 900px) { .ficha { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.2fr) minmax(0, .9fr); } }
+.ficha h2 { margin: 0; font-size: 22px; }
+.ficha .idea { margin: 4px 0 10px; color: var(--ui-tenue); }
+.ficha dl { margin: 0; display: grid; gap: 4px; }
+.ficha dt { font-size: 11px; text-transform: uppercase; letter-spacing: .12em; color: var(--ui-acento); margin-top: 6px; }
+.ficha dd { margin: 0; }
+.ficha .muestras { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.ficha .muestra { display: flex; align-items: center; gap: 6px; font: 12px/1 ui-monospace, Consolas, monospace; color: var(--ui-tenue); }
+.ficha .muestra i { width: 22px; height: 22px; border-radius: 4px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.18); }
+.escenario { padding: 16px 0 60px; overflow-x: auto; }
+.marco { container: m / inline-size; margin: 0 auto; width: var(--ancho, 100%); max-width: 100%; box-shadow: 0 0 0 1px var(--ui-borde), 0 20px 60px rgba(0,0,0,.5); overflow: hidden; }
+.marco[data-ancho="390"] { border-radius: 26px; }
+.medida { text-align: center; color: var(--ui-tenue); font-size: 12px; margin-bottom: 8px; }
+.marco * { min-width: 0; }
+.marco svg { display: block; max-width: 100%; height: auto; }
+.glitch { color: #8fd3ff; text-shadow: 2px 0 #d0262c, -2px 0 #8fd3ff; animation: tiembla .9s steps(2) infinite; }
+@keyframes tiembla { 50% { transform: translateX(1px); } }
+
+/* ======================================================================
+   1 · COPIA EN CACHÉ — portal institucional recuperado de un servidor espejo
+   Blanco de oficina y azul cobalto de la red; los huecos de la copia, en rojo.
+   ====================================================================== */
+.p1 {
+  --blanco: #f1f2ee; --tinta: #10141d; --cobalto: #1c3cc4; --cobalto-2: #dfe4f7; --gris: #7b8190; --filete: #c8ccd4; --falta: #d0262c;
+  --disp: "Archivo", "Arial Narrow", sans-serif; --mono: "JetBrains Mono", Consolas, monospace;
+  background: var(--blanco); color: var(--tinta); font: 15px/1.5 var(--disp); font-stretch: 100%;
+}
+.p1 .cache { background: #fff7c2; border-bottom: 1px solid #d9cf86; font: 12px/1.45 var(--mono); padding: 8px 16px; display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: center; color: #4a4530; }
+.p1 .cache b { color: var(--tinta); }
+.p1 .cache .capturas { display: flex; gap: 6px; flex-wrap: wrap; margin-left: auto; }
+.p1 .cache .capturas span { border: 1px solid #c9bd6a; padding: 1px 6px; }
+.p1 .cache .capturas .on { background: var(--tinta); color: #fff7c2; border-color: var(--tinta); }
+.p1 .cache .capturas .rara { border-style: dashed; color: #9a9372; }
+.p1 .top { display: flex; flex-wrap: wrap; gap: 10px 24px; align-items: center; justify-content: space-between; padding: 16px 18px 14px; border-bottom: 1px solid var(--filete); }
+.p1 .marca { display: flex; align-items: center; gap: 12px; }
+.p1 .marca svg { width: 38px; flex: none; }
+.p1 .marca b { font: 800 19px/1 var(--disp); font-stretch: 125%; letter-spacing: .04em; text-transform: uppercase; }
+.p1 .marca small { display: block; font: 400 11px/1.3 var(--mono); color: var(--gris); margin-top: 3px; }
+.p1 nav { display: flex; flex-wrap: wrap; gap: 2px 18px; font-size: 13px; font-weight: 600; }
+.p1 nav a { color: var(--tinta); text-decoration: none; }
+.p1 nav a.on { color: var(--cobalto); }
+.p1 nav a.muerto { color: var(--gris); text-decoration: line-through; font-weight: 400; }
+.p1 .hero { display: grid; grid-template-columns: minmax(0, 1fr); border-bottom: 1px solid var(--filete); }
+.p1 .hero .texto { padding: 28px 18px 24px; }
+.p1 .hero .kicker { font: 600 12px/1 var(--mono); color: var(--cobalto); letter-spacing: .08em; text-transform: uppercase; }
+.p1 .hero h1 { font: 900 clamp(40px, 10.5cqi, 104px)/.9 var(--disp); font-stretch: 62%; text-transform: uppercase; margin: 12px 0 14px; letter-spacing: -.01em; }
+.p1 .hero h1 em { font-style: normal; color: var(--cobalto); }
+.p1 .hero p { margin: 0; max-width: 46ch; }
+.p1 .hueco { position: relative; min-height: 200px; background: repeating-linear-gradient(45deg, #e5e6e2 0 10px, #eceeea 10px 20px); display: grid; place-items: center; text-align: center; padding: 18px; font: 12px/1.5 var(--mono); color: var(--gris); border-top: 1px solid var(--filete); }
+.p1 .hueco b { display: block; color: var(--falta); font-weight: 600; }
+.p1 .contador { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); border-bottom: 1px solid var(--filete); }
+.p1 .contador div { padding: 16px 18px; border-right: 1px solid var(--filete); }
+.p1 .contador div:last-child { border-right: 0; }
+.p1 .contador span { font: 600 11px/1.2 var(--mono); color: var(--gris); text-transform: uppercase; letter-spacing: .06em; }
+.p1 .contador strong { display: block; font: 800 clamp(30px, 7cqi, 56px)/1 var(--disp); font-stretch: 75%; margin-top: 6px; font-variant-numeric: tabular-nums; }
+.p1 .contador strong i { font-style: normal; color: var(--falta); }
+.p1 .cuerpo { display: grid; grid-template-columns: minmax(0, 1fr); }
+.p1 section.bloque { padding: 22px 18px; border-bottom: 1px solid var(--filete); }
+.p1 h2 { font: 800 13px/1 var(--mono); text-transform: uppercase; letter-spacing: .1em; margin: 0 0 14px; display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.p1 h2 small { color: var(--gris); font-weight: 400; letter-spacing: 0; text-transform: none; }
+.p1 table { width: 100%; border-collapse: collapse; font: 13px/1.3 var(--mono); }
+.p1 th { text-align: left; font-weight: 400; color: var(--gris); border-bottom: 2px solid var(--tinta); padding: 4px 6px 6px 0; }
+.p1 td { padding: 7px 6px 7px 0; border-bottom: 1px solid var(--filete); }
+.p1 td.n { text-align: right; font-variant-numeric: tabular-nums; }
+.p1 .barrita { display: inline-block; width: 52px; height: 6px; background: var(--cobalto-2); vertical-align: middle; margin-right: 6px; position: relative; }
+.p1 .barrita i { position: absolute; inset: 0 auto 0 0; background: var(--cobalto); }
+.p1 tr.roto td { color: var(--gris); }
+.p1 .comunicados { list-style: none; margin: 0; padding: 0; }
+.p1 .comunicados li { padding: 12px 0; border-bottom: 1px solid var(--filete); display: grid; grid-template-columns: 58px minmax(0, 1fr); gap: 12px; }
+.p1 .comunicados li:first-child { padding-top: 0; }
+.p1 .comunicados time { font: 600 12px/1.6 var(--mono); color: var(--cobalto); }
+.p1 .comunicados b { display: block; font-weight: 700; font-size: 16px; line-height: 1.25; }
+.p1 .comunicados p { margin: 4px 0 0; font-size: 14px; color: #3b404b; }
+.p1 .comunicados .retenido b, .p1 .retenido p { color: var(--gris); }
+.p1 .empleo { background: var(--cobalto); color: #fff; }
+.p1 .empleo h2 { color: #c9d2ff; }
+.p1 .empleo h3 { font: 900 clamp(30px, 6cqi, 46px)/.95 var(--disp); font-stretch: 62%; text-transform: uppercase; margin: 0 0 12px; }
+.p1 .empleo ul { margin: 0 0 16px; padding-left: 18px; }
+.p1 .empleo .boton { display: inline-block; background: #fff; color: var(--cobalto); font: 700 13px/1 var(--mono); padding: 11px 14px; text-transform: uppercase; letter-spacing: .06em; }
+.p1 .empleo .boton s { color: var(--gris); }
+.p1 .empleo small { display: block; margin-top: 10px; font: 11px/1.4 var(--mono); color: #c9d2ff; }
+.p1 footer { padding: 18px; font: 12px/1.6 var(--mono); color: var(--gris); display: flex; flex-wrap: wrap; gap: 4px 24px; justify-content: space-between; }
+@container m (min-width: 700px) {
+  .p1 .hero { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); }
+  .p1 .hueco { border-top: 0; border-left: 1px solid var(--filete); }
+  .p1 .contador { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .p1 .cuerpo { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .p1 .cuerpo .ancho { grid-column: 1 / -1; }
+  .p1 .cuerpo .bloque:nth-child(odd):not(.ancho) { border-right: 1px solid var(--filete); }
+}
+@container m (min-width: 1100px) {
+  .p1 .top, .p1 .hero .texto, .p1 section.bloque, .p1 .contador div, .p1 footer { padding-left: 32px; padding-right: 32px; }
+  .p1 .hero .texto { padding-top: 48px; padding-bottom: 40px; }
+  .p1 .cuerpo { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, .9fr); }
+  .p1 .cuerpo .ancho { grid-column: auto; }
+  .p1 .cuerpo .bloque:not(:last-child) { border-right: 1px solid var(--filete); }
+}
+
+/* ======================================================================
+   2 · EL CIRCUITO — boletín del personal recibido por fax térmico
+   Papel térmico que amarillea, tinta gris violácea que se borra hacia abajo.
+   ====================================================================== */
+.p2 {
+  --papel: #efece2; --papel-2: #e6e1d2; --tinta: #34324a; --tenue: #8a8798; --corte: #b9b4a4; --mesa: #4f5552;
+  --mast: "Big Shoulders Display", Impact, sans-serif; --texto: "Libre Franklin", "Segoe UI", sans-serif; --fax: "Cutive Mono", "Courier New", monospace;
+  background: var(--mesa); color: var(--tinta); font: 14.5px/1.5 var(--texto);
+  padding: 18px 10px 30px;
+  background-image: radial-gradient(rgba(255,255,255,.05) 1px, transparent 1.4px); background-size: 5px 5px;
+}
+.p2 .rollo { max-width: 980px; margin: 0 auto; display: grid; gap: 0; }
+.p2 .hoja { background: var(--papel); position: relative; padding: 14px 16px 22px; box-shadow: 0 6px 20px rgba(0,0,0,.35); text-shadow: 0 0 .5px rgba(52,50,74,.7); }
+.p2 .hoja::after { /* rayas del cabezal térmico */
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: repeating-linear-gradient(0deg, transparent 0 37px, rgba(255,255,255,.55) 37px 38px, transparent 38px 91px, rgba(255,255,255,.35) 91px 93px);
+}
+.p2 .hoja + .hoja { border-top: 2px dashed var(--corte); }
+.p2 .tx { font: 12px/1.35 var(--fax); display: flex; flex-wrap: wrap; gap: 2px 14px; justify-content: space-between; border-bottom: 1px solid var(--tinta); padding-bottom: 6px; margin-bottom: 14px; letter-spacing: .02em; }
+.p2 .mast { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 12px; align-items: end; border-bottom: 6px solid var(--tinta); padding-bottom: 8px; }
+.p2 .mast svg { width: 54px; }
+.p2 .mast h1 { font: 900 clamp(52px, 15cqi, 128px)/.8 var(--mast); margin: 0; text-transform: uppercase; letter-spacing: -.01em; }
+.p2 .edicion { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 14px; font: 600 12px/1.4 var(--texto); text-transform: uppercase; letter-spacing: .08em; padding: 6px 0; border-bottom: 1px solid var(--tinta); }
+.p2 .cols { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; margin-top: 16px; }
+.p2 h2 { font: 700 clamp(30px, 6.4cqi, 54px)/.95 var(--mast); text-transform: uppercase; margin: 0 0 10px; }
+.p2 h3 { font: 700 21px/1 var(--mast); text-transform: uppercase; margin: 0 0 8px; letter-spacing: .02em; border-bottom: 2px solid var(--tinta); padding-bottom: 4px; }
+.p2 p { margin: 0 0 9px; }
+.p2 .bajada { font-style: italic; font-size: 16px; }
+.p2 .foto { height: 150px; margin: 4px 0 10px; background:
+  radial-gradient(circle at 30% 60%, rgba(52,50,74,.55) 0 18%, transparent 19%),
+  radial-gradient(circle at 52% 55%, rgba(52,50,74,.5) 0 16%, transparent 17%),
+  radial-gradient(circle at 72% 62%, rgba(52,50,74,.55) 0 17%, transparent 18%),
+  linear-gradient(transparent 70%, rgba(52,50,74,.4) 70%),
+  repeating-linear-gradient(0deg, rgba(52,50,74,.18) 0 2px, transparent 2px 4px);
+  filter: contrast(1.3); position: relative; }
+.p2 .foto span { position: absolute; left: 0; bottom: -2px; transform: translateY(100%); font: 11px/1.3 var(--fax); color: var(--tenue); }
+.p2 .recuadro { border: 2px solid var(--tinta); padding: 10px 12px; }
+.p2 .recuadro ol { margin: 0; padding-left: 18px; }
+.p2 .recuadro li { margin-bottom: 6px; }
+.p2 .lista { list-style: none; margin: 0; padding: 0; font-size: 13.5px; }
+.p2 .lista li { display: flex; justify-content: space-between; gap: 8px; border-bottom: 1px dotted var(--tenue); padding: 3px 0; }
+.p2 .lista li span:last-child { font-family: var(--fax); }
+.p2 .encuesta { font-size: 13.5px; }
+.p2 .encuesta p { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 10px; border-bottom: 1px dotted var(--tenue); padding-bottom: 4px; }
+.p2 .clasif p { font-size: 13px; border-left: 3px solid var(--tinta); padding-left: 8px; }
+.p2 .borrado { background: linear-gradient(transparent, var(--papel) 82%); position: absolute; left: 0; right: 0; bottom: 0; height: 120px; pointer-events: none; }
+.p2 .roto { color: var(--tenue); letter-spacing: .04em; }
+.p2 .error { background: var(--papel-2); text-align: center; padding: 26px 16px; font: 13px/1.6 var(--fax); }
+.p2 .error b { display: block; font: 700 26px/1.1 var(--mast); letter-spacing: .04em; margin-bottom: 6px; }
+.p2 .nota { position: relative; margin: -8px 8px 0 auto; width: min(260px, 80%); background: #f4e39a; color: #2c2a1e; padding: 10px 12px 12px; font: 21px/1.05 "Reenie Beanie", cursive; transform: rotate(-2.5deg); box-shadow: 2px 4px 10px rgba(0,0,0,.35); z-index: 2; }
+@container m (min-width: 700px) {
+  .p2 { padding: 28px 24px 40px; }
+  .p2 .hoja { padding: 18px 26px 28px; }
+  .p2 .cols { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 22px; }
+  .p2 .cols > * + * { border-left: 1px solid var(--tinta); padding-left: 22px; }
+}
+@container m (min-width: 1100px) {
+  .p2 .cols.tres { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1fr); }
+  .p2 .foto { height: 200px; }
+}
+
+/* ======================================================================
+   3 · LOCALIZADOR DE TURNO — el aparato de bolsillo de un operario
+   Carcasa de plástico hueso, pantalla de cristal líquido reflectiva y tarjeta plastificada.
+   ====================================================================== */
+.p3 {
+  --mesa: #6e675c; --carcasa: #d4cebf; --carcasa-2: #b9b2a1; --lcd: #a3ad92; --lcd-2: #8f9a7f; --pix: #1f251b; --fantasma: rgba(31,37,27,.13);
+  --tarjeta: #ece5cc; --rojo: #c4282c; --tinta: #23211d;
+  --pixel: "Pixelify Sans", "Courier New", monospace; --rot: "Silkscreen", monospace; --cond: "Saira Condensed", "Arial Narrow", sans-serif; --mono: "JetBrains Mono", Consolas, monospace;
+  background: var(--mesa); color: var(--tinta);
+  background-image: linear-gradient(90deg, rgba(0,0,0,.06) 50%, transparent 50%), linear-gradient(rgba(255,255,255,.03) 50%, transparent 50%); background-size: 9px 100%, 100% 13px;
+  padding: 20px 14px 32px; display: grid; gap: 22px; grid-template-columns: minmax(0, 1fr);
+}
+.p3 .aparato { background: linear-gradient(160deg, var(--carcasa), var(--carcasa-2)); border-radius: 22px 22px 34px 34px; padding: 16px 14px 18px; box-shadow: inset 0 2px 0 rgba(255,255,255,.6), inset 0 -4px 0 rgba(0,0,0,.18), 0 12px 24px rgba(0,0,0,.4); max-width: 460px; width: 100%; justify-self: start; }
+.p3 .grabado { display: flex; justify-content: space-between; align-items: center; gap: 8px; font: 11px/1 var(--rot); color: #7c7565; margin: 0 4px 10px; text-shadow: 0 1px 0 rgba(255,255,255,.5); }
+.p3 .grabado svg { width: 22px; }
+.p3 .lcd { background: linear-gradient(180deg, var(--lcd), var(--lcd-2)); border-radius: 6px; box-shadow: inset 0 3px 8px rgba(0,0,0,.35), 0 0 0 4px #4a4c45, 0 0 0 6px #2d2f2a; padding: 10px 12px 12px; color: var(--pix); font: 17px/1.3 var(--pixel); position: relative; overflow: hidden; }
+.p3 .lcd::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(90deg, rgba(0,0,0,.04) 0 1px, transparent 1px 3px), repeating-linear-gradient(0deg, rgba(0,0,0,.04) 0 1px, transparent 1px 3px); }
+.p3 .lcd .estado { display: flex; justify-content: space-between; font: 11px/1 var(--rot); gap: 6px; flex-wrap: wrap; }
+.p3 .lcd .estado .bat { animation: parpadea 1.2s steps(1) infinite; }
+@keyframes parpadea { 50% { opacity: 0; } }
+.p3 .lcd .rot { font: 11px/1 var(--rot); margin: 12px 0 2px; }
+.p3 .lcd .turno { font: 600 clamp(34px, 11cqi, 52px)/1 var(--pixel); letter-spacing: .02em; position: relative; font-variant-numeric: tabular-nums; }
+.p3 .lcd .turno span { position: relative; }
+.p3 .lcd .quien { font: 12px/1.3 var(--rot); border-bottom: 2px solid var(--pix); padding-bottom: 6px; margin-bottom: 6px; }
+.p3 .msj { list-style: none; margin: 0; padding: 0; font-size: 15px; }
+.p3 .msj li { display: grid; grid-template-columns: 10.5ch minmax(0, 1fr); gap: 8px; padding: 3px 0; border-bottom: 1px dashed rgba(31,37,27,.3); }
+.p3 .msj li time { font: 11px/1.9 var(--rot); white-space: nowrap; }
+.p3 .msj li.sel { background: var(--pix); color: var(--lcd); padding-left: 4px; }
+.p3 .msj li.roto { opacity: .55; }
+.p3 .msj li.intruso { color: var(--lcd); text-shadow: 1.5px 0 rgba(31,37,27,.35); animation: tiembla .9s steps(2) infinite; }
+.p3 .botones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 16px; }
+.p3 .botones span { background: linear-gradient(#5b5d57, #3a3c37); color: #dcd6c5; font: 11px/1 var(--rot); text-align: center; padding: 11px 4px 10px; border-radius: 12px 12px 16px 16px; box-shadow: inset 0 1px 0 rgba(255,255,255,.2), 0 3px 0 #22231f; }
+.p3 .botones span.luz { background: linear-gradient(#a5302f, #7d1f1f); }
+.p3 .etiqueta { margin-top: 14px; font: 11px/1.4 var(--mono); color: #5d584c; display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.p3 .tarjeta { background: var(--tarjeta); border-radius: 4px; box-shadow: 0 0 0 7px rgba(255,255,255,.22), 0 10px 22px rgba(0,0,0,.35); position: relative; overflow: hidden; align-self: start; transform: rotate(.6deg); }
+.p3 .tarjeta::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(115deg, transparent 40%, rgba(255,255,255,.35) 47%, transparent 54%); }
+.p3 .tarjeta .franja { background: var(--rojo); color: #fff; padding: 10px 14px; display: flex; justify-content: space-between; align-items: center; gap: 10px; font: 700 18px/1 var(--cond); text-transform: uppercase; letter-spacing: .06em; }
+.p3 .tarjeta .franja small { font: 500 11px/1.2 var(--mono); letter-spacing: 0; text-transform: none; opacity: .9; text-align: right; }
+.p3 .tarjeta .cuerpo { padding: 12px 14px 16px; }
+.p3 .tarjeta p.ind { margin: 0 0 10px; font: 500 14px/1.35 var(--cond); }
+.p3 .codigos { width: 100%; border-collapse: collapse; }
+.p3 .codigos td { padding: 6px 4px; border-bottom: 1px solid #c9c0a1; vertical-align: top; font: 500 15px/1.25 var(--cond); }
+.p3 .codigos td:first-child { font: 700 22px/1 var(--mono); width: 3.2ch; color: var(--rojo); }
+.p3 .codigos tr.raspado td:last-child { background: repeating-linear-gradient(-20deg, #b7ad8d 0 2px, #d8cfb0 2px 4px); color: transparent; user-select: none; }
+.p3 .codigos tr.raspado td:first-child { color: #8a8064; }
+.p3 .birome { display: block; width: max-content; margin: -6px 14px 4px auto; font: 26px/1 "Reenie Beanie", cursive; color: #1d3a8a; transform: rotate(-6deg); max-width: 15ch; text-align: right; }
+.p3 .tarjeta .pie { font: 11px/1.4 var(--mono); color: #7a7158; padding: 0 14px 12px; }
+.p3 .notas { display: none; color: #e9e3d4; font: 13px/1.6 var(--mono); align-self: end; border-left: 1px solid rgba(255,255,255,.25); padding-left: 18px; }
+@container m (min-width: 700px) {
+  .p3 { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); padding: 34px 28px 44px; align-items: start; }
+  .p3 .aparato { justify-self: end; }
+}
+@container m (min-width: 1100px) {
+  .p3 { grid-template-columns: minmax(0, 470px) minmax(0, 470px) minmax(0, 1fr); padding: 48px 48px 60px; gap: 40px; }
+  .p3 .notas { display: block; }
+}
+.p3 .notas b { display: block; font: 700 15px/1.2 var(--cond); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<header class="barra">
+  <h1>Entropy Corp <small>· propuestas de página</small></h1>
+  <div class="grupo" id="estilos" role="group" aria-label="Propuesta"></div>
+  <div class="grupo" id="anchos" role="group" aria-label="Tamaño de pantalla">
+    <button type="button" data-ancho="390">Teléfono</button>
+    <button type="button" data-ancho="820">Tablet</button>
+    <button type="button" data-ancho="1280">Desktop</button>
+    <button type="button" data-ancho="auto">Ajustar</button>
+  </div>
+</header>
+
+<section class="ficha" id="ficha" aria-live="polite"></section>
+<div class="escenario">
+  <p class="medida" id="medida"></p>
+  <div class="marco" id="marco"></div>
+</div>
+
+<script>
+(() => {
+  /* «~» en el texto = hueco del documento, siempre el mismo bloque. */
+  const BLOQ = "█▓▒░";
+  const r = (t) => t.replace(/~/g, (_, i) => BLOQ[(i * 7) % 4]);
+
+  /* Marca: el huevo dentro del anillo, dibujado distinto en cada propuesta. */
+  const huevo = (anillo, yema, trazo = 6) => `<svg viewBox="0 0 64 64" aria-hidden="true">
+    <circle cx="32" cy="32" r="27" fill="none" stroke="${anillo}" stroke-width="${trazo}"/>
+    <path d="M32 15c-8 0-13 11-13 19 0 8 6 13 13 13s13-5 13-13c0-8-5-19-13-19z" fill="${yema}"/></svg>`;
+
+  const P = [
+    /* ------------------------------------------------------------------ */
+    {
+      id: "cache", nombre: "1 · Copia en caché",
+      idea: "El portal público de Entropy Corp tal como quedó en un servidor espejo del Sector 11. Lo que no se guardó aparece como hueco.",
+      que: "La página institucional de la corp, recuperada de una caché de antes de la Fuga. Un 61 % de los archivos: faltan fotos, párrafos y la mitad del menú.",
+      quien: "La escribió el área de prensa de la sede central, con el optimismo de una empresa que vendía luz a toda la Ciudad. La franja amarilla de arriba la agrega el servidor espejo.",
+      aporta: "Es lo primero que encuentra un jugador que busca «Entropy» en la red. Les da nombres de subestaciones, horarios de cortes viejos y un aviso de empleo para «niveles subterráneos» que pide discreción. La ironía la ponen ellos: el contador dice «días sin corte».",
+      secreto: "En la franja de la caché hay tres capturas. La tercera está fechada <b>D+2.551</b>, años después de la Fuga, y no se puede abrir con un toque: hay que mantenerla apretada. Muestra la misma portada con el contador en 0 y un comunicado nuevo: «Seguimos acá. Nivel −4. No bajen.» Revela que alguien con acceso a los servidores de la corp actualizó el portal hace poco.",
+      paleta: [["blanco", "#f1f2ee"], ["tinta", "#10141d"], ["cobalto", "#1c3cc4"], ["caché", "#fff7c2"], ["hueco", "#d0262c"]],
+      tipos: "Archivo en ancho variable: comprimida (62 %) para titulares, expandida (125 %) para la marca. JetBrains Mono para fechas, tablas y la franja de la caché.",
+      html: () => `<div class="p1">
+        <div class="cache"><span><b>COPIA RECUPERADA</b> · espejo del Distrito 11-3 · 61 % de los archivos</span>
+          <span class="capturas" aria-label="Capturas guardadas"><span class="on">D−3 23:58</span><span>D−1 06:10</span><span class="rara glitch">D+2.551 ~~:~~</span></span></div>
+        <div class="top"><div class="marca">${huevo("#1c3cc4", "#10141d", 5)}<span><b>Entropy Corp</b><small>Sede central · energía para toda la Ciudad</small></span></div>
+          <nav><a class="on" href="#">La red</a><a href="#">Subestaciones</a><a href="#">Trabajá con nosotros</a><a class="muerto" href="#">${r("Inv~~~ga~~ón")}</a><a href="#">Comunicados</a></nav></div>
+        <div class="hero"><div class="texto"><span class="kicker">Informe anual · ${r("año ~~")}</span>
+            <h1>La Ciudad <em>no se apaga</em> nunca.</h1>
+            <p>4.112 subestaciones llevan energía a todos los distritos, a toda hora. Cada luz que ves encendida pasa por nuestra red.</p></div>
+          <div class="hueco"><span><b>[imagen no recuperada]</b>sede_fachada_noche.jpg · 0 de 2,4 MB</span></div></div>
+        <div class="contador">
+          <div><span>Días sin corte general</span><strong>9.4<i>${r("~~")}</i></strong></div>
+          <div><span>Subestaciones en servicio</span><strong>4.112</strong></div>
+          <div><span>Personal en turno ahora</span><strong>31.0<i>${r("~~")}</i></strong></div>
+          <div><span>Carga de la red</span><strong>100 %</strong></div></div>
+        <div class="cuerpo">
+          <section class="bloque"><h2>Estado de la red <small>última lectura D−3 23:58</small></h2>
+            <table><thead><tr><th>Subestación</th><th>Carga</th><th class="n">Nivel</th></tr></thead><tbody>
+              <tr><td>01-A · Sede</td><td><span class="barrita"><i style="width:100%"></i></span>100 %</td><td class="n">−5</td></tr>
+              <tr><td>04-C · Ribera</td><td><span class="barrita"><i style="width:92%"></i></span>92 %</td><td class="n">−3</td></tr>
+              <tr><td>07-F · Molinos</td><td><span class="barrita"><i style="width:88%"></i></span>88 %</td><td class="n">−3</td></tr>
+              <tr><td>11-B · Antenas</td><td><span class="barrita"><i style="width:100%"></i></span>100 %</td><td class="n">−5</td></tr>
+              <tr><td>12-D · Ruta 9</td><td><span class="barrita"><i style="width:74%"></i></span>74 %</td><td class="n">−2</td></tr>
+              <tr class="roto"><td>${r("~~-~ · ~~~~~~")}</td><td>${r("~~~~~~~~~~")}</td><td class="n">${r("−~")}</td></tr>
+            </tbody></table></section>
+          <section class="bloque"><h2>Comunicados</h2><ul class="comunicados">
+              <li><time>D−3</time><div><b>Terminamos la ampliación subterránea de la 11-B</b><p>La subestación de las antenas suma dos niveles. El mercado del −1 sigue abierto durante las obras.</p></div></li>
+              <li><time>D−9</time><div><b>Mantenimiento en el Distrito 4</b><p>Cortes de veinte minutos entre las 03:00 y las 03:20, del lunes al jueves.</p></div></li>
+              <li class="retenido"><time>${r("D−1~")}</time><div><b>${r("[CONTENIDO RETENIDO]")}</b><p>${r("~~~~~~ ~~~ ~~~~~~~ ~~~~ ~~ ~~~~~~~~~~")}</p></div></li>
+              <li><time>D−21</time><div><b>Sobre lo que se dice del Distrito 7</b><p>No hubo ningún accidente. El edificio cerró por una inspección de rutina y reabre en dos semanas.</p></div></li>
+            </ul></section>
+          <section class="bloque empleo ancho"><h2>Trabajá con nosotros</h2><h3>Operarios de turno para niveles subterráneos</h3>
+            <ul><li>Vivienda y comida dentro de la sede.</li><li>La mejor cobertura médica de la Ciudad.</li><li>No hace falta experiencia.</li><li>Se pide discreción, también con la familia.</li></ul>
+            <span class="boton">Postularme <s>· enlace roto</s></span><small>Turnos de seis horas. Licencia en superficie cada 400 días sin cortes.</small></section>
+        </div>
+        <footer><span>Entropy Corp · Sede central · atención las 24 h</span><span>${r("línea 0-800-~~~~~~ · ~~~@entropy.~~~")}</span><span>Copia: 61 % · 118 de 193 archivos</span></footer>
+      </div>`,
+    },
+    /* ------------------------------------------------------------------ */
+    {
+      id: "circuito", nombre: "2 · El Circuito (fax)",
+      idea: "El boletín interno del personal, mandado por fax desde la sede a cada subestación. Este rollo salió de la impresora de la 11-B cuarenta y un días antes del corte.",
+      que: "Un rollo de papel térmico de tres páginas. La primera se lee entera, la segunda se va borrando hacia abajo y la tercera nunca terminó de llegar.",
+      quien: "Lo armaba la oficina de personal de la sede: felicitaciones, cumpleaños, reglas de convivencia, clasificados. Encima, una nota pegada por algún operario de la 11-B.",
+      aporta: "Les pone nombre y vida a los once operarios que la terminal 11-B solo cuenta. Las reglas del recuadro («no responda», «nadie hace dos turnos seguidos en el −5») dicen mucho sin decir nada. La licencia que «empieza en seis semanas» cae justo después del corte.",
+      secreto: "El encabezado del fax trae el número del remitente con dos cifras borradas: <b>TX 0047-▓▓</b>. La nota amarilla tiene las que faltan escritas a mano (<b>31</b>). Con «0047-31» como código se baja la página 3: la lista de licencias con los once nombres, cada uno con una cruz menos uno, <b>Tomás Ferro, nivel −4</b>. Revela quién es el operario T. y que sigue vivo.",
+      paleta: [["papel térmico", "#efece2"], ["tinta", "#34324a"], ["borrado", "#8a8798"], ["mesa", "#4f5552"], ["nota", "#f4e39a"]],
+      tipos: "Big Shoulders Display para la cabecera y los títulos (boletín de imprenta barata). Libre Franklin para el texto. Cutive Mono para la línea del fax. Reenie Beanie para la nota a mano.",
+      html: () => `<div class="p2"><div class="rollo">
+        <div class="hoja">
+          <div class="tx"><span>D−41 06:12</span><span>DE: SEDE CENTRAL · PERSONAL</span><span>A: SUBEST. 11-B</span><span>TX 0047-${r("~~")}</span><span>P.01/03</span></div>
+          <div class="mast">${huevo("#34324a", "#34324a", 7)}<h1>El Circuito</h1></div>
+          <div class="edicion"><span>Boletín del personal · edición 318</span><span>Solo para empleados · no sacar de la sede</span></div>
+          <div class="cols tres">
+            <article><h2>Cuatrocientos días sin un corte en la 11-B</h2>
+              <p class="bajada">El turno del nivel −4 de la subestación de las antenas llegó a los 400 días sin interrupciones.</p>
+              <div class="foto" role="img" aria-label="Foto del turno, ilegible por el fax"><span>Foto: el turno completo en la puerta sur.</span></div>
+              <p style="margin-top:22px">Son once operarios y un jefe de turno, Ezequiel Barra, que lleva nueve años en la red. «Acá abajo no pasa nada, y eso es lo que tiene que pasar», dijo.</p>
+              <p>Como marca el reglamento, los once tendrán una semana de licencia en superficie. La licencia empieza en seis semanas y se toma de a tres.</p></article>
+            <div><div class="recuadro"><h3>Recuerde</h3><ol>
+                <li>Los ascensores de carga no son para el personal.</li>
+                <li>Si oye la línea interna fuera de horario, no responda. Avise al jefe de turno.</li>
+                <li>Nadie hace dos turnos seguidos en el −5.</li>
+                <li>No se habla del trabajo fuera de la sede. Tampoco en casa.</li></ol></div>
+              <h3 style="margin-top:16px">Cumplen años</h3><ul class="lista">
+                <li><span>Marta Ilve</span><span>−3 · 07/▓</span></li><li><span>Joaquín Sauce</span><span>−4 · 09/▓</span></li><li><span>Rocío Dámaso</span><span>−5 · 11/▓</span></li><li><span>${r("~~~~~ ~~~~~")}</span><span>−4 · 14/▓</span></li></ul></div>
+            <div class="clasif"><h3>Clasificados</h3>
+              <p>Vendo heladera chica, anda bien. Retirar en el mercado de las antenas, puesto 9.</p>
+              <p>Busco con quién compartir el tren de las 05:10 a la sede. Pregunten por Gil, nivel −3.</p>
+              <p>Se perdió un llavero con un huevito de madera en el comedor del −4. Es de mi hija.</p></div>
+          </div>
+        </div>
+        <div class="hoja">
+          <div class="tx"><span>D−41 06:13</span><span>TX 0047-${r("~~")}</span><span>P.02/03</span></div>
+          <div class="cols"><div class="encuesta"><h3>Encuesta de bienestar · completar y devolver</h3>
+              <p><span>¿Durmió bien esta semana?</span><span>☐ sí ☐ no</span></p>
+              <p><span>¿Soñó con el trabajo?</span><span>☐ sí ☐ no</span></p>
+              <p><span>¿Oyó algo que sus compañeros no oyeron?</span><span>☐ sí ☐ no</span></p>
+              <p><span>${r("¿~~~ ~~~ ~~~~ ~~ ~~~~~~~~?")}</span><span>☐ sí ☐ no</span></p>
+              <p class="roto">${r("~~~~~ ~~ ~~~~~~~~ ~~~~ ~~~ ~~~~~~~~~ ~~ ~~~~~~")}</p></div>
+            <div><h3>Licencias</h3><p>La lista de los grupos va en la página siguiente. Quien no figure, que hable con su jefe de turno antes del cierre del mes.</p><p class="roto">${r("~~~~ ~~~ ~~~~~~~ ~~ ~~~~ ~~~~~~")}</p></div></div>
+          <div class="borrado"></div>
+        </div>
+        <div class="hoja error"><b>ERROR DE LÍNEA</b>P.03/03 no recibida · reintentos: 0<br>${r("~~~~~~~~~~ [CONTENIDO RETENIDO] ~~~~~~~~~~")}</div>
+        <div class="nota">el 47 manda, los últimos dos son 31.<br>pedí la 3 de nuevo — T.</div>
+      </div></div>`,
+    },
+    /* ------------------------------------------------------------------ */
+    {
+      id: "localizador", nombre: "3 · Localizador de turno",
+      idea: "El aparato de bolsillo que cada operario llevaba colgado. Este sigue prendido: cuenta un turno que empezó el día del corte y todavía recibe mensajes.",
+      que: "La pantalla de un localizador con su tarjeta de códigos al lado. En teléfono se lee como si el jugador lo tuviera en la mano.",
+      quien: "La sede mandaba números, no frases: cada código está en la tarjeta plastificada. Alguien de la 11-B anotó en birome lo que la tarjeta no dice.",
+      aporta: "Es un objeto que los jugadores encuentran y se llevan (en el cuerpo de un desaparecido, en un puesto del mercado). Cruzar los códigos con la tarjeta es un acertijo corto en la mesa: 40 = quedarse, 76 = sellado. El último mensaje, de hace tres días, pide «presentarse».",
+      secreto: "El código 90 está raspado en la tarjeta. El localizador solo lo recibe durante la Noche (02:33 a 03:53, o con <b>?hora=02:40</b>): «COD 90 · NIVEL −5 · PUERTA SUR». Si los jugadores raspan la tarjeta (mantener apretada la fila), aparece el texto: «Presentarse en el −5. No llevar luz.» Revela que algo abajo llama a los operarios en el horario de los Sweepers.",
+      paleta: [["cristal líquido", "#a3ad92"], ["píxel", "#1f251b"], ["carcasa", "#d4cebf"], ["tarjeta", "#ece5cc"], ["franja", "#c4282c"]],
+      tipos: "Pixelify Sans para la pantalla y Silkscreen para los rótulos chicos y lo grabado en la carcasa. Saira Condensed y JetBrains Mono en la tarjeta. Reenie Beanie para la birome.",
+      html: () => `<div class="p3">
+        <div class="aparato">
+          <div class="grabado">${huevo("#7c7565", "#7c7565", 6)}<span>E·CORP LT-7</span><span>N.º 11B-07</span></div>
+          <div class="lcd">
+            <div class="estado"><span>SIN RED</span><span class="bat">BAT ▮▯▯ 3%</span></div>
+            <div class="rot">TURNO EN CURSO</div>
+            <div class="turno"><span>2.551 d 21:14</span></div>
+            <div class="quien">OP. 11B-07 · NIVEL −4 · PUERTA SUR</div>
+            <ul class="msj">
+              <li><time>D−0 06:40</time><span>SEDE: COD 40</span></li>
+              <li><time>D−0 06:41</time><span>SEDE: COD 76</span></li>
+              <li><time>D−0 06:52</time><span>SEDE: COD 76 76 76</span></li>
+              <li class="roto"><time>${r("D+~ ~~:~~")}</time><span>${r("~~~~ ~~~~~~~~~")}</span></li>
+              <li class="roto"><time>D+?</time><span>DE: A█GEL█ · ${r("[CONT~~IDO RETEN~DO]")}</span></li>
+              <li class="sel intruso"><time>HACE 3 D</time><span>??? : COD 10</span></li>
+            </ul>
+          </div>
+          <div class="botones"><span class="luz">LUZ</span><span>LEER</span><span>BORRAR</span></div>
+          <div class="etiqueta"><span>Propiedad de Entropy Corp</span><span>Si lo encuentra, devolver en la sede</span></div>
+        </div>
+        <div class="tarjeta">
+          <div class="franja"><span>Códigos de turno</span><small>llevar siempre<br>con la credencial</small></div>
+          <div class="cuerpo"><p class="ind">Al recibir un código, cumplirlo sin llamar. Si no lo entiende, quédese en su puesto.</p>
+            <table class="codigos"><tbody>
+              <tr><td>10</td><td>Presentarse al jefe de turno.</td></tr>
+              <tr><td>20</td><td>Cambio de turno. Esperar relevo en la puerta.</td></tr>
+              <tr><td>30</td><td>Revisión médica en el −1.</td></tr>
+              <tr><td>40</td><td>Corte. Quedarse en el puesto.</td></tr>
+              <tr><td>50</td><td>Bajar al nivel que sigue al código.</td></tr>
+              <tr><td>76</td><td>Sellado. No abrir puertas. No subir.</td></tr>
+              <tr class="raspado"><td>90</td><td>Presentarse en el −5. No llevar luz.</td></tr>
+              <tr><td>99</td><td>Evacuación. Seguir las flechas blancas.</td></tr>
+            </tbody></table></div>
+          <div class="birome">si llega el 90<br>no vayas</div>
+          <p class="pie">Tarjeta 7 de 12 · reponer en la oficina de personal</p>
+        </div>
+        <div class="notas"><b>Cómo se usa en la mesa</b>El máster muestra el localizador cuando lo encuentran. La pantalla cuenta el turno en vivo desde el día del corte. Los mensajes nuevos entran solos; el del código 90, solo de noche.</div>
+      </div>`,
+    },
+  ];
+
+  /* ---------- controles ---------- */
+  const $ = (s) => document.querySelector(s);
+  const qs = new URLSearchParams(location.search);
+  let actual = 0, ancho = "auto";
+  const pedido = qs.get("p") || location.hash.slice(1);
+  actual = Math.max(0, P.findIndex((p) => p.id === pedido));
+  try { ancho = localStorage.getItem("prop-ancho-ecorp") || "auto"; } catch (e) {}
+  if (qs.get("ancho")) ancho = qs.get("ancho");
+  $("#estilos").innerHTML = P.map((p, i) => `<button type="button" data-i="${i}">${p.nombre}</button>`).join("");
+
+  function pintar() {
+    const p = P[actual];
+    $("#ficha").innerHTML = `<div><h2>${p.nombre}</h2><p class="idea">${p.idea}</p>
+        <dl><dt>Qué es</dt><dd>${p.que}</dd><dt>Quién la escribe</dt><dd>${p.quien}</dd></dl></div>
+      <dl><dt>Qué le aporta a la mesa</dt><dd>${p.aporta}</dd><dt>Secreto posible</dt><dd>${p.secreto}</dd></dl>
+      <dl><dt>Paleta</dt><dd class="muestras">${p.paleta.map(([n, c]) => `<span class="muestra"><i style="background:${c}"></i>${n} ${c}</span>`).join("")}</dd>
+        <dt>Tipografías</dt><dd>${p.tipos}</dd></dl>`;
+    $("#marco").innerHTML = p.html();
+    document.querySelectorAll("#estilos button").forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.i === actual)));
+    document.querySelectorAll("#anchos button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.ancho === ancho)));
+    const m = $("#marco");
+    m.dataset.ancho = ancho;
+    m.style.setProperty("--ancho", ancho === "auto" ? "100%" : ancho + "px");
+    $("#medida").textContent = ancho === "auto" ? "Ancho de esta ventana" : `${ancho} px · ${{ 390: "teléfono", 820: "tablet", 1280: "desktop" }[ancho]}`;
+  }
+  $("#estilos").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; actual = +b.dataset.i; history.replaceState(null, "", "#" + P[actual].id); pintar(); });
+  $("#anchos").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; ancho = b.dataset.ancho; try { localStorage.setItem("prop-ancho-ecorp", ancho); } catch (e) {} pintar(); });
+  $("#marco").addEventListener("click", (e) => { if (e.target.closest("a[href^='#']")) e.preventDefault(); });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowRight") { actual = (actual + 1) % P.length; pintar(); }
+    if (e.key === "ArrowLeft") { actual = (actual + P.length - 1) % P.length; pintar(); }
+  });
+  pintar();
+})();
+</script>
+</body>
+</html>

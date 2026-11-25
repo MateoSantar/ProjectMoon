@@ -1,0 +1,15 @@
+{
+  "_nota": "Respuestas que abren la puerta de la Trastienda («¿De dónde venís?»). Se comparan normalizadas: minúsculas, sin tildes ni signos, espacios simples. Después de editar, corré: python secretos/sellar.py",
+  "respuestas": {
+    "": "—Bien. Acá nadie pregunta. Pasá.",
+    "nadie": "—Bien. Pasá.",
+    "de nadie": "—Bien. Pasá.",
+    "ningun lado": "—Bien. Pasá.",
+    "de ningun lado": "—Bien. Pasá.",
+    "ninguna parte": "—Bien. Pasá.",
+    "de ninguna parte": "—Bien. Pasá.",
+    "nadie pregunta": "—Bien. Pasá.",
+    "no se pregunta": "—Bien. Pasá.",
+    "eso no se pregunta": "—Bien. Pasá."
+  }
+}

@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Third Eye · Propuestas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;900&family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&family=Chivo:wght@400;600;800&family=Chivo+Mono:wght@400;600&family=Alegreya:ital,wght@0,400;0,700;1,400&family=Alegreya+SC:wght@500;700&family=Reenie+Beanie&display=swap">
+<style>
+/* ======================================================================
+   Herramienta de comparación (neutral)
+   ====================================================================== */
+:root {
+  --ui-bg: #1b1d1f; --ui-panel: #232629; --ui-borde: #34383c; --ui-fg: #e6e8ea; --ui-tenue: #9aa1a7; --ui-acento: #7fb0e0;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--ui-bg); color: var(--ui-fg); font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; overflow-x: hidden; }
+.barra {
+  position: sticky; top: 0; z-index: 50; background: rgba(27,29,31,.96); backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--ui-borde);
+  padding: 10px max(16px, env(safe-area-inset-right, 0px)) 10px max(16px, env(safe-area-inset-left, 0px));
+  display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center;
+}
+.barra h1 { font-size: 15px; margin: 0; font-weight: 650; letter-spacing: .02em; }
+.barra h1 small { color: var(--ui-tenue); font-weight: 400; }
+.grupo { display: flex; gap: 4px; flex-wrap: wrap; }
+.grupo button {
+  font: inherit; color: var(--ui-tenue); background: var(--ui-panel); border: 1px solid var(--ui-borde);
+  padding: 7px 11px; border-radius: 8px; cursor: pointer;
+}
+.grupo button[aria-pressed="true"] { color: #10161c; background: var(--ui-acento); border-color: var(--ui-acento); font-weight: 650; }
+.grupo button:focus-visible { outline: 2px solid var(--ui-acento); outline-offset: 2px; }
+.ficha {
+  padding: 16px max(16px, env(safe-area-inset-right, 0px)) 6px max(16px, env(safe-area-inset-left, 0px));
+  display: grid; gap: 8px 28px; grid-template-columns: minmax(0,1fr); max-width: 1320px; margin: 0 auto;
+}
+@media (min-width: 900px) { .ficha { grid-template-columns: 1.1fr 1.2fr .9fr; } }
+.ficha h2 { margin: 0; font-size: 22px; }
+.ficha .que { margin: 4px 0 10px; color: var(--ui-fg); }
+.ficha dl { margin: 0; display: grid; gap: 6px; align-content: start; }
+.ficha dt { font-size: 11px; text-transform: uppercase; letter-spacing: .12em; color: var(--ui-acento); }
+.ficha dd { margin: 0 0 4px; color: var(--ui-tenue); }
+.ficha dd b { color: var(--ui-fg); font-weight: 600; }
+.pal { display: flex; flex-wrap: wrap; gap: 6px; }
+.pal span { display: inline-flex; align-items: center; gap: 6px; font: 12px/1 ui-monospace, Consolas, monospace; padding: 4px 8px 4px 4px; border: 1px solid var(--ui-borde); border-radius: 6px; }
+.pal i { width: 16px; height: 16px; border-radius: 3px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.18); }
+.escenario { padding: 16px 0 60px; overflow-x: auto; }
+.marco {
+  container: m / inline-size;
+  margin: 0 auto; width: var(--ancho, 100%); max-width: none;
+  box-shadow: 0 0 0 1px var(--ui-borde), 0 20px 60px rgba(0,0,0,.5);
+  overflow: hidden; transition: width .35s ease;
+}
+.marco[data-ancho="390"] { border-radius: 26px; }
+.medida { text-align: center; color: var(--ui-tenue); font-size: 12px; margin-bottom: 8px; }
+.marco * { min-width: 0; }
+
+/* ======================================================================
+   1 · CUADRO DE MÉRITO — cianotipo de plano técnico
+   Azul de Prusia, trazo blanco, grilla de plano, sello rojo.
+   ====================================================================== */
+.p1 {
+  --azul: #163a6e; --azul2: #1e4a87; --traza: #eaf2f7; --cian: #9cc6e2; --tenue: #7fa3c3; --sello: #e0483c;
+  --disp: "Big Shoulders Display", "Arial Narrow", sans-serif; --mono: "IBM Plex Mono", Consolas, monospace;
+  background-color: var(--azul); color: var(--traza); font: 13.5px/1.5 var(--mono);
+  background-image:
+    linear-gradient(rgba(234,242,247,.09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(234,242,247,.09) 1px, transparent 1px),
+    linear-gradient(rgba(234,242,247,.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(234,242,247,.035) 1px, transparent 1px);
+  background-size: 80px 80px, 80px 80px, 16px 16px, 16px 16px;
+  padding: 16px 14px 34px;
+}
+.p1 .rotulo { display: grid; grid-template-columns: minmax(0,1fr); border: 2px solid var(--traza); }
+.p1 .rotulo > div { padding: 8px 10px; border-bottom: 1px solid var(--traza); }
+.p1 .rotulo > div:last-child { border-bottom: 0; }
+.p1 .rotulo small { display: block; font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--cian); }
+.p1 .titulo { display: flex; gap: 12px; align-items: center; }
+.p1 .titulo svg { width: 54px; flex: none; }
+.p1 h1 { font: 900 clamp(38px, 11cqi, 112px)/.86 var(--disp); text-transform: uppercase; margin: 0; letter-spacing: .01em; }
+.p1 .sub { font: 500 18px/1.1 var(--disp); letter-spacing: .08em; text-transform: uppercase; color: var(--cian); margin: 4px 0 0; }
+.p1 .datos { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 0; padding: 0 !important; }
+.p1 .datos span { padding: 6px 10px; border-right: 1px solid var(--traza); border-bottom: 1px solid rgba(234,242,247,.35); font-size: 12px; }
+.p1 .datos span:nth-child(2n) { border-right: 0; }
+.p1 .cuerpo { display: grid; gap: 18px; grid-template-columns: minmax(0,1fr); margin-top: 18px; }
+.p1 h2 { font: 700 26px/1 var(--disp); text-transform: uppercase; letter-spacing: .04em; margin: 0 0 10px; display: flex; gap: 10px; align-items: baseline; }
+.p1 h2 b { font: 600 11px/1 var(--mono); color: var(--azul); background: var(--traza); padding: 3px 6px; }
+.p1 .caja { border: 1px solid var(--traza); padding: 12px; background: rgba(22,58,110,.72); }
+.p1 .corte svg { display: block; width: 100%; height: auto; }
+.p1 .nota { font-size: 11.5px; color: var(--cian); margin: 8px 0 0; }
+.p1 table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+.p1 th { text-align: left; font-weight: 400; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--cian); border-bottom: 2px solid var(--traza); padding: 4px 6px 4px 0; }
+.p1 td { padding: 7px 6px 7px 0; border-bottom: 1px dashed rgba(234,242,247,.4); vertical-align: top; }
+.p1 td.n { font: 700 22px/1 var(--disp); }
+.p1 td.pts { text-align: right; font-weight: 600; }
+.p1 .col-prom, .p1 .col-cuello { display: none; }
+.p1 .est { display: inline-block; font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; border: 1px solid currentColor; padding: 1px 5px; white-space: nowrap; }
+.p1 .est.baja { color: var(--sello); }
+.p1 .est.obs { color: var(--cian); border-style: dashed; }
+.p1 .est.sin { color: var(--tenue); border-style: dotted; }
+.p1 .cuellos { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 10px; }
+.p1 .cuello { display: grid; grid-template-columns: 44px minmax(0,1fr); gap: 8px; align-items: center; font-size: 11.5px; line-height: 1.25; }
+.p1 .cuello svg { width: 44px; height: 30px; }
+.p1 .sanc p { margin: 0 0 8px; padding-left: 10px; border-left: 3px solid var(--sello); }
+.p1 .sanc b { color: var(--traza); }
+.p1 .fechas div { display: grid; grid-template-columns: 74px minmax(0,1fr); gap: 8px; padding: 6px 0; border-bottom: 1px dashed rgba(234,242,247,.4); }
+.p1 .fechas b { font: 700 20px/1 var(--disp); }
+.p1 .sello-r { margin-top: 18px; display: flex; gap: 14px; align-items: center; justify-content: space-between; flex-wrap: wrap; border-top: 2px solid var(--traza); padding-top: 10px; font-size: 11.5px; color: var(--cian); }
+.p1 .sello-r .s { color: var(--sello); border: 3px double var(--sello); padding: 6px 10px; font: 700 16px/1 var(--disp); letter-spacing: .12em; text-transform: uppercase; transform: rotate(-3deg); }
+@container m (min-width: 700px) {
+  .p1 { padding: 22px 24px 40px; }
+  .p1 .rotulo { grid-template-columns: minmax(0,1.6fr) minmax(0,1fr); }
+  .p1 .rotulo > .titulo { border-right: 1px solid var(--traza); border-bottom: 0; }
+  .p1 .datos { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .p1 .cuerpo { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .p1 .merito { grid-column: 1 / -1; }
+  .p1 .corte { grid-column: 1; grid-row: 1; }
+  .p1 .fechas { grid-column: 2; grid-row: 1; }
+  .p1 .col-prom { display: table-cell; }
+}
+@container m (min-width: 1100px) {
+  .p1 .cuerpo { grid-template-columns: repeat(12, minmax(0,1fr)); }
+  .p1 .corte { grid-column: 1 / span 4; grid-row: 1 / span 2; }
+  .p1 .merito { grid-column: 5 / span 8; grid-row: 1; }
+  .p1 .cuellos-c { grid-column: 5 / span 4; }
+  .p1 .sanc { grid-column: 9 / span 4; }
+  .p1 .fechas { grid-column: 1 / -1; grid-row: auto; display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 0 18px; }
+  .p1 .fechas h2 { grid-column: 1 / -1; }
+  .p1 .fechas div { grid-template-columns: 64px minmax(0,1fr); }
+  .p1 .col-cuello { display: table-cell; }
+}
+
+/* ======================================================================
+   2 · DECLARO — app de anuncio de conjuros
+   Gris claro de formulario, tinta, oliva de uniforme, naranja de señal.
+   ====================================================================== */
+.p2 {
+  --fondo: #e7e9e3; --hoja: #f7f8f4; --tinta: #15171a; --gris: #6a6f68; --linea: #c9cdc3; --oliva: #3d4a2a; --oliva2: #5b6b3c; --senal: #ff5b1a; --malo: #c02a1d;
+  --sans: "Chivo", "Segoe UI", sans-serif; --mono: "Chivo Mono", Consolas, monospace;
+  background: var(--fondo); color: var(--tinta); font: 14px/1.45 var(--sans);
+}
+.p2 .top { background: var(--oliva); color: var(--hoja); display: flex; align-items: center; gap: 10px; padding: 12px 14px; }
+.p2 .top svg { width: 30px; height: 30px; flex: none; }
+.p2 .top h1 { font: 800 22px/1 var(--sans); letter-spacing: .14em; margin: 0; }
+.p2 .top small { display: block; font: 400 11px/1.2 var(--mono); opacity: .8; letter-spacing: .04em; }
+.p2 .top .dist { margin-left: auto; font: 600 12px/1 var(--mono); border: 1px solid rgba(247,248,244,.5); padding: 6px 8px; white-space: nowrap; }
+.p2 .aviso { background: var(--senal); color: var(--tinta); font: 600 12.5px/1.35 var(--sans); padding: 8px 14px; display: flex; gap: 8px; }
+.p2 .aviso b { font-family: var(--mono); }
+.p2 .app { display: grid; gap: 14px; grid-template-columns: minmax(0,1fr); padding: 14px; }
+.p2 .panel { background: var(--hoja); border: 1px solid var(--linea); padding: 14px; }
+.p2 .panel > h2 { font: 800 12px/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; margin: 0 0 12px; color: var(--oliva); display: flex; justify-content: space-between; gap: 8px; }
+.p2 .panel > h2 span { font: 400 11px/1 var(--mono); letter-spacing: 0; color: var(--gris); text-transform: none; }
+.p2 .lic { display: grid; grid-template-columns: 58px minmax(0,1fr); gap: 12px; align-items: start; border-left: 6px solid var(--oliva2); background: var(--hoja); padding: 12px; border-top: 1px solid var(--linea); border-right: 1px solid var(--linea); border-bottom: 1px solid var(--linea); }
+.p2 .foto { width: 58px; height: 70px; background: #cfd3c8; display: grid; place-items: end center; overflow: hidden; }
+.p2 .lic p { margin: 0; font-size: 13px; }
+.p2 .lic .nom { font: 800 17px/1.15 var(--sans); }
+.p2 .lic .num { font: 600 13px/1.3 var(--mono); }
+.p2 .lic .vence { font: 400 12px/1.3 var(--mono); color: var(--gris); }
+.p2 .lic .ok { display: inline-block; margin-top: 6px; font: 600 11px/1 var(--mono); background: var(--oliva2); color: var(--hoja); padding: 4px 6px; }
+.p2 .campo { display: grid; gap: 4px; margin-bottom: 10px; }
+.p2 .campo label { font: 600 11px/1 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--gris); }
+.p2 .campo .v { border-bottom: 2px solid var(--tinta); padding: 6px 0; font: 600 15px/1.2 var(--sans); display: flex; justify-content: space-between; gap: 8px; }
+.p2 .campo .v i { font: 400 12px/1.2 var(--mono); color: var(--gris); font-style: normal; }
+.p2 .dos { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 12px; }
+.p2 .frase { background: #eef0ea; border: 1px dashed var(--gris); padding: 10px; font: 400 13.5px/1.4 var(--mono); margin: 4px 0 12px; }
+.p2 .frase b { display: block; font: 600 10.5px/1 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--gris); margin-bottom: 6px; }
+.p2 .boton { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; border: 0; background: var(--tinta); color: var(--hoja); padding: 16px; font: 800 15px/1.1 var(--sans); letter-spacing: .08em; text-transform: uppercase; cursor: pointer; }
+.p2 .boton i { font: 400 11px/1 var(--mono); font-style: normal; letter-spacing: 0; text-transform: none; color: var(--senal); }
+.p2 .legal { font: 400 11px/1.4 var(--mono); color: var(--gris); margin: 10px 0 0; }
+.p2 .mapa svg { display: block; width: 100%; height: auto; background: #eef0ea; border: 1px solid var(--linea); }
+.p2 .ref { display: flex; flex-wrap: wrap; gap: 6px 14px; font: 400 11px/1 var(--mono); color: var(--gris); margin-top: 8px; }
+.p2 .ref span::before { content: ""; display: inline-block; width: 9px; height: 9px; margin-right: 5px; vertical-align: -1px; background: var(--c); }
+.p2 .feed { list-style: none; margin: 0; padding: 0; }
+.p2 .feed li { display: grid; grid-template-columns: 52px minmax(0,1fr); gap: 4px 10px; padding: 10px 0; border-bottom: 1px solid var(--linea); }
+.p2 .feed .h { font: 600 14px/1.2 var(--mono); }
+.p2 .feed .c { font: 800 14.5px/1.25 var(--sans); }
+.p2 .feed .d { grid-column: 2; font: 400 12px/1.35 var(--mono); color: var(--gris); }
+.p2 .feed .e { grid-column: 2; justify-self: start; font: 600 10.5px/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; padding: 4px 6px; background: #dfe3d6; color: var(--oliva); }
+.p2 .feed .e.pat { background: var(--senal); color: var(--tinta); }
+.p2 .feed .e.mal { background: var(--malo); color: var(--hoja); }
+.p2 .multa { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 4px 12px; font-size: 13px; }
+.p2 .multa span:nth-child(2n) { font: 600 13px/1.4 var(--mono); text-align: right; }
+.p2 .nav { position: sticky; bottom: 0; display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); background: var(--hoja); border-top: 2px solid var(--tinta); }
+.p2 .nav span { text-align: center; padding: 10px 2px 12px; font: 600 11px/1 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--gris); }
+.p2 .nav span.on { color: var(--tinta); box-shadow: inset 0 4px 0 var(--senal); }
+@container m (min-width: 700px) {
+  .p2 .app { grid-template-columns: minmax(0,1fr) minmax(0,1fr); padding: 18px; gap: 18px; }
+  .p2 .lic { grid-column: 1 / -1; }
+  .p2 .nav { display: none; }
+}
+@container m (min-width: 1100px) {
+  .p2 .app { grid-template-columns: minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr); }
+  .p2 .lic { grid-column: 1; }
+  .p2 .declarar { grid-column: 1; grid-row: 2 / span 2; }
+  .p2 .mapa { grid-column: 2; grid-row: 1 / span 2; }
+  .p2 .registro { grid-column: 3; grid-row: 1 / span 3; }
+  .p2 .multas { grid-column: 2; }
+}
+
+/* ======================================================================
+   3 · LA BIBLIA AZUL — reglamento del cadete, edición de bolsillo
+   Papel crema, tinta azul negra, rúbrica roja, canto de tela azul, lápiz.
+   ====================================================================== */
+.p3 {
+  --papel: #efe7d4; --papel2: #e6dcc4; --tinta: #1b2440; --rubrica: #a8281f; --tela: #24408e; --lapiz: #5a5a5e; --filete: #c9bc9c;
+  --serif: "Alegreya", Georgia, serif; --sc: "Alegreya SC", Georgia, serif; --mano: "Reenie Beanie", "Comic Sans MS", cursive;
+  background: var(--papel); color: var(--tinta); font: 16px/1.55 var(--serif);
+  border-left: 14px solid var(--tela);
+  background-image: radial-gradient(rgba(90,70,30,.06) 1px, transparent 1.5px); background-size: 5px 5px;
+}
+.p3 .lomo { display: flex; justify-content: space-between; gap: 12px; padding: 10px 16px; border-bottom: 1px solid var(--filete); font: 500 12px/1.2 var(--sc); letter-spacing: .1em; color: var(--rubrica); }
+.p3 .hoja { display: grid; grid-template-columns: minmax(0,1fr); gap: 0 28px; padding: 18px 16px 30px; }
+.p3 .indice { border-bottom: 1px solid var(--filete); padding-bottom: 12px; margin-bottom: 18px; }
+.p3 .indice h3 { font: 700 13px/1 var(--sc); letter-spacing: .14em; color: var(--rubrica); margin: 0 0 8px; }
+.p3 .indice ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 14.5px; }
+.p3 .indice li span { font-family: var(--sc); color: var(--rubrica); margin-right: 4px; }
+.p3 .indice li.on { font-weight: 700; }
+.p3 .busca { margin-top: 12px; border: 0; border-bottom: 1px solid var(--tinta); padding: 4px 0; font: italic 14px/1.3 var(--serif); color: var(--lapiz); }
+.p3 .indice li.on::after { content: " ◂"; color: var(--rubrica); }
+.p3 .cap small { font: 500 13px/1 var(--sc); letter-spacing: .2em; color: var(--rubrica); }
+.p3 .cap h1 { font: 400 clamp(36px, 8cqi, 66px)/1 var(--serif); margin: 6px 0 4px; letter-spacing: -.01em; }
+.p3 .cap h1 em { color: var(--tela); }
+.p3 .cap .epi { font-style: italic; margin: 0 0 16px; padding-left: 14px; border-left: 2px solid var(--rubrica); max-width: 46ch; }
+.p3 .art { display: grid; grid-template-columns: 38px minmax(0,1fr); gap: 0 10px; margin: 0 0 12px; break-inside: avoid; }
+.p3 .art .num { font: 700 13px/1.9 var(--sc); color: var(--rubrica); text-align: right; }
+.p3 .art p { margin: 0; }
+.p3 .glosa { grid-column: 2; font: 400 21px/1.05 var(--mano); color: var(--lapiz); margin: 4px 0 0; transform: rotate(-1.2deg); }
+.p3 .glosa.sub { text-decoration: underline wavy rgba(90,90,94,.6); }
+.p3 .texto { columns: 1; }
+.p3 .jura { margin: 18px 0 0; border: 1px solid var(--tinta); outline: 1px solid var(--tinta); outline-offset: 3px; padding: 14px 16px; background: var(--papel2); }
+.p3 .jura h3 { font: 700 13px/1 var(--sc); letter-spacing: .16em; color: var(--rubrica); margin: 0 0 8px; }
+.p3 .jura p { margin: 0; font-style: italic; }
+.p3 .ex { margin-top: 22px; display: grid; grid-template-columns: minmax(0,1fr); gap: 14px; align-items: end; }
+.p3 .exlibris { border: 1px dashed var(--lapiz); padding: 12px; font-size: 14px; }
+.p3 .exlibris b { font: 500 12px/1 var(--sc); letter-spacing: .12em; display: block; margin-bottom: 6px; color: var(--rubrica); }
+.p3 .tachado { font: 400 24px/1 var(--mano); color: var(--lapiz); position: relative; display: inline-block; padding: 0 4px; }
+.p3 .tachado::after { content: ""; position: absolute; left: 0; right: 0; top: 46%; height: 9px; background: var(--tinta); transform: rotate(-2deg); }
+.p3 .pie { display: flex; justify-content: space-between; gap: 10px; font: 500 12px/1 var(--sc); letter-spacing: .1em; color: var(--lapiz); border-top: 1px solid var(--filete); padding: 10px 16px 14px; }
+.p3 .sello { width: 82px; height: 82px; justify-self: end; }
+@container m (min-width: 700px) {
+  .p3 { border-left-width: 22px; }
+  .p3 .hoja { padding: 26px 30px 36px; }
+  .p3 .texto { columns: 2; column-gap: 30px; column-rule: 1px solid var(--filete); }
+  .p3 .ex { grid-template-columns: minmax(0,1fr) 90px; }
+}
+@container m (min-width: 1100px) {
+  .p3 .hoja { grid-template-columns: 220px minmax(0,1fr); padding: 34px 40px 44px; }
+  .p3 .indice { grid-row: 1 / span 3; border-bottom: 0; border-right: 1px solid var(--filete); padding: 0 20px 0 0; margin: 0; }
+  .p3 .indice ol { display: grid; gap: 10px; }
+  .p3 .cap .epi { max-width: 60ch; }
+}
+</style>
+</head>
+<body>
+<header class="barra">
+  <h1>Third Eye <small>· propuestas de página</small></h1>
+  <div class="grupo" id="estilos" role="group" aria-label="Propuesta"></div>
+  <div class="grupo" id="anchos" role="group" aria-label="Tamaño de pantalla">
+    <button type="button" data-ancho="390">Teléfono</button>
+    <button type="button" data-ancho="820">Tablet</button>
+    <button type="button" data-ancho="1280">Desktop</button>
+    <button type="button" data-ancho="auto">Ajustar</button>
+  </div>
+</header>
+
+<section class="ficha" id="ficha" aria-live="polite"></section>
+<div class="escenario">
+  <p class="medida" id="medida"></p>
+  <div class="marco" id="marco"></div>
+</div>
+
+<script>
+(() => {
+  /* ---------- sigilo de la corp: ojo dentro de un triángulo, teñido por color ---------- */
+  const ojo = (c, f = "none", g = 3) => `<svg viewBox="0 0 60 60" aria-hidden="true">
+    <path d="M30 4 L56 52 H4 Z" fill="${f}" stroke="${c}" stroke-width="${g}" stroke-linejoin="round"/>
+    <path d="M14 36 Q30 22 46 36 Q30 48 14 36 Z" fill="none" stroke="${c}" stroke-width="${g}"/>
+    <circle cx="30" cy="36" r="5" fill="${c}"/></svg>`;
+
+  /* ---------- 1 · Cuadro de Mérito ---------- */
+  const merito = [
+    ["1", "Ilyra Vanthel", "año 6", "Alférez", "4.912", "Asciende", ""],
+    ["2", "Tomás Brecca", "año 6", "Aspirante", "4.880", "Asciende", ""],
+    ["3", "Nhal Ostero", "año 5", "Aspirante", "4.611", "Asciende", ""],
+    ["4", "Cira Dunmoor", "año 6", "Cadete 1.ª", "4.402", "Observación", "obs"],
+    ["5", "Saúl Pereyra", "año 7", "Cadete 1.ª", "4.390", "Asciende", ""],
+    ["6", "Vex (sin apellido)", "año 6", "Cadete 1.ª", "4.117", "Observación", "obs"],
+    ["7", "Ondina Raul", "año 5", "Cadete 2.ª", "3.980", "Traslado · sin destino", "sin"],
+    ["8", "Bruno Galet", "año 7", "Cadete 2.ª", "3.204", "Baja", "baja"],
+  ];
+  const insignia = (k) => {
+    const b = (y) => `<rect x="6" y="${y}" width="32" height="4" fill="currentColor"/>`;
+    const t = `<path d="M22 3 L30 13 H14 Z" fill="currentColor"/>`;
+    const sets = [[b(12)], [b(9), b(17)], [b(6), b(13), b(20)], [t, b(18)], [t, b(16), b(23)]];
+    return `<svg viewBox="0 0 44 30" aria-hidden="true"><rect x="1" y="1" width="42" height="28" fill="none" stroke="currentColor" stroke-width="1" opacity=".5"/>${sets[k].join("")}</svg>`;
+  };
+  const corte = () => {
+    const pisos = [1, 2, 3, 4, 5, 6, 7, 8, null, 10, 11];
+    let y = 300, out = "";
+    pisos.forEach((p, i) => {
+      const w = 150 - i * 7, x = 120 - w / 2, h = p === null ? 10 : 22;
+      y -= h + 2;
+      if (p === null) out += `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="var(--traza)" opacity=".85"/>`;
+      else out += `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="none" stroke="var(--traza)" stroke-width="1.4"/>
+        <text x="${x + w + 8}" y="${y + 15}" font-size="11" font-family="IBM Plex Mono, monospace" fill="var(--cian)">P${String(p).padStart(2, "0")}</text>
+        ${p <= 2 ? `<path d="M${x + 4} ${y + h - 2} l${w - 8} ${-(h - 4)}" stroke="var(--cian)" stroke-width=".7" opacity=".7"/>` : ""}`;
+    });
+    return `<svg viewBox="0 0 260 340" aria-label="Corte de la Aguja Mayor">
+      <path d="M120 ${y - 2} L120 14" stroke="var(--traza)" stroke-width="2"/>
+      <path d="M112 ${y - 2} L120 30 L128 ${y - 2}" fill="none" stroke="var(--traza)" stroke-width="1.4"/>
+      <circle cx="120" cy="14" r="6" fill="none" stroke="var(--traza)" stroke-width="1.4"/>
+      ${out}
+      <path d="M20 302 H230" stroke="var(--traza)" stroke-width="2"/>
+      <path d="M20 302 l10 10 M40 302 l10 10 M60 302 l10 10 M80 302 l10 10 M100 302 l10 10 M120 302 l10 10 M140 302 l10 10 M160 302 l10 10 M180 302 l10 10 M200 302 l10 10" stroke="var(--traza)" stroke-width="1" opacity=".6"/>
+      <path d="M24 300 V56 M20 56 H28 M20 300 H28" stroke="var(--cian)" stroke-width="1"/>
+      <text x="14" y="180" font-size="10" font-family="IBM Plex Mono, monospace" fill="var(--cian)" transform="rotate(-90 14 180)">212 m</text>
+      <text x="20" y="330" font-size="10" font-family="IBM Plex Mono, monospace" fill="var(--cian)">P01–P02: primer anillo (visitas)</text>
+    </svg>`;
+  };
+
+  /* ---------- 2 · Declaro ---------- */
+  const feed = [
+    ["22:41", "Reparar", "Ruda 114, planta baja · radio 5 pies · L-C2 0447-18", "Cumplido", ""],
+    ["22:17", "Luz", "Callejón del Faro, esquina Tilo · radio 20 pies · L-C1 1902-03", "Cumplido", ""],
+    ["21:58", "Calor", "Pasaje de los Pergaminos, puesto 31 · sin licencia", "Patrulla en camino", "pat"],
+    ["21:30", "Abrir", "Tilo 88, depto. 4 · L-C2 0310-77 · declarado 4 s después", "Multa", "mal"],
+    ["20:05", "Silencio", "Escuela 6-31 «Prueba del Ojo» · ejercicio oficial", "Cumplido", ""],
+  ];
+  const mapa = () => `<svg viewBox="0 0 400 260" aria-label="Distrito 6-31">
+    <g stroke="#c9cdc3" stroke-width="12" fill="none" stroke-linecap="square">
+      <path d="M0 70 H400 M0 180 H400 M90 0 V260 M230 0 V260 M330 0 V260"/>
+    </g>
+    <path d="M0 125 C80 120 120 150 230 132 S350 110 400 118" stroke="#d6d9cf" stroke-width="7" fill="none"/>
+    <g font-family="Chivo Mono, monospace" font-size="10" fill="#6a6f68">
+      <text x="98" y="64">RUDA</text><text x="238" y="174">TILO</text><text x="6" y="174">FARO</text><text x="238" y="102">PASAJE DE LOS PERGAMINOS</text>
+    </g>
+    <rect x="300" y="200" width="80" height="44" fill="none" stroke="#3d4a2a" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="305" y="215" font-family="Chivo Mono, monospace" font-size="9" fill="#3d4a2a">CUARTEL 6-31</text>
+    <g>
+      <circle cx="150" cy="70" r="16" fill="#3d4a2a" opacity=".18"/><circle cx="150" cy="70" r="5" fill="#3d4a2a"/>
+      <circle cx="60" cy="180" r="24" fill="#3d4a2a" opacity=".14"/><circle cx="60" cy="180" r="5" fill="#3d4a2a"/>
+      <circle cx="292" cy="128" r="18" fill="#ff5b1a" opacity=".25"/><circle cx="292" cy="128" r="6" fill="#ff5b1a"/>
+      <circle cx="262" cy="210" r="6" fill="#c02a1d"/>
+      <path d="M340 222 L300 150 L294 134" stroke="#ff5b1a" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+      <circle cx="190" cy="26" r="6" fill="#3d4a2a" opacity=".55"/>
+      <circle cx="120" cy="220" r="11" fill="none" stroke="#15171a" stroke-width="2"/><circle cx="120" cy="220" r="3" fill="#15171a"/>
+    </g>
+  </svg>`;
+  const persona = `<svg viewBox="0 0 58 70" width="58" height="70" aria-hidden="true"><circle cx="29" cy="28" r="12" fill="#6a6f68"/><path d="M6 70 q23 -36 46 0z" fill="#6a6f68"/></svg>`;
+
+  /* ---------- 3 · Biblia Azul ---------- */
+  const arts = [
+    ["4:1", "Para hablar con un superior, el cadete espera a que le dirijan la palabra. Si nadie se la dirige, el cadete no habló.", ""],
+    ["4:2", "Ingresar a un aula cerrada sin la llave del instructor es falta grave, aunque la puerta ceda.", "¿cuál cede?", ""],
+    ["4:3", "Se estudia en el horario asignado. Lo que se lee fuera de horario se lee sin permiso y se informa.", "", ""],
+    ["4:4", "Ojos al frente durante la formación, incluso si alguien de la fila cae.", "Dorrel. Martes.", "sub"],
+    ["4:5", "Ningún conjuro se lanza sin anunciarlo antes en voz alta. El anuncio dice el nombre del conjuro, el alcance y quién lo lanza.", "", ""],
+    ["4:6", "Un cadete que oye su nombre en un aula vacía lo informa al oficial de guardia antes de la cena.", "lo informé 3 veces", ""],
+    ["4:7", "El examen final no se comenta. Ni antes ni después.", "", ""],
+    ["4:8", "Vuelve a su cuarto quien termina el examen. Quien no lo termina espera en el pasillo hasta que lo llamen.", "esperé. no me llamaron. me fui solo.", "sub"],
+    ["4:9", "En la Academia no se pregunta por los compañeros que cambian de pabellón.", "", ""],
+  ];
+
+  /* ---------- las tres propuestas ---------- */
+  const P = [
+    {
+      id: "merito", nombre: "1 · Cuadro de Mérito",
+      que: "El tablón oficial de la Blue Bible Academy, publicado como un plano en cianotipo: el ranking de la promoción, el corte de la Aguja Mayor, los rangos de cuello, las sanciones y las fechas del trimestre. Se actualiza cada lunes a las 06:00.",
+      quien: "La Secretaría de Promoción de la Academia (oficiales instructores). Tono de acta: números, nombres y estados, sin adjetivos.",
+      aporta: "Da nombres de cadetes para contratos (escoltar a un desertor, buscar a un instructor), muestra cómo se lee un rango de cuello y deja ver el costo de una falta. Sirve para un PJ con el trasfondo «Cadete sin graduar».",
+      como: "El corte de la Aguja salta del P08 al P10; entre los dos hay una losa maciza. Quien toca la losa ve un campo «N.º de legajo». El legajo sale de la carta de baja de un PJ o de un pergamino pirata del Pasaje.",
+      revela: "Un acta de una línea por cadete: «P09 · Retenidos tras examen final · 14». Figura Ondina Raul, la que en el tablón dice «Traslado · sin destino». Da el horario del cambio de guardia del P09 (04:10).",
+      pal: [["#163a6e", "azul de Prusia"], ["#eaf2f7", "trazo"], ["#9cc6e2", "cian de copia"], ["#e0483c", "sello"]],
+      tipos: "<b>Big Shoulders Display</b> (títulos de plano, condensada) · <b>IBM Plex Mono</b> (datos y actas)",
+      html: () => `<div class="p1">
+        <header class="rotulo">
+          <div class="titulo">${ojo("var(--traza)", "none", 2.4)}<div><small>Blue Bible Academy · Secretaría de Promoción</small><h1>Cuadro de Mérito</h1><p class="sub">Promoción año 7 d.F. · Trimestre 3</p></div></div>
+          <div class="datos">
+            <span><small>Hoja</small>03 / 09</span><span><small>Revisión</small>lun 06:00</span>
+            <span><small>Plano</small>Aguja Mayor</span><span><small>Escala</small>1:500</span>
+            <span><small>Cadetes</small>1.204</span><span><small>Bajas</small>37</span>
+          </div>
+        </header>
+        <div class="cuerpo">
+          <section class="caja corte"><h2>Corte A–A <b>Aguja Mayor</b></h2>${corte()}<p class="nota">Las visitas recorren solo el primer anillo. Cadetes, del P03 al P08 según rango. P10 y P11: cuerpo docente.</p></section>
+          <section class="caja merito"><h2>Orden de mérito <b>top 8</b></h2>
+            <table><thead><tr><th>#</th><th>Cadete</th><th class="col-prom">Prom.</th><th class="col-cuello">Cuello</th><th>Puntos</th><th>Estado</th></tr></thead>
+            <tbody>${merito.map((r) => `<tr><td class="n">${r[0]}</td><td>${r[1]}</td><td class="col-prom">${r[2]}</td><td class="col-cuello">${r[3]}</td><td class="pts">${r[4]}</td><td><span class="est ${r[6]}">${r[5]}</span></td></tr>`).join("")}</tbody></table>
+            <p class="nota">Los puestos 1 a 3 pasan al Cuerpo Arcano el 1.º del mes próximo. Contratos de servicio: 4 años o devolución de la formación.</p>
+          </section>
+          <section class="caja cuellos-c"><h2>Rango de cuello</h2><div class="cuellos">
+            ${["Cadete de 2.ª", "Cadete de 1.ª", "Aspirante", "Alférez arcano", "Oficial instructor"].map((n, i) => `<div class="cuello">${insignia(i)}<span>${n}</span></div>`).join("")}
+          </div><p class="nota">El cuello se lleva también fuera de servicio. Quien lo oculta suma 40 puntos de falta.</p></section>
+          <section class="caja sanc"><h2>Parte de sanciones</h2>
+            <p><b>B. Galet</b> · conjuro sin anunciar en el comedor · baja.</p>
+            <p><b>Vex</b> · lectura fuera de horario, P07 · 30 días sin salida.</p>
+            <p><b>C. Dunmoor</b> · pregunta por compañero trasladado · observación.</p>
+          </section>
+          <section class="caja fechas"><h2>Trimestre</h2>
+            <div><b>04/09</b><span>Prueba del Ojo, distritos 6-01 a 6-40. Escuelas cerradas al público.</span></div>
+            <div><b>18/09</b><span>Ejercicio de agua en el Lago Espejo. Muelle norte cerrado de 05:00 a 09:00.</span></div>
+            <div><b>30/09</b><span>Examen final de la promoción año 7. Resultado al día siguiente, 06:00.</span></div>
+            <div><b>02/10</b><span>Graduación. Guardia de honor a cargo de fixers contratados.</span></div>
+          </section>
+        </div>
+        <footer class="sello-r"><span>Toda copia de este cuadro fuera de la Academia es falta. Third Eye · Sector 6.</span><span class="s">Visto · Sec. Promoción</span></footer>
+      </div>`,
+    },
+    {
+      id: "declaro", nombre: "2 · Declaro",
+      que: "La app obligatoria para anunciar un conjuro antes de lanzarlo. El usuario elige el conjuro, el alcance y el lugar, y mantiene apretado el botón mientras dice la frase en voz alta. Muestra un mapa del distrito con lo declarado en la última hora y el registro público.",
+      quien: "El Cuartel de Patrulla de Third Eye, para los hechiceros de vereda con licencia de los Callejones. Textos de formulario: imperativos, números de licencia, multas.",
+      aporta: "Convierte la ley «ningún conjuro sin anunciar» en algo que los PJ usan en la mesa: si un mago del grupo no declara, la patrulla llega. El registro da pistas de quién anda en el Pasaje y a qué hora.",
+      como: "El registro solo muestra la última hora. Entre las 02:33 y las 03:53 (o con <b>?hora=02:40</b>), aparece una línea más: «02:40 · Espejo · Lago Espejo, muelle norte · duración: indefinida · L-A0 0003-01 · Cumplido». La licencia 0003-01 se puede buscar en la pestaña «Licencias».",
+      revela: "La licencia 0003-01 es de un graduado del año 3 d.F. que no figura en ningún registro de la Academia. Renueva el conjuro todas las noches desde hace cuatro años. Explica las figuras congeladas del lago en invierno.",
+      pal: [["#e7e9e3", "formulario"], ["#15171a", "tinta"], ["#3d4a2a", "oliva de uniforme"], ["#ff5b1a", "señal"], ["#c02a1d", "multa"]],
+      tipos: "<b>Chivo</b> (interfaz, pesos 400–800) · <b>Chivo Mono</b> (horas, licencias, montos)",
+      html: () => `<div class="p2">
+        <header class="top">${ojo("#f7f8f4", "none", 3.4)}<div><h1>DECLARO</h1><small>Anuncio de conjuros · Third Eye</small></div><span class="dist">6-31 · 22:44</span></header>
+        <div class="aviso"><span>▲</span><span>Pasaje de los Pergaminos: patrulla reforzada hasta el viernes. Declaración con <b>30 s</b> de anticipación.</span></div>
+        <div class="app">
+          <section class="lic"><div class="foto">${persona}</div><div>
+            <p class="nom">Merel Ost</p><p class="num">L-C2 0447-18</p><p>Hechicería doméstica · arreglos y luz</p><p class="vence">Vence 14/03 año 8 · 2 faltas</p><span class="ok">Habilitada</span></div></section>
+          <section class="panel declarar"><h2>Nueva declaración <span>paso 2 de 2</span></h2>
+            <div class="campo"><label>Conjuro</label><div class="v">Reparar <i>trivial</i></div></div>
+            <div class="dos">
+              <div class="campo"><label>Alcance</label><div class="v">5 pies</div></div>
+              <div class="campo"><label>Duración</label><div class="v">1 min</div></div>
+            </div>
+            <div class="campo"><label>Lugar</label><div class="v">Ruda 140, taller <i>GPS ✓</i></div></div>
+            <div class="frase"><b>Decí en voz alta</b>«Merel Ost, licencia cero cuatro cuatro siete. Reparar. Cinco pies. Ahora.»</div>
+            <button class="boton" type="button">Mantener y decir <i>micrófono activo</i></button>
+            <p class="legal">Sin la frase grabada, la declaración no vale. Lanzar antes de que el botón se ponga verde es conjuro sin anunciar.</p>
+          </section>
+          <section class="panel mapa"><h2>Distrito 6-31 <span>última hora</span></h2>${mapa()}
+            <div class="ref"><span style="--c:#3d4a2a">cumplido</span><span style="--c:#ff5b1a">patrulla</span><span style="--c:#c02a1d">multa</span><span style="--c:#15171a">vos</span></div></section>
+          <section class="panel registro"><h2>Registro público <span>21:44–22:44</span></h2>
+            <ul class="feed">${feed.map((f) => `<li><span class="h">${f[0]}</span><span class="c">${f[1]}</span><span class="d">${f[2]}</span><span class="e ${f[4]}">${f[3]}</span></li>`).join("")}</ul></section>
+          <section class="panel multas"><h2>Multas vigentes</h2><div class="multa">
+            <span>Conjuro sin anunciar</span><span>40.000 ahn</span>
+            <span>Anuncio tardío (más de 3 s)</span><span>8.000 ahn</span>
+            <span>Conjuro sin licencia</span><span>arresto</span>
+            <span>Pergamino sin sello</span><span>decomiso + 15.000</span></div></section>
+        </div>
+        <nav class="nav"><span class="on">Declarar</span><span>Mapa</span><span>Registro</span><span>Licencias</span></nav>
+      </div>`,
+    },
+    {
+      id: "biblia", nombre: "3 · La Biblia Azul",
+      que: "El reglamento del cadete en versión de lectura: la «Biblia Azul» que cada alumno recibe el primer día, en capítulos y artículos numerados como versículos. Esta copia es usada: tiene notas en lápiz de un dueño anterior y el ex libris tachado.",
+      quien: "El texto, el Rectorado de la Academia (tono de catecismo: corto, imperativo, sin explicaciones). Las notas en lápiz, un cadete de la promoción año 3 d.F. que no terminó el examen.",
+      aporta: "Pone en la mesa las costumbres del Sector 6 con la voz de la Academia. Las notas en lápiz son la voz de alguien de adentro y dan un nombre (Dorrel) y una pregunta para tirar del hilo.",
+      como: "Las iniciales de los nueve artículos del capítulo 4 forman «PISO NUEVE». Si los jugadores escriben eso en el buscador del índice, se abre un capítulo 4 bis que no figura en la lista. Conecta con el corte de la Aguja (propuesta 1).",
+      revela: "El capítulo 4 bis, «De los que esperan»: tres artículos sobre el trato a los cadetes que no terminan el examen («Se los alimenta a las 06:00 y a las 18:00»). Al pie, en lápiz: «Dorrel sigue ahí. Yo salí por la escalera de servicio del P08».",
+      pal: [["#efe7d4", "papel"], ["#1b2440", "tinta azul negra"], ["#24408e", "tela de tapa"], ["#a8281f", "rúbrica"], ["#5a5a5e", "lápiz"]],
+      tipos: "<b>Alegreya</b> y <b>Alegreya SC</b> (texto de libro, versalitas de rúbrica) · <b>Reenie Beanie</b> (lápiz del dueño anterior)",
+      html: () => `<div class="p3">
+        <div class="lomo"><span>Blue Bible Academy</span><span>Edición del cadete · año 7 d.F.</span></div>
+        <div class="hoja">
+          <nav class="indice"><h3>Índice</h3><ol>
+            <li><span>I</span>Del ingreso</li><li><span>II</span>Del uniforme y el cuello</li><li><span>III</span>De la formación</li>
+            <li class="on"><span>IV</span>Del silencio</li><li><span>V</span>Del anuncio</li><li><span>VI</span>Del servicio</li><li><span>VII</span>De la baja</li></ol><div class="busca">Buscar en el reglamento…</div></nav>
+          <header class="cap"><small>Capítulo IV</small><h1>Del <em>silencio</em></h1>
+            <p class="epi">El cadete habla cuando se lo piden, anuncia antes de actuar y no pregunta lo que no le corresponde saber.</p></header>
+          <div class="texto">${arts.map((a) => `<div class="art"><span class="num">${a[0]}</span><p>${a[1]}</p>${a[2] ? `<p class="glosa ${a[3] || ""}">${a[2]}</p>` : ""}</div>`).join("")}</div>
+          <div>
+            <aside class="jura"><h3>Juramento del cadete</h3><p>«Anuncio lo que hago. Hago lo que anuncio. Lo que no me corresponde saber, no lo busco.»</p></aside>
+            <div class="ex">
+              <div class="exlibris"><b>Ex libris</b>Cadete <span class="tachado">Halvard Sen</span> · promoción año 3 d.F. · pabellón 2, cama 31.<br><span style="font:400 21px/1.1 var(--mano);color:var(--lapiz)">si te dan la carta de baja, no firmes la segunda hoja</span></div>
+              <div class="sello">${ojo("#a8281f", "none", 2.2)}</div>
+            </div>
+          </div>
+        </div>
+        <footer class="pie"><span>Pág. 41</span><span>Prohibida su venta</span></footer>
+      </div>`,
+    },
+  ];
+
+  /* ---------- controles ---------- */
+  const $ = (s) => document.querySelector(s);
+  const qs = new URLSearchParams(location.search);
+  let actual = 0, ancho = "auto";
+  try { ancho = localStorage.getItem("thirdeye-prop-ancho") || "auto"; } catch (e) {}
+  const pedido = qs.get("p") || location.hash.slice(1);
+  actual = Math.max(0, P.findIndex((p) => p.id === pedido));
+  if (qs.get("ancho")) ancho = qs.get("ancho");
+  if (qs.has("p")) ancho = qs.get("ancho") || "auto";
+  const paleta = (l) => `<div class="pal">${l.map((c) => `<span><i style="background:${c[0]}"></i>${c[0]} · ${c[1]}</span>`).join("")}</div>`;
+  $("#estilos").innerHTML = P.map((p, i) => `<button type="button" data-i="${i}">${p.nombre}</button>`).join("");
+
+  function pintar() {
+    const p = P[actual];
+    $("#ficha").innerHTML = `<div><h2>${p.nombre}</h2><p class="que">${p.que}</p>
+        <dl><dt>Quién la escribe</dt><dd>${p.quien}</dd></dl></div>
+      <dl><dt>Qué le aporta a la mesa</dt><dd>${p.aporta}</dd>
+        <dt>Secreto posible · cómo se llega</dt><dd>${p.como}</dd>
+        <dt>Secreto posible · qué revela</dt><dd>${p.revela}</dd></dl>
+      <dl><dt>Paleta</dt><dd>${paleta(p.pal)}</dd><dt>Tipografías</dt><dd>${p.tipos}</dd></dl>`;
+    $("#marco").innerHTML = p.html();
+    document.querySelectorAll("#estilos button").forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.i === actual)));
+    document.querySelectorAll("#anchos button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.ancho === ancho)));
+    const m = $("#marco");
+    m.dataset.ancho = ancho;
+    m.style.setProperty("--ancho", ancho === "auto" ? "100%" : ancho + "px");
+    $("#medida").textContent = ancho === "auto" ? "Ancho de esta ventana" : `${ancho} px · ${{ 390: "teléfono", 820: "tablet", 1280: "desktop" }[ancho]}`;
+  }
+  $("#estilos").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; actual = +b.dataset.i; history.replaceState(null, "", location.pathname + "#" + P[actual].id); pintar(); });
+  $("#anchos").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; ancho = b.dataset.ancho; try { localStorage.setItem("thirdeye-prop-ancho", ancho); } catch (e) {} pintar(); });
+  document.addEventListener("keydown", (e) => {
+    if (e.target.closest("input, textarea")) return;
+    if (e.key === "ArrowRight") { actual = (actual + 1) % P.length; pintar(); }
+    if (e.key === "ArrowLeft") { actual = (actual + P.length - 1) % P.length; pintar(); }
+  });
+  pintar();
+})();
+</script>
+</body>
+</html>

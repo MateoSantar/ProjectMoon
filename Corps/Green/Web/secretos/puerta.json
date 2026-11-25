@@ -1,0 +1,12 @@
+{
+  "_nota": "Cargos que abren el archivo de memos desde «Consultá un cargo». Se comparan normalizados: minúsculas, sin tildes, signos como espacio, espacios simples. Después de editar, corré: python secretos/sellar.py",
+  "respuestas": {
+    "Gerente del Tercer Giro": "Ese cargo no se reparte. Pero ya que preguntás: el último Encargado de Memos dejó esto antes de irse a dormir.",
+    "Gerenta del Tercer Giro": "Ese cargo no se reparte. Pero ya que preguntás: el último Encargado de Memos dejó esto antes de irse a dormir.",
+    "Gerencia del Tercer Giro": "Esa gerencia no se reparte. Pero ya que preguntás: el último Encargado de Memos dejó esto antes de irse a dormir.",
+    "Gerente del 3er Giro": "Ese cargo no se reparte. Pero ya que preguntás: el último Encargado de Memos dejó esto antes de irse a dormir.",
+    "Gerente del 3.er Giro": "Ese cargo no se reparte. Pero ya que preguntás: el último Encargado de Memos dejó esto antes de irse a dormir.",
+    "Gerencia del 3er Giro": "Esa gerencia no se reparte. Pero ya que preguntás: el último Encargado de Memos dejó esto antes de irse a dormir.",
+    "Gerencia del 3.er Giro": "Esa gerencia no se reparte. Pero ya que preguntás: el último Encargado de Memos dejó esto antes de irse a dormir."
+  }
+}
