@@ -4,3 +4,8 @@
 # Webs de la campaña: capturas de prueba (se regeneran) y caché de Python
 Corps/*/Web/capturas/
 __pycache__/
+
+# Servidor: ajustes propios de cada PC (ruta de nginx, modo de red)
+Mini-Campaña/1/Servidor/config.local.json
+Mini-Campaña/1/Servidor/panel/panel.local.json
+Mini-Campaña/1/Servidor/qr/

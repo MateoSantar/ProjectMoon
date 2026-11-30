@@ -1,12 +1,21 @@
 ﻿# Servidor de la campaña: sirve todas las webs de config.json en el wifi.
 # Uso (desde esta carpeta):  .\servidor iniciar | detener | reiniciar | estado | sitios
-param([ValidateSet('iniciar', 'detener', 'reiniciar', 'estado', 'sitios')][string]$accion = 'estado')
+param([ValidateSet('iniciar', 'detener', 'reiniciar', 'estado', 'sitios', 'json')][string]$accion = 'estado')
 $ErrorActionPreference = 'Stop'
 
 $aqui    = $PSScriptRoot
 $vault   = (Resolve-Path (Join-Path $aqui '..\..\..')).Path
 $cfg     = Get-Content -Raw -Encoding UTF8 (Join-Path $aqui 'config.json') | ConvertFrom-Json
-$ng      = ($cfg.nginx -replace '\\', '/').TrimEnd('/')
+# config.local.json (no se commitea): lo propio de cada PC, como la carpeta de nginx o el modo de red.
+$cfgLocal = Join-Path $aqui 'config.local.json'
+if (Test-Path $cfgLocal) {
+    $extra = Get-Content -Raw -Encoding UTF8 $cfgLocal | ConvertFrom-Json
+    foreach ($p in $extra.PSObject.Properties) {
+        if ($p.Name -eq 'sitios') { continue }
+        $cfg | Add-Member -NotePropertyName $p.Name -NotePropertyValue $p.Value -Force
+    }
+}
+$ng     = ($cfg.nginx -replace '\\', '/').TrimEnd('/')
 $exe     = "$ng/nginx.exe"
 $confDir = "$ng/conf/campania"
 $conf    = "$confDir/nginx.conf"
@@ -146,7 +155,9 @@ http {
     server_names_hash_bucket_size 64;
     autoindex     off;
     sendfile      off;
-    access_log    logs/campania-access.log;
+    # Formato que lee el panel de admin (actividad por sitio y por dispositivo)
+    log_format    campania '`$remote_addr|`$time_iso8601|`$host|`$request_method|`$request_uri|`$status|`$body_bytes_sent|`$http_user_agent';
+    access_log    logs/campania-access.log campania;
 $($bloques -join '')
 }
 "@
@@ -244,6 +255,36 @@ function Test-Dominio([string]$d) {
     return [bool](Select-String -Path $hosts -Pattern "^\s*127\.0\.0\.1\s+$([regex]::Escape($d))\s*$" -Quiet -ErrorAction SilentlyContinue)
 }
 
+function Get-Codigo($u) {
+    $ruta = ([uri]$u.url).AbsolutePath
+    return & curl.exe -s -o NUL -m 3 -A 'campania-sonda' -w '%{http_code}' -H "Host: $(([uri]$u.url).Host)" "http://127.0.0.1:$(if ($u.que -eq 'IP' -or $u.que -like '/*') { ([uri]$u.url).Port } else { $puerto })$ruta"
+}
+
+# Estado en JSON para el panel de admin (panel\panel.py)
+function Show-Json {
+    $andando = Test-Andando
+    $ip = if ($local) { '127.0.0.1' } else { try { Get-IpLocal } catch { $null } }
+    $error1 = $null
+    $sitios = @()
+    try {
+        foreach ($s in (Get-Sitios)) {
+            $urls = foreach ($u in (Get-Urls $s $ip)) {
+                [pscustomobject]@{ que = $u.que; url = $u.url; codigo = $(if ($andando) { "$(Get-Codigo $u)" } else { $null }) }
+            }
+            $sitios += [pscustomobject]@{
+                nombre = $s.nombre; titulo = $s.titulo; carpeta = $s.carpeta; principal = $s.principal
+                dominio = $s.dominio; dominioEnHosts = $(if ($s.dominio) { Test-Dominio $s.dominio } else { $null })
+                rutas = @($s.rutas | ForEach-Object { $_.ruta }); urls = @($urls)
+            }
+        }
+    } catch { $error1 = "$_" }
+    $fw = [bool](Get-NetFirewallRule -DisplayName 'Campaña web*' -ErrorAction SilentlyContinue)
+    [pscustomobject]@{
+        andando = $andando; red = $(if ($local) { 'local' } else { 'wifi' }); ip = $ip; puerto = $puerto
+        nginx = $ng; firewall = $fw; error = $error1; sitios = $sitios
+    } | ConvertTo-Json -Depth 6 -Compress
+}
+
 function Show-Estado {
     $andando = Test-Andando
     Write-Host ''
@@ -261,8 +302,7 @@ function Show-Estado {
         foreach ($u in (Get-Urls $s $ip)) {
             $codigo = ''
             if ($andando) {
-                $ruta = ([uri]$u.url).AbsolutePath
-                $codigo = & curl.exe -s -o NUL -w '%{http_code}' -H "Host: $(([uri]$u.url).Host)" "http://127.0.0.1:$(if ($u.que -eq 'IP' -or $u.que -like '/*') { ([uri]$u.url).Port } else { $puerto })$ruta"
+                $codigo = Get-Codigo $u
                 $codigo = if ($codigo -eq '200') { '[ok]' } else { "[$codigo]" }
                 if ($u.que -eq 'dominio' -and -not (Test-Dominio $s.dominio)) { $codigo += '  (falta en hosts: corré dominios.ps1)' }
             }
@@ -289,4 +329,5 @@ switch ($accion) {
     'reiniciar' { Stop-Servidor; Start-Sleep -Milliseconds 800; Start-Servidor }
     'estado'    { Show-Estado }
     'sitios'    { Show-Sitios }
+    'json'      { Show-Json }
 }

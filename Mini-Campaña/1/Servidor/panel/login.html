@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panel del servidor · Entrar</title>
+<link rel="stylesheet" href="/panel.css">
+</head>
+<body class="pagina-login">
+<main class="login" data-modo="{{MODO}}">
+  <span class="marca-sello" aria-hidden="true"></span>
+  <p class="marca-sup">Servidor de la campaña</p>
+  <h1>Panel del máster</h1>
+
+  <form id="form" class="login-form" autocomplete="off">
+    <p class="login-texto" id="texto"></p>
+    <label class="login-campo">
+      <span>Contraseña</span>
+      <input type="password" id="clave" required minlength="6" autocomplete="current-password" autofocus>
+    </label>
+    <label class="login-campo" id="campo-repetir" hidden>
+      <span>Repetila</span>
+      <input type="password" id="repetir" minlength="6" autocomplete="new-password">
+    </label>
+    <p class="login-error" id="error" role="alert"></p>
+    <button class="btn btn-prender login-btn" id="boton"></button>
+  </form>
+  <p class="login-pie">Solo se abre en esta PC. Si te olvidás la contraseña: <code>python panel.py --borrar-clave</code></p>
+</main>
+<script>
+(() => {
+  const crear = document.querySelector(".login").dataset.modo === "crear";
+  const $ = (s) => document.querySelector(s);
+  const salio = new URLSearchParams(location.search).has("salio");
+  $("#texto").textContent = crear
+    ? "Es la primera vez: elegí una contraseña para el panel (mínimo 6 caracteres)."
+    : salio ? "Cerraste la sesión. Para volver a entrar, ingresá la contraseña." : "Ingresá la contraseña del panel.";
+  if (salio) history.replaceState(null, "", "/login");
+  $("#boton").textContent = crear ? "Crear y entrar" : "Entrar";
+  $("#campo-repetir").hidden = !crear;
+  if (crear) $("#clave").autocomplete = "new-password";
+
+  $("#form").addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    $("#error").textContent = "";
+    const clave = $("#clave").value;
+    if (crear && clave !== $("#repetir").value) { $("#error").textContent = "Las dos contraseñas no coinciden."; return; }
+    $("#boton").disabled = true;
+    try {
+      const r = await fetch(crear ? "/api/crear-clave" : "/api/login", {
+        method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ clave }),
+      });
+      const d = await r.json().catch(() => ({}));
+      if (r.ok) { location.replace("/"); return; }
+      $("#error").textContent = d.error || "No se pudo entrar.";
+      $("#clave").select();
+    } catch {
+      $("#error").textContent = "El panel no responde. ¿Está abierta su ventana?";
+    } finally {
+      $("#boton").disabled = false;
+    }
+  });
+})();
+</script>
+</body>
+</html>

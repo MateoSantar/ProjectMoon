@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panel del servidor</title>
+<link rel="stylesheet" href="/panel.css">
+<script>window.PANEL_TOKEN = "{{TOKEN}}";</script>
+<script src="/panel.js" defer></script>
+</head>
+<body>
+<header class="cabecera">
+  <div class="marca">
+    <span class="marca-sello" aria-hidden="true"></span>
+    <div>
+      <p class="marca-sup">Servidor de la campaña</p>
+      <h1>Panel del máster</h1>
+    </div>
+  </div>
+
+  <div class="estado" id="estado" data-andando="?">
+    <span class="estado-luz" aria-hidden="true"></span>
+    <div>
+      <p class="estado-titulo" id="estado-titulo">Consultando…</p>
+      <p class="estado-sub" id="estado-sub">&nbsp;</p>
+    </div>
+  </div>
+
+  <div class="mandos">
+    <button class="btn btn-prender" data-accion="iniciar">Prender</button>
+    <button class="btn" data-accion="reiniciar">Reiniciar</button>
+    <button class="btn btn-apagar" data-accion="detener">Apagar</button>
+    <button class="btn btn-texto btn-salir" id="btn-clave" title="Cambiar la contraseña del panel">Contraseña</button>
+    <button class="btn btn-texto" id="btn-salir">Salir</button>
+  </div>
+</header>
+
+<div class="barra-red">
+  <div class="interruptor" role="radiogroup" aria-label="Quién puede entrar">
+    <button role="radio" data-red="local">Solo esta PC</button>
+    <button role="radio" data-red="wifi">Wifi de la mesa</button>
+  </div>
+  <p class="red-detalle" id="red-detalle"></p>
+  <div class="red-extra">
+    <button class="btn btn-chico" data-admin="dominios" title="Escribe los dominios cortos en el archivo hosts (pide administrador)">Dominios</button>
+    <button class="btn btn-chico" data-admin="firewall" title="Abre el firewall para los celulares del wifi (pide administrador)">Firewall</button>
+    <button class="btn btn-chico" id="refrescar" title="Volver a probar todas las direcciones">Probar todo</button>
+  </div>
+</div>
+
+<div id="avisos" class="avisos" aria-live="polite"></div>
+
+<nav class="pestanas" role="tablist">
+  <button role="tab" data-pestana="sitios" aria-selected="true">Sitios <span class="cuenta" id="cuenta-sitios"></span></button>
+  <button role="tab" data-pestana="codigos" aria-selected="false">Códigos <span class="cuenta" id="cuenta-codigos"></span></button>
+  <button role="tab" data-pestana="actividad" aria-selected="false">Actividad <span class="cuenta" id="cuenta-actividad"></span></button>
+  <button role="tab" data-pestana="registro" aria-selected="false">Registro</button>
+</nav>
+
+<main>
+  <section id="sitios" class="panel-pestana">
+    <div class="grilla" id="grilla"></div>
+  </section>
+
+  <section id="codigos" class="panel-pestana" hidden>
+    <div class="cod-cabecera">
+      <input type="search" class="cod-buscar" id="cod-buscar" placeholder="Buscar sitio, secreto o código…" aria-label="Buscar">
+      <label class="filtro"><input type="checkbox" id="tapar"> Tapar códigos (si los jugadores ven la pantalla)</label>
+    </div>
+    <p class="cod-nota">Las variantes válidas se leen en vivo de la carpeta <code>secretos/</code> de cada web. Los enlaces «Abrir desbloqueado» y «Cerrar» se usan en el dispositivo del jugador.</p>
+    <div id="lista-codigos"></div>
+  </section>
+
+  <section id="actividad" class="panel-pestana" hidden>
+    <div class="act-cabecera">
+      <p class="act-desde" id="act-desde"></p>
+      <label class="filtro"><input type="checkbox" id="solo-secretas"> Solo rutas secretas</label>
+      <label class="filtro"><input type="checkbox" id="ocultar-pc" checked> Ocultar esta PC</label>
+      <button class="btn btn-chico" id="nueva-sesion" title="Empieza a contar desde ahora (no borra nada)">Nueva sesión</button>
+      <button class="btn btn-chico btn-texto" id="toda-actividad">Ver todo</button>
+    </div>
+    <h2 class="subtitulo">Dispositivos</h2>
+    <div class="dispositivos" id="dispositivos"></div>
+    <h2 class="subtitulo">Últimas visitas</h2>
+    <div class="tabla-envoltura">
+      <table class="tabla">
+        <thead><tr><th>Hora</th><th>Quién</th><th>Sitio</th><th>Ruta</th><th>Código</th></tr></thead>
+        <tbody id="eventos"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="registro" class="panel-pestana" hidden>
+    <div class="act-cabecera">
+      <div class="interruptor" role="radiogroup" aria-label="Qué registro">
+        <button role="radio" data-log="error" aria-checked="true">Errores de nginx</button>
+        <button role="radio" data-log="acceso" aria-checked="false">Accesos crudos</button>
+      </div>
+    </div>
+    <pre class="consola" id="log"></pre>
+    <h2 class="subtitulo">Última acción</h2>
+    <pre class="consola" id="salida">Todavía no hiciste nada desde el panel.</pre>
+  </section>
+</main>
+
+<dialog id="dlg-qr" class="dialogo">
+  <form method="dialog">
+    <p class="dlg-titulo" id="qr-titulo"></p>
+    <img id="qr-img" alt="" width="260" height="260">
+    <p class="dlg-url" id="qr-url"></p>
+    <button class="btn">Cerrar</button>
+  </form>
+</dialog>
+
+<dialog id="dlg-clave" class="dialogo">
+  <form id="form-clave" class="login-form" method="dialog">
+    <p class="dlg-titulo">Cambiar contraseña</p>
+    <label class="login-campo"><span>Actual</span><input type="password" id="clave-actual" required autocomplete="current-password"></label>
+    <label class="login-campo"><span>Nueva</span><input type="password" id="clave-nueva" required minlength="6" autocomplete="new-password"></label>
+    <label class="login-campo"><span>Repetila</span><input type="password" id="clave-repetir" required minlength="6" autocomplete="new-password"></label>
+    <p class="login-error" id="clave-error" role="alert"></p>
+    <div class="cod-acciones">
+      <button class="btn btn-prender" value="ok">Guardar</button>
+      <button class="btn btn-texto" value="cancelar" formnovalidate>Cancelar</button>
+    </div>
+  </form>
+</dialog>
+
+<div id="tostada" class="tostada" role="status" hidden></div>
+</body>
+</html>
