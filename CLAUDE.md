@@ -130,6 +130,18 @@ Se hacen con la skill `hojas-nueva-ciudad` (estilo "expediente de La Cabeza"); f
 - Ver el PDF con el usuario **antes** de subir. Los PDF finales van a `Mini-Campaña/1/Documentos/` en calidad completa.
 - Drive: carpeta **ROL** (`18jtTjxUvOqKyUmnbV7ZweSroFxqVG3zs`), **solo material de jugadores** (nunca copias del máster). El conector rechaza más de ~7 MB: achicar con `.claude/skills/hojas-nueva-ciudad/scripts/comprimir_drive.py entrada.pdf salida.pdf [--lado 1200 --calidad 62]` (aplana imágenes con transparencia; no usar `rewrite_images` de pymupdf, rompe patrones). Subir desde el scratchpad con referencia `sha256:<hash>:<ruta>`. El conector no reemplaza archivos: sube uno nuevo y el viejo queda duplicado.
 
+## Webs, servidor y panel del máster
+
+- **Webs de las corps**: `Corps/<Corp>/Web/sitio/` (la de Black Knives es `Corps/Black Knives/Hoja del Once/`), cada una con su `LEEME - Máster.md`. Los secretos se sellan por huella SHA-256: fuentes en `secretos/` (no se publica) y `python secretos/sellar.py` regenera lo que ven los teléfonos. Nunca poner un código o contenido secreto en `sitio/`.
+- **Servidor** (`Mini-Campaña/1/Servidor/`): nginx 1.30.8 en `C:\Users\Pc\nginx-1.30.8`. `servidor iniciar | detener | reiniciar | estado | sitios | json`. Lo propio de cada PC (ruta de nginx, `"red": "local" | "wifi"`) va en `config.local.json` (no se commitea); `config.json` es compartido con otra PC. Dominios cortos (`http://azarex/`…) con `dominios.ps1`; el wifi necesita `permitir-firewall.ps1` una vez. Python con `qrcode` y `zeroconf`.
+- **Panel del máster**: `panel.cmd` → `http://127.0.0.1:8762/`, solo esta PC (nunca en el wifi). Contraseña con hash en `panel/panel.local.json` (no se commitea; `python panel.py --borrar-clave` si se olvida). Pestañas: Sitios (estado, rutas secretas), Códigos (`panel/codigos.json`: cada secreto con código, variantes leídas en vivo de `secretos/`, pista, qué revela, enlaces para abrir/cerrar), Actividad (visitas por dispositivo, códigos acertados o fallidos) y Registro. **Si se agrega un secreto a una web, sumarlo a `codigos.json`.** Para probarlo sin tocar la contraseña: `python panel.py --puerto 8799 --datos <otro.json>`.
+- Al cerrar una sesión de trabajo: `servidor detener` y cerrar el panel.
+
+## Mapas de combate
+
+- Skill `mapas-de-combate`: planos en líneas (negro sobre blanco, grilla de 5 pies cuadrada o hex, coordenadas, leyenda automática) a partir de un JSON → `scripts/mapa.py` saca SVG + PNG. Catálogo en `.claude/skills/mapas-de-combate/references/elementos.md`.
+- Los mapas van en `Mini-Campaña/1/Imagenes/mapas/` (JSON + SVG + PNG). Mirar siempre el PNG antes de entregar. Versión del máster con `marca` y `entrada`; la de jugadores sin eso ni lore oculto.
+
 ## Pipeline de producción
 
 **Voces (ElevenLabs, `eleven_v3`)**
