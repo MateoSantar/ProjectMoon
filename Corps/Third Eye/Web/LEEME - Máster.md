@@ -94,3 +94,7 @@ Todo el contenido público está en `sitio/biblia.js`:
 - **Carta de baja de dos hojas**: la segunda la firma el cadete y queda en la Academia. No se dice qué firma; Halvard no la firmó.
 - **Personajes**: Halvard Sen (promoción año 3, pab. 2 cama 31, escapó del piso 9 el 30/09 del año 3, paradero desconocido); Dorrel (compañero suyo, «resuelto un martes», sigue en el piso 9); Ondina Raul (promoción año 5, tuvo el ejemplar después, «trasladada sin destino»); Ilyra (alférez del ejemplo del reglamento).
 - **Lago Espejo**: en el hielo se vio a un cadete de la promoción año 3 «con el uniforme viejo» (nota del 3:5), atado al rumor de las figuras congeladas.
+
+## Referencias de fondo (sindicatos)
+
+- **El Anular**: circular nueva **Res. 7/125** (26/09), «Subasta de focos dados de baja» en la galería del Anular, puerta 4. Va entre las Res. 7/126 y 7/124 en `#/avisos`. Editado en `sitio/biblia.js` → `avisos`. No se usó `sellar.py`.

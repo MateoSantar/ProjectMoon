@@ -86,3 +86,7 @@ Todo el texto sale de `sitio/datos.js`: mesas abiertas, Pizarra del Strip, los c
 - Lugares y nombres: Hotel y Casino Marea (km 31), Mostradores 3, 6 y 14, Muelle Sur y su Cooperativa de Pescadores, Cervecería Puerto Lento, Oficina Cuatro Esquinas (Sector 6), Taller Vidal e Hijas, Ramiro Cáceres.
 - **Sangre de Silicio tiene un trato con Azarex** (8-T-1203): las baterías que compran «por cajón» (Hoja del Once) son un crédito de Azarex, y la garantía es la tienda de Orlando con su contenido. Esto explica por qué el sindicato quiere el local. Si no te sirve, cambiá la cláusula tercera en `secretos/tapada.js` y volvé a sellar.
 - Los constructos de Sangre de Silicio no marcan racha en los medidores de Azarex.
+
+## Referencias de fondo (sindicatos)
+
+- **El Índice**: en la Sala (`#/`), pizarra del Strip, origen «Barra del Hotel Marea»: dicen que El Índice vende «vaticinios» a quien tiene la racha en cero. Rumor, sin nombres. Editado en `sitio/datos.js` → `pizarra`. No se regeneró con `sellar.py` (solo rehace `puerta/` y `t/`).

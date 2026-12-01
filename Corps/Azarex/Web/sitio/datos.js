@@ -38,6 +38,7 @@ window.AZAREX = {
     { desde: "Desde el Once", texto: "Black Knives pide a los comerciantes del Sector 11 que no traten con sindicatos sin registro. En las mesas de Azarex se sienta cualquiera que tenga con qué apostar." },
     { desde: "Espectáculos", texto: "Sorteo de entradas para Luana: día 14, 21:00, entre las cuentas Racha inscriptas. El show es el domingo 21 en el Estadio Luana, km 40." },
     { desde: "Concesiones", texto: "Las oficinas de fixers de otros sectores necesitan un Pase de Strip para tomar contratos en el 8. El pase se juega en cualquier Mesa de Trato." },
+    { desde: "Barra del Hotel Marea", texto: "Dicen en la barra que El Índice vende «vaticinios» a quien tiene la racha en cero. Nadie lo confirma y nadie lo niega." },
     { desde: "Personal", texto: "Se buscan crupieres de manos firmes para el turno noche. Preferencia: medianos. Presentarse en el piso 2 del Casino Central con la baraja propia." },
   ],
 

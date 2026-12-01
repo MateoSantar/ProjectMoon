@@ -74,3 +74,7 @@ Todo inventado para este sitio:
 - **The Body paga a El Puño** para que los rivales de su campeona no se presenten (el secreto).
 - Ilsa Brand y el despacho de las Forjas de Varn al Sector 11 que «no llegó» (aviso de la banda): posible vínculo con Sangre de Silicio.
 - Tres constructos intentaron inscribirse en la Exhibición Ajustada con papeles del Sector 9 (aviso de la banda).
+
+## Referencias de fondo (sindicatos)
+
+- **El Puño**: aviso de la banda de la portada, «Gimnasio de la Cantera 5-3»: la cuota incluye la protección del foso; sin cuota, se negocia en la puerta. No revela nada de la familia Dadinho. Editado en `sitio/datos.js` → `avisos`. No se usó `sellar.py`.

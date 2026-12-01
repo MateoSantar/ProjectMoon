@@ -137,3 +137,7 @@ Hoja del Once/
 ```
 
 El servidor está aparte, en `Mini-Campaña/1/Servidor/`, y sirve todas las webs de la campaña. Necesita nginx 1.30.8 (en `C:/Users/elgey/nginx-1.30.8`) y Python con `zeroconf` y `qrcode`; los dos ya están instalados en esta PC.
+
+## Referencias de fondo (sindicatos)
+
+- **El Pulgar**: rumor nuevo en «Lo que se dice» (`sitio/noticias.js` → `rumores`): los cobradores de las cuadras del 11 pagan un diezmo a las Siete Casas, que sube cada vez que alguien pregunta. No nombra jefes.

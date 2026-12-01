@@ -111,3 +111,7 @@ Esto lo inventé para el sitio. Confirmalo o cambialo en `datos.js` / `ventanill
 ## Los nombres de los Sinners
 
 El sitio principal nombra a Los Abogados **solo por su cargo** («Abogado de la 3.ª Norma»): en el organigrama, las audiencias, el registro y las requisitorias. Los nombres, cómo los conoce la gente, su condena y la cuenta con que los tomaron viven **solo en `/sinners/`**, en `sitio/sinners/abogados.js`. El sitio principal no carga ese archivo, así que los nombres tampoco aparecen en su código fuente. Para cambiar un nombre o una ficha, editá ese archivo.
+
+## Referencias de fondo (sindicatos)
+
+- **El Meñique**: línea nueva en la marquesina del tablero de audiencias (`#/audiencias`, `sitio/datos.js` → `tablero.marquesina`): «NO TODO TESTIGO ES EL QUE DICE SER». No toca el Registro de Fixers ni las licencias. No se usó `sellar.py`.

@@ -27,6 +27,7 @@ window.COLISEO = {
     "Faltan mazas de práctica. Un despacho de las Forjas de Varn al Sector 11 no llegó. Se entrena con las viejas.",
     "Fixers de otros sectores: para ofrecerse como campeón hace falta licencia vigente del Registro.",
     "Objetos perdidos: un diente de oro, Cantera Sur, fila 40. Se entrega a quien lo describa.",
+    "Gimnasio de la Cantera 5-3: abre de madrugada. La cuota incluye la protección del foso; sin cuota, la protección se negocia en la puerta.",
     "El Ritual de los doce no se filma. El que filma, sale por la puerta 9.",
   ],
 

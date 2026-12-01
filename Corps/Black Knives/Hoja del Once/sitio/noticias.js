@@ -230,6 +230,7 @@ window.HOJA = {
     "Que el jefe del sindicato nuevo tiene la garganta de metal y habla como una radio.",
     "Que de noche, cerca del mercado de las antenas, se escucha gente caminando al mismo paso.",
     "Que Black Knives deja crecer a los sindicatos nuevos para cobrarles todo junto.",
+    "Que los cobradores de las cuadras del 11 le pagan un diezmo a las Siete Casas, y que el diezmo sube cada vez que alguien pregunta.",
     "Que los cuchillos se reúnen una vez al año y que nadie sabe dónde.",
     "Que la mitad de las criptos del sector las inventó un solo estafador.",
   ],
