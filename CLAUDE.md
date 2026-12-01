@@ -33,14 +33,18 @@ Fuera de los sectores: **Las Afueras** (sin supervisión de La Cabeza) y **S Cor
 - Convenciones de nota: primera línea con etiqueta (`#Corporacion`, `#Sector`, `#Concepto`, …), relaciones como `Clave = [[Enlace]]`, wikilinks por todos lados. Los enlaces resuelven por nombre de archivo, así que mover notas a subcarpetas no los rompe.
 - **No editar notas existentes sin que el usuario lo pida.** No commitear sin pedido.
 
-## Mini-campaña (`Mini-Campaña/1/`)
+## Mini-campaña (`Mini-Campaña/`)
 
 - Los jugadores son fixers grado 9 de la oficina **Light House** (clasificada "Plaga Urbana"). Representante: **Kai** (mujer, fixer grado 6). Base: Sector 12. Ver `Mini-Campaña/1/Lore.md`.
 - **El Músico de Bremen** (año 6 d.F., Sector 12, parador «Bremen» sobre la Ruta 9): entidad que controlaba la mente de los seres conscientes con su música. Light House se encargó de él y quedó reducida a su sede principal (la del 12). **Kai fue la fixer principal** que lo enfrentó y por eso hoy es la representante. En material de jugadores no se la nombra: aparece como rumor («volvió una sola, caminando»).
 - Contrato actual: Orlando (tienda en el Sector 11) es hostigado por el sindicato **Sangre de Silicio** (artífices y constructos prototipo venidos del Sector 9); le atacaron la tienda y secuestraron a su hija. Black Knives controla el Sector 11: discreción. Alsto los lleva al WARP Train.
 - **Continuidad separada de la partida principal**: los eventos de `Sesiones/` NO ocurrieron (p. ej. Kromer no murió).
 - **Material para jugadores sin lore oculto**: no nombrar COGITO, las clases de Anormalidades (ZAYIN…ALEPH), que E Corp usaba Anormalidades, WhiteNight, La Bruja Gris ni el objetivo secreto de The Hand. El Pianista solo en un glitch esporádico. Angela sí puede insinuarse ("A█GEL█", "Yo lo recuerdo bien").
-- **Todo entregable va en `Mini-Campaña/1/`** (`Videos/`, `Imagenes/`, `Audio/`, guiones `.md`). Nunca carpetas nuevas en la raíz del vault. Excepción: emblemas de corps → `Corps/<Corp>/`.
+- **Todo entregable va en `Mini-Campaña/`**, nunca en carpetas nuevas en la raíz del vault. Los números (`Mini-Campaña/1/`, `2/`…) son **sesiones**: ahí va lo de cada sesión (`Videos/`, `Imagenes/`, `Audio/`, guiones `.md`, `Documentos/`). Lo que no es de una sesión puntual va directo en `Mini-Campaña/`. Excepción: emblemas de corps → `Corps/<Corp>/`.
+- **Personajes con nombre** (PNJ de la mini-campaña: Valencina, Kai, Orlando, Alsto…): **ficha en PDF, nunca en `.md`**, en `Mini-Campaña/Personajes/PNJ/<Nombre>.pdf`, hecha con la skill `hojas-nueva-ciudad` (generador `C:\Users\Pc\craft\docs\personajes\`: datos en `personajes.py`, después `gen.py` y `build.py`). El retrato va adentro del PDF; el original queda en `C:\Users\Pc\craft\docs\personajes\retratos\Retrato - <Nombre>.png` (fuera del vault). Lo inventado marcado *sugerencia*; los secretos, en recuadro «solo máster».
+- **Personajes de los jugadores**: `Mini-Campaña/Personajes/Jugadores/<Jugador>/` (lore en `.md` tal cual lo escribió, con `#PJ #Mini-Campaña`, e `Imagenes/` adentro). Ej.: `Jugadores/Bonnie/Bonnie.md`. Los docx que trae el usuario se pasan a `.md` sin tocar el texto.
+- **Retratos de personajes**: estilo de ficha de personaje de RPG coreano oscuro (cercano al de la serie, sin copiar): cuerpo entero o medio cuerpo de pie, fondo gris liso, cara anime semirrealista, línea fina marrón oscura, sombreado pintado con pinceladas y algo de mugre en la ropa, colores apagados. Z-Image, 832×1216: «Full-body character standing art of <quién> for a dark urban fantasy game, in the style of a modern Korean mobile RPG character illustration: anime-influenced semi-realistic face, thin dark brown lineart, rough painterly brush shading with visible strokes and slight grunge texture on the clothes, muted desaturated colors, flat plain medium grey background, no scenery. <descripción>». Probar 2–3 semillas y elegir. Animagine con la etiqueta de la serie sale abstracto: no usar.
+- **Ilustraciones del Manual** (escenas, no retratos): conceptuales estilo novela gráfica, nunca realistas. Z-Image con el sufijo «stylized graphic novel concept illustration, bold ink lines, flat cel shading with hard shadows, mostly black and bone white with deep crimson and rusted gold accents, minimal background of abstract angular shapes, dark and ominous».
 - Entregables actuales: `Videos/Informe - Contrato de Orlando.mp4` (Kai), `Videos/La Nueva Ciudad.mp4` (anuncio de La Cabeza narrado por Angela) y su `Guion - La Nueva Ciudad.md`.
 
 ## Mundo: datos fijos (ya decididos)
@@ -95,6 +99,11 @@ Fuera de los sectores: **Las Afueras** (sin supervisión de La Cabeza) y **S Cor
 
 **E.G.O y Sobrecarga** (`Conceptos/E.G.O.md`, `Conceptos/Sobrecarga de E.G.O.md`)
 - 1 uso por ronda; efectos duraderos no se repiten hasta que terminan. Normalmente se encuentra en las ruinas de E Corp (Hallado); el Manifestado es rarísimo.
+
+**Shin y Mang** (capítulo del Manual, `cap_shin.py`)
+- Shin (心): emoción y voluntad en el cuerpo; aura dorada como fuego. Acción adicional + nombrar la emoción, concentración, 1 min: +10 pies, ventaja Fue/Con, umbral de Tensión +2.
+- Mang (望): anillos de luz cálida en el arma; cada uno +1 ataque/Choque y +1 dado de daño; 3+ no se bloquea. Máx. 1/2/3 anillos (niv. 5/11/17). Peso 1, 2, 4 por anillo; máximo 5 + SAB.
+- Cómo se consigue **solo en la copia del máster** (vaciar la mente y llenarla con el recuerdo más pesado; maestro 4 semanas + SAB CD 15, o despertar al negar a La Voz por 5+). Para jugadores: «El Registro no tiene información».
 - Puntos de Sobrecarga 1/2/3 → dificultad 10/15/20, 1d20 sin modificadores. En Sobrecarga el máster ordena una acción.
 
 **Estados propios**
@@ -104,7 +113,7 @@ Fuera de los sectores: **Las Afueras** (sin supervisión de La Cabeza) y **S Cor
 - Regla de diseño: todo estado o rasgo nuevo debería tocar el **Choque**, las **Órdenes** o la **Escena Simultánea**.
 
 **Manual del Fixer** (creación de personajes, reglas propias)
-- 18 razas con linajes de sector, 17 trasfondos, 13 subclases (una por clase: Protesista, Senda del Coliseo, Colegio de la Ficha, El Contrato, Dominio del Aliento, Círculo de las Ruinas, Guía de Las Afueras, Fixer de Oficina, Los 762 Días, Doctrina del Cuerpo Arcano, Camino del Clavo, Juramento de la Toga Negra, Cuchillo).
+- 18 razas con linajes de sector, 17 trasfondos, 14 subclases (al menos una por clase: Protesista, Senda del Coliseo, Colegio de la Ficha, El Contrato, Dominio del Aliento, Círculo de las Ruinas, Guía de Las Afueras, Fixer de Oficina y **Estilo Palermitano** (los dos de Guerrero; el segundo es la duelista de las Familias del 8: La Presa y Escalada, Contragolpe o ataque unilateral cuando esquiva, la Técnica Disección), Los 762 Días, Doctrina del Cuerpo Arcano, Camino del Clavo, Juramento de la Toga Negra, Cuchillo).
 - **Armas de fuego**: no permiten Choque; cada bala cuesta 5.000 ahn; permiso de portación 300.000 ahn/año; nunca ignoran cobertura completa; sin silenciadores (Séptima Norma). La licencia de fixer no alcanza para portarlas.
 - **Armas de Workshop**: arma base + mecanismo con cargas (se recuperan en descanso largo o en un taller).
 - **Prótesis**: de grado civil (sin límite) o de combate (máximo 1 + mod. CON).
@@ -154,7 +163,7 @@ Se hacen con la skill `hojas-nueva-ciudad` (estilo "expediente de La Cabeza"); f
 - **Tres modelos, cada uno para lo suyo (no borrar ninguno)**, todos en `E:\ComfyUI-modelos\`:
   - **RealVisXL** (`realista`) → **emblemas de corps**: medallón siniestro de hierro ennegrecido y oro oxidado con brillo rojo, fondo negro, semilla `3207426129`; poner el símbolo al principio del prompt y "gem, red orb" en el negativo para que no salga una gema genérica. Los prompts originales están en los metadatos de `C:\Users\Pc\craft\in\corp_*_oscuro-3207426129.png`. Se probó Z-Image y el usuario prefirió los actuales.
   - **Animagine XL** (`anime`) → **chibis** sin cara, traje negro y corbata roja (receta en la memoria `ilustraciones-chibi`). Se probó Z-Image y el usuario prefirió los actuales.
-  - **Z-Image Turbo** (NVFP4, para la RTX 5060 de 8 GB) → **escenas e ilustraciones realistas**. Script: `python C:\Users\Pc\ComfyUI-claude\zimage.py "prompt" --nombre x --ancho --alto --semilla` (8 pasos, cfg 1, ~33 s). Sin negativo: describir en positivo. Sigue prompts largos y escenas con varias figuras mucho mejor que RealVisXL.
+  - **Z-Image Turbo** (NVFP4, para la RTX 5060 de 8 GB) → **escenas, ilustraciones y retratos** (en estilo novela gráfica conceptual, ver Mini-campaña). Script: `python C:\Users\Pc\ComfyUI-claude\zimage.py "prompt" --nombre x --ancho --alto --semilla` (8 pasos, cfg 1, ~33 s). Sin negativo: describir en positivo. Sigue prompts largos y escenas con varias figuras mucho mejor que RealVisXL.
 - Imagen para un PDF: generar con la proporción del hueco (ej. 1664×640 para una franja ancha) y retocar con PIL: apagar lo que contradiga la escena, dar luz para que las siluetas se recorten y, si es material «de archivo», glitch moderado (cortes, color corrido, barrido, grano) **sin tocar el foco** de la imagen. Mirar siempre el resultado en la página.
 - Si ComfyUI se cae (errores de conexión 10061), relanzarlo con `Start-Process ... main.py --listen 127.0.0.1` y esperar `/system_stats`. Cerrar ComfyUI al terminar.
 - Paleta del mundo: negro, carmesí profundo (#d0262c / #8e1b1b), oro oxidado (#9c7a35), hueso (#d6cbb6). Tono oscuro y siniestro.
