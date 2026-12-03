@@ -59,4 +59,4 @@ La decisión: los resultados altos a los golpes con rival; los bajos a los que e
 - Efectos: Tensión, derribado, empujado, Estática, desventaja en el próximo Choque. Máximo un irrompible.
 - Que los golpes sean distintos entre sí: si son iguales, repartir no tiene gracia.
 
-Ficha completa: `Mini-Campaña/1/Documentos/Mecánicas de La Nueva Ciudad.pdf` (Ficha 05).
+Ficha completa: `Mini-Campaña/Documentos/Mecánicas de La Nueva Ciudad.pdf` (Ficha 05).

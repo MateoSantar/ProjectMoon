@@ -1,0 +1,63 @@
+{
+  "id": "ev_d27f2934d3465f4fcba1ac67da4f935e0532b7b865346e3b5bcf0c993d0e4e8e",
+  "subject": {
+    "kind": "text",
+    "sha256": "feb2ffb5b2ef169ec282f550a52b4c600b7b131eb9eb53d3d16486e903a477cc",
+    "name": "mapa-nueva-ciudad.svg"
+  },
+  "operation": "native_bytes_find",
+  "params": {
+    "encoding": "both",
+    "limit": 100,
+    "offset": 0,
+    "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\VectorCraft\\mapa-nueva-ciudad.svg",
+    "pattern": null,
+    "text": "<!--"
+  },
+  "result": {
+    "file_size": 94728,
+    "limit": 100,
+    "match_cap_reached": false,
+    "matches": [],
+    "native_container": null,
+    "offset": 0,
+    "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\VectorCraft\\mapa-nueva-ciudad.svg",
+    "searched_for": [
+      {
+        "kind": "utf8",
+        "length": 4
+      },
+      {
+        "kind": "utf16le",
+        "length": 8
+      }
+    ],
+    "total_matches": 0
+  },
+  "summary": "0 match(es) for utf8 + utf16le in mapa-nueva-ciudad.svg.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "file_bytes_only",
+      "message": "The file's bytes are searched as stored: compressed, encrypted or packed regions and data built at run time are not seen, so no match is not proof of absence."
+    },
+    {
+      "code": "no_addresses",
+      "message": "This file is not a readable ELF, PE or Mach-O program, so matches carry file offsets only."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 0,
+    "total": 0
+  },
+  "locations": [],
+  "links": []
+}

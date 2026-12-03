@@ -1,0 +1,54 @@
+{
+  "id": "ev_8c99122b909e619140d7a83f0e52df62b97e5f6b1bc788acfe720b4446fa7c27",
+  "subject": {
+    "kind": "text",
+    "sha256": "feb2ffb5b2ef169ec282f550a52b4c600b7b131eb9eb53d3d16486e903a477cc",
+    "name": "mapa-nueva-ciudad.svg"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 40,
+    "offset": 0,
+    "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\VectorCraft\\mapa-nueva-ciudad.svg"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 94728,
+    "lines": 40,
+    "more": true,
+    "offset": 0,
+    "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\VectorCraft\\mapa-nueva-ciudad.svg",
+    "replaced_sequences": 0,
+    "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" width=\"1191\" height=\"842\" viewBox=\"0 0 1191 842\">\n  <defs>\n    <radialGradient id=\"radial-gradient-1\" cx=\"505\" cy=\"440\" r=\"645\" gradientUnits=\"userSpaceOnUse\">\n      <stop offset=\"0\" stop-color=\"#1d1719\"/>\n      <stop offset=\"0.55\" stop-color=\"#110e0f\"/>\n      <stop offset=\"1\" stop-color=\"#0a0809\"/>\n    </radialGradient>\n    <filter id=\"filter-1\" filterUnits=\"userSpaceOnUse\" x=\"114.581\" y=\"104.927\" width=\"645.515\" height=\"609.401\" data-vc-blend=\"screen\" color-interpolation-filters=\"sRGB\"><feComponentTransfer in=\"SourceAlpha\"><feFuncA type=\"linear\" slope=\"255\"/></feComponentTransfer><feMorphology operator=\"dilate\" radius=\"0.06\"/><feGaussianBlur stdDeviation=\"11\" result=\"glow\"/><feFlood flood-color=\"#8e1b1b\" flood-opacity=\"0.35\"/><feComposite in2=\"glow\" operator=\"in\" result=\"paint\"/><feMerge><feMergeNode in=\"paint\"/><feMergeNode in=\"SourceGraphic\"/></feMerge></filter>\n    <radialGradient id=\"radial-gradient-2\" cx=\"437\" cy=\"410\" r=\"323\" gradientUnits=\"userSpaceOnUse\">\n      <stop offset=\"0\" stop-color=\"#241c1c\"/>\n      <stop offset=\"1\" stop-color=\"#151112\"/>\n    </radialGradient>\n    <filter id=\"filter-2\" filterUnits=\"userSpaceOnUse\" x=\"493.914\" y=\"262.45\" width=\"157.272\" height=\"177.1\" data-vc-blend=\"multiply\" color-interpolation-filters=\"sRGB\"><feGaussianBlur in=\"SourceAlpha\" stdDeviation=\"3\"/><feOffset dx=\"0\" dy=\"3\" result=\"shadow\"/><feFlood flood-color=\"#000000\" flood-opacity=\"0.7\"/><feComposite in2=\"shadow\" operator=\"in\" result=\"paint\"/><feMerge><feMergeNode in=\"paint\"/><feMergeNode in=\"SourceGraphic\"/></feMerge></filter>\n    <linearGradient id=\"linear-gradient-1\" x1=\"572.55\" y1=\"425\" x2=\"572.55\" y2=\"277\" gradientUnits=\"userSpaceOnUse\">\n      <stop offset=\"0\" stop-color=\"#131011\"/>\n      <stop offset=\"1\" stop-color=\"#2b2324\"/>\n    </linearGradient>\n    <filter id=\"filter-3\" filterUnits=\"userSpaceOnUse\" x=\"561.464\" y=\"379.45\" width=\"157.272\" height=\"177.1\" data-vc-blend=\"multiply\" color-interpolation-filters=\"sRGB\"><feGaussianBlur in=\"SourceAlpha\" stdDeviation=\"3\"/><feOffset dx=\"0\" dy=\"3\" result=\"shadow\"/><feFlood flood-color=\"#000000\" flood-opacity=\"0.7\"/><feComposite in2=\"shadow\" operator=\"in\" result=\"paint\"/><feMerge><feMergeNode in=\"paint\"/><feMergeNode in=\"SourceGraphic\"/></feMerge></filter>\n    <linearGradient id=\"linear-gradient-2\" x1=\"640.1\" y1=\"542\" x2=\"640.1\" y2=\"394\" gradientUnits=\"userSpaceOnUse\">\n      <stop offset=\"0\" stop-color=\"#131011\"/>\n      <stop offset=\"1\" stop-color=\"#2b2324\"/>\n    </linearGradient>\n    <filter id=\"filter-4\" filterUnits=\"userSpaceOnUse\" x=\"493.914\" y=\"496.45\" width=\"157.272\" height=\"177.1\" data-vc-blend=\"multiply\" color-interpolation-filters=\"sRGB\"><feGaussianBlur in=\"SourceAlpha\" stdDeviation=\"3\"/><feOffset dx=\"0\" dy=\"3\" result=\"shadow\"/><feFlood flood-color=\"#000000\" flood-opacity=\"0.7\"/><feComposite in2=\"shadow\" operator=\"in\" result=\"paint\"/><feMerge><feMergeNode in=\"paint\"/><feMergeNode in=\"SourceGraphic\"/></feMerge></filter>\n    <linearGradient id=\"linear-gradient-3\" x1=\"572.55\" y1=\"659\" x2=\"572.55\" y2=\"511\" gradientUnits=\"userSpaceOnUse\">\n      <stop offset=\"0\" stop-color=\"#131011\"/>\n      <stop offset=\"1\" stop-color=\"#2b2324\"/>\n    </linearGradient>\n    <filter id=\"filter-5\" filterUnits=\"userSpaceOnUse\" x=\"358.814\" y=\"496.45\" width=\"157.272\" height=\"177.1\" data-vc-blend=\"multiply\" color-interpolation-filters=\"sRGB\"><feGaussianBlur in=\"SourceAlpha\" stdDeviation=\"3\"/><feOffset dx=\"0\" dy=\"3\" result=\"shadow\"/><feFlood flood-color=\"#000000\" flood-opacity=\"0.7\"/><feComposite in2=\"shadow\" operator=\"in\" result=\"paint\"/><feMerge><feMergeNode in=\"paint\"/><feMergeNode in=\"SourceGraphic\"/></feMerge></filter>\n    <linearGradient id=\"linear-gradient-4\" x1=\"437.45\" y1=\"659\" x2=\"437.45\" y2=\"511\" gradientUnits=\"userSpaceOnUse\">\n      <stop offset=\"0\" stop-color=\"#131011\"/>\n      <stop offset=\"1\" stop-color=\"#2b2324\"/>\n    </linearGradient>\n    <filter id=\"filter-6\" filterUnits=\"userSpaceOnUse\" x=\"156.164\" y=\"379.45\" width=\"157.272\" height=\"177.1\" data-vc-blend=\"multiply\" color-interpolation-filters=\"sRGB\"><feGaussianBlur in=\"SourceAlpha\" stdDeviation=\"3\"/><feOffset dx=\"0\" dy=\"3\" result=\"shadow\"/><feFlood flood-color=\"#000000\" flood-opacity=\"0.7\"/><feComposite in2=\"shadow\" operator=\"in\" result=\"paint\"/><feMerge><feMergeNode in=\"paint\"/><feMergeNode in=\"SourceGraphic\"/></feMerge></filter>\n    <linearGradient id=\"linear-gradient-5\" x1=\"234.8\" y1=\"542\" x2=\"234.8\" y2=\"394\" gradientUnits=\"userSpaceOnUse\">\n      <stop offset=\"0\" stop-color=\"#131011\"/>\n      <stop offset=\"1\" stop-color=\"#2b2324\"/>\n    </linearGradient>\n    <filter id=\"filter-7\" filterUnits=\"userSpaceOnUse\" x=\"223.714\" y=\"262.45\" width=\"157.272\" height=\"177.1\" data-vc-blend=\"multiply\" color-interpolation-filters=\"sRGB\"><feGaussianBlur in=\"SourceAlpha\" stdDeviation=\"3\"/><feOffset dx=\"0\" dy=\"3\" result=\"shadow\"/><feFlood flood-color=\"#000000\" flood-opacity=\"0.7\"/><feComposite in2=\"shadow\" operator=\"in\" result=\"paint\"/><feMerge><feMergeNode in=\"paint\"/><feMergeNode in=\"SourceGraphic\"/></feMerge></filter>\n    <linearGradient id=\"linear-gradient-6\" x1=\"302.35\" y1=\"425\" x2=\"302.35\" y2=\"277\" gradientUnits=\"userSpaceOnUse\">\n",
+    "total_lines": 439
+  },
+  "summary": "mapa-nueva-ciudad.svg: lines 1–40 of 439 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 40,
+    "total": 439,
+    "next_offset": 40
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\VectorCraft\\mapa-nueva-ciudad.svg"
+    }
+  ],
+  "links": []
+}

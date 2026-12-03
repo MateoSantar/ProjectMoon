@@ -1,0 +1,13 @@
+# Mediciones adicionales (pymupdf + Python, solo lectura) — 2026-12-02
+BJ-7 rellenado.pdf
+  imagen xref 61: 1024x1024 px, RGB 8 bits, FlateDecode, 1.745.022 bytes (92,5 % de 1.885.700), colocada en p1 en [40,30,108,98] = 68x68 pt -> ~1084 ppi
+  campo firma (xref 30): /Lock ausente, /SV ausente; catálogo: /Perms ausente (sin DocMDP); diccionario de firma: /Reference ausente
+  AcroForm /SigFlags 3
+  primera revisión termina en el byte 1.825.553; "BJ-7 en blanco.pdf" mide 1.825.554 bytes
+Contrato CF-12.docx — comentarios (word/comments.xml)
+  0 Asesoría legal de Light House: "En la revisión anterior figuraba 3 % y el Registro lo observó. Con 2 % pasa." (ancla: "2 % semanal")
+  1 Asesoría legal de Light House: "Arriba quitamos «incluido lo que le da vergüenza»: los clientes lo leen y dejan de contar." (ancla: "pagar en término;")
+  2 Asesoría legal de Light House: "Revisar el plazo. En la práctica la segunda condición se cumple antes que la primera." (ancla: "siete (7) años")
+  3 Dirección de Light House (respuesta): "Visto. Se deja como está: el plazo largo tranquiliza al cliente."
+  control de cambios: borrado ", incluido lo que le da vergüenza"; borrado "diez (10)" -> insertado "cinco (5)"; insertado " El Cliente recibe el informe aunque no lo haya pedido."
+  sin <w:vanish/> (texto oculto), sin vínculos externos en document.xml.rels, sin macros (no hay vbaProject.bin)

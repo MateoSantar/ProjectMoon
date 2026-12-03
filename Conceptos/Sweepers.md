@@ -2,7 +2,7 @@
 
 Fenómeno nocturno de los Callejones de [[La Nueva Ciudad]]. Clasificación: Pesadilla Urbana.
 Inspiración = Sweepers (Library of Ruina / Limbus Company)
-Bestiario = `Mini-Campaña/1/Documentos/Bestiario - Sweepers.pdf`
+Bestiario = `Mini-Campaña/Documentos/Bestiario - Sweepers.pdf`
 
 ## La Noche de los Callejones
 - Salen a las **2:33** y se van a las **3:53** (ochenta minutos), todas las noches, en **tres oleadas** desde los bordes del barrio hacia adentro.

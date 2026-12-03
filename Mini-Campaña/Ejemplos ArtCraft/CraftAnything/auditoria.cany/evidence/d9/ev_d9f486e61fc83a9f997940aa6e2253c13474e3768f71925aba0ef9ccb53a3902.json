@@ -1,0 +1,53 @@
+{
+  "id": "ev_d9f486e61fc83a9f997940aa6e2253c13474e3768f71925aba0ef9ccb53a3902",
+  "subject": {
+    "kind": "text",
+    "sha256": "000df75a35ceb8bdd80ecd9fef44c816ba557d33ea42df2e04b8c39004797370",
+    "name": "inspeccion2.txt"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 160,
+    "offset": 80,
+    "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\CraftAnything\\trabajo\\inspeccion2.txt"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 9037,
+    "lines": 150,
+    "more": false,
+    "offset": 80,
+    "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\CraftAnything\\trabajo\\inspeccion2.txt",
+    "replaced_sequences": 0,
+    "text": " {\n  \"tool\": \"form_set_props\",\n  \"args\": {\n   \"doc\": 1,\n   \"field\": \"tramite\",\n   \"read_only\": false\n  }\n },\n {\n  \"tool\": \"form_fill\",\n  \"args\": {\n   \"doc\": 1,\n   \"values\": {\n    \"tramite\": \"BJ7-12-000318\",\n    \"nombre\": \"Irupé Santoro\",\n    \"licencia\": \"LF-12-004417\",\n    \"grado\": \"Grado 6\",\n    \"oficina\": \"Oficina Cardo Negro\",\n    \"sector\": \"Sector 12\",\n    \"tipo_arma\": \"Arma corta (de puño)\",\n    \"calibre\": \"9 mm\",\n    \"serie\": \"TQ-7-22081\",\n    \"tramite_tipo\": \"Alta\",\n    \"taller\": \"Taller Quebracho e Hijos\",\n    \"decl_grado\": true,\n    \"decl_lineamientos\": true,\n    \"decl_silenciador\": true,\n    \"decl_municion\": true,\n    \"balas\": \"12\",\n    \"fecha\": \"14 / 03 / 7 d.F.\",\n    \"lugar\": \"Sede Black Judge, Sector 12\"\n   }\n  }\n },\n {\n  \"tool\": \"form_set_props\",\n  \"args\": {\n   \"doc\": 1,\n   \"field\": \"tramite\",\n   \"read_only\": true\n  }\n },\n {\n  \"tool\": \"form_fields\",\n  \"args\": {\n   \"doc\": 1\n  }\n },\n {\n  \"tool\": \"comment_add\",\n  \"args\": {\n   \"doc\": 1,\n   \"page\": 1,\n   \"type\": \"note\",\n   \"at\": [\n    18,\n    492\n   ],\n   \"icon\": \"Check\",\n   \"color\": \"#9c7a35\",\n   \"author\": \"Mesa de Portación\",\n   \"contents\": \"Verificado: 12 balas × 5.000 ahn = 60.000 ahn; más el permiso anual de 300.000 ahn. Total 360.000 ahn.\"\n  }\n },\n {\n  \"tool\": \"comment_add\",\n  \"args\": {\n   \"doc\": 1,\n   \"page\": 1,\n   \"type\": \"underline\",\n   \"find\": \"grado 6 o superior\",\n   \"color\": \"#d0262c\",\n   \"author\": \"Mesa de Portación\",\n   \"contents\": \"Cotejar el grado con el Registro antes de sellar.\"\n  }\n },\n {\n  \"tool\": \"comment_list\",\n  \"args\": {\n   \"doc\": 1\n  }\n },\n {\n  \"tool\": \"sign_id_create\",\n  \"args\": {\n   \"path\": \"C:\\\\Users\\\\Pc\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\e757836320917248\\\\0ba93919-944b-43cc-a29b-3699e6c8bf19\\\\scratchpad\\\\pdfcraft-bj7\\\\irupe.p12\",\n   \"name\": \"Irupé Santoro\",\n   \"organization\": \"Oficina Cardo Negro\",\n   \"unit\": \"Fixer grado 6\",\n   \"password\": \"muestra-bj7-2026\",\n   \"country\": \"AR\",\n   \"years\": 1\n  }\n },\n {\n  \"tool\": \"sign_document\",\n  \"args\": {\n   \"doc\": 1,\n   \"id\": \"C:\\\\Users\\\\Pc\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\e757836320917248\\\\0ba93919-944b-43cc-a29b-3699e6c8bf19\\\\scratchpad\\\\pdfcraft-bj7\\\\irupe.p12\",\n   \"password\": \"muestra-bj7-2026\",\n   \"field\": \"firma\",\n   \"out\": \"C:\\\\Users\\\\Pc\\\\craft\\\\out\\\\ejemplos-artcraft\\\\PdfCraft\\\\BJ-7 rellenado.pdf\",\n   \"reason\": \"Solicitud de permiso de portación (BJ-7)\",\n   \"location\": \"Sector 12\",\n   \"graphic\": {\n    \"text\": \"Irupé Santoro\"\n   },\n   \"appearance\": {\n    \"name\": true,\n    \"date\": false,\n    \"labels\": true,\n    \"reason\": true\n   },\n   \"labels\": {\n    \"signed_by\": \"Firmado digitalmente por\",\n    \"reason\": \"Motivo: \",\n    \"location\": \"Lugar: \",\n    \"date\": \"Fecha: \"\n   }\n  }\n },\n {\n  \"tool\": \"sign_list\",\n  \"args\": {\n   \"doc\": 1\n  }\n }\n]\nimg p1 xref 68 1664x640 placed 393x151 pt -> 305 ppi\nimg p1 xref 69 1216x832 placed 258x176 pt -> 340 ppi\npage 1 Rect(0.0, 0.0, 595.2755737304688, 841.8897705078125)\nimg p2 xref 70 579x746 placed 70x90 pt -> 597 ppi\npage 2 Rect(0.0, 0.0, 595.2755737304688, 841.8897705078125)\nimg p3 xref 71 1216x832 placed 258x176 pt -> 340 ppi\nimg p3 xref 72 642x700 placed 61x67 pt -> 752 ppi\npage 3 Rect(0.0, 0.0, 595.2755737304688, 841.8897705078125)\nimg p4 xref 73 640x1536 placed 227x545 pt -> 203 ppi\npage 4 Rect(0.0, 0.0, 595.2755737304688, 841.8897705078125)\np1 text render 3? False\np2 text render 3? False\np3 text render 3? False\np4 text render 3? False\nhoja raw size breakdown: fonts\nfont streams bytes 0\nsvg font-family values ['&apos;Chakra Petch&apos;, sans-serif', '&apos;IBM Plex Mono&apos;, monospace', '&apos;IBM Plex Sans&apos;, sans-serif']\nsvg font-family css []\nsvg title ['mapa-nueva-ciudad']\nsvg data-vc attrs ['data-vc-blend']\nsvg id sample ['radial-gradient-1', 'filter-1', 'radial-gradient-2', 'filter-2', 'linear-gradient-1', 'filter-3', 'linear-gradient-2', 'filter-4', 'linear-gradient-3', 'filter-5', 'linear-gradient-4', 'filter-6', 'linear-gradient-5', 'filter-7', 'linear-gradient-6', 'filter-8', 'linear-gradient-7', 'filter-9', 'linear-gradient-8', 'filter-10', 'linear-gradient-9', 'filter-11', 'linear-gradient-10', 'filter-12', 'linear-gradient-11', 'filter-13', 'radial-gradient-3', 'filter-14', 'filter-15', 'linear-gradient-12', 'linear-gradient-13', 'filter-16', 'linear-gradient-14', 'filter-17', 'linear-gradient-15', 'linear-gradient-16', 'filter-18', 'filter-19', 'linear-gradient-17', 'filter-20']\nsvg count text 132 paths 28\n",
+    "total_lines": 230
+  },
+  "summary": "inspeccion2.txt: lines 81–230 of 230 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 150,
+    "total": 230
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\CraftAnything\\trabajo\\inspeccion2.txt"
+    }
+  ],
+  "links": []
+}

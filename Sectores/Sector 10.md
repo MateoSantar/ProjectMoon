@@ -62,4 +62,4 @@ Oficialmente solo hay **humanos**. En la práctica hay semielfos que pasan por h
 6. Averiguar adónde llevan a los que se «purifican».
 
 ---
-Fuente: *Enciclopedia de La Nueva Ciudad* (`Mini-Campaña/1/Documentos/`).
+Fuente: *Enciclopedia de La Nueva Ciudad* (`Mini-Campaña/Documentos/`).

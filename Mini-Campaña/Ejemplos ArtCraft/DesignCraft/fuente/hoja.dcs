@@ -1,0 +1,547 @@
+file.new {"preset": "A4", "pages": 4, "facingPages": false, "columns": 4, "gutter": 12.0, "margins": {"top": 54.0, "bottom": 48.0, "inside": 34.0, "outside": 34.0}, "title": "La Hoja del Once"}
+document.preferences {"baselineGrid": {"start": 54, "increment": 11, "relativeTo": "topOfPage"}}
+swatch.create {"name": "Hueso", "color": "#d6cbb6"}
+swatch.create {"name": "Carmesí", "color": "#d0262c"}
+swatch.create {"name": "Oro oxidado", "color": "#9c7a35"}
+swatch.create {"name": "Negro tinta", "color": "#141210"}
+style.character.create {"name": "Capitular", "chars": {"fontFamily": "Bahnschrift", "fontStyle": "Bold Condensed", "fill": "Carmesí"}}
+style.character.create {"name": "Negrita", "chars": {"fontStyle": "Semibold"}}
+style.character.create {"name": "Rojo", "chars": {"fontStyle": "Semibold", "fill": "Carmesí"}}
+style.character.create {"name": "Firma", "chars": {"fontFamily": "Source Serif 4", "fontStyle": "Italic"}}
+style.character.create {"name": "Clasificado entrada", "chars": {"fontFamily": "Source Sans 3", "fontStyle": "Bold"}}
+style.character.create {"name": "Número de página", "chars": {"fontFamily": "Bahnschrift", "fontStyle": "Bold Condensed", "fill": "Carmesí"}}
+style.character.create {"name": "Oro", "chars": {"fill": "Oro oxidado"}}
+style.paragraph.create {"name": "Cuerpo", "chars": {"fontFamily": "Source Serif 4", "fontStyle": "Regular", "size": 9, "leading": {"kind": "points", "value": 11}, "language": "es", "fill": "Negro tinta"}, "para": {"align": "leftJustified", "firstLineIndent": 9, "hyphenate": true, "gridAlign": "allLines", "keepFirst": 2, "keepLast": 2, "keepLinesTogether": true}}
+style.paragraph.create {"name": "Cuerpo inicial", "chars": {}, "para": {"firstLineIndent": 0, "dropCapLines": 3, "dropCapChars": 1, "dropCapStyle": "Capitular"}, "basedOn": "Cuerpo"}
+style.paragraph.create {"name": "Cuerpo sin sangría", "chars": {}, "para": {"firstLineIndent": 0}, "basedOn": "Cuerpo"}
+style.paragraph.create {"name": "Cuerpo suelto", "chars": {}, "para": {"firstLineIndent": 0, "spaceAfter": 5.5, "gridAlign": "none"}, "basedOn": "Cuerpo"}
+style.paragraph.create {"name": "Cabecera", "chars": {"fontFamily": "Georgia", "fontStyle": "Bold", "size": 57, "leading": {"kind": "points", "value": 60}, "tracking": -10, "fill": "[Paper]", "language": "es"}, "para": {"align": "center", "hyphenate": false}}
+style.paragraph.create {"name": "Titular", "chars": {"fontFamily": "Bahnschrift", "fontStyle": "Bold Condensed", "size": 47, "leading": {"kind": "points", "value": 44}, "fill": "Negro tinta", "language": "es"}, "para": {"align": "left", "hyphenate": false, "balanceRagged": true}}
+style.paragraph.create {"name": "Titular 2", "chars": {"size": 29, "leading": {"kind": "points", "value": 29}}, "para": {}, "basedOn": "Titular"}
+style.paragraph.create {"name": "Titular 3", "chars": {"size": 17, "leading": {"kind": "points", "value": 18}}, "para": {}, "basedOn": "Titular"}
+style.paragraph.create {"name": "Volanta", "chars": {"fontFamily": "Source Sans 3", "fontStyle": "Bold", "size": 7.5, "leading": {"kind": "points", "value": 10}, "tracking": 80, "capitalization": "allCaps", "fill": "Carmesí", "language": "es"}, "para": {"align": "left", "hyphenate": false}}
+style.paragraph.create {"name": "Bajada", "chars": {"fontFamily": "Source Serif 4", "fontStyle": "Semibold", "size": 11, "leading": {"kind": "points", "value": 14}, "fill": "Negro tinta", "language": "es"}, "para": {"align": "left", "hyphenate": false}}
+style.paragraph.create {"name": "Intertítulo", "chars": {"fontFamily": "Bahnschrift", "fontStyle": "Bold Condensed", "size": 12, "leading": {"kind": "points", "value": 11}, "fill": "Carmesí", "language": "es"}, "para": {"align": "left", "hyphenate": false, "spaceBefore": 11, "keepWithNext": 2, "gridAlign": "allLines"}}
+style.paragraph.create {"name": "Epígrafe", "chars": {"fontFamily": "Source Sans 3", "fontStyle": "Regular", "size": 7.5, "leading": {"kind": "points", "value": 9}, "fill": "Negro tinta", "language": "es"}, "para": {"align": "left", "hyphenate": false}}
+style.paragraph.create {"name": "Epígrafe claro", "chars": {"fill": "Hueso"}, "para": {}, "basedOn": "Epígrafe"}
+style.paragraph.create {"name": "Cita", "chars": {"fontFamily": "Source Serif 4", "fontStyle": "Italic", "size": 15.5, "leading": {"kind": "points", "value": 19}, "fill": "Carmesí", "language": "es"}, "para": {"align": "center", "hyphenate": false, "balanceRagged": true}}
+style.paragraph.create {"name": "Cita firma", "chars": {"fontFamily": "Source Sans 3", "fontStyle": "Semibold", "size": 7, "leading": {"kind": "points", "value": 10}, "tracking": 60, "capitalization": "allCaps", "fill": "Negro tinta", "language": "es"}, "para": {"align": "center", "hyphenate": false, "spaceBefore": 4}}
+style.paragraph.create {"name": "Folio", "chars": {"fontFamily": "Source Sans 3", "fontStyle": "Semibold", "size": 7.5, "leading": {"kind": "points", "value": 10}, "tracking": 70, "capitalization": "allCaps", "fill": "Negro tinta", "language": "es"}, "para": {"align": "left", "hyphenate": false}}
+style.paragraph.create {"name": "Folio derecha", "chars": {}, "para": {"align": "right"}, "basedOn": "Folio"}
+style.paragraph.create {"name": "Folio centro", "chars": {}, "para": {"align": "center"}, "basedOn": "Folio"}
+style.paragraph.create {"name": "Sección", "chars": {"fontFamily": "Bahnschrift", "fontStyle": "Bold Condensed", "size": 11, "leading": {"kind": "points", "value": 12}, "tracking": 60, "capitalization": "allCaps", "fill": "[Paper]", "language": "es"}, "para": {"align": "left", "hyphenate": false}}
+style.paragraph.create {"name": "Sumario título", "chars": {"fontFamily": "Bahnschrift", "fontStyle": "Bold Condensed", "size": 15, "leading": {"kind": "points", "value": 16}, "tracking": 40, "capitalization": "allCaps", "fill": "Carmesí", "language": "es"}, "para": {"align": "left", "hyphenate": false, "spaceAfter": 6}}
+style.paragraph.create {"name": "Sumario", "chars": {"fontFamily": "Source Serif 4", "fontStyle": "Regular", "size": 8.6, "leading": {"kind": "points", "value": 11}, "fill": "Hueso", "language": "es"}, "para": {"align": "left", "hyphenate": false, "spaceAfter": 5, "leftIndent": 13, "firstLineIndent": -13, "ruleBelow": {"on": true, "weight": 0.4, "color": "Oro oxidado", "offset": 4}}}
+style.paragraph.create {"name": "Recuadro título", "chars": {"fontFamily": "Bahnschrift", "fontStyle": "Bold Condensed", "size": 15, "leading": {"kind": "points", "value": 16}, "fill": "Carmesí", "language": "es"}, "para": {"align": "left", "hyphenate": false, "spaceAfter": 5}}
+style.paragraph.create {"name": "Recuadro texto", "chars": {"fontFamily": "Source Sans 3", "fontStyle": "Regular", "size": 8.3, "leading": {"kind": "points", "value": 10.5}, "fill": "Negro tinta", "language": "es"}, "para": {"align": "left", "hyphenate": false, "spaceAfter": 5, "ruleAbove": {"on": true, "weight": 0.4, "color": "Oro oxidado", "offset": 9}}}
+style.paragraph.create {"name": "Tabla cabeza", "chars": {"fontFamily": "Source Sans 3", "fontStyle": "Bold", "size": 7, "leading": {"kind": "points", "value": 9}, "tracking": 40, "capitalization": "allCaps", "fill": "Hueso", "language": "es"}, "para": {"align": "left", "hyphenate": false}}
+style.paragraph.create {"name": "Tabla celda", "chars": {"fontFamily": "Source Sans 3", "fontStyle": "Regular", "size": 8, "leading": {"kind": "points", "value": 10}, "fill": "Negro tinta", "language": "es"}, "para": {"align": "left", "hyphenate": false}}
+style.paragraph.create {"name": "Tabla nota", "chars": {"fontFamily": "Source Serif 4", "fontStyle": "Italic", "size": 7.5, "leading": {"kind": "points", "value": 9.5}, "fill": "Negro tinta", "language": "es"}, "para": {"align": "left", "hyphenate": false, "spaceBefore": 3}}
+style.paragraph.create {"name": "Clasificado", "chars": {"fontFamily": "Source Sans 3", "fontStyle": "Regular", "size": 7.6, "leading": {"kind": "points", "value": 9.2}, "fill": "Negro tinta", "language": "es"}, "para": {"align": "leftJustified", "hyphenate": true, "spaceAfter": 4.6, "grepStyles": [{"style": "Clasificado entrada", "pattern": "^\\p{Lu}[\\p{Lu} ]+"}]}}
+style.paragraph.create {"name": "Clasificado rubro", "chars": {"fontFamily": "Bahnschrift", "fontStyle": "Bold Condensed", "size": 10.5, "leading": {"kind": "points", "value": 13}, "tracking": 60, "capitalization": "allCaps", "fill": "Hueso", "language": "es"}, "para": {"align": "center", "hyphenate": false, "spaceBefore": 2, "spaceAfter": 5, "keepWithNext": 1, "shadingOn": true, "shadingColor": "Carmesí", "shadingTint": 100}}
+style.paragraph.create {"name": "Dato número", "chars": {"fontFamily": "Impact", "fontStyle": "Regular", "size": 50, "leading": {"kind": "points", "value": 46}, "fill": "Carmesí", "language": "es"}, "para": {"align": "left", "hyphenate": false}}
+style.paragraph.create {"name": "Dato texto", "chars": {"fontFamily": "Source Sans 3", "fontStyle": "Regular", "size": 8.3, "leading": {"kind": "points", "value": 10.5}, "fill": "Hueso", "language": "es"}, "para": {"align": "left", "hyphenate": false}}
+style.paragraph.create {"name": "Aviso rótulo", "chars": {"fontFamily": "Source Sans 3", "fontStyle": "Semibold", "size": 8, "leading": {"kind": "points", "value": 10}, "tracking": 300, "capitalization": "allCaps", "fill": "Oro oxidado", "language": "es"}, "para": {"align": "left", "hyphenate": false}}
+style.paragraph.create {"name": "Aviso hora chica", "chars": {"fontFamily": "Impact", "fontStyle": "Regular", "size": 54, "leading": {"kind": "points", "value": 54}, "fill": "Hueso", "language": "es"}, "para": {"align": "left", "hyphenate": false}}
+style.paragraph.create {"name": "Aviso hora", "chars": {"fontFamily": "Impact", "fontStyle": "Regular", "size": 150, "leading": {"kind": "points", "value": 132}, "tracking": -10, "fill": "Carmesí", "language": "es"}, "para": {"align": "left", "hyphenate": false}}
+style.paragraph.create {"name": "Aviso lema", "chars": {"fontFamily": "Bahnschrift", "fontStyle": "Bold Condensed", "size": 39, "leading": {"kind": "points", "value": 38}, "fill": "Hueso", "language": "es"}, "para": {"align": "left", "hyphenate": false}}
+style.paragraph.create {"name": "Aviso texto", "chars": {"fontFamily": "Source Serif 4", "fontStyle": "Regular", "size": 11.5, "leading": {"kind": "points", "value": 16}, "fill": "Hueso", "language": "es"}, "para": {"align": "left", "hyphenate": false, "spaceAfter": 8}}
+style.paragraph.create {"name": "Aviso marca", "chars": {"fontFamily": "Bahnschrift", "fontStyle": "Bold Condensed", "size": 50, "leading": {"kind": "points", "value": 50}, "tracking": 20, "fill": "Oro oxidado", "language": "es"}, "para": {"align": "center", "hyphenate": false}}
+style.paragraph.create {"name": "Aviso pie", "chars": {"fontFamily": "Source Sans 3", "fontStyle": "Regular", "size": 9, "leading": {"kind": "points", "value": 12}, "tracking": 40, "fill": "Hueso", "language": "es"}, "para": {"align": "center", "hyphenate": false}}
+style.paragraph.create {"name": "Aviso cierre", "chars": {"fontFamily": "Source Sans 3", "fontStyle": "Bold", "size": 10, "leading": {"kind": "points", "value": 12}, "tracking": 260, "capitalization": "allCaps", "fill": "Carmesí", "language": "es"}, "para": {"align": "center", "hyphenate": false}}
+style.paragraph.create {"name": "Aviso estrella", "chars": {"fontFamily": "Bahnschrift", "fontStyle": "Bold Condensed", "size": 13, "leading": {"kind": "points", "value": 13}, "fill": "[Paper]", "language": "es"}, "para": {"align": "center", "hyphenate": false}}
+style.cell.create {"name": "Celda cabeza", "fill": "Negro tinta", "insets": [3, 4, 3, 4], "paragraphStyle": "Tabla cabeza", "stroke": {"weight": 0}}
+style.cell.create {"name": "Celda", "insets": [1.7, 4, 1.7, 4], "paragraphStyle": "Tabla celda", "stroke": {"weight": 0}}
+style.table.create {"name": "Tabla Hoja", "header": "Celda cabeza", "body": "Celda", "border": {"weight": 0.8, "color": "Negro tinta"}, "altRows": {"first": 1, "firstColor": "[None]", "next": 1, "nextColor": "Hueso"}, "spaceBefore": 3, "spaceAfter": 2}
+frame.create {"spread": {"kind": "parent", "index": 0}, "rect": [0, 0, 595.2755905511812, 841.8897637795277], "content": "unassigned"}
+object.stroke {"swatch": "[None]", "ids": ["$55.id"]}
+object.fill {"swatch": "Hueso", "ids": ["$55.id"], "tint": 0.3}
+frame.create {"spread": {"kind": "parent", "index": 0}, "rect": [34.0, 27, 300, 39], "content": "text", "text": "La Hoja del Once"}
+text.select {"story": "$58.story", "anchor": 0, "focus": 16}
+style.paragraph.apply {"name": "Folio", "clearOverrides": true}
+frame.create {"spread": {"kind": "parent", "index": 0}, "rect": [300, 27, 561.2755905511812, 39], "content": "text", "text": "Sector 11 · Año 7 d.F. · N.º 311 · Página "}
+text.select {"story": "$61.story", "anchor": 0, "focus": 51}
+style.paragraph.apply {"name": "Folio derecha", "clearOverrides": true}
+text.select {"story": "$61.story", "anchor": 48, "focus": 51}
+style.character.apply {"name": "Número de página"}
+line.create {"spread": {"kind": "parent", "index": 0}, "a": [34.0, 42], "b": [561.2755905511812, 42]}
+object.stroke {"swatch": "Negro tinta", "weight": 2.2, "ids": ["$66.id"]}
+line.create {"spread": {"kind": "parent", "index": 0}, "a": [34.0, 45.4], "b": [561.2755905511812, 45.4]}
+object.stroke {"swatch": "Negro tinta", "weight": 0.4, "ids": ["$68.id"]}
+line.create {"spread": {"kind": "parent", "index": 0}, "a": [34.0, 801], "b": [561.2755905511812, 801]}
+object.stroke {"swatch": "Negro tinta", "weight": 0.4, "ids": ["$70.id"]}
+frame.create {"spread": {"kind": "parent", "index": 0}, "rect": [34.0, 805, 561.2755905511812, 817], "content": "text", "text": "Puerta cerrada, a salvo  ·    ·  Se imprime de día y se reparte antes de las 2:33"}
+text.select {"story": "$72.story", "anchor": 0, "focus": 87}
+style.paragraph.apply {"name": "Folio centro", "clearOverrides": true}
+text.select {"story": "$72.story", "anchor": 29, "focus": 32}
+style.character.apply {"name": "Número de página"}
+layout.pages.applyParent {"pages": [0, 3], "parent": null}
+frame.create {"spread": 0, "rect": [0, 0, 595.2755905511812, 841.8897637795277], "content": "unassigned"}
+object.stroke {"swatch": "[None]", "ids": ["$78.id"]}
+object.fill {"swatch": "Hueso", "ids": ["$78.id"], "tint": 0.3}
+frame.create {"spread": 0, "rect": [34.0, 21, 330, 33], "content": "text", "text": "El pasquín del Sector 11 · Sale cuando puede"}
+text.select {"story": "$81.story", "anchor": 0, "focus": 46}
+style.paragraph.apply {"name": "Folio", "clearOverrides": true}
+frame.create {"spread": 0, "rect": [330, 21, 561.2755905511812, 33], "content": "text", "text": "Nadie nos banca · Nadie nos calla"}
+text.select {"story": "$84.story", "anchor": 0, "focus": 34}
+style.paragraph.apply {"name": "Folio derecha", "clearOverrides": true}
+frame.create {"spread": 0, "rect": [34.0, 36, 561.2755905511812, 108], "content": "unassigned"}
+object.stroke {"swatch": "[None]", "ids": ["$87.id"]}
+object.fill {"swatch": "Carmesí", "ids": ["$87.id"]}
+frame.create {"spread": 0, "rect": [34.0, 36, 561.2755905511812, 108], "content": "text", "text": "La Hoja del Once"}
+object.textFrameOptions {"ids": ["$90.id"], "verticalJustification": "center"}
+text.select {"story": "$90.story", "anchor": 0, "focus": 16}
+style.paragraph.apply {"name": "Cabecera", "clearOverrides": true}
+line.create {"spread": 0, "a": [34.0, 111.5], "b": [561.2755905511812, 111.5]}
+object.stroke {"swatch": "Negro tinta", "weight": 0.4, "ids": ["$94.id"]}
+frame.create {"spread": 0, "rect": [34.0, 114, 300, 126], "content": "text", "text": "Edición de la madrugada · Año 7 d.F. · N.º 311"}
+text.select {"story": "$96.story", "anchor": 0, "focus": 51}
+style.paragraph.apply {"name": "Folio", "clearOverrides": true}
+frame.create {"spread": 0, "rect": [300, 114, 561.2755905511812, 126], "content": "text", "text": "Precio: 80 ahn · Fiado: 100 · Leída de ojito: gratis"}
+text.select {"story": "$99.story", "anchor": 0, "focus": 55}
+style.paragraph.apply {"name": "Folio derecha", "clearOverrides": true}
+text.select {"story": "$99.story", "anchor": 8, "focus": 14}
+style.character.apply {"name": "Rojo"}
+line.create {"spread": 0, "a": [34.0, 128.5], "b": [561.2755905511812, 128.5]}
+object.stroke {"swatch": "Negro tinta", "weight": 2.2, "ids": ["$104.id"]}
+frame.create {"spread": 0, "rect": [34.0, 136, 561.2755905511812, 148], "content": "text", "text": "Contrato fallido en la calle Tuerca"}
+text.select {"story": "$106.story", "anchor": 0, "focus": 35}
+style.paragraph.apply {"name": "Volanta", "clearOverrides": true}
+frame.create {"spread": 0, "rect": [34.0, 149, 561.2755905511812, 240], "content": "text", "text": "Entraron con contrato y salieron sin un zapato"}
+text.select {"story": "$109.story", "anchor": 0, "focus": 46}
+style.paragraph.apply {"name": "Titular", "clearOverrides": true}
+frame.create {"spread": 0, "rect": [34.0, 246, 426.45669291338584, 397], "content": "graphic"}
+object.stroke {"swatch": "[None]", "ids": ["$112.id"]}
+file.place {"path": "C:\\Users\\Pc\\craft\\in\\hp_choque-5.png", "frame": "$112.id"}
+object.fit {"mode": "fillProportionally", "ids": ["$112.id"]}
+frame.create {"spread": 0, "rect": [34.0, 400, 426.45669291338584, 420], "content": "text", "text": "Reconstrucción. El momento en que se terminó el diálogo, según el dibujante de la casa. A esa hora La Hoja no tenía fotógrafo; a esa hora nadie tiene nada."}
+text.select {"story": "$116.story", "anchor": 0, "focus": 161}
+style.paragraph.apply {"name": "Epígrafe", "clearOverrides": true}
+text.select {"story": "$116.story", "anchor": 0, "focus": 16}
+style.character.apply {"name": "Negrita"}
+frame.create {"spread": 0, "rect": [438.45669291338584, 246, 561.2755905511812, 420], "content": "text", "text": "Tres fixers de grado 8 fueron a recuperar cuatro cajas de repuestos y volvieron con una queja, dos versiones y media, y un pie descalzo. El cliente reclama el adelanto. La oficina, que alguien explique de quién eran las cajas."}
+text.select {"story": "$121.story", "anchor": 0, "focus": 227}
+style.paragraph.apply {"name": "Bajada", "clearOverrides": true}
+frame.create {"spread": 0, "rect": [34.0, 430, 426.45669291338584, 606], "content": "text", "text": "El martes, un rato antes de que el Once trabe la puerta, tres fixers de grado 8 de la oficina Farol Tuerto entraron a un depósito de la calle Tuerca con un contrato firmado, sellado y con adelanto. A las dos y cuarto salieron por la ventana del fondo: sin contrato, sin adelanto y, en el caso del más alto, sin el zapato izquierdo.\nEl encargo parecía de los fáciles. Un comerciante de repuestos —que pidió que no lo nombremos y por eso lo vamos a llamar «el de la esquina de Remache»— quería recuperar cuatro cajas que, según él, le habían llevado «por error». Pagaba 60.000 ahn, la mitad por adelantado, y prometía que adentro no había nadie.\nAdentro había once personas, una mesa de truco y un cartel que decía «Propiedad de los primos Garfio».\nDos versiones y media\nA partir de ahí los relatos se separan. La oficina sostiene que sus muchachos pidieron permiso, mostraron el papel y fueron invitados a retirarse «con cierto apuro». Los Garfio dicen que nadie pidió nada, que uno de los fixers quiso llevarse una caja bajo el brazo y que el zapato quedó «en garantía».\nLa media versión es la de doña Ilda, que atiende el puesto de enfrente y vio todo desde atrás de la persiana: «Entraron tres, salieron tres. Lo demás es literatura. Eso sí: corrían lindo».\nLo que nadie discute es el reloj. Eran las dos y veinte y en la calle Tuerca ya no quedaba ni el gato. Los tres llegaron a la pensión de la vuelta a las 2:31, golpearon como se golpea a esa hora, y el sereno les abrió, les cobró la noche completa y trabó.\n¿De quién eran las cajas?\nAhí está el nudo. El comerciante jura que eran suyas y muestra una factura escrita a mano, con fecha de la semana que viene. Los Garfio muestran las cajas, que es un argumento más pesado. En los papeles nadie figura como dueño de nada, cosa que en el Once no sorprende a nadie.\nBlack Knives, que acá es lo más parecido a una ventanilla, no hizo comentarios. Nunca los hace. Un allegado se limitó a observar que «cuatro cajas no son un problema; un problema son cinco».\nLa oficina Farol Tuerto, mientras tanto, hizo lo que se hace en estos casos: devolvió el adelanto «menos gastos de calzado» y presentó una queja por contrato mal informado. Si prospera, el cliente no va a poder contratar fixers en el sector por tres meses. Si no prospera, tampoco: ya le avisaron que no lo atienden más.\nEl zapato\nSigue en el depósito, arriba de la mesa de truco, con un cartelito: «Se devuelve contra disculpa». El dueño, grado 8 y cuarenta y cuatro de horma, todavía no pasó a buscarlo.\nEsta Hoja le recuerda al lector que un contrato dice qué hay que hacer, pero nunca quién más está en la pieza. Pregunte antes. Y átese bien los cordones."}
+object.textFrameOptions {"ids": ["$124.id"], "columns": 3, "gutter": 12.0}
+text.select {"story": "$124.story", "anchor": 0, "focus": 333}
+style.paragraph.apply {"name": "Cuerpo inicial", "clearOverrides": true}
+text.select {"story": "$124.story", "anchor": 334, "focus": 769}
+style.paragraph.apply {"name": "Cuerpo", "clearOverrides": true}
+text.select {"story": "$124.story", "anchor": 770, "focus": 791}
+style.paragraph.apply {"name": "Intertítulo", "clearOverrides": true}
+text.select {"story": "$124.story", "anchor": 792, "focus": 1101}
+style.paragraph.apply {"name": "Cuerpo sin sangría", "clearOverrides": true}
+text.select {"story": "$124.story", "anchor": 1102, "focus": 1558}
+style.paragraph.apply {"name": "Cuerpo", "clearOverrides": true}
+text.select {"story": "$124.story", "anchor": 1559, "focus": 1586}
+style.paragraph.apply {"name": "Intertítulo", "clearOverrides": true}
+text.select {"story": "$124.story", "anchor": 1587, "focus": 1868}
+style.paragraph.apply {"name": "Cuerpo sin sangría", "clearOverrides": true}
+text.select {"story": "$124.story", "anchor": 1869, "focus": 2390}
+style.paragraph.apply {"name": "Cuerpo", "clearOverrides": true}
+text.select {"story": "$124.story", "anchor": 2391, "focus": 2400}
+style.paragraph.apply {"name": "Intertítulo", "clearOverrides": true}
+text.select {"story": "$124.story", "anchor": 2401, "focus": 2581}
+style.paragraph.apply {"name": "Cuerpo sin sangría", "clearOverrides": true}
+text.select {"story": "$124.story", "anchor": 2582, "focus": 2740}
+style.paragraph.apply {"name": "Cuerpo", "clearOverrides": true}
+frame.create {"spread": 0, "rect": [168.8188976377953, 607, 426.45669291338584, 619], "content": "text", "text": "Sigue en la página 2 »"}
+text.select {"story": "$148.story", "anchor": 0, "focus": 24}
+style.paragraph.apply {"name": "Folio derecha", "clearOverrides": true}
+text.select {"story": "$148.story", "anchor": 22, "focus": 24}
+style.character.apply {"name": "Rojo"}
+frame.create {"spread": 0, "rect": [438.45669291338584, 430, 561.2755905511812, 619], "content": "text", "text": "En esta Hoja\n2\tPortación: el permiso se iría a 345.000 ahn\n2\tCuánto cobra un fixer, grado por grado\n3\tRadio Pasillo: lo que se dice y nadie firma\n3\tMesa de cambio: cuánto pan compra su ahn\n3\tHoróscopo del fixer y clasificados"}
+object.textFrameOptions {"ids": ["$153.id"], "inset": [9, 9, 6, 9]}
+object.fill {"swatch": "Negro tinta", "ids": ["$153.id"]}
+text.select {"story": "$153.story", "anchor": 0, "focus": 12}
+style.paragraph.apply {"name": "Sumario título", "clearOverrides": true}
+text.select {"story": "$153.story", "anchor": 13, "focus": 230}
+style.paragraph.apply {"name": "Sumario", "clearOverrides": true}
+text.select {"story": "$153.story", "anchor": 13, "focus": 14}
+style.character.apply {"name": "Rojo"}
+text.select {"story": "$153.story", "anchor": 61, "focus": 62}
+style.character.apply {"name": "Rojo"}
+text.select {"story": "$153.story", "anchor": 103, "focus": 104}
+style.character.apply {"name": "Rojo"}
+text.select {"story": "$153.story", "anchor": 149, "focus": 150}
+style.character.apply {"name": "Rojo"}
+text.select {"story": "$153.story", "anchor": 193, "focus": 194}
+style.character.apply {"name": "Rojo"}
+line.create {"spread": 0, "a": [34.0, 627], "b": [561.2755905511812, 627]}
+object.stroke {"swatch": "Negro tinta", "weight": 2.2, "ids": ["$170.id"]}
+frame.create {"spread": 0, "rect": [34.0, 636, 291.6377952755906, 794], "content": "graphic"}
+object.stroke {"swatch": "[None]", "ids": ["$172.id"]}
+file.place {"path": "C:\\Users\\Pc\\craft\\docs\\manual\\img\\p_s11.jpg", "frame": "$172.id"}
+object.fit {"mode": "fillProportionally", "ids": ["$172.id"]}
+frame.create {"spread": 0, "rect": [34.0, 780, 291.6377952755906, 794], "content": "text", "text": "Calle Tuerca, a la hora en que todavía se puede andar."}
+object.textFrameOptions {"ids": ["$176.id"], "inset": [0, 6, 0, 6], "verticalJustification": "center"}
+object.fill {"swatch": "Negro tinta", "ids": ["$176.id"]}
+text.select {"story": "$176.story", "anchor": 0, "focus": 55}
+style.paragraph.apply {"name": "Epígrafe claro", "clearOverrides": true}
+frame.create {"spread": 0, "rect": [303.6377952755906, 636, 561.2755905511812, 712], "content": "text", "text": "Armas de fuego\nPortar va a salir todavía más caro"}
+text.select {"story": "$181.story", "anchor": 0, "focus": 14}
+style.paragraph.apply {"name": "Volanta", "clearOverrides": true}
+text.select {"story": "$181.story", "anchor": 15, "focus": 51}
+style.paragraph.apply {"name": "Titular 2", "clearOverrides": true}
+frame.create {"spread": 0, "rect": [303.6377952755906, 716, 561.2755905511812, 794], "content": "text", "text": "El permiso anual para portar armas de fuego pasaría de 300.000 a 345.000 ahn, según un borrador que circula por las ventanillas de Black Judge. Nadie lo firmó y nadie lo desmintió, que en este sector es casi una confirmación. Los gestores ya cobran a precio nuevo; los afiladores, mientras tanto, sonríen. Página 2"}
+object.textFrameOptions {"ids": ["$186.id"], "columns": 2, "gutter": 12.0}
+text.select {"story": "$186.story", "anchor": 0, "focus": 321}
+style.paragraph.apply {"name": "Cuerpo sin sangría", "clearOverrides": true}
+text.select {"story": "$186.story", "anchor": 312, "focus": 321}
+style.character.apply {"name": "Rojo"}
+line.create {"spread": 0, "a": [34.0, 801], "b": [561.2755905511812, 801]}
+object.stroke {"swatch": "Negro tinta", "weight": 0.4, "ids": ["$192.id"]}
+frame.create {"spread": 0, "rect": [34.0, 805, 561.2755905511812, 817], "content": "text", "text": "Puerta cerrada, a salvo  ·  De 2:33 a 3:53 esta Hoja no se reparte ni se lee en la vereda"}
+text.select {"story": "$194.story", "anchor": 0, "focus": 90}
+style.paragraph.apply {"name": "Folio centro", "clearOverrides": true}
+frame.create {"spread": 1, "rect": [34.0, 54, 126.0, 69], "content": "unassigned"}
+object.stroke {"swatch": "[None]", "ids": ["$197.id"]}
+object.fill {"swatch": "Carmesí", "ids": ["$197.id"]}
+frame.create {"spread": 1, "rect": [34.0, 54, 126.0, 69], "content": "text", "text": "Contratos"}
+object.textFrameOptions {"ids": ["$200.id"], "inset": [0, 6, 0, 4], "verticalJustification": "center"}
+text.select {"story": "$200.story", "anchor": 0, "focus": 9}
+style.paragraph.apply {"name": "Sección", "clearOverrides": true}
+line.create {"spread": 1, "a": [126.0, 68.5], "b": [561.2755905511812, 68.5]}
+object.stroke {"swatch": "Negro tinta", "weight": 1.0, "ids": ["$204.id"]}
+frame.create {"spread": 1, "rect": [34.0, 75, 561.2755905511812, 96], "content": "text", "text": "Entraron con contrato y salieron sin un zapato · viene de tapa"}
+text.select {"story": "$206.story", "anchor": 0, "focus": 63}
+style.paragraph.apply {"name": "Titular 3", "clearOverrides": true}
+text.select {"story": "$206.story", "anchor": 47, "focus": 63}
+style.character.apply {"name": "Oro"}
+frame.create {"spread": 1, "rect": [34.0, 99, 561.2755905511812, 300], "content": "text"}
+object.textFrameOptions {"ids": ["$211.id"], "columns": 4, "gutter": 12.0, "balanceColumns": true}
+text.thread {"from": "$124.id", "to": "$211.id"}
+frame.create {"spread": 1, "rect": [168.8188976377953, 143, 426.45669291338584, 213], "content": "text", "text": "«Entraron tres, salieron tres. Lo demás es literatura»\nDoña Ilda, puestera de la calle Tuerca"}
+object.textFrameOptions {"ids": ["$214.id"], "inset": [7, 6, 5, 6], "verticalJustification": "center"}
+text.select {"story": "$214.story", "anchor": 0, "focus": 57}
+style.paragraph.apply {"name": "Cita", "clearOverrides": true}
+text.select {"story": "$214.story", "anchor": 58, "focus": 97}
+style.paragraph.apply {"name": "Cita firma", "clearOverrides": true}
+object.textWrap {"mode": "boundingBox", "offset": [5, 0, 4, 0], "ids": ["$214.id"]}
+line.create {"spread": 1, "a": [168.8188976377953, 144], "b": [426.45669291338584, 144]}
+object.stroke {"swatch": "Oro oxidado", "weight": 1.2, "ids": ["$221.id"]}
+line.create {"spread": 1, "a": [168.8188976377953, 212], "b": [426.45669291338584, 212]}
+object.stroke {"swatch": "Oro oxidado", "weight": 1.2, "ids": ["$223.id"]}
+frame.create {"spread": 1, "rect": [34.0, 312, 126.0, 327], "content": "unassigned"}
+object.stroke {"swatch": "[None]", "ids": ["$225.id"]}
+object.fill {"swatch": "Carmesí", "ids": ["$225.id"]}
+frame.create {"spread": 1, "rect": [34.0, 312, 126.0, 327], "content": "text", "text": "La ciudad"}
+object.textFrameOptions {"ids": ["$228.id"], "inset": [0, 6, 0, 4], "verticalJustification": "center"}
+text.select {"story": "$228.story", "anchor": 0, "focus": 9}
+style.paragraph.apply {"name": "Sección", "clearOverrides": true}
+line.create {"spread": 1, "a": [126.0, 326.5], "b": [561.2755905511812, 326.5]}
+object.stroke {"swatch": "Negro tinta", "weight": 1.0, "ids": ["$232.id"]}
+frame.create {"spread": 1, "rect": [34.0, 334, 426.45669291338584, 408], "content": "text", "text": "Armas de fuego · La cuenta que nadie quiere hacer\nEl permiso de portación se iría de 300.000 a 345.000 ahn"}
+text.select {"story": "$234.story", "anchor": 0, "focus": 50}
+style.paragraph.apply {"name": "Volanta", "clearOverrides": true}
+text.select {"story": "$234.story", "anchor": 51, "focus": 109}
+style.paragraph.apply {"name": "Titular 2", "clearOverrides": true}
+frame.create {"spread": 1, "rect": [34.0, 411, 426.45669291338584, 442], "content": "text", "text": "La suba todavía es un rumor de pasillo. En el Once, los rumores de pasillo suelen llegar con recibo."}
+text.select {"story": "$239.story", "anchor": 0, "focus": 101}
+style.paragraph.apply {"name": "Bajada", "clearOverrides": true}
+frame.create {"spread": 1, "rect": [34.0, 448, 426.45669291338584, 644], "content": "text", "text": "En las ventanillas de Black Judge circula desde la semana pasada un borrador que lleva el permiso anual de portación de 300.000 a 345.000 ahn. Nadie lo firmó, nadie lo desmintió y dos gestores del Once ya cobran «a precio nuevo, por las dudas».\nLa licencia de fixer no alcanza para andar calzado: hace falta el permiso aparte, y solo lo consiguen los de grado 6 para arriba, la seguridad de las corporaciones y quien tenga un contrato que lo justifique. A eso hay que sumarle la bala, que sale 5.000 ahn con impuesto. Cada una.\n«Con lo que sale un cargador me compro un cuchillo bueno, lo afilo todo el año y me sobra para el asado», calculó un fixer de grado 7 que no porta y aun así está indignado.\nQuién gana y quién pierde\nGanan los de siempre: los afiladores, los talleres de armas blancas y los gestores. En la calle Remache ya hay un cartel que ofrece «trámite completo, con foto y cara de inocente».\nPierden las oficinas chicas que mantenían un solo permiso «para mostrar». Tres nos dijeron que lo van a dejar vencer. Una cuarta preguntó si se podía compartir entre dos. No se puede.\nLa Hoja consultó en la ventanilla. Nos dieron número y nos dijeron que volviéramos el jueves. No aclararon cuál."}
+object.textFrameOptions {"ids": ["$242.id"], "columns": 3, "gutter": 12.0}
+text.select {"story": "$242.story", "anchor": 0, "focus": 249}
+style.paragraph.apply {"name": "Cuerpo inicial", "clearOverrides": true}
+text.select {"story": "$242.story", "anchor": 250, "focus": 711}
+style.paragraph.apply {"name": "Cuerpo", "clearOverrides": true}
+text.select {"story": "$242.story", "anchor": 712, "focus": 739}
+style.paragraph.apply {"name": "Intertítulo", "clearOverrides": true}
+text.select {"story": "$242.story", "anchor": 740, "focus": 923}
+style.paragraph.apply {"name": "Cuerpo sin sangría", "clearOverrides": true}
+text.select {"story": "$242.story", "anchor": 924, "focus": 1229}
+style.paragraph.apply {"name": "Cuerpo", "clearOverrides": true}
+frame.create {"spread": 1, "rect": [112.81889763779529, 488, 208.8188976377953, 578], "content": "graphic"}
+object.stroke {"swatch": "[None]", "ids": ["$254.id"]}
+file.place {"path": "C:\\Users\\Pc\\craft\\docs\\manual\\img\\a_bala.png", "frame": "$254.id"}
+object.fit {"mode": "fitProportionally", "ids": ["$254.id"]}
+object.textWrap {"mode": "contour", "contour": "alphaChannel", "offset": 5, "ids": ["$254.id"]}
+frame.create {"spread": 1, "rect": [438.45669291338584, 334, 561.2755905511812, 644], "content": "text", "text": "Lo que dice la Séptima Norma\nLicencia. Fabricar, vender o portar armas de fuego, solo con licencia de La Cabeza.\nPermiso. Portar exige además el permiso de Black Judge: grado 6 o más, seguridad corporativa o contrato.\nRuido. Todo disparo se oye. No existen los silenciadores: quien le ofrezca uno le está vendiendo un caño.\nParedes. Nada atraviesa acero ni muros. Una pared sigue siendo una pared.\nBalas. 5.000 ahn cada una, impuesto incluido.\nTalleres. El que fabrica por afuera de los Lineamientos deja de figurar, con taller y todo. No es una forma de decir."}
+object.textFrameOptions {"ids": ["$259.id"], "inset": [9, 8, 6, 8]}
+object.fill {"swatch": "Hueso", "ids": ["$259.id"]}
+text.select {"story": "$259.story", "anchor": 0, "focus": 29}
+style.paragraph.apply {"name": "Recuadro título", "clearOverrides": true}
+text.select {"story": "$259.story", "anchor": 30, "focus": 566}
+style.paragraph.apply {"name": "Recuadro texto", "clearOverrides": true}
+text.select {"story": "$259.story", "anchor": 30, "focus": 39}
+style.character.apply {"name": "Negrita"}
+text.select {"story": "$259.story", "anchor": 114, "focus": 122}
+style.character.apply {"name": "Negrita"}
+text.select {"story": "$259.story", "anchor": 221, "focus": 227}
+style.character.apply {"name": "Negrita"}
+text.select {"story": "$259.story", "anchor": 329, "focus": 337}
+style.character.apply {"name": "Negrita"}
+text.select {"story": "$259.story", "anchor": 403, "focus": 409}
+style.character.apply {"name": "Negrita"}
+text.select {"story": "$259.story", "anchor": 449, "focus": 458}
+style.character.apply {"name": "Negrita"}
+line.create {"spread": 1, "a": [438.45669291338584, 334], "b": [561.2755905511812, 334]}
+object.stroke {"swatch": "Carmesí", "weight": 2.2, "ids": ["$278.id"]}
+line.create {"spread": 1, "a": [34.0, 651], "b": [561.2755905511812, 651]}
+object.stroke {"swatch": "Negro tinta", "weight": 0.4, "ids": ["$280.id"]}
+frame.create {"spread": 1, "rect": [34.0, 657, 426.45669291338584, 799], "content": "text", "text": "Tarifas de referencia: cuánto pide un fixer en el Once\n\nValores en ahn, antes del regateo. Relevado en tres bares y una peluquería."}
+text.select {"story": "$282.story", "anchor": 0, "focus": 55}
+style.paragraph.apply {"name": "Recuadro título", "clearOverrides": true}
+text.select {"story": "$282.story", "anchor": 56, "focus": 56}
+style.paragraph.apply {"name": "Tabla celda", "clearOverrides": true}
+text.select {"story": "$282.story", "anchor": 57, "focus": 133}
+style.paragraph.apply {"name": "Tabla nota", "clearOverrides": true}
+text.select {"story": "$282.story", "anchor": 56, "focus": 56}
+table.insert {"rows": 7, "cols": 5, "headerRows": 1, "tableStyle": "Tabla Hoja", "width": 392.45669291338584}
+table.setColumnWidth {"width": 44, "col": 0, "story": "$282.story", "table": "$290.table"}
+table.setColumnWidth {"width": 62, "col": 1, "story": "$282.story", "table": "$290.table"}
+table.setColumnWidth {"width": 88, "col": 2, "story": "$282.story", "table": "$290.table"}
+table.setColumnWidth {"width": 58, "col": 3, "story": "$282.story", "table": "$290.table"}
+table.setColumnWidth {"width": 140.45669291338584, "col": 4, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "Grado", "row": 0, "col": 0, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "Jornada", "row": 0, "col": 1, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "Escolta nocturna", "row": 0, "col": 2, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "Recupero", "row": 0, "col": 3, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "Dónde se lo consigue", "row": 0, "col": 4, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "9", "row": 1, "col": 0, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "4.000", "row": 1, "col": 1, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "no sale de noche", "row": 1, "col": 2, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "10 %", "row": 1, "col": 3, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "En la vereda", "row": 1, "col": 4, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "8", "row": 2, "col": 0, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "7.000", "row": 2, "col": 1, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "15.000", "row": 2, "col": 2, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "12 %", "row": 2, "col": 3, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "Oficina con cartel pintado", "row": 2, "col": 4, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "7", "row": 3, "col": 0, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "12.000", "row": 3, "col": 1, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "26.000", "row": 3, "col": 2, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "15 %", "row": 3, "col": 3, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "Oficina con puerta", "row": 3, "col": 4, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "6", "row": 4, "col": 0, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "22.000", "row": 4, "col": 1, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "48.000", "row": 4, "col": 2, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "18 %", "row": 4, "col": 3, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "Con turno", "row": 4, "col": 4, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "5", "row": 5, "col": 0, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "40.000", "row": 5, "col": 1, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "90.000", "row": 5, "col": 2, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "20 %", "row": 5, "col": 3, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "Con recomendación", "row": 5, "col": 4, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "4 a 1", "row": 6, "col": 0, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "a convenir", "row": 6, "col": 1, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "a convenir", "row": 6, "col": 2, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "a convenir", "row": 6, "col": 3, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "No en este sector", "row": 6, "col": 4, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "Color", "row": 7, "col": 0, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "no se pregunta", "row": 7, "col": 1, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "no se pregunta", "row": 7, "col": 2, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "—", "row": 7, "col": 3, "story": "$282.story", "table": "$290.table"}
+table.setCell {"text": "Lo encuentran ellos a usted", "row": 7, "col": 4, "story": "$282.story", "table": "$290.table"}
+frame.create {"spread": 1, "rect": [438.45669291338584, 661, 561.2755905511812, 794], "content": "text", "text": "El dato\n2:33\nA esa hora se traba. Hasta las 3:53 nadie sale a los Callejones. Si un contrato lo deja en la vereda a las dos y media, estaba mal hecho."}
+object.textFrameOptions {"ids": ["$336.id"], "inset": [8, 9, 6, 9]}
+object.fill {"swatch": "Negro tinta", "ids": ["$336.id"]}
+text.select {"story": "$336.story", "anchor": 0, "focus": 7}
+style.paragraph.apply {"name": "Sumario título", "clearOverrides": true}
+text.select {"story": "$336.story", "anchor": 8, "focus": 12}
+style.paragraph.apply {"name": "Dato número", "clearOverrides": true}
+text.select {"story": "$336.story", "anchor": 13, "focus": 150}
+style.paragraph.apply {"name": "Dato texto", "clearOverrides": true}
+frame.create {"spread": 2, "rect": [34.0, 54, 126.0, 69], "content": "unassigned"}
+object.stroke {"swatch": "[None]", "ids": ["$345.id"]}
+object.fill {"swatch": "Carmesí", "ids": ["$345.id"]}
+frame.create {"spread": 2, "rect": [34.0, 54, 126.0, 69], "content": "text", "text": "La calle"}
+object.textFrameOptions {"ids": ["$348.id"], "inset": [0, 6, 0, 4], "verticalJustification": "center"}
+text.select {"story": "$348.story", "anchor": 0, "focus": 8}
+style.paragraph.apply {"name": "Sección", "clearOverrides": true}
+line.create {"spread": 2, "a": [126.0, 68.5], "b": [561.2755905511812, 68.5]}
+object.stroke {"swatch": "Negro tinta", "weight": 1.0, "ids": ["$352.id"]}
+frame.create {"spread": 2, "rect": [34.0, 77, 291.6377952755906, 232], "content": "graphic"}
+object.stroke {"swatch": "[None]", "ids": ["$354.id"]}
+file.place {"path": "C:\\Users\\Pc\\craft\\docs\\manual\\img\\p_s08.jpg", "frame": "$354.id"}
+object.fit {"mode": "fillProportionally", "ids": ["$354.id"]}
+frame.create {"spread": 2, "rect": [34.0, 235, 291.6377952755906, 256], "content": "text", "text": "Enfrente. El Sector 8 de noche, visto desde donde se lo mira con ganas. Allá la suerte se juega; acá, a lo sumo, se fía."}
+text.select {"story": "$358.story", "anchor": 0, "focus": 123}
+style.paragraph.apply {"name": "Epígrafe", "clearOverrides": true}
+text.select {"story": "$358.story", "anchor": 0, "focus": 9}
+style.character.apply {"name": "Negrita"}
+frame.create {"spread": 2, "rect": [34.0, 262, 291.6377952755906, 306], "content": "text", "text": "Se dice, se comenta\nRadio Pasillo"}
+text.select {"story": "$363.story", "anchor": 0, "focus": 19}
+style.paragraph.apply {"name": "Volanta", "clearOverrides": true}
+text.select {"story": "$363.story", "anchor": 20, "focus": 33}
+style.paragraph.apply {"name": "Titular 2", "clearOverrides": true}
+frame.create {"spread": 2, "rect": [34.0, 310, 291.6377952755906, 547], "content": "text", "text": "Mesa caliente. Dicen que una casa de Azarex anda buscando crupieres del Once «por la mano rápida». Los que fueron a preguntar volvieron con trabajo y sin reloj.\nEl pasaje. Que el boleto al Sector 8 vuelve a subir. Que no sube. Que sube solamente para los que preguntan.\nPersiana nueva. El bar de Remache y Tuerca estrenó persiana de tres trabas. El dueño jura que es por el frío.\nSe ofrece. Un fixer de grado 9 anda promocionando «experiencia en recupero de calzado». No dio más detalles.\nCambio de mano. La esquina de los relojes ya no es de quien era. El nuevo saluda igual, cobra igual y tampoco da recibo.\nDesmentida. Esta Hoja no publicó que el almacenero de la calle Buje estira la harina con yeso. Publicó que «rinde mucho».\nTarifa. En la pensión de la vuelta ahora cobran aparte el golpe en la puerta pasadas las dos. Precio único: lo que tenga encima."}
+object.textFrameOptions {"ids": ["$368.id"], "columns": 2, "gutter": 12.0}
+text.select {"story": "$368.story", "anchor": 0, "focus": 875}
+style.paragraph.apply {"name": "Cuerpo suelto", "clearOverrides": true}
+text.select {"story": "$368.story", "anchor": 0, "focus": 14}
+style.character.apply {"name": "Rojo"}
+text.select {"story": "$368.story", "anchor": 164, "focus": 174}
+style.character.apply {"name": "Rojo"}
+text.select {"story": "$368.story", "anchor": 273, "focus": 288}
+style.character.apply {"name": "Rojo"}
+text.select {"story": "$368.story", "anchor": 386, "focus": 396}
+style.character.apply {"name": "Rojo"}
+text.select {"story": "$368.story", "anchor": 498, "focus": 513}
+style.character.apply {"name": "Rojo"}
+text.select {"story": "$368.story", "anchor": 619, "focus": 630}
+style.character.apply {"name": "Rojo"}
+text.select {"story": "$368.story", "anchor": 745, "focus": 752}
+style.character.apply {"name": "Rojo"}
+frame.create {"spread": 2, "rect": [499.27559055118115, 72, 561.2755905511812, 139], "content": "graphic"}
+object.stroke {"swatch": "[None]", "ids": ["$386.id"]}
+file.place {"path": "C:\\Users\\Pc\\craft\\docs\\manual\\img\\c_s11.png", "frame": "$386.id"}
+object.fit {"mode": "fitProportionally", "ids": ["$386.id"]}
+frame.create {"spread": 2, "rect": [303.6377952755906, 77, 495.27559055118115, 130], "content": "text", "text": "Horóscopo del fixer\nLas trabas hablan"}
+text.select {"story": "$390.story", "anchor": 0, "focus": 20}
+style.paragraph.apply {"name": "Volanta", "clearOverrides": true}
+text.select {"story": "$390.story", "anchor": 21, "focus": 38}
+style.paragraph.apply {"name": "Titular 2", "clearOverrides": true}
+frame.create {"spread": 2, "rect": [303.6377952755906, 143, 561.2755905511812, 388], "content": "text", "text": "El Cerrojo. Semana para quedarse adentro. Un cliente le va a decir «es un trabajito». Cobre por adelantado.\nLa Ficha. La suerte está de su lado hasta el jueves. El viernes cambia de vereda sin avisar.\nEl Farol. Alguien lo mira de lejos. Puede ser un admirador o un cobrador; en su caso suelen ser la misma persona.\nLa Tuerca. Le ofrecen un contrato fácil. No existen. Lea la letra chica, sobre todo la que no está.\nEl Gato de Callejón. Siete vidas son un buen capital. No lo invierta todo en una sola noche.\nLa Moneda Parada. Indecisión en el trabajo. Decida antes de las 2:33; después decide la puerta.\nEl Zapato. Signo nuevo, incorporado esta semana. Pérdidas materiales, ganancia en humildad.\nEl Recibo. Nadie cree en usted hasta que aparece. Aparezca."}
+object.textFrameOptions {"ids": ["$395.id"], "columns": 2, "gutter": 12.0}
+text.select {"story": "$395.story", "anchor": 0, "focus": 764}
+style.paragraph.apply {"name": "Cuerpo suelto", "clearOverrides": true}
+text.select {"story": "$395.story", "anchor": 0, "focus": 11}
+style.character.apply {"name": "Rojo"}
+text.select {"story": "$395.story", "anchor": 110, "focus": 119}
+style.character.apply {"name": "Rojo"}
+text.select {"story": "$395.story", "anchor": 204, "focus": 213}
+style.character.apply {"name": "Rojo"}
+text.select {"story": "$395.story", "anchor": 318, "focus": 328}
+style.character.apply {"name": "Rojo"}
+text.select {"story": "$395.story", "anchor": 420, "focus": 441}
+style.character.apply {"name": "Rojo"}
+text.select {"story": "$395.story", "anchor": 514, "focus": 531}
+style.character.apply {"name": "Rojo"}
+text.select {"story": "$395.story", "anchor": 612, "focus": 622}
+style.character.apply {"name": "Rojo"}
+text.select {"story": "$395.story", "anchor": 705, "focus": 715}
+style.character.apply {"name": "Rojo"}
+frame.create {"spread": 2, "rect": [303.6377952755906, 398, 561.2755905511812, 547], "content": "text", "text": "Mesa de cambio: qué le dan por 1.000 ahn\n\nCierre de ayer en Remache. El cambista se reserva el derecho de no estar."}
+object.textFrameOptions {"ids": ["$415.id"], "inset": [8, 8, 5, 8]}
+object.fill {"swatch": "Hueso", "ids": ["$415.id"]}
+text.select {"story": "$415.story", "anchor": 0, "focus": 41}
+style.paragraph.apply {"name": "Recuadro título", "clearOverrides": true}
+text.select {"story": "$415.story", "anchor": 42, "focus": 42}
+style.paragraph.apply {"name": "Tabla celda", "clearOverrides": true}
+text.select {"story": "$415.story", "anchor": 43, "focus": 116}
+style.paragraph.apply {"name": "Tabla nota", "clearOverrides": true}
+text.select {"story": "$415.story", "anchor": 42, "focus": 42}
+table.insert {"rows": 6, "cols": 4, "headerRows": 1, "tableStyle": "Tabla Hoja", "width": 241.63779527559058}
+table.setColumnWidth {"width": 123.63779527559058, "col": 0, "story": "$415.story", "table": "$425.table"}
+table.setColumnWidth {"width": 30, "col": 1, "story": "$415.story", "table": "$425.table"}
+table.setColumnWidth {"width": 30, "col": 2, "story": "$415.story", "table": "$425.table"}
+table.setColumnWidth {"width": 58, "col": 3, "story": "$415.story", "table": "$425.table"}
+table.setCell {"text": "Por 1.000 ahn", "row": 0, "col": 0, "story": "$415.story", "table": "$425.table"}
+table.setCell {"text": "Ayer", "row": 0, "col": 1, "story": "$415.story", "table": "$425.table"}
+table.setCell {"text": "Hoy", "row": 0, "col": 2, "story": "$415.story", "table": "$425.table"}
+table.setCell {"text": "Tendencia", "row": 0, "col": 3, "story": "$415.story", "table": "$425.table"}
+table.setCell {"text": "Fichas rojas de Azarex, en el 8", "row": 1, "col": 0, "story": "$415.story", "table": "$425.table"}
+table.setCell {"text": "10", "row": 1, "col": 1, "story": "$415.story", "table": "$425.table"}
+table.setCell {"text": "10", "row": 1, "col": 2, "story": "$415.story", "table": "$425.table"}
+table.setCell {"text": "quieta", "row": 1, "col": 3, "story": "$415.story", "table": "$425.table"}
+table.setCell {"text": "Fichas rojas de Azarex, acá", "row": 2, "col": 0, "story": "$415.story", "table": "$425.table"}
+table.setCell {"text": "7", "row": 2, "col": 1, "story": "$415.story", "table": "$425.table"}
+table.setCell {"text": "6", "row": 2, "col": 2, "story": "$415.story", "table": "$425.table"}
+table.setCell {"text": "en baja", "row": 2, "col": 3, "story": "$415.story", "table": "$425.table"}
+table.setCell {"text": "Panes del día", "row": 3, "col": 0, "story": "$415.story", "table": "$425.table"}
+table.setCell {"text": "14", "row": 3, "col": 1, "story": "$415.story", "table": "$425.table"}
+table.setCell {"text": "13", "row": 3, "col": 2, "story": "$415.story", "table": "$425.table"}
+table.setCell {"text": "en baja", "row": 3, "col": 3, "story": "$415.story", "table": "$425.table"}
+table.setCell {"text": "Cafés con algo", "row": 4, "col": 0, "story": "$415.story", "table": "$425.table"}
+table.setCell {"text": "5", "row": 4, "col": 1, "story": "$415.story", "table": "$425.table"}
+table.setCell {"text": "5", "row": 4, "col": 2, "story": "$415.story", "table": "$425.table"}
+table.setCell {"text": "firme", "row": 4, "col": 3, "story": "$415.story", "table": "$425.table"}
+table.setCell {"text": "Afiladas de cuchillo", "row": 5, "col": 0, "story": "$415.story", "table": "$425.table"}
+table.setCell {"text": "2", "row": 5, "col": 1, "story": "$415.story", "table": "$425.table"}
+table.setCell {"text": "2", "row": 5, "col": 2, "story": "$415.story", "table": "$425.table"}
+table.setCell {"text": "firme", "row": 5, "col": 3, "story": "$415.story", "table": "$425.table"}
+table.setCell {"text": "Balas, con impuesto", "row": 6, "col": 0, "story": "$415.story", "table": "$425.table"}
+table.setCell {"text": "0,2", "row": 6, "col": 1, "story": "$415.story", "table": "$425.table"}
+table.setCell {"text": "0,2", "row": 6, "col": 2, "story": "$415.story", "table": "$425.table"}
+table.setCell {"text": "ni pregunte", "row": 6, "col": 3, "story": "$415.story", "table": "$425.table"}
+line.create {"spread": 2, "a": [303.6377952755906, 398], "b": [561.2755905511812, 398]}
+object.stroke {"swatch": "Carmesí", "weight": 2.2, "ids": ["$458.id"]}
+frame.create {"spread": 2, "rect": [34.0, 558, 561.2755905511812, 577], "content": "unassigned"}
+object.stroke {"swatch": "[None]", "ids": ["$460.id"]}
+object.fill {"swatch": "Negro tinta", "ids": ["$460.id"]}
+frame.create {"spread": 2, "rect": [34.0, 558, 300, 577], "content": "text", "text": "Clasificados"}
+object.textFrameOptions {"ids": ["$463.id"], "inset": [0, 8, 0, 8], "verticalJustification": "center"}
+text.select {"story": "$463.story", "anchor": 0, "focus": 12}
+style.paragraph.apply {"name": "Sumario título", "clearOverrides": true}
+frame.create {"spread": 2, "rect": [300, 558, 561.2755905511812, 577], "content": "text", "text": "40 ahn la línea · Se reciben hasta las 2 · Después, por debajo de la puerta"}
+object.textFrameOptions {"ids": ["$467.id"], "inset": [0, 8, 0, 8], "verticalJustification": "center"}
+text.select {"story": "$467.story", "anchor": 0, "focus": 79}
+style.paragraph.apply {"name": "Epígrafe claro", "clearOverrides": true}
+frame.create {"spread": 2, "rect": [34.0, 585, 561.2755905511812, 795], "content": "text", "text": "Servicios\nAFILADOR. Paso los martes por Tuerca y los jueves por Buje. Cuchillos, tijeras y opiniones. Silbo dos veces.\nCERRAJERO DE GUARDIA. Abro lo que usted cerró. De 6 a 2. Después de las 2 no insista: tampoco estoy.\nGESTORÍA REMACHE. Licencias, renovaciones, permisos y caras de inocente. Trámite en el día o en el mes.\nCOSTURA INVISIBLE. Zurzo sacos, chalecos y reputaciones. Manchas difíciles, sin preguntas.\nLUSTRADOR. De a pares o de a uno, según cómo le haya ido.\nCompra y venta\nVENDO ZAPATO derecho, horma 44, poco uso. El izquierdo se perdió en acto de servicio. Escucho ofertas.\nCOMPRO RELOJES que anden. Los que no andan también, a otro precio. Esquina de los relojes, preguntar por el nuevo.\nVENDO PERSIANA de dos trabas por haber comprado una de tres. Sana, con historia.\nPERMUTO cuchillo bueno por cuchillo mejor. Pongo la diferencia en fichas.\nLIQUIDO cuatro cajas de repuestos, sin abrir. No pregunte. Retira el comprador, de día.\nSe busca\nFIXER GRADO 9 para cargar cajas. Las cajas son nuestras, lo juramos. Calle Remache, el de la esquina.\nSOCIO PARA TRUCO que no haga señas con la ceja rota. Depósito de Tuerca, de noche hasta temprano.\nSEÑORA SERIA para atender puesto. Requisitos: buena vista y mala memoria.\nTESTIGO del martes en la calle Tuerca. Se gratifica. También se gratifica al que no vio nada.\nVarios\nPIEZA EN PENSIÓN con puerta de hierro y sereno puntual. Se traba a las 2:30. No hay excepciones ni con plata.\nCLASES DE CUENTAS. Aprenda a dividir un adelanto entre tres sin que falte. Método propio.\nPERDIDO gato gris, responde a «Adelanto». Nunca vuelve cuando se lo llama.\nAGRADECIMIENTO al sereno de la pensión de la vuelta. Los tres del martes.\nESTA HOJA publica su aviso a 40 ahn la línea. Los de amor, a 60: ocupan más."}
+object.textFrameOptions {"ids": ["$471.id"], "columns": 4, "gutter": 12.0, "columnRule": true, "columnRuleWeight": 0.4, "columnRuleColor": "Oro oxidado"}
+text.select {"story": "$471.story", "anchor": 0, "focus": 9}
+style.paragraph.apply {"name": "Clasificado rubro", "clearOverrides": true}
+text.select {"story": "$471.story", "anchor": 10, "focus": 480}
+style.paragraph.apply {"name": "Clasificado", "clearOverrides": true}
+text.select {"story": "$471.story", "anchor": 481, "focus": 495}
+style.paragraph.apply {"name": "Clasificado rubro", "clearOverrides": true}
+text.select {"story": "$471.story", "anchor": 496, "focus": 959}
+style.paragraph.apply {"name": "Clasificado", "clearOverrides": true}
+text.select {"story": "$471.story", "anchor": 960, "focus": 968}
+style.paragraph.apply {"name": "Clasificado rubro", "clearOverrides": true}
+text.select {"story": "$471.story", "anchor": 969, "focus": 1340}
+style.paragraph.apply {"name": "Clasificado", "clearOverrides": true}
+text.select {"story": "$471.story", "anchor": 1341, "focus": 1347}
+style.paragraph.apply {"name": "Clasificado rubro", "clearOverrides": true}
+text.select {"story": "$471.story", "anchor": 1348, "focus": 1780}
+style.paragraph.apply {"name": "Clasificado", "clearOverrides": true}
+frame.create {"spread": 3, "rect": [0, 0, 595.2755905511812, 841.8897637795277], "content": "unassigned"}
+object.stroke {"swatch": "[None]", "ids": ["$489.id"]}
+object.fill {"swatch": "Negro tinta", "ids": ["$489.id"]}
+frame.create {"spread": 3, "rect": [18, 18, 577.2755905511812, 823.8897637795277], "content": "unassigned"}
+object.stroke {"swatch": "Oro oxidado", "weight": 1.0, "ids": ["$492.id"]}
+object.fill {"swatch": "[None]", "ids": ["$492.id"]}
+frame.create {"spread": 3, "rect": [23, 23, 572.2755905511812, 818.8897637795277], "content": "unassigned"}
+object.stroke {"swatch": "Oro oxidado", "weight": 0.35, "ids": ["$495.id"]}
+object.fill {"swatch": "[None]", "ids": ["$495.id"]}
+frame.create {"spread": 3, "rect": [322, 58, 549, 603], "content": "graphic"}
+object.stroke {"swatch": "[None]", "ids": ["$498.id"]}
+file.place {"path": "C:\\Users\\Pc\\craft\\in\\hp_lateral-21.png", "frame": "$498.id"}
+object.fit {"mode": "fillProportionally", "ids": ["$498.id"]}
+object.stroke {"swatch": "Oro oxidado", "weight": 0.8, "ids": ["$498.id"]}
+frame.create {"spread": 3, "rect": [46, 58, 310, 72], "content": "text", "text": "Espacio de publicidad"}
+text.select {"story": "$503.story", "anchor": 0, "focus": 21}
+style.paragraph.apply {"name": "Aviso rótulo", "clearOverrides": true}
+frame.create {"spread": 3, "rect": [46, 96, 310, 152], "content": "text", "text": "A LAS"}
+text.select {"story": "$506.story", "anchor": 0, "focus": 5}
+style.paragraph.apply {"name": "Aviso hora chica", "clearOverrides": true}
+frame.create {"spread": 3, "rect": [44, 146, 318, 286], "content": "text", "text": "2:33"}
+text.select {"story": "$509.story", "anchor": 0, "focus": 4}
+style.paragraph.apply {"name": "Aviso hora", "clearOverrides": true}
+frame.create {"spread": 3, "rect": [46, 300, 312, 420], "content": "text", "text": "NO SE DISCUTE CON LA PUERTA."}
+text.select {"story": "$512.story", "anchor": 0, "focus": 28}
+style.paragraph.apply {"name": "Aviso lema", "clearOverrides": true}
+line.create {"spread": 3, "a": [46, 432], "b": [150, 432]}
+object.stroke {"swatch": "Carmesí", "weight": 2.2, "ids": ["$515.id"]}
+frame.create {"spread": 3, "rect": [46, 446, 300, 603], "content": "text", "text": "Tres pasadores de hierro, marco reforzado y mirilla ciega. Colocamos de día y garantizamos de noche.\nMás de mil puertas del Once cierran con nosotros. Ninguna volvió a quejarse."}
+text.select {"story": "$517.story", "anchor": 0, "focus": 180}
+style.paragraph.apply {"name": "Aviso texto", "clearOverrides": true}
+frame.create {"spread": 3, "rect": [392, 548, 532, 688], "content": "unassigned", "shape": "polygon", "sides": 18, "starInset": 18}
+object.stroke {"swatch": "[None]", "ids": ["$520.id"]}
+object.fill {"swatch": "Carmesí", "ids": ["$520.id"]}
+frame.create {"spread": 3, "rect": [400, 578, 524, 658], "content": "text", "text": "COLOCADA DESDE\n18.000\nAHN · EN EL DÍA"}
+object.textFrameOptions {"ids": ["$523.id"], "verticalJustification": "center"}
+text.select {"story": "$523.story", "anchor": 0, "focus": 14}
+style.paragraph.apply {"name": "Aviso estrella", "clearOverrides": true}
+text.select {"story": "$523.story", "anchor": 15, "focus": 21}
+style.paragraph.apply {"name": "Aviso lema", "clearOverrides": true}
+text.select {"story": "$523.story", "anchor": 22, "focus": 39}
+style.paragraph.apply {"name": "Aviso estrella", "clearOverrides": true}
+text.select {"story": "$523.story", "anchor": 15, "focus": 21}
+type.char {"attrs": {"size": 30, "leading": {"kind": "points", "value": 28}, "fill": "[Paper]"}}
+type.align {"align": "center"}
+transform.rotate {"angle": 10, "ids": ["$520.id", "$523.id"]}
+line.create {"spread": 3, "a": [46, 700], "b": [549.2755905511812, 700]}
+object.stroke {"swatch": "Oro oxidado", "weight": 0.8, "ids": ["$535.id"]}
+frame.create {"spread": 3, "rect": [46, 708, 549.2755905511812, 762], "content": "text", "text": "CERROJOS TRANCA HNOS."}
+text.select {"story": "$537.story", "anchor": 0, "focus": 21}
+style.paragraph.apply {"name": "Aviso marca", "clearOverrides": true}
+frame.create {"spread": 3, "rect": [46, 762, 549.2755905511812, 776], "content": "text", "text": "Casa fundada el día 763  ·  Pasaje del Remache 114, Sector 11  ·  Aceptamos ahn, fichas y trueque razonable"}
+text.select {"story": "$540.story", "anchor": 0, "focus": 110}
+style.paragraph.apply {"name": "Aviso pie", "clearOverrides": true}
+frame.create {"spread": 3, "rect": [46, 786, 549.2755905511812, 800], "content": "text", "text": "Puerta cerrada, a salvo"}
+text.select {"story": "$543.story", "anchor": 0, "focus": 23}
+style.paragraph.apply {"name": "Aviso cierre", "clearOverrides": true}
+edit.deselectAll {}

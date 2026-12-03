@@ -1,0 +1,109 @@
+{
+  "id": "ev_344f569118e34a0e127799dd01f6007ef46f2d08ccf5cf4c42fbab02374007a1",
+  "subject": {
+    "kind": "text",
+    "sha256": "aa824d1f37d9e1c72b2c8af28327cd4ffadaeb0108c607f2de96f5453eea3906",
+    "name": "document.xml"
+  },
+  "operation": "native_bytes_find",
+  "params": {
+    "encoding": "both",
+    "limit": 100,
+    "offset": 0,
+    "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\CraftAnything\\trabajo\\docx\\word\\document.xml",
+    "pattern": null,
+    "text": "w:author="
+  },
+  "result": {
+    "file_size": 77599,
+    "limit": 100,
+    "match_cap_reached": false,
+    "matches": [
+      {
+        "bytes": "773a617574686f723d",
+        "file_offset": 41449,
+        "file_offset_hex": "0xa1e9",
+        "length": 9,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "773a617574686f723d",
+        "file_offset": 45846,
+        "file_offset_hex": "0xb316",
+        "length": 9,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "773a617574686f723d",
+        "file_offset": 46032,
+        "file_offset_hex": "0xb3d0",
+        "length": 9,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "773a617574686f723d",
+        "file_offset": 52808,
+        "file_offset_hex": "0xce48",
+        "length": 9,
+        "matched": "utf8"
+      }
+    ],
+    "native_container": null,
+    "offset": 0,
+    "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\CraftAnything\\trabajo\\docx\\word\\document.xml",
+    "searched_for": [
+      {
+        "kind": "utf8",
+        "length": 9
+      },
+      {
+        "kind": "utf16le",
+        "length": 18
+      }
+    ],
+    "total_matches": 4
+  },
+  "summary": "4 match(es) for utf8 + utf16le in document.xml; showing 4 from #0.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "file_bytes_only",
+      "message": "The file's bytes are searched as stored: compressed, encrypted or packed regions and data built at run time are not seen, so no match is not proof of absence."
+    },
+    {
+      "code": "no_addresses",
+      "message": "This file is not a readable ELF, PE or Mach-O program, so matches carry file offsets only."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 4,
+    "total": 4
+  },
+  "locations": [
+    {
+      "kind": "file_offset",
+      "value": "0xa1e9"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0xb316"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0xb3d0"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0xce48"
+    }
+  ],
+  "links": []
+}

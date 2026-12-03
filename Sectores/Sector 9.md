@@ -62,4 +62,4 @@ Los humanos son mayoría, aunque cada vez más mejorados. Los **forjados** y con
 6. Proteger a un veterano que sabe demasiado del Programa de Mejora.
 
 ---
-Fuente: *Enciclopedia de La Nueva Ciudad* (`Mini-Campaña/1/Documentos/`).
+Fuente: *Enciclopedia de La Nueva Ciudad* (`Mini-Campaña/Documentos/`).

@@ -1,0 +1,15 @@
+{
+  "id": "unk_68d98ee424a8523c",
+  "revision": 1,
+  "question": "¿Los atributos data-vc-blend del SVG cambian cómo se ve el mapa fuera de VectorCraft?",
+  "severity": "low",
+  "domain": "Mapa SVG",
+  "status": "open",
+  "probes": [
+    "Abrir el SVG en un navegador y compararlo con mapa-nueva-ciudad.png"
+  ],
+  "evidence_for": [
+    "ev_85b313abcb3bf5bfab0c1404376d6a0e9169471ac65547e29ae58961f469d2f4"
+  ],
+  "evidence_against": []
+}

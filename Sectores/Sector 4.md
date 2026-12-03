@@ -62,4 +62,4 @@ Los humanos son mayoría. Los **gnomos** ocupan casi todos los puestos técnicos
 6. Convencer a una familia de que firme el contrato de su hijo con Lobotomy.
 
 ---
-Fuente: *Enciclopedia de La Nueva Ciudad* (`Mini-Campaña/1/Documentos/`).
+Fuente: *Enciclopedia de La Nueva Ciudad* (`Mini-Campaña/Documentos/`).

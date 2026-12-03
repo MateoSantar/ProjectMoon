@@ -1,0 +1,230 @@
+EOF count 2 startxref 2
+P2 FULL:
+ FORMULARIO BJ-7
+I
+II
+Nada atraviesa acero ni muros.
+III
+Todo disparo se oye.
+No se autorizan silenciadores, supresores ni cargas reducidas. Quien dispara acepta que el sector entero lo sepa.
+IV
+No se investiga lo que los viole.
+7.1
+7.2
+Solo se otorga a fixers de grado 6 o superior, a personal de seguridad corporativa o a quien acredite un contrato habilitante.
+7.3
+Cada bala cuesta 5.000 ahn con el impuesto incluido, se compra en un taller autorizado y queda asentada a nombre del
+titular.
+7.4
+7.5
+8.1
+8.2
+8.3
+El inciso 8.2 es de acceso reservado y no se entrega en la copia del solicitante.
+A N T E S D E F I R M A R
+La licencia de fixer no alcanza para portar un arma de fuego.
+B L A C K J U D G E  ·  R E G I S T R O D E F I X E R S
+Condiciones del permiso de portación
+«  Volver al formulario (página 1)
+6 · LINEAMIENTOS DE FUEGO
+A mayor calibre, cañón más corto.
+Ningún arma autorizada combina potencia y alcance. El taller ajusta el largo del cañón al calibre declarado y lo graba
+junto al número de serie.
+La munición autorizada no perfora blindaje ni mampostería. Una pared o una chapa de acero son cobertura suficiente
+frente a cualquier arma con permiso.
+Queda prohibido diseñar, ensayar o encargar tecnología que contravenga estos Lineamientos, aunque no llegue a
+fabricarse.
+7 · CONDICIONES DE PORTACIÓN
+El permiso es personal e intransferible, vale un año y cuesta 300.000 ahn. La licencia de fixer, por sí sola, no habilita a
+portar.
+El titular no fabrica, modifica ni recarga armas de fuego ni munición. Eso es tarea exclusiva de los talleres con licencia de
+La Cabeza.
+Fabricar fuera de los Lineamientos no se sanciona con multa: el taller y sus dueños desaparecen del Registro.
+8 · EXCEPCIONES
+Las excepciones a este régimen se tramitan únicamente ante la Mesa de Portación de Black Judge, por expediente
+separado.
+9 · CADUCIDAD
+El permiso caduca al vencer el año, al bajar el titular de grado 6 o al registrarse un disparo que no pueda explicar. Black Judge no
+avisa: el permiso, simplemente, deja de figurar.
+Este formulario es la única vía. Portar sin permiso vigente, o con un permiso que dejó de figurar, se trata como portación
+ilegal: interviene Black Judge y la licencia queda asentada con sanción en el Registro de Fixers.
+RESERVADO  ·  BLACK JUDGE  ·  INCISO 8.2
+COPIA DEL SOLICITANTE
+Formulario BJ-7  ·  Black Judge  ·  Registro de Fixers
+Página 2 de 2
+
+LINE [40, 586, 54, 597] 8.2
+LINE [40, 616, 54, 627] 8.3
+LINE [70, 614, 380, 626] El inciso 8.2 es de acceso reservado y no se entrega en la copia del solicitante.
+LINE [184, 587, 437, 604] RESERVADO  ·  BLACK JUDGE  ·  INCISO 8.2
+annots p1 detail
+  (0, 'Text') {'content': 'Verificado: 12 balas × 5.000 ahn = 60.000 ahn; más el permiso anual de 300.000 ahn. Total 360.000 ahn.', 'name': 'Check', 'title': 'Mesa de Portación', 'creationDate': 'D:20261202143239Z', 'modDate': 'D:20261202143239Z', 'subject': 'Sticky Note', 'id': '7e19ca97-f2e7-4709-968a-7befa3ff2655'} [18, 492, 38, 512]
+  (9, 'Underline') {'content': 'Cotejar el grado con el Registro antes de sellar.', 'name': '', 'title': 'Mesa de Portación', 'creationDate': 'D:20261202143239Z', 'modDate': 'D:20261202143239Z', 'subject': 'Underline', 'id': '4dd721c8-1427-4674-821a-9aa4bc137dfd'} [199, 355, 272, 364]
+sig Name ('string', 'Irupé Santoro')
+sig M ('string', "D:20261202113239-03'00'")
+sig Reason ('string', 'Solicitud de permiso de portación (BJ-7)')
+sig Location ('string', 'Sector 12')
+sig ContactInfo ('null', 'null')
+sig Prop_Build ('dict', '<</App<</Name/PdfCraft>>>>')
+cert strings [b'Oficina Cardo Negro1', b'Fixer grado 61', b'Irup', b' Santoro0', b'261202143239Z', b'271202143239Z0\\1', b'Oficina Cardo Negro1', b'Fixer grado 61', b'Irup', b' Santoro0', b'>44C', b'*flbr', b'Uf[I', b'Q0O0', b'N\\U$.', b'9T!r', b'0i0\\1', b'Oficina Cardo Negro1', b'Fixer grado 61', b'Irup', b' Santoro', b'(qn*', b'o0m0`', b'^0\\1', b'Oficina Cardo Negro1', b'Fixer grado 61', b'Irup', b' Santoro', b'{C^<', b'@B+S', b'/ 6U,', b'Whz(C', b'A:.d;P']
+byterange [0, 1848614, 1866824, 18876] covers file True
+crypto err No module named 'cryptography'
+sha256 signed bytes d9b630ccf6705d1a02ce87db28716e2aada91b77e9590aa38ab45d81d0b595f6
+messageDigest in CMS? True
+PASOS LLENO [
+ {
+  "tool": "doc_open",
+  "args": {
+   "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\PdfCraft\\BJ-7 en blanco.pdf"
+  }
+ },
+ {
+  "tool": "form_set_props",
+  "args": {
+   "doc": 1,
+   "field": "tramite",
+   "read_only": false
+  }
+ },
+ {
+  "tool": "form_fill",
+  "args": {
+   "doc": 1,
+   "values": {
+    "tramite": "BJ7-12-000318",
+    "nombre": "Irupé Santoro",
+    "licencia": "LF-12-004417",
+    "grado": "Grado 6",
+    "oficina": "Oficina Cardo Negro",
+    "sector": "Sector 12",
+    "tipo_arma": "Arma corta (de puño)",
+    "calibre": "9 mm",
+    "serie": "TQ-7-22081",
+    "tramite_tipo": "Alta",
+    "taller": "Taller Quebracho e Hijos",
+    "decl_grado": true,
+    "decl_lineamientos": true,
+    "decl_silenciador": true,
+    "decl_municion": true,
+    "balas": "12",
+    "fecha": "14 / 03 / 7 d.F.",
+    "lugar": "Sede Black Judge, Sector 12"
+   }
+  }
+ },
+ {
+  "tool": "form_set_props",
+  "args": {
+   "doc": 1,
+   "field": "tramite",
+   "read_only": true
+  }
+ },
+ {
+  "tool": "form_fields",
+  "args": {
+   "doc": 1
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "note",
+   "at": [
+    18,
+    492
+   ],
+   "icon": "Check",
+   "color": "#9c7a35",
+   "author": "Mesa de Portación",
+   "contents": "Verificado: 12 balas × 5.000 ahn = 60.000 ahn; más el permiso anual de 300.000 ahn. Total 360.000 ahn."
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "underline",
+   "find": "grado 6 o superior",
+   "color": "#d0262c",
+   "author": "Mesa de Portación",
+   "contents": "Cotejar el grado con el Registro antes de sellar."
+  }
+ },
+ {
+  "tool": "comment_list",
+  "args": {
+   "doc": 1
+  }
+ },
+ {
+  "tool": "sign_id_create",
+  "args": {
+   "path": "C:\\Users\\Pc\\AppData\\Local\\Temp\\claude\\e757836320917248\\0ba93919-944b-43cc-a29b-3699e6c8bf19\\scratchpad\\pdfcraft-bj7\\irupe.p12",
+   "name": "Irupé Santoro",
+   "organization": "Oficina Cardo Negro",
+   "unit": "Fixer grado 6",
+   "password": "muestra-bj7-2026",
+   "country": "AR",
+   "years": 1
+  }
+ },
+ {
+  "tool": "sign_document",
+  "args": {
+   "doc": 1,
+   "id": "C:\\Users\\Pc\\AppData\\Local\\Temp\\claude\\e757836320917248\\0ba93919-944b-43cc-a29b-3699e6c8bf19\\scratchpad\\pdfcraft-bj7\\irupe.p12",
+   "password": "muestra-bj7-2026",
+   "field": "firma",
+   "out": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\PdfCraft\\BJ-7 rellenado.pdf",
+   "reason": "Solicitud de permiso de portación (BJ-7)",
+   "location": "Sector 12",
+   "graphic": {
+    "text": "Irupé Santoro"
+   },
+   "appearance": {
+    "name": true,
+    "date": false,
+    "labels": true,
+    "reason": true
+   },
+   "labels": {
+    "signed_by": "Firmado digitalmente por",
+    "reason": "Motivo: ",
+    "location": "Lugar: ",
+    "date": "Fecha: "
+   }
+  }
+ },
+ {
+  "tool": "sign_list",
+  "args": {
+   "doc": 1
+  }
+ }
+]
+img p1 xref 68 1664x640 placed 393x151 pt -> 305 ppi
+img p1 xref 69 1216x832 placed 258x176 pt -> 340 ppi
+page 1 Rect(0.0, 0.0, 595.2755737304688, 841.8897705078125)
+img p2 xref 70 579x746 placed 70x90 pt -> 597 ppi
+page 2 Rect(0.0, 0.0, 595.2755737304688, 841.8897705078125)
+img p3 xref 71 1216x832 placed 258x176 pt -> 340 ppi
+img p3 xref 72 642x700 placed 61x67 pt -> 752 ppi
+page 3 Rect(0.0, 0.0, 595.2755737304688, 841.8897705078125)
+img p4 xref 73 640x1536 placed 227x545 pt -> 203 ppi
+page 4 Rect(0.0, 0.0, 595.2755737304688, 841.8897705078125)
+p1 text render 3? False
+p2 text render 3? False
+p3 text render 3? False
+p4 text render 3? False
+hoja raw size breakdown: fonts
+font streams bytes 0
+svg font-family values ['&apos;Chakra Petch&apos;, sans-serif', '&apos;IBM Plex Mono&apos;, monospace', '&apos;IBM Plex Sans&apos;, sans-serif']
+svg font-family css []
+svg title ['mapa-nueva-ciudad']
+svg data-vc attrs ['data-vc-blend']
+svg id sample ['radial-gradient-1', 'filter-1', 'radial-gradient-2', 'filter-2', 'linear-gradient-1', 'filter-3', 'linear-gradient-2', 'filter-4', 'linear-gradient-3', 'filter-5', 'linear-gradient-4', 'filter-6', 'linear-gradient-5', 'filter-7', 'linear-gradient-6', 'filter-8', 'linear-gradient-7', 'filter-9', 'linear-gradient-8', 'filter-10', 'linear-gradient-9', 'filter-11', 'linear-gradient-10', 'filter-12', 'linear-gradient-11', 'filter-13', 'radial-gradient-3', 'filter-14', 'filter-15', 'linear-gradient-12', 'linear-gradient-13', 'filter-16', 'linear-gradient-14', 'filter-17', 'linear-gradient-15', 'linear-gradient-16', 'filter-18', 'filter-19', 'linear-gradient-17', 'filter-20']
+svg count text 132 paths 28

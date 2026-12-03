@@ -1,0 +1,87 @@
+{
+  "id": "ev_d3fb9893c481c1d322adc71e3cd0880e5f2750f1391bec88b85638398a07d638",
+  "subject": {
+    "kind": "unknown",
+    "sha256": "2374739072a066397c87ba2459bc18ba643d7a28113836dd4ca3a9eb4cc4c052",
+    "name": "bj7_flujos.txt"
+  },
+  "operation": "native_bytes_find",
+  "params": {
+    "encoding": "both",
+    "limit": 100,
+    "offset": 0,
+    "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\CraftAnything\\trabajo\\bj7_flujos.txt",
+    "pattern": null,
+    "text": "AFMakeNumber"
+  },
+  "result": {
+    "file_size": 3255855,
+    "limit": 100,
+    "match_cap_reached": false,
+    "matches": [
+      {
+        "bytes": "41464d616b654e756d626572",
+        "file_offset": 3190031,
+        "file_offset_hex": "0x30ad0f",
+        "length": 12,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "41464d616b654e756d626572",
+        "file_offset": 3190080,
+        "file_offset_hex": "0x30ad40",
+        "length": 12,
+        "matched": "utf8"
+      }
+    ],
+    "native_container": null,
+    "offset": 0,
+    "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\CraftAnything\\trabajo\\bj7_flujos.txt",
+    "searched_for": [
+      {
+        "kind": "utf8",
+        "length": 12
+      },
+      {
+        "kind": "utf16le",
+        "length": 24
+      }
+    ],
+    "total_matches": 2
+  },
+  "summary": "2 match(es) for utf8 + utf16le in bj7_flujos.txt; showing 2 from #0.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "file_bytes_only",
+      "message": "The file's bytes are searched as stored: compressed, encrypted or packed regions and data built at run time are not seen, so no match is not proof of absence."
+    },
+    {
+      "code": "no_addresses",
+      "message": "This file is not a readable ELF, PE or Mach-O program, so matches carry file offsets only."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 2,
+    "total": 2
+  },
+  "locations": [
+    {
+      "kind": "file_offset",
+      "value": "0x30ad0f"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x30ad40"
+    }
+  ],
+  "links": []
+}

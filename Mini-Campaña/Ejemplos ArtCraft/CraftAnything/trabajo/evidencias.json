@@ -1,0 +1,212 @@
+﻿[
+    {
+        "etiqueta":  "BJ7 crudo: /ByteRange",
+        "id":  "ev_4afd28be01a05df728c5e2369f80869c685923f88906f1e5735059fb70ecd462",
+        "resumen":  "1 match(es) for utf8 + utf16le in BJ-7 rellenado.pdf; showing 1 from #0."
+    },
+    {
+        "etiqueta":  "BJ7 crudo: /Type/Sig",
+        "id":  "ev_c43ac34da5d2d0602af0a249dfb827625872638d54190cbc0dd100b9da0ee3fb",
+        "resumen":  "0 match(es) for utf8 + utf16le in BJ-7 rellenado.pdf."
+    },
+    {
+        "etiqueta":  "BJ7 crudo: /JavaScript",
+        "id":  "ev_ce5001c5f742047abccb4d60012bc5d0f1cdcea04338ac399231c412bbea6f1a",
+        "resumen":  "9 match(es) for utf8 + utf16le in BJ-7 rellenado.pdf; showing 9 from #0."
+    },
+    {
+        "etiqueta":  "BJ7 crudo: /AcroForm",
+        "id":  "ev_d310c253e247236ec00f93b345166036f7e5efef7a4b3c725ca33e04e4ff5b6c",
+        "resumen":  "1 match(es) for utf8 + utf16le in BJ-7 rellenado.pdf; showing 1 from #0."
+    },
+    {
+        "etiqueta":  "BJ7 crudo: Mesa de Portaci",
+        "id":  "ev_60f8bea4154549b380a21ada2ae21a87aaa3f363d3ae6287efa784be5a7440f2",
+        "resumen":  "0 match(es) for utf8 + utf16le in BJ-7 rellenado.pdf."
+    },
+    {
+        "etiqueta":  "BJ7 crudo: /Subtype/Text",
+        "id":  "ev_af9405d244f1990cf669accf16d288ea3072110e23212fdd83c58fcd598530e1",
+        "resumen":  "0 match(es) for utf8 + utf16le in BJ-7 rellenado.pdf."
+    },
+    {
+        "etiqueta":  "BJ7 crudo: /Subtype/Underline",
+        "id":  "ev_1a68d838a42fea998ccab1db740db847edfbb4d6f23f29d4703d7904e7f6e894",
+        "resumen":  "0 match(es) for utf8 + utf16le in BJ-7 rellenado.pdf."
+    },
+    {
+        "etiqueta":  "BJ7 crudo: MP-0417",
+        "id":  "ev_711b85f8d5e1244b39f08650be4451ecf3d93c8064bfda51c7388a0a2fb2207e",
+        "resumen":  "0 match(es) for utf8 + utf16le in BJ-7 rellenado.pdf."
+    },
+    {
+        "etiqueta":  "BJ7 flujos descomprimidos: MP-0417",
+        "id":  "ev_6f8ff913d44958224466bc64b2677ada1421e1305036f3a1480b47631e98fb02",
+        "resumen":  "0 match(es) for utf8 + utf16le in bj7_flujos.txt."
+    },
+    {
+        "etiqueta":  "BJ7 flujos descomprimidos: MP-0522",
+        "id":  "ev_96d2a5c5f920514b9bf1889ffcf791bfa70f9e0e26414bc723058627a9783028",
+        "resumen":  "0 match(es) for utf8 + utf16le in bj7_flujos.txt."
+    },
+    {
+        "etiqueta":  "BJ7 flujos descomprimidos: excepciones vigentes",
+        "id":  "ev_ef00dd1825a770010424267bd4ffda00febcc553a86cd9e727f75cfa9ca94584",
+        "resumen":  "0 match(es) for utf8 + utf16le in bj7_flujos.txt."
+    },
+    {
+        "etiqueta":  "BJ7 flujos descomprimidos: RESERVADO",
+        "id":  "ev_4c3782998c3cbf4ec4288eaa989410115bb9acd76f7648ce40e2212255cadf3a",
+        "resumen":  "1 match(es) for utf8 + utf16le in bj7_flujos.txt; showing 1 from #0."
+    },
+    {
+        "etiqueta":  "BJ7 flujos descomprimidos: AFMakeNumber",
+        "id":  "ev_d3fb9893c481c1d322adc71e3cd0880e5f2750f1391bec88b85638398a07d638",
+        "resumen":  "2 match(es) for utf8 + utf16le in bj7_flujos.txt; showing 2 from #0."
+    },
+    {
+        "etiqueta":  "BJ7 flujos descomprimidos: AFSimple_Calculate",
+        "id":  "ev_4e29186647f23451c4e183f58ae1043539e124a04952c21b66b40cb38d982362",
+        "resumen":  "1 match(es) for utf8 + utf16le in bj7_flujos.txt; showing 1 from #0."
+    },
+    {
+        "etiqueta":  "BJ7 firma openssl",
+        "id":  "ev_9994148186a1dcc0be8ae995c0061fa0a4abbca1361a30c88190dca95dfdb5cb",
+        "resumen":  "firma_openssl.txt: lines 1–11 of 11 (UTF-8)."
+    },
+    {
+        "etiqueta":  "InspecciÃ³n pymupdf 1",
+        "id":  "ev_4d0173e811ef76cc4e3a2af69fff792a55d33d844bcf005c32462ab9d4c08a45",
+        "resumen":  "inspeccion.txt: lines 1–140 of 168 (UTF-8)."
+    },
+    {
+        "etiqueta":  "InspecciÃ³n pymupdf 2",
+        "id":  "ev_6250293d4fcc67a61f1592bf476f0095255de4bf6b9129873eb27a28582bcde3",
+        "resumen":  "inspeccion2.txt: lines 1–80 of 230 (UTF-8)."
+    },
+    {
+        "etiqueta":  "DOCX inventario",
+        "id":  "ev_24e3533d690b20c6898e3d79d85b70b77eeac5af6033735fadd9fafcc5613833",
+        "resumen":  "Contrato CF-12.docx (zip) holds 24 files in 24 entries; 0 nested container(s)."
+    },
+    {
+        "etiqueta":  "DOCX core.xml",
+        "id":  "ev_27468c516d168a38b8673db36db6858be2500bb571891c568492f8ef3bcebf06",
+        "resumen":  "core.xml: lines 1–2 of 2 (UTF-8)."
+    },
+    {
+        "etiqueta":  "DOCX custom.xml",
+        "id":  "ev_d000410002d73c47c3cf278284cc50cf1968d7d5e86a268025b832c098d93c3e",
+        "resumen":  "custom.xml: lines 1–2 of 2 (UTF-8)."
+    },
+    {
+        "etiqueta":  "DOCX comments.xml",
+        "id":  "ev_52b1d0f45dd87bc55d4f9a03d22b0af8eba639231c62c62f5a69777be01bf832",
+        "resumen":  "comments.xml: lines 1–2 of 2 (UTF-8)."
+    },
+    {
+        "etiqueta":  "DOCX document.xml: \u003cw:delText",
+        "id":  "ev_72e4842e4affde9560fe9f63901d57289c800565625294ea432e65deb54dd0d3",
+        "resumen":  "2 match(es) for utf8 + utf16le in document.xml; showing 2 from #0."
+    },
+    {
+        "etiqueta":  "DOCX document.xml: \u003cw:ins ",
+        "id":  "ev_377fd69faaa5c48a4749289a928f5fb037a398ac82bbec096dd1d55ac0d5f56e",
+        "resumen":  "2 match(es) for utf8 + utf16le in document.xml; showing 2 from #0."
+    },
+    {
+        "etiqueta":  "DOCX document.xml: \u003cw:del ",
+        "id":  "ev_bdc07c14614c1ed1cffae80bb5651e535cda2027353d455851f83a7cf29f785f",
+        "resumen":  "2 match(es) for utf8 + utf16le in document.xml; showing 2 from #0."
+    },
+    {
+        "etiqueta":  "DOCX document.xml: w:author=",
+        "id":  "ev_344f569118e34a0e127799dd01f6007ef46f2d08ccf5cf4c42fbab02374007a1",
+        "resumen":  "4 match(es) for utf8 + utf16le in document.xml; showing 4 from #0."
+    },
+    {
+        "etiqueta":  "DOCX document.xml: commentRangeStart",
+        "id":  "ev_6a1fbe9d6f8384be53322432f3164afab9c21c3653ae72294f9916cf7e1c9781",
+        "resumen":  "3 match(es) for utf8 + utf16le in document.xml; showing 3 from #0."
+    },
+    {
+        "etiqueta":  "Hoja crudo: /FontFile2",
+        "id":  "ev_dcd139eb457e80311f9f056c108fc923f7b4dff2950160e0360b0df243ea8131",
+        "resumen":  "9 match(es) for utf8 + utf16le in la-hoja-del-once.pdf; showing 9 from #0."
+    },
+    {
+        "etiqueta":  "Hoja crudo: /Subtype/Image",
+        "id":  "ev_38cc7e4391f792836cb68350ecdfba44b9c60212ddfe5ed321d8568a84998aa9",
+        "resumen":  "6 match(es) for utf8 + utf16le in la-hoja-del-once.pdf; showing 6 from #0."
+    },
+    {
+        "etiqueta":  "Hoja crudo: /DCTDecode",
+        "id":  "ev_ac63f18155e963cb3707c310a1e89dc27d41e0f1b0d687839ca441193e0313cb",
+        "resumen":  "2 match(es) for utf8 + utf16le in la-hoja-del-once.pdf; showing 2 from #0."
+    },
+    {
+        "etiqueta":  "Hoja crudo: /JavaScript",
+        "id":  "ev_7f4ce28bb3e3154ab65e7485c0ff1e27c000d199a6fc0113f07aaa79098e40b1",
+        "resumen":  "0 match(es) for utf8 + utf16le in la-hoja-del-once.pdf."
+    },
+    {
+        "etiqueta":  "Hoja crudo: /Author",
+        "id":  "ev_081b5ac4b5c29a7747eeba6f7e2f151bbb24fb7ac150df018882cb7b90f16ecd",
+        "resumen":  "0 match(es) for utf8 + utf16le in la-hoja-del-once.pdf."
+    },
+    {
+        "etiqueta":  "Hoja crudo: /Annots",
+        "id":  "ev_39759547b4367eb7e59b6aa93636521e92aca8816ccee1f351e8903aabfd58c5",
+        "resumen":  "0 match(es) for utf8 + utf16le in la-hoja-del-once.pdf."
+    },
+    {
+        "etiqueta":  "Hoja crudo: DesignCraft",
+        "id":  "ev_8024fcd9153f5a418d71b77e2885deeba9e06408892a4513a446c1e1508be148",
+        "resumen":  "4 match(es) for utf8 + utf16le in la-hoja-del-once.pdf; showing 4 from #0."
+    },
+    {
+        "etiqueta":  "SVG lectura",
+        "id":  "ev_8c99122b909e619140d7a83f0e52df62b97e5f6b1bc788acfe720b4446fa7c27",
+        "resumen":  "mapa-nueva-ciudad.svg: lines 1–40 of 439 (UTF-8)."
+    },
+    {
+        "etiqueta":  "SVG: font-family=",
+        "id":  "ev_7baa22923c64874186bffdcdacf4b5a271e9a527c350458f79054f5274a9677f",
+        "resumen":  "132 match(es) for utf8 + utf16le in mapa-nueva-ciudad.svg; showing 100 from #0."
+    },
+    {
+        "etiqueta":  "SVG: @font-face",
+        "id":  "ev_18f2bb58cbd9ddb7abac7741321070bdd002e32aea7ccf9562dd62242f531a2a",
+        "resumen":  "0 match(es) for utf8 + utf16le in mapa-nueva-ciudad.svg."
+    },
+    {
+        "etiqueta":  "SVG: \u003cimage",
+        "id":  "ev_7fed6fc834953615ecfa99303d6eb16d73b2c95da17874acf23e77910e2e5361",
+        "resumen":  "0 match(es) for utf8 + utf16le in mapa-nueva-ciudad.svg."
+    },
+    {
+        "etiqueta":  "SVG: \u003cscript",
+        "id":  "ev_6445ca88da139864a514de2dc193aadd931dabbe1e26ecf3835434f2bdf5eb09",
+        "resumen":  "0 match(es) for utf8 + utf16le in mapa-nueva-ciudad.svg."
+    },
+    {
+        "etiqueta":  "SVG: \u003cmetadata",
+        "id":  "ev_b7018351430ecd2d018d1fd2814be375717ba6aea0fcafdc9e9f467e512756cc",
+        "resumen":  "0 match(es) for utf8 + utf16le in mapa-nueva-ciudad.svg."
+    },
+    {
+        "etiqueta":  "SVG: \u003c!--",
+        "id":  "ev_d27f2934d3465f4fcba1ac67da4f935e0532b7b865346e3b5bcf0c993d0e4e8e",
+        "resumen":  "0 match(es) for utf8 + utf16le in mapa-nueva-ciudad.svg."
+    },
+    {
+        "etiqueta":  "SVG: data-vc-",
+        "id":  "ev_85b313abcb3bf5bfab0c1404376d6a0e9169471ac65547e29ae58961f469d2f4",
+        "resumen":  "27 match(es) for utf8 + utf16le in mapa-nueva-ciudad.svg; showing 27 from #0."
+    },
+    {
+        "etiqueta":  "SVG: \u003ctitle\u003e",
+        "id":  "ev_9809791ff4a5d3601d53ca4926cc25776884c4545624f02ccf677e4b46defe5a",
+        "resumen":  "1 match(es) for utf8 + utf16le in mapa-nueva-ciudad.svg; showing 1 from #0."
+    }
+]

@@ -62,4 +62,4 @@ Los **elfos** y semielfos dominan el cuerpo docente. Los gnomos son ingenieros d
 6. Comprar el contrato de un graduado para un cliente que no da su nombre.
 
 ---
-Fuente: *Enciclopedia de La Nueva Ciudad* (`Mini-Campaña/1/Documentos/`).
+Fuente: *Enciclopedia de La Nueva Ciudad* (`Mini-Campaña/Documentos/`).

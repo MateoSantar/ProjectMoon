@@ -1,0 +1,53 @@
+{
+  "id": "ev_9994148186a1dcc0be8ae995c0061fa0a4abbca1361a30c88190dca95dfdb5cb",
+  "subject": {
+    "kind": "text",
+    "sha256": "46f973d67764e985b776c12f2b18238919196afa0bc6623cdd88a725c5c3798d",
+    "name": "firma_openssl.txt"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 200,
+    "offset": 0,
+    "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\CraftAnything\\trabajo\\firma_openssl.txt"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 577,
+    "lines": 11,
+    "more": false,
+    "offset": 0,
+    "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\CraftAnything\\trabajo\\firma_openssl.txt",
+    "replaced_sequences": 0,
+    "text": "# Verificación de la firma de BJ-7 rellenado.pdf con openssl (CMS desprendida, ByteRange [0 1848614 1866824 18876])\nsubject=C=AR, O=Oficina Cardo Negro, OU=Fixer grado 6, CN=Irupé Santoro\nissuer=C=AR, O=Oficina Cardo Negro, OU=Fixer grado 6, CN=Irupé Santoro\n\n--- integridad (sin cadena de confianza):\nCMS Verification successful\n--- con cadena de confianza:\nVerify error: self-signed certificate\nnotBefore=Dec  2 14:32:39 2026 GMT\nnotAfter=Dec  2 14:32:39 2027 GMT\n--- ByteRange: 1866824 + 18876 = 1885700 = tamaño del archivo (la firma cubre hasta el último byte)\n",
+    "total_lines": 11
+  },
+  "summary": "firma_openssl.txt: lines 1–11 of 11 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 11,
+    "total": 11
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\CraftAnything\\trabajo\\firma_openssl.txt"
+    }
+  ],
+  "links": []
+}

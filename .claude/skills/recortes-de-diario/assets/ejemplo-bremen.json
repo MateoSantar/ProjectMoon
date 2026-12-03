@@ -1,0 +1,18 @@
+{
+  "estilo": "oficial",
+  "diario": "El Correo del Doce",
+  "fecha": "Año 6 d.F.",
+  "pagina": 7,
+  "columnas": 2,
+  "ancho_columna": 120,
+  "vecino": true,
+  "volanta": "Ruta 9",
+  "titular": "Cierran el parador Bremen «hasta nuevo aviso»",
+  "cuerpo": [
+    "El parador de la Ruta 9 amaneció ayer con las persianas bajas y una faja de La Cabeza cruzada sobre la puerta. Los camioneros que paraban ahí a cargar agua tuvieron que seguir de largo hasta el kilómetro 140.",
+    "Según la explicación oficial, se trata de «una fuga de gas en las instalaciones», que ya habría sido controlada. Nadie del lugar quiso hablar. Un repartidor que pasó a la madrugada contó que adentro sonaba música, «pero no había nadie tocando».",
+    "## Lo que se escuchaba",
+    "Los vecinos del caserío de enfrente dicen que la música se oyó tres noches seguidas. La cuarta, dejó de sonar. Esa misma mañana llegó una oficina de fixers del sector. Volvió una sola, caminando."
+  ],
+  "acabado": { "corte": "rasgado", "edad": 0.8, "cafe": true, "pliegue": true, "pliegue_vertical": false, "cortar_abajo": 0.93, "giro": 2.2 }
+}

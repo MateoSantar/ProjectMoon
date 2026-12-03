@@ -6,6 +6,6 @@ Sindicato pequeño y joven del [[Sector 11]], nacido de los programas de mejora 
 - **Estilo:** Estática (ver [[Ataque en Conjunto]]), sierras y remiendos en plena pelea.
 - **Rangos:** Remachado, Cortacadenas, Artífice, Cáscara, Ariete (líder: Dínamo, ver la hoja).
 
-Hoja de enemigo: `Sangre de Silicio - hoja de enemigo.pdf` (copia de `Mini-Campaña/1/Documentos/`).
+Hoja de enemigo: `Sangre de Silicio - hoja de enemigo.pdf` (copia de `Mini-Campaña/Documentos/`).
 
 Secretos de la mini-campaña (Serie P, identidades de los constructos, tratos con Azarex y Nails & Hammer): ver `Mini-Campaña/1/Lore nuevo de las webs.md`. No pasar al material de jugadores.

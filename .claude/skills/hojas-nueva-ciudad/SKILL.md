@@ -26,21 +26,25 @@ Todo en **español rioplatense**. Leé el `CLAUDE.md` del vault antes de escribi
    - Leé `previa/hoja.png` para ver la diagramación general.
    - Leé uno o dos `previa/pag_NN.png` para comprobar la legibilidad.
    - Buscá páginas medio vacías, bloques cortados, títulos que se parten feo y columnas desbalanceadas. Corregí y volvé a generar.
-6. **Entregar.** Agregá `--copiar "C:\Users\Pc\orca\ProjectMoon\Mini-Campaña\1\Documentos\<Título>.pdf"` y abrilo con `cmd //c start "" "<ruta>"`. Los números de `Mini-Campaña/` son sesiones; las fichas de PNJ van aparte, en `Mini-Campaña/Personajes/PNJ/`, y el lore de los jugadores en `Mini-Campaña/Personajes/Jugadores/<Jugador>/`.
+6. **Entregar.** Agregá `--copiar "C:\Users\Pc\orca\ProjectMoon\Mini-Campaña\Documentos\<Título>.pdf"` (o `Mini-Campaña\<n>\Documentos\` si es de una sesión puntual) y abrilo con `cmd //c start "" "<ruta>"`. Los números de `Mini-Campaña/` son sesiones; las fichas de PNJ van aparte, en `Mini-Campaña/Personajes/Aliados|Neutrales|Enemigos/` (un sindicato con varios enemigos, en su subcarpeta: `Enemigos/Sangre de Silicio/`), y el lore de los jugadores en `Mini-Campaña/Personajes/Jugadores/<Jugador>/`.
    - Al usuario, contale qué contiene.
    - Marcá **qué inventaste**: nombres, lore, interpretaciones de reglas ambiguas. Así lo puede revisar.
 
 ## Por tipo de hoja
 
 ### Fichas de personaje (PNJ con nombre)
-**Siempre PDF, nunca notas `.md`**: el usuario lo pidió así. Un PDF por personaje en `Mini-Campaña/Personajes/PNJ/<Nombre>.pdf`; el retrato va adentro del PDF y el original queda en `C:\Users\Pc\craft\docs\personajes\retratos\Retrato - <Nombre>.png`, fuera del vault.
+**Siempre PDF, nunca notas `.md`**: el usuario lo pidió así. Un PDF por personaje en `Mini-Campaña/Personajes/<Aliados|Neutrales|Enemigos>/<Nombre>.pdf`; el retrato va adentro del PDF y el original queda en `C:\Users\Pc\craft\docs\personajes\retratos\Retrato - <Nombre>.png`, fuera del vault.
 
 - **Generador:** `C:\Users\Pc\craft\docs\personajes\`. Los datos de cada personaje van en `personajes.py` (diccionario `PERSONAJES`); `gen.py [slug…]` escribe `<slug>/cuerpo.html` y copia el retrato a `<slug>/img/retrato.jpg`. Después:
   ```
   python "<skill>/scripts/build.py" "C:\Users\Pc\craft\docs\personajes\<slug>" --nombre <slug>
-  copy <slug>\<slug>.pdf "C:\Users\Pc\orca\ProjectMoon\Mini-Campaña\Personajes\PNJ\<Nombre>.pdf"
+  copy <slug>\<slug>.pdf "C:\Users\Pc\orca\ProjectMoon\Mini-Campaña\Personajes\<Categoría>\<Nombre>.pdf"
   ```
   (No uses `--copiar` con rutas armadas en bash con variables: ya dejó un archivo con nombre roto.)
+- **Shin y Mang:** si el personaje los tiene, van en una **sección aparte** (clave `shin` del personaje: `titulo`, `imagen`, `pie`, `html`, `salto`) con una imagen del personaje con el Shin encendido: aura dorada como fuego que envuelve la silueta (halo dorado-naranja, llamas que suben, brasas, borde dorado) y, si tiene Mang, anillos de luz cálida alrededor del arma, perpendiculares al filo. Se hace con img2img del retrato (Z-Image, denoise 0,55–0,7) y el aura con PIL encima; la imagen va en `retratos/<Nombre> - Shin.png` con `extras=['Shin']`. Cada Shin y cada Mang tiene efectos propios: escribí los del personaje, no un efecto genérico. En las estadísticas, solo una línea que remite a la sección.
+- **E.G.O Florecido:** si el personaje lo tiene, otra sección aparte con la clave `ego` (mismas claves que `shin`; `imagenes=[(img, pie), …]` para mostrar cada etapa y `ancho` en cm para la columna de imágenes). Se arma en los 5 pasos (frase, forma y arma, pasivo, activación 1/2 puntos, Sobrecarga propia) más cómo funciona en la mesa.
+- **Glosario automático:** `gen.py` agrega al final de cada ficha un glosario con los términos de reglas de la casa que aparecen (Tensión, Quiebre, Choque, Humo, Temblor…), sacados de `glosario.py`. Si una ficha usa un término nuevo (un estado, una mecánica), sumalo a `glosario.py`. El usuario lo pidió para tenerlo a mano en la mesa.
+- **Daño siempre explícito:** cada golpe de una Técnica lleva sus dados y su promedio, nunca solo «daño»; cada Técnica, el total si impactan todos.
 - **Página 1:** componente `.perfil`. Retrato a la izquierda (`figure.retrato` con `figcaption` corto: REF y una palabra), a la derecha `.alias`, `.nombre`, `.cargo`, `.datosp` (4–6 datos: sector, afiliación, grado, sesión…) y `.frases`. Debajo, en `section.cols`: Quién es (quiere, cómo habla, sabe), Aspecto, equipo o rasgos de color, Ganchos. Los secretos van en `.solo-master`. Lo inventado, con `<span class="lvl">SUGERENCIA</span>` en el título.
 - **Estadísticas:** combatientes, `.bloque.jefe` en su propia `section` (con `.seccion` si es largo). Civiles: un bloque de Plebeyo en `<section style="margin-top:.4cm">` (fuera de `.cols`, si no se monta sobre el texto).
 - **Jefes con ataques propios:** una página más de **Técnicas** (`h3` por técnica, `.vineta` con armas y golpes, lista de golpes, la técnica final en `.nota.roja`, cierre `.ejemplo` «Cómo pelea»). Si el personaje viene de una inspiración, investigá sus ataques reales y adaptalos a golpes, Choque, Tensión y estados por pilas. Ojo: los estados tienen máximo 5 pilas (Manual, cap. 6); si el jefe las supera, dale un rasgo que lo permita. **Los talleres de sus armas se cambian por los de la Cámara de Talleres de la partida** (lista `TALLERES` en `C:\Users\Pc\craft\docs\manual\cap_arsenal.py`), eligiendo el de la misma especialidad: lanza rápida → Sesgo, espadón rompeguardias → Hierros Cuña, arma barata convertible → Bisagra, martillo → Ancla, filo fino → Vela, garras → Zarpa, espadas gemelas de contraataque → Vidrio, fuego → Armería Mirilla o Vela. Nunca nombres oficiales de talleres. Los nombres de técnicas propias de un personaje sí pueden quedar.
@@ -92,7 +96,7 @@ Todo en **español rioplatense**. Leé el `CLAUDE.md` del vault antes de escribi
 
   Los eventos de `Sesiones/` no ocurrieron en la mini-campaña.
 - **No decidas tramas abiertas.** Ejemplo: qué le pasó a la hija de Orlando. Si un enemigo lo toca, dejalo como gancho para el máster.
-- **No edites notas existentes del vault** sin pedido. Los PDF van a `Mini-Campaña/1/Documentos/` (las fichas de PNJ, a `Mini-Campaña/Personajes/PNJ/`); las fuentes de trabajo, a `C:\Users\Pc\craft\docs\`.
+- **No edites notas existentes del vault** sin pedido. Los PDF generales van a `Mini-Campaña/Documentos/` y solo los de una sesión puntual a `Mini-Campaña/<n>/Documentos/` (las fichas de PNJ, a `Mini-Campaña/Personajes/Aliados|Neutrales|Enemigos/`); las fuentes de trabajo, a `C:\Users\Pc\craft\docs\`.
 - El tono es institucional: lo inquietante sale de lo frío y lo burocrático, no de adjetivos de terror.
 
 ## Diagramación: lo que ya falló y cómo se arregla

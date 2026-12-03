@@ -64,4 +64,4 @@ Como recompensa, dos personajes que entrenen juntos pueden aprender **una técni
 
 ## Ejemplos
 
-Ver las técnicas de Sangre de Silicio en el PDF `Mini-Campaña/1/Documentos/Ataque en Conjunto.pdf`.
+Ver las técnicas de Sangre de Silicio en el PDF `Mini-Campaña/Documentos/Ataque en Conjunto.pdf`.

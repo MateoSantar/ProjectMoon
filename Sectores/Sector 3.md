@@ -32,4 +32,4 @@ Becario de las Agujas (solo con permiso del máster; ficha sin escribir).
 - «Investigador del Nido regresa a su familia tras un contrato de dos años. Sus hijos dicen que envejeció veinte.», *Correo del 4*.
 
 ---
-Fuente: *Enciclopedia de La Nueva Ciudad* (`Mini-Campaña/1/Documentos/`).
+Fuente: *Enciclopedia de La Nueva Ciudad* (`Mini-Campaña/Documentos/`).

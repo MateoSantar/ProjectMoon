@@ -63,4 +63,4 @@ Humanos y **elfos** son mayoría; los aasimar y los firbolgs son muy respetados.
 6. Averiguar si los Preservadores baratos de una fábrica están vacíos.
 
 ---
-Fuente: *Enciclopedia de La Nueva Ciudad* (`Mini-Campaña/1/Documentos/`).
+Fuente: *Enciclopedia de La Nueva Ciudad* (`Mini-Campaña/Documentos/`).

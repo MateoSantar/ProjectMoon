@@ -1,0 +1,286 @@
+{
+  "id": "ev_85b313abcb3bf5bfab0c1404376d6a0e9169471ac65547e29ae58961f469d2f4",
+  "subject": {
+    "kind": "text",
+    "sha256": "feb2ffb5b2ef169ec282f550a52b4c600b7b131eb9eb53d3d16486e903a477cc",
+    "name": "mapa-nueva-ciudad.svg"
+  },
+  "operation": "native_bytes_find",
+  "params": {
+    "encoding": "both",
+    "limit": 100,
+    "offset": 0,
+    "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\VectorCraft\\mapa-nueva-ciudad.svg",
+    "pattern": null,
+    "text": "data-vc-"
+  },
+  "result": {
+    "file_size": 94728,
+    "limit": 100,
+    "match_cap_reached": false,
+    "matches": [
+      {
+        "bytes": "646174612d76632d",
+        "file_offset": 557,
+        "file_offset_hex": "0x22d",
+        "length": 8,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "646174612d76632d",
+        "file_offset": 1325,
+        "file_offset_hex": "0x52d",
+        "length": 8,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "646174612d76632d",
+        "file_offset": 2012,
+        "file_offset_hex": "0x7dc",
+        "length": 8,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "646174612d76632d",
+        "file_offset": 2697,
+        "file_offset_hex": "0xa89",
+        "length": 8,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "646174612d76632d",
+        "file_offset": 3384,
+        "file_offset_hex": "0xd38",
+        "length": 8,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "646174612d76632d",
+        "file_offset": 4071,
+        "file_offset_hex": "0xfe7",
+        "length": 8,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "646174612d76632d",
+        "file_offset": 4756,
+        "file_offset_hex": "0x1294",
+        "length": 8,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "646174612d76632d",
+        "file_offset": 5443,
+        "file_offset_hex": "0x1543",
+        "length": 8,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "646174612d76632d",
+        "file_offset": 6128,
+        "file_offset_hex": "0x17f0",
+        "length": 8,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "646174612d76632d",
+        "file_offset": 6810,
+        "file_offset_hex": "0x1a9a",
+        "length": 8,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "646174612d76632d",
+        "file_offset": 7497,
+        "file_offset_hex": "0x1d49",
+        "length": 8,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "646174612d76632d",
+        "file_offset": 8329,
+        "file_offset_hex": "0x2089",
+        "length": 8,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "646174612d76632d",
+        "file_offset": 9163,
+        "file_offset_hex": "0x23cb",
+        "length": 8,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "646174612d76632d",
+        "file_offset": 9978,
+        "file_offset_hex": "0x26fa",
+        "length": 8,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "646174612d76632d",
+        "file_offset": 10529,
+        "file_offset_hex": "0x2921",
+        "length": 8,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "646174612d76632d",
+        "file_offset": 11594,
+        "file_offset_hex": "0x2d4a",
+        "length": 8,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "646174612d76632d",
+        "file_offset": 12279,
+        "file_offset_hex": "0x2ff7",
+        "length": 8,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "646174612d76632d",
+        "file_offset": 13280,
+        "file_offset_hex": "0x33e0",
+        "length": 8,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "646174612d76632d",
+        "file_offset": 13833,
+        "file_offset_hex": "0x3609",
+        "length": 8,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "646174612d76632d",
+        "file_offset": 14611,
+        "file_offset_hex": "0x3913",
+        "length": 8,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "646174612d76632d",
+        "file_offset": 15285,
+        "file_offset_hex": "0x3bb5",
+        "length": 8,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "646174612d76632d",
+        "file_offset": 15959,
+        "file_offset_hex": "0x3e57",
+        "length": 8,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "646174612d76632d",
+        "file_offset": 16633,
+        "file_offset_hex": "0x40f9",
+        "length": 8,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "646174612d76632d",
+        "file_offset": 17307,
+        "file_offset_hex": "0x439b",
+        "length": 8,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "646174612d76632d",
+        "file_offset": 17981,
+        "file_offset_hex": "0x463d",
+        "length": 8,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "646174612d76632d",
+        "file_offset": 19760,
+        "file_offset_hex": "0x4d30",
+        "length": 8,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "646174612d76632d",
+        "file_offset": 20540,
+        "file_offset_hex": "0x503c",
+        "length": 8,
+        "matched": "utf8"
+      }
+    ],
+    "native_container": null,
+    "offset": 0,
+    "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\VectorCraft\\mapa-nueva-ciudad.svg",
+    "searched_for": [
+      {
+        "kind": "utf8",
+        "length": 8
+      },
+      {
+        "kind": "utf16le",
+        "length": 16
+      }
+    ],
+    "total_matches": 27
+  },
+  "summary": "27 match(es) for utf8 + utf16le in mapa-nueva-ciudad.svg; showing 27 from #0.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "file_bytes_only",
+      "message": "The file's bytes are searched as stored: compressed, encrypted or packed regions and data built at run time are not seen, so no match is not proof of absence."
+    },
+    {
+      "code": "no_addresses",
+      "message": "This file is not a readable ELF, PE or Mach-O program, so matches carry file offsets only."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 27,
+    "total": 27
+  },
+  "locations": [
+    {
+      "kind": "file_offset",
+      "value": "0x22d"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x52d"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x7dc"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0xa89"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0xd38"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0xfe7"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x1294"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x1543"
+    }
+  ],
+  "links": []
+}

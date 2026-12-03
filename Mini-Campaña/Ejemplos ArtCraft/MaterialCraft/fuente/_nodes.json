@@ -1,0 +1,1943 @@
+﻿[
+  {
+    "category": "Atomic nodes",
+    "description": "A bitmap resource of the package, resampled to the node size.",
+    "id": "bitmap",
+    "inputs": [],
+    "label": "Bitmap",
+    "outputs": [
+      {
+        "id": "output",
+        "kind": "Any",
+        "label": "Output"
+      }
+    ],
+    "params": [
+      {
+        "default": {
+          "t": "text",
+          "v": ""
+        },
+        "id": "resource",
+        "label": "Bitmap resource",
+        "max": 0.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "enum",
+          "v": 0
+        },
+        "id": "colour_space",
+        "label": "Color space",
+        "max": 1.0,
+        "min": 0.0,
+        "options": [
+          "sRGB",
+          "Linear"
+        ]
+      },
+      {
+        "default": {
+          "t": "bool",
+          "v": true
+        },
+        "id": "color_mode",
+        "label": "Color output",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      }
+    ]
+  },
+  {
+    "category": "Atomic nodes",
+    "description": "Blends a foreground over a background with a blending mode, weighted by opacity and an optional mask.",
+    "id": "blend",
+    "inputs": [
+      {
+        "id": "foreground",
+        "kind": "Any",
+        "label": "Foreground"
+      },
+      {
+        "id": "background",
+        "kind": "Any",
+        "label": "Background"
+      },
+      {
+        "id": "mask",
+        "kind": "Gray",
+        "label": "Opacity"
+      }
+    ],
+    "label": "Blend",
+    "outputs": [
+      {
+        "id": "output",
+        "kind": "Any",
+        "label": "Output"
+      }
+    ],
+    "params": [
+      {
+        "default": {
+          "t": "float",
+          "v": 1.0
+        },
+        "id": "opacity",
+        "label": "Opacity",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "enum",
+          "v": 0
+        },
+        "id": "mode",
+        "label": "Blending mode",
+        "max": 15.0,
+        "min": 0.0,
+        "options": [
+          "Copy",
+          "Add (Linear dodge)",
+          "Subtract",
+          "Multiply",
+          "Add Sub",
+          "Max (Lighten)",
+          "Min (Darken)",
+          "Switch",
+          "Divide",
+          "Overlay",
+          "Screen",
+          "Soft light",
+          "Difference",
+          "Color dodge",
+          "Color burn",
+          "Hard light"
+        ]
+      },
+      {
+        "default": {
+          "t": "bool",
+          "v": true
+        },
+        "id": "alpha",
+        "label": "Use source alpha",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      }
+    ]
+  },
+  {
+    "category": "Atomic nodes",
+    "description": "Gaussian blur.",
+    "id": "blur",
+    "inputs": [
+      {
+        "id": "input",
+        "kind": "Any",
+        "label": "Input"
+      }
+    ],
+    "label": "Blur",
+    "outputs": [
+      {
+        "id": "output",
+        "kind": "Any",
+        "label": "Output"
+      }
+    ],
+    "params": [
+      {
+        "default": {
+          "t": "float",
+          "v": 2.0
+        },
+        "id": "intensity",
+        "label": "Intensity",
+        "max": 32.0,
+        "min": 0.0,
+        "options": []
+      }
+    ]
+  },
+  {
+    "category": "Atomic nodes",
+    "description": "Builds a color image from any channels of two inputs.",
+    "id": "channels_shuffle",
+    "inputs": [
+      {
+        "id": "input1",
+        "kind": "Any",
+        "label": "Input 1"
+      },
+      {
+        "id": "input2",
+        "kind": "Any",
+        "label": "Input 2"
+      }
+    ],
+    "label": "Channels shuffle",
+    "outputs": [
+      {
+        "id": "output",
+        "kind": "Color",
+        "label": "Output"
+      }
+    ],
+    "params": [
+      {
+        "default": {
+          "t": "enum",
+          "v": 0
+        },
+        "id": "red",
+        "label": "Red",
+        "max": 9.0,
+        "min": 0.0,
+        "options": [
+          "Input 1 red",
+          "Input 1 green",
+          "Input 1 blue",
+          "Input 1 alpha",
+          "Input 2 red",
+          "Input 2 green",
+          "Input 2 blue",
+          "Input 2 alpha",
+          "Black",
+          "White"
+        ]
+      },
+      {
+        "default": {
+          "t": "enum",
+          "v": 1
+        },
+        "id": "green",
+        "label": "Green",
+        "max": 9.0,
+        "min": 0.0,
+        "options": [
+          "Input 1 red",
+          "Input 1 green",
+          "Input 1 blue",
+          "Input 1 alpha",
+          "Input 2 red",
+          "Input 2 green",
+          "Input 2 blue",
+          "Input 2 alpha",
+          "Black",
+          "White"
+        ]
+      },
+      {
+        "default": {
+          "t": "enum",
+          "v": 2
+        },
+        "id": "blue",
+        "label": "Blue",
+        "max": 9.0,
+        "min": 0.0,
+        "options": [
+          "Input 1 red",
+          "Input 1 green",
+          "Input 1 blue",
+          "Input 1 alpha",
+          "Input 2 red",
+          "Input 2 green",
+          "Input 2 blue",
+          "Input 2 alpha",
+          "Black",
+          "White"
+        ]
+      },
+      {
+        "default": {
+          "t": "enum",
+          "v": 3
+        },
+        "id": "alpha",
+        "label": "Alpha",
+        "max": 9.0,
+        "min": 0.0,
+        "options": [
+          "Input 1 red",
+          "Input 1 green",
+          "Input 1 blue",
+          "Input 1 alpha",
+          "Input 2 red",
+          "Input 2 green",
+          "Input 2 blue",
+          "Input 2 alpha",
+          "Black",
+          "White"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Atomic nodes",
+    "description": "Remaps values through a tone curve.",
+    "id": "curve",
+    "inputs": [
+      {
+        "id": "input",
+        "kind": "Any",
+        "label": "Input"
+      }
+    ],
+    "label": "Curve",
+    "outputs": [
+      {
+        "id": "output",
+        "kind": "Any",
+        "label": "Output"
+      }
+    ],
+    "params": [
+      {
+        "default": {
+          "t": "curve",
+          "v": {
+            "points": [
+              {
+                "x": 0.0,
+                "y": 0.0
+              },
+              {
+                "x": 1.0,
+                "y": 1.0
+              }
+            ]
+          }
+        },
+        "id": "curve",
+        "label": "Curve",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      }
+    ]
+  },
+  {
+    "category": "Atomic nodes",
+    "description": "Blurs along one direction.",
+    "id": "directional_blur",
+    "inputs": [
+      {
+        "id": "input",
+        "kind": "Any",
+        "label": "Input"
+      }
+    ],
+    "label": "Directional blur",
+    "outputs": [
+      {
+        "id": "output",
+        "kind": "Any",
+        "label": "Output"
+      }
+    ],
+    "params": [
+      {
+        "default": {
+          "t": "float",
+          "v": 10.0
+        },
+        "id": "intensity",
+        "label": "Intensity",
+        "max": 64.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "float",
+          "v": 0.0
+        },
+        "id": "angle",
+        "label": "Angle",
+        "max": 1.0,
+        "min": -1.0,
+        "options": []
+      }
+    ]
+  },
+  {
+    "category": "Atomic nodes",
+    "description": "Offsets the input along a direction, by an intensity map.",
+    "id": "directional_warp",
+    "inputs": [
+      {
+        "id": "input",
+        "kind": "Any",
+        "label": "Input"
+      },
+      {
+        "id": "intensity_input",
+        "kind": "Gray",
+        "label": "Intensity input"
+      }
+    ],
+    "label": "Directional warp",
+    "outputs": [
+      {
+        "id": "output",
+        "kind": "Any",
+        "label": "Output"
+      }
+    ],
+    "params": [
+      {
+        "default": {
+          "t": "float",
+          "v": 10.0
+        },
+        "id": "intensity",
+        "label": "Intensity",
+        "max": 64.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "float",
+          "v": 0.0
+        },
+        "id": "angle",
+        "label": "Warp angle",
+        "max": 1.0,
+        "min": -1.0,
+        "options": []
+      }
+    ]
+  },
+  {
+    "category": "Atomic nodes",
+    "description": "Grows white areas of a mask into a distance gradient; with a source, spreads its colors outward.",
+    "id": "distance",
+    "inputs": [
+      {
+        "id": "mask",
+        "kind": "Gray",
+        "label": "Mask input"
+      },
+      {
+        "id": "source",
+        "kind": "Any",
+        "label": "Source input"
+      }
+    ],
+    "label": "Distance",
+    "outputs": [
+      {
+        "id": "output",
+        "kind": "Any",
+        "label": "Output"
+      }
+    ],
+    "params": [
+      {
+        "default": {
+          "t": "float",
+          "v": 10.0
+        },
+        "id": "distance",
+        "label": "Maximum distance",
+        "max": 256.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "bool",
+          "v": false
+        },
+        "id": "combine",
+        "label": "Combine distance with source",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      }
+    ]
+  },
+  {
+    "category": "Atomic nodes",
+    "description": "Lights the input with the relief of a height map.",
+    "id": "emboss",
+    "inputs": [
+      {
+        "id": "input",
+        "kind": "Any",
+        "label": "Input"
+      },
+      {
+        "id": "height",
+        "kind": "Gray",
+        "label": "Intensity input"
+      }
+    ],
+    "label": "Emboss",
+    "outputs": [
+      {
+        "id": "output",
+        "kind": "Any",
+        "label": "Output"
+      }
+    ],
+    "params": [
+      {
+        "default": {
+          "t": "float",
+          "v": 5.0
+        },
+        "id": "intensity",
+        "label": "Intensity",
+        "max": 32.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "float",
+          "v": 0.375
+        },
+        "id": "light_angle",
+        "label": "Light angle",
+        "max": 1.0,
+        "min": -1.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "color",
+          "v": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "id": "highlight",
+        "label": "Highlight color",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "color",
+          "v": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "id": "shadow",
+        "label": "Shadow color",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      }
+    ]
+  },
+  {
+    "category": "Atomic nodes",
+    "description": "Places patterns using Quadrant, Switch and Iterate nodes.",
+    "id": "fx_map",
+    "inputs": [
+      {
+        "id": "background",
+        "kind": "Any",
+        "label": "Background"
+      },
+      {
+        "id": "pattern0",
+        "kind": "Any",
+        "label": "Input image 0"
+      }
+    ],
+    "label": "FX-Map",
+    "outputs": [
+      {
+        "id": "output",
+        "kind": "Any",
+        "label": "Output"
+      }
+    ],
+    "params": [
+      {
+        "default": {
+          "t": "patternGraph",
+          "v": {
+            "nodes": [
+              {
+                "children": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "id": 1,
+                "kind": "paramset",
+                "parameters": {},
+                "position": [
+                  0.0,
+                  0.0
+                ]
+              }
+            ],
+            "root": 1
+          }
+        },
+        "id": "pattern",
+        "label": "FX-Map graph",
+        "max": 0.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "float",
+          "v": 1.0
+        },
+        "id": "opacity",
+        "label": "Opacity",
+        "max": 10.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "bool",
+          "v": false
+        },
+        "id": "color_mode",
+        "label": "Color output",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "color",
+          "v": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "id": "background",
+        "label": "Background color",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      }
+    ]
+  },
+  {
+    "category": "Atomic nodes",
+    "description": "Maps a grayscale input through the colors of a row of a gradient image.",
+    "id": "gradient_dynamic",
+    "inputs": [
+      {
+        "id": "input",
+        "kind": "Gray",
+        "label": "Grayscale input"
+      },
+      {
+        "id": "gradient",
+        "kind": "Any",
+        "label": "Gradient input"
+      }
+    ],
+    "label": "Gradient (Dynamic)",
+    "outputs": [
+      {
+        "id": "output",
+        "kind": "Any",
+        "label": "Output"
+      }
+    ],
+    "params": [
+      {
+        "default": {
+          "t": "float",
+          "v": 0.5
+        },
+        "id": "position",
+        "label": "Position",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "enum",
+          "v": 0
+        },
+        "id": "orientation",
+        "label": "Orientation",
+        "max": 1.0,
+        "min": 0.0,
+        "options": [
+          "Horizontal",
+          "Vertical"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Atomic nodes",
+    "description": "Maps grayscale values to colors along a gradient.",
+    "id": "gradient_map",
+    "inputs": [
+      {
+        "id": "input",
+        "kind": "Gray",
+        "label": "Input"
+      }
+    ],
+    "label": "Gradient map",
+    "outputs": [
+      {
+        "id": "output",
+        "kind": "Any",
+        "label": "Output"
+      }
+    ],
+    "params": [
+      {
+        "default": {
+          "t": "gradient",
+          "v": {
+            "keys": [
+              {
+                "color": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "midpoint": 0.5,
+                "pos": 0.0
+              },
+              {
+                "color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "midpoint": 0.5,
+                "pos": 1.0
+              }
+            ]
+          }
+        },
+        "id": "gradient",
+        "label": "Gradient",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "bool",
+          "v": true
+        },
+        "id": "color_mode",
+        "label": "Color output",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      }
+    ]
+  },
+  {
+    "category": "Atomic nodes",
+    "description": "Weighted sum of the RGBA channels.",
+    "id": "grayscale_conversion",
+    "inputs": [
+      {
+        "id": "input",
+        "kind": "Color",
+        "label": "Input"
+      }
+    ],
+    "label": "Grayscale conversion",
+    "outputs": [
+      {
+        "id": "output",
+        "kind": "Gray",
+        "label": "Output"
+      }
+    ],
+    "params": [
+      {
+        "default": {
+          "t": "float",
+          "v": 0.3330000042915344
+        },
+        "id": "red",
+        "label": "Red weight",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "float",
+          "v": 0.3330000042915344
+        },
+        "id": "green",
+        "label": "Green weight",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "float",
+          "v": 0.3330000042915344
+        },
+        "id": "blue",
+        "label": "Blue weight",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "float",
+          "v": 0.0
+        },
+        "id": "alpha",
+        "label": "Alpha weight",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "bool",
+          "v": false
+        },
+        "id": "flatten_alpha",
+        "label": "Flatten alpha",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "float",
+          "v": 0.0
+        },
+        "id": "matte",
+        "label": "Matte level",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      }
+    ]
+  },
+  {
+    "category": "Atomic nodes",
+    "description": "Hue, saturation and lightness adjustments (0.5 = unchanged).",
+    "id": "hsl",
+    "inputs": [
+      {
+        "id": "input",
+        "kind": "Color",
+        "label": "Input"
+      }
+    ],
+    "label": "HSL",
+    "outputs": [
+      {
+        "id": "output",
+        "kind": "Color",
+        "label": "Output"
+      }
+    ],
+    "params": [
+      {
+        "default": {
+          "t": "float",
+          "v": 0.5
+        },
+        "id": "hue",
+        "label": "Hue",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "float",
+          "v": 0.5
+        },
+        "id": "saturation",
+        "label": "Saturation",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "float",
+          "v": 0.5
+        },
+        "id": "lightness",
+        "label": "Lightness",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      }
+    ]
+  },
+  {
+    "category": "Atomic nodes",
+    "description": "Remaps the input range, midtones and output range.",
+    "id": "levels",
+    "inputs": [
+      {
+        "id": "input",
+        "kind": "Any",
+        "label": "Input"
+      }
+    ],
+    "label": "Levels",
+    "outputs": [
+      {
+        "id": "output",
+        "kind": "Any",
+        "label": "Output"
+      }
+    ],
+    "params": [
+      {
+        "default": {
+          "t": "float4",
+          "v": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "id": "in_low",
+        "label": "Level in low",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "float4",
+          "v": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "id": "in_mid",
+        "label": "Level in mid",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "float4",
+          "v": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "id": "in_high",
+        "label": "Level in high",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "float4",
+          "v": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "id": "out_low",
+        "label": "Level out low",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "float4",
+          "v": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "id": "out_high",
+        "label": "Level out high",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      }
+    ]
+  },
+  {
+    "category": "Atomic nodes",
+    "description": "Converts a height map to a tangent-space normal map.",
+    "id": "normal",
+    "inputs": [
+      {
+        "id": "input",
+        "kind": "Gray",
+        "label": "Input"
+      }
+    ],
+    "label": "Normal",
+    "outputs": [
+      {
+        "id": "output",
+        "kind": "Color",
+        "label": "Output"
+      }
+    ],
+    "params": [
+      {
+        "default": {
+          "t": "float",
+          "v": 1.0
+        },
+        "id": "intensity",
+        "label": "Intensity",
+        "max": 10.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "bool",
+          "v": true
+        },
+        "id": "opengl",
+        "label": "OpenGL normals",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "bool",
+          "v": false
+        },
+        "id": "height_alpha",
+        "label": "Height in alpha",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      }
+    ]
+  },
+  {
+    "category": "Atomic nodes",
+    "description": "Computes every pixel with a function graph ($pos, $size; sample the inputs).",
+    "id": "pixel_processor",
+    "inputs": [
+      {
+        "id": "input0",
+        "kind": "Any",
+        "label": "Input image 0"
+      }
+    ],
+    "label": "Pixel processor",
+    "outputs": [
+      {
+        "id": "output",
+        "kind": "Any",
+        "label": "Output"
+      }
+    ],
+    "params": [
+      {
+        "default": {
+          "t": "function",
+          "v": {
+            "nodes": [],
+            "output": null
+          }
+        },
+        "id": "function",
+        "label": "Per pixel function",
+        "max": 0.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "bool",
+          "v": true
+        },
+        "id": "color_mode",
+        "label": "Color output",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      }
+    ]
+  },
+  {
+    "category": "Atomic nodes",
+    "description": "Renders an SVG resource from the package.",
+    "id": "svg",
+    "inputs": [
+      {
+        "id": "background",
+        "kind": "Any",
+        "label": "Background"
+      }
+    ],
+    "label": "SVG",
+    "outputs": [
+      {
+        "id": "output",
+        "kind": "Any",
+        "label": "Output"
+      }
+    ],
+    "params": [
+      {
+        "default": {
+          "t": "text",
+          "v": ""
+        },
+        "id": "resource",
+        "label": "SVG resource",
+        "max": 0.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "bool",
+          "v": true
+        },
+        "id": "color_mode",
+        "label": "Color output",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "color",
+          "v": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "id": "background",
+        "label": "Background color",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      }
+    ]
+  },
+  {
+    "category": "Atomic nodes",
+    "description": "Unsharp mask.",
+    "id": "sharpen",
+    "inputs": [
+      {
+        "id": "input",
+        "kind": "Any",
+        "label": "Input"
+      }
+    ],
+    "label": "Sharpen",
+    "outputs": [
+      {
+        "id": "output",
+        "kind": "Any",
+        "label": "Output"
+      }
+    ],
+    "params": [
+      {
+        "default": {
+          "t": "float",
+          "v": 1.0
+        },
+        "id": "intensity",
+        "label": "Intensity",
+        "max": 10.0,
+        "min": 0.0,
+        "options": []
+      }
+    ]
+  },
+  {
+    "category": "Atomic nodes",
+    "description": "Draws text with a built-in single-stroke font (A–Z, a–z, 0–9, punctuation). \\n starts a new line.",
+    "id": "text",
+    "inputs": [
+      {
+        "id": "background",
+        "kind": "Any",
+        "label": "Background"
+      }
+    ],
+    "label": "Text",
+    "outputs": [
+      {
+        "id": "output",
+        "kind": "Any",
+        "label": "Output"
+      }
+    ],
+    "params": [
+      {
+        "default": {
+          "t": "bool",
+          "v": false
+        },
+        "id": "color_mode",
+        "label": "Color output",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "color",
+          "v": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "id": "background",
+        "label": "Background color",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "text",
+          "v": "MaterialCraft"
+        },
+        "id": "text",
+        "label": "Text",
+        "max": 0.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "text",
+          "v": ""
+        },
+        "id": "fontdata",
+        "label": "Font reference",
+        "max": 0.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "float",
+          "v": 0.09000000357627869
+        },
+        "id": "fontsize",
+        "label": "Font size",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "float2",
+          "v": [
+            0.0,
+            0.0
+          ]
+        },
+        "id": "position",
+        "label": "Position",
+        "max": 1.0,
+        "min": -1.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "float4",
+          "v": [
+            1.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "id": "matrix",
+        "label": "Transform matrix",
+        "max": 10.0,
+        "min": -10.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "enum",
+          "v": 1
+        },
+        "id": "alignment",
+        "label": "Alignment",
+        "max": 2.0,
+        "min": 0.0,
+        "options": [
+          "Left",
+          "Center",
+          "Right"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Atomic nodes",
+    "description": "Transforms the input with an offset and a 2 by 2 matrix.",
+    "id": "transformation",
+    "inputs": [
+      {
+        "id": "input",
+        "kind": "Any",
+        "label": "Input"
+      }
+    ],
+    "label": "Transformation 2D",
+    "outputs": [
+      {
+        "id": "output",
+        "kind": "Any",
+        "label": "Output"
+      }
+    ],
+    "params": [
+      {
+        "default": {
+          "t": "float2",
+          "v": [
+            0.0,
+            0.0
+          ]
+        },
+        "id": "offset",
+        "label": "Offset",
+        "max": 1.0,
+        "min": -1.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "float4",
+          "v": [
+            1.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "id": "matrix",
+        "label": "Transform matrix",
+        "max": 10.0,
+        "min": -10.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "enum",
+          "v": 0
+        },
+        "id": "filtering",
+        "label": "Filtering",
+        "max": 1.0,
+        "min": 0.0,
+        "options": [
+          "Bilinear",
+          "Nearest"
+        ]
+      },
+      {
+        "default": {
+          "t": "color",
+          "v": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "id": "matte",
+        "label": "Matte color",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      }
+    ]
+  },
+  {
+    "category": "Atomic nodes",
+    "description": "A single color or gray value.",
+    "id": "uniform",
+    "inputs": [],
+    "label": "Uniform color",
+    "outputs": [
+      {
+        "id": "output",
+        "kind": "Any",
+        "label": "Output"
+      }
+    ],
+    "params": [
+      {
+        "default": {
+          "t": "color",
+          "v": [
+            0.5,
+            0.5,
+            0.5,
+            1.0
+          ]
+        },
+        "id": "color",
+        "label": "Color",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "bool",
+          "v": true
+        },
+        "id": "color_mode",
+        "label": "Color output",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      }
+    ]
+  },
+  {
+    "category": "Atomic nodes",
+    "description": "Computes a typed value with a function graph.",
+    "id": "value_processor",
+    "inputs": [
+      {
+        "id": "input0",
+        "kind": "Any",
+        "label": "Input image 0"
+      }
+    ],
+    "label": "Value processor",
+    "outputs": [
+      {
+        "id": "output",
+        "kind": "Value",
+        "label": "Value"
+      }
+    ],
+    "params": [
+      {
+        "default": {
+          "t": "function",
+          "v": {
+            "nodes": [],
+            "output": null
+          }
+        },
+        "id": "function",
+        "label": "Function",
+        "max": 0.0,
+        "min": 0.0,
+        "options": []
+      }
+    ]
+  },
+  {
+    "category": "Atomic nodes",
+    "description": "Distorts the input along the slopes of a gradient map.",
+    "id": "warp",
+    "inputs": [
+      {
+        "id": "input",
+        "kind": "Any",
+        "label": "Input"
+      },
+      {
+        "id": "gradient",
+        "kind": "Gray",
+        "label": "Gradient input"
+      }
+    ],
+    "label": "Warp",
+    "outputs": [
+      {
+        "id": "output",
+        "kind": "Any",
+        "label": "Output"
+      }
+    ],
+    "params": [
+      {
+        "default": {
+          "t": "float",
+          "v": 1.0
+        },
+        "id": "intensity",
+        "label": "Intensity",
+        "max": 32.0,
+        "min": 0.0,
+        "options": []
+      }
+    ]
+  },
+  {
+    "category": "Graph items",
+    "description": "A color image input of the graph.",
+    "id": "input_color",
+    "inputs": [],
+    "label": "Input color",
+    "outputs": [
+      {
+        "id": "output",
+        "kind": "Color",
+        "label": "Output"
+      }
+    ],
+    "params": [
+      {
+        "default": {
+          "t": "text",
+          "v": "input"
+        },
+        "id": "identifier",
+        "label": "Identifier",
+        "max": 0.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "enum",
+          "v": 9
+        },
+        "id": "usage",
+        "label": "Component Usage",
+        "max": 47.0,
+        "min": 0.0,
+        "options": [
+          "Base color",
+          "Normal",
+          "Roughness",
+          "Metallic",
+          "Height",
+          "Ambient occlusion",
+          "Emissive",
+          "Opacity",
+          "Specular",
+          "Any",
+          "Diffuse",
+          "Glossiness",
+          "Specular level",
+          "Specular edge color",
+          "Anisotropy level",
+          "Anisotropy angle",
+          "Index of refraction",
+          "Scattering",
+          "Scattering color",
+          "Scattering distance",
+          "Scattering distance scale",
+          "Transmissive",
+          "Translucency",
+          "Absorption color",
+          "Absorption distance",
+          "Coat opacity",
+          "Coat color",
+          "Coat roughness",
+          "Coat specular level",
+          "Coat normal",
+          "Coat index of refraction",
+          "Sheen opacity",
+          "Sheen color",
+          "Sheen roughness",
+          "Reflection",
+          "Displacement",
+          "Ambient",
+          "Mask",
+          "Blending mask",
+          "Bump",
+          "User 0",
+          "User 1",
+          "User 2",
+          "User 3",
+          "User 4",
+          "User 5",
+          "User 6",
+          "User 7"
+        ]
+      },
+      {
+        "default": {
+          "t": "color",
+          "v": [
+            0.5,
+            0.5,
+            0.5,
+            1.0
+          ]
+        },
+        "id": "default",
+        "label": "Default color",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      }
+    ]
+  },
+  {
+    "category": "Graph items",
+    "description": "A grayscale image input of the graph.",
+    "id": "input_grayscale",
+    "inputs": [],
+    "label": "Input grayscale",
+    "outputs": [
+      {
+        "id": "output",
+        "kind": "Gray",
+        "label": "Output"
+      }
+    ],
+    "params": [
+      {
+        "default": {
+          "t": "text",
+          "v": "input"
+        },
+        "id": "identifier",
+        "label": "Identifier",
+        "max": 0.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "enum",
+          "v": 9
+        },
+        "id": "usage",
+        "label": "Component Usage",
+        "max": 47.0,
+        "min": 0.0,
+        "options": [
+          "Base color",
+          "Normal",
+          "Roughness",
+          "Metallic",
+          "Height",
+          "Ambient occlusion",
+          "Emissive",
+          "Opacity",
+          "Specular",
+          "Any",
+          "Diffuse",
+          "Glossiness",
+          "Specular level",
+          "Specular edge color",
+          "Anisotropy level",
+          "Anisotropy angle",
+          "Index of refraction",
+          "Scattering",
+          "Scattering color",
+          "Scattering distance",
+          "Scattering distance scale",
+          "Transmissive",
+          "Translucency",
+          "Absorption color",
+          "Absorption distance",
+          "Coat opacity",
+          "Coat color",
+          "Coat roughness",
+          "Coat specular level",
+          "Coat normal",
+          "Coat index of refraction",
+          "Sheen opacity",
+          "Sheen color",
+          "Sheen roughness",
+          "Reflection",
+          "Displacement",
+          "Ambient",
+          "Mask",
+          "Blending mask",
+          "Bump",
+          "User 0",
+          "User 1",
+          "User 2",
+          "User 3",
+          "User 4",
+          "User 5",
+          "User 6",
+          "User 7"
+        ]
+      },
+      {
+        "default": {
+          "t": "color",
+          "v": [
+            0.5,
+            0.5,
+            0.5,
+            1.0
+          ]
+        },
+        "id": "default",
+        "label": "Default value",
+        "max": 1.0,
+        "min": 0.0,
+        "options": []
+      }
+    ]
+  },
+  {
+    "category": "Graph items",
+    "description": "A typed value input of the graph.",
+    "id": "input_value",
+    "inputs": [],
+    "label": "Input value",
+    "outputs": [
+      {
+        "id": "output",
+        "kind": "Value",
+        "label": "Value"
+      }
+    ],
+    "params": [
+      {
+        "default": {
+          "t": "text",
+          "v": "value"
+        },
+        "id": "identifier",
+        "label": "Identifier",
+        "max": 0.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "enum",
+          "v": 9
+        },
+        "id": "usage",
+        "label": "Component Usage",
+        "max": 47.0,
+        "min": 0.0,
+        "options": [
+          "Base color",
+          "Normal",
+          "Roughness",
+          "Metallic",
+          "Height",
+          "Ambient occlusion",
+          "Emissive",
+          "Opacity",
+          "Specular",
+          "Any",
+          "Diffuse",
+          "Glossiness",
+          "Specular level",
+          "Specular edge color",
+          "Anisotropy level",
+          "Anisotropy angle",
+          "Index of refraction",
+          "Scattering",
+          "Scattering color",
+          "Scattering distance",
+          "Scattering distance scale",
+          "Transmissive",
+          "Translucency",
+          "Absorption color",
+          "Absorption distance",
+          "Coat opacity",
+          "Coat color",
+          "Coat roughness",
+          "Coat specular level",
+          "Coat normal",
+          "Coat index of refraction",
+          "Sheen opacity",
+          "Sheen color",
+          "Sheen roughness",
+          "Reflection",
+          "Displacement",
+          "Ambient",
+          "Mask",
+          "Blending mask",
+          "Bump",
+          "User 0",
+          "User 1",
+          "User 2",
+          "User 3",
+          "User 4",
+          "User 5",
+          "User 6",
+          "User 7"
+        ]
+      },
+      {
+        "default": {
+          "t": "float",
+          "v": 0.0
+        },
+        "id": "default",
+        "label": "Default",
+        "max": 0.0,
+        "min": 0.0,
+        "options": []
+      }
+    ]
+  },
+  {
+    "category": "Graph items",
+    "description": "An output of the graph: a material channel (usage) or any image.",
+    "id": "output",
+    "inputs": [
+      {
+        "id": "input",
+        "kind": "Any",
+        "label": "Input"
+      }
+    ],
+    "label": "Output",
+    "outputs": [],
+    "params": [
+      {
+        "default": {
+          "t": "text",
+          "v": "output"
+        },
+        "id": "identifier",
+        "label": "Identifier",
+        "max": 0.0,
+        "min": 0.0,
+        "options": []
+      },
+      {
+        "default": {
+          "t": "enum",
+          "v": 0
+        },
+        "id": "usage",
+        "label": "Component Usage",
+        "max": 47.0,
+        "min": 0.0,
+        "options": [
+          "Base color",
+          "Normal",
+          "Roughness",
+          "Metallic",
+          "Height",
+          "Ambient occlusion",
+          "Emissive",
+          "Opacity",
+          "Specular",
+          "Any",
+          "Diffuse",
+          "Glossiness",
+          "Specular level",
+          "Specular edge color",
+          "Anisotropy level",
+          "Anisotropy angle",
+          "Index of refraction",
+          "Scattering",
+          "Scattering color",
+          "Scattering distance",
+          "Scattering distance scale",
+          "Transmissive",
+          "Translucency",
+          "Absorption color",
+          "Absorption distance",
+          "Coat opacity",
+          "Coat color",
+          "Coat roughness",
+          "Coat specular level",
+          "Coat normal",
+          "Coat index of refraction",
+          "Sheen opacity",
+          "Sheen color",
+          "Sheen roughness",
+          "Reflection",
+          "Displacement",
+          "Ambient",
+          "Mask",
+          "Blending mask",
+          "Bump",
+          "User 0",
+          "User 1",
+          "User 2",
+          "User 3",
+          "User 4",
+          "User 5",
+          "User 6",
+          "User 7"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Graph items",
+    "description": "A reroute point for wires.",
+    "id": "dot",
+    "inputs": [
+      {
+        "id": "input",
+        "kind": "Any",
+        "label": "Input"
+      }
+    ],
+    "label": "Dot",
+    "outputs": [
+      {
+        "id": "output",
+        "kind": "Any",
+        "label": "Output"
+      }
+    ],
+    "params": []
+  }
+]

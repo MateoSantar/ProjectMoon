@@ -1,0 +1,47 @@
+{
+  "id": "ev_951e31cf2b32c7c9be14addcd917ce1dab89900352e17f0a54fcd1644c288fb4",
+  "subject": {
+    "kind": "zip",
+    "sha256": "79081b41b3b70d0b602b8b3e7a91c4d5406edfd4041e0b31a980636791887e36",
+    "name": "Contrato CF-12.docx"
+  },
+  "operation": "core_target_triage",
+  "params": {
+    "path": null
+  },
+  "result": {
+    "description": "A ZIP archive",
+    "kind": "zip",
+    "next_steps": [
+      {
+        "tool": "core_archive_show",
+        "why": "list what's inside"
+      }
+    ],
+    "plain_english": "Contrato CF-12.docx is a ZIP archive.",
+    "recommended_toolsets": [
+      "core"
+    ],
+    "size": 349522
+  },
+  "summary": "Contrato CF-12.docx is a ZIP archive.",
+  "confidence": "inferred",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "detected_by_content",
+      "message": "the kind is detected from the first bytes and, to break ties, the file name"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [],
+  "links": []
+}

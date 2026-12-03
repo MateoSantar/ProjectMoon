@@ -1,0 +1,34 @@
+{
+  "estilo": "pasquin",
+  "diario": "La Hoja del Once",
+  "fecha": "Año 7 d.F. · N.º 314",
+  "pagina": 3,
+  "columnas": 2,
+  "ancho_columna": 128,
+  "volanta": "Calle Buje · Alumbrado",
+  "titular": "La farola de Buje se apagó y nadie la quiere prender",
+  "bajada": "Hace once noches que la esquina está a oscuras. El farolero dice que no es su turno; los vecinos, que tampoco es el suyo.",
+  "foto": {
+    "ruta": "C:\\Users\\Pc\\craft\\docs\\manual\\img\\p_s11.jpg",
+    "columnas": 2,
+    "alto_max": 150,
+    "epigrafe": "[[Negrita|La esquina.]] Buje y Remache, antes de que se apagara. A la derecha, la persiana que ahora nadie abre después de las dos."
+  },
+  "cuerpo": [
+    "La farola de la esquina de Buje y Remache se apagó un martes, a las 2:31, y desde entonces no volvió a prender. No hubo ruido ni chispazo: según doña Ilda, que la ve desde el puesto, «se fue apagando como quien se duerme».",
+    "El farolero del Once, que cobra por esquina y por noche, asegura que la revisó tres veces. El foco anda, el cable anda y la caja de la luz anda. «Lo único que no anda es la farola», resumió, y se negó a volver «hasta que alguien me explique».",
+    "## Una esquina que se vacía",
+    "Desde entonces el bar de la esquina cierra a la una, la pensión de la vuelta traba más temprano y el afilador dejó de pasar los jueves. Un vecino colgó un farol a querosén del clavo de la persiana. A la mañana siguiente estaba en el piso, apagado y con el vidrio entero.",
+    "> «De día es una esquina como cualquiera. De noche no sé qué es»",
+    "Esta Hoja consultó a Black Knives, que en el Once hace las veces de ventanilla. La respuesta fue la de siempre: ninguna. Mientras tanto, el pedido de reparación sigue en trámite y la esquina, a oscuras.",
+    "-- Redacción de La Hoja"
+  ],
+  "acabado": {
+    "corte": "tijera",
+    "edad": 0.55,
+    "pliegue": true,
+    "cafe": false,
+    "cinta": true,
+    "giro": -1.8
+  }
+}

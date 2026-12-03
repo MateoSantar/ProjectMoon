@@ -1,0 +1,160 @@
+{
+  "id": "ev_dcd139eb457e80311f9f056c108fc923f7b4dff2950160e0360b0df243ea8131",
+  "subject": {
+    "kind": "unknown",
+    "sha256": "ce9868a79f273944ac6be4c4152ad321b6410282481ab2aafc1e9429d7cc788e",
+    "name": "la-hoja-del-once.pdf"
+  },
+  "operation": "native_bytes_find",
+  "params": {
+    "encoding": "both",
+    "limit": 100,
+    "offset": 0,
+    "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\DesignCraft\\la-hoja-del-once.pdf",
+    "pattern": null,
+    "text": "/FontFile2"
+  },
+  "result": {
+    "file_size": 4220740,
+    "limit": 100,
+    "match_cap_reached": false,
+    "matches": [
+      {
+        "bytes": "2f466f6e7446696c6532",
+        "file_offset": 1794,
+        "file_offset_hex": "0x702",
+        "length": 10,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "2f466f6e7446696c6532",
+        "file_offset": 2546,
+        "file_offset_hex": "0x9f2",
+        "length": 10,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "2f466f6e7446696c6532",
+        "file_offset": 3418,
+        "file_offset_hex": "0xd5a",
+        "length": 10,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "2f466f6e7446696c6532",
+        "file_offset": 4975,
+        "file_offset_hex": "0x136f",
+        "length": 10,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "2f466f6e7446696c6532",
+        "file_offset": 6135,
+        "file_offset_hex": "0x17f7",
+        "length": 10,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "2f466f6e7446696c6532",
+        "file_offset": 7151,
+        "file_offset_hex": "0x1bef",
+        "length": 10,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "2f466f6e7446696c6532",
+        "file_offset": 8394,
+        "file_offset_hex": "0x20ca",
+        "length": 10,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "2f466f6e7446696c6532",
+        "file_offset": 9254,
+        "file_offset_hex": "0x2426",
+        "length": 10,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "2f466f6e7446696c6532",
+        "file_offset": 9912,
+        "file_offset_hex": "0x26b8",
+        "length": 10,
+        "matched": "utf8"
+      }
+    ],
+    "native_container": null,
+    "offset": 0,
+    "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\DesignCraft\\la-hoja-del-once.pdf",
+    "searched_for": [
+      {
+        "kind": "utf8",
+        "length": 10
+      },
+      {
+        "kind": "utf16le",
+        "length": 20
+      }
+    ],
+    "total_matches": 9
+  },
+  "summary": "9 match(es) for utf8 + utf16le in la-hoja-del-once.pdf; showing 9 from #0.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "file_bytes_only",
+      "message": "The file's bytes are searched as stored: compressed, encrypted or packed regions and data built at run time are not seen, so no match is not proof of absence."
+    },
+    {
+      "code": "no_addresses",
+      "message": "This file is not a readable ELF, PE or Mach-O program, so matches carry file offsets only."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 9,
+    "total": 9
+  },
+  "locations": [
+    {
+      "kind": "file_offset",
+      "value": "0x702"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x9f2"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0xd5a"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x136f"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x17f7"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x1bef"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x20ca"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x2426"
+    }
+  ],
+  "links": []
+}

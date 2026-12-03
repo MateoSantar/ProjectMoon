@@ -31,4 +31,4 @@ Auxiliar de Tribunal (solo con permiso del máster; ficha sin escribir).
 - «Prófugo del 2 capturado en el 12 por una oficina local. Black Judge agradece la colaboración», *Eco Verde*.
 
 ---
-Fuente: *Enciclopedia de La Nueva Ciudad* (`Mini-Campaña/1/Documentos/`).
+Fuente: *Enciclopedia de La Nueva Ciudad* (`Mini-Campaña/Documentos/`).

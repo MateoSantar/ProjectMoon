@@ -1,0 +1,53 @@
+{
+  "id": "ev_d000410002d73c47c3cf278284cc50cf1968d7d5e86a268025b832c098d93c3e",
+  "subject": {
+    "kind": "text",
+    "sha256": "a35f584b116cd66675ce9d4384e3e1b0ff1d76ea41c14629b93edc603d2a1757",
+    "name": "custom.xml"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 200,
+    "offset": 0,
+    "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\CraftAnything\\trabajo\\docx\\docProps\\custom.xml"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 476,
+    "lines": 2,
+    "more": false,
+    "offset": 0,
+    "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\CraftAnything\\trabajo\\docx\\docProps\\custom.xml",
+    "replaced_sequences": 0,
+    "text": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<Properties xmlns=\"http://schemas.openxmlformats.org/officeDocument/2006/custom-properties\" xmlns:vt=\"http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes\"><property fmtid=\"{D5CDD505-2E9C-101B-9397-08002B2CF9AE}\" pid=\"2\" name=\"Modelo\"><vt:lpwstr>CF-12</vt:lpwstr></property><property fmtid=\"{D5CDD505-2E9C-101B-9397-08002B2CF9AE}\" pid=\"3\" name=\"Revisión\"><vt:lpwstr>4</vt:lpwstr></property></Properties>\n",
+    "total_lines": 2
+  },
+  "summary": "custom.xml: lines 1–2 of 2 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 2,
+    "total": 2
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\CraftAnything\\trabajo\\docx\\docProps\\custom.xml"
+    }
+  ],
+  "links": []
+}

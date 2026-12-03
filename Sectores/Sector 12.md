@@ -62,4 +62,4 @@ No hay Callejones: hay aldeas en ruinas, granjas, chatarrerías y oficinas de fi
 6. Averiguar qué firmó Green en su último contrato.
 
 ---
-Fuente: *Enciclopedia de La Nueva Ciudad* (`Mini-Campaña/1/Documentos/`).
+Fuente: *Enciclopedia de La Nueva Ciudad* (`Mini-Campaña/Documentos/`).

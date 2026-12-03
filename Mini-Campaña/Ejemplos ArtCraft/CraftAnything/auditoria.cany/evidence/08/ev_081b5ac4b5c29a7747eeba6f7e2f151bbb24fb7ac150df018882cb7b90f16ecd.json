@@ -1,0 +1,63 @@
+{
+  "id": "ev_081b5ac4b5c29a7747eeba6f7e2f151bbb24fb7ac150df018882cb7b90f16ecd",
+  "subject": {
+    "kind": "unknown",
+    "sha256": "ce9868a79f273944ac6be4c4152ad321b6410282481ab2aafc1e9429d7cc788e",
+    "name": "la-hoja-del-once.pdf"
+  },
+  "operation": "native_bytes_find",
+  "params": {
+    "encoding": "both",
+    "limit": 100,
+    "offset": 0,
+    "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\DesignCraft\\la-hoja-del-once.pdf",
+    "pattern": null,
+    "text": "/Author"
+  },
+  "result": {
+    "file_size": 4220740,
+    "limit": 100,
+    "match_cap_reached": false,
+    "matches": [],
+    "native_container": null,
+    "offset": 0,
+    "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\DesignCraft\\la-hoja-del-once.pdf",
+    "searched_for": [
+      {
+        "kind": "utf8",
+        "length": 7
+      },
+      {
+        "kind": "utf16le",
+        "length": 14
+      }
+    ],
+    "total_matches": 0
+  },
+  "summary": "0 match(es) for utf8 + utf16le in la-hoja-del-once.pdf.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "file_bytes_only",
+      "message": "The file's bytes are searched as stored: compressed, encrypted or packed regions and data built at run time are not seen, so no match is not proof of absence."
+    },
+    {
+      "code": "no_addresses",
+      "message": "This file is not a readable ELF, PE or Mach-O program, so matches carry file offsets only."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 0,
+    "total": 0
+  },
+  "locations": [],
+  "links": []
+}

@@ -1,0 +1,135 @@
+[
+ {
+  "tool": "doc_open",
+  "args": {
+   "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\PdfCraft\\BJ-7 en blanco.pdf"
+  }
+ },
+ {
+  "tool": "form_set_props",
+  "args": {
+   "doc": 1,
+   "field": "tramite",
+   "read_only": false
+  }
+ },
+ {
+  "tool": "form_fill",
+  "args": {
+   "doc": 1,
+   "values": {
+    "tramite": "BJ7-12-000318",
+    "nombre": "Irupé Santoro",
+    "licencia": "LF-12-004417",
+    "grado": "Grado 6",
+    "oficina": "Oficina Cardo Negro",
+    "sector": "Sector 12",
+    "tipo_arma": "Arma corta (de puño)",
+    "calibre": "9 mm",
+    "serie": "TQ-7-22081",
+    "tramite_tipo": "Alta",
+    "taller": "Taller Quebracho e Hijos",
+    "decl_grado": true,
+    "decl_lineamientos": true,
+    "decl_silenciador": true,
+    "decl_municion": true,
+    "balas": "12",
+    "fecha": "14 / 03 / 7 d.F.",
+    "lugar": "Sede Black Judge, Sector 12"
+   }
+  }
+ },
+ {
+  "tool": "form_set_props",
+  "args": {
+   "doc": 1,
+   "field": "tramite",
+   "read_only": true
+  }
+ },
+ {
+  "tool": "form_fields",
+  "args": {
+   "doc": 1
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "note",
+   "at": [
+    18,
+    492
+   ],
+   "icon": "Check",
+   "color": "#9c7a35",
+   "author": "Mesa de Portación",
+   "contents": "Verificado: 12 balas × 5.000 ahn = 60.000 ahn; más el permiso anual de 300.000 ahn. Total 360.000 ahn."
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "underline",
+   "find": "grado 6 o superior",
+   "color": "#d0262c",
+   "author": "Mesa de Portación",
+   "contents": "Cotejar el grado con el Registro antes de sellar."
+  }
+ },
+ {
+  "tool": "comment_list",
+  "args": {
+   "doc": 1
+  }
+ },
+ {
+  "tool": "sign_id_create",
+  "args": {
+   "path": "C:\\Users\\Pc\\AppData\\Local\\Temp\\claude\\e757836320917248\\0ba93919-944b-43cc-a29b-3699e6c8bf19\\scratchpad\\pdfcraft-bj7\\irupe.p12",
+   "name": "Irupé Santoro",
+   "organization": "Oficina Cardo Negro",
+   "unit": "Fixer grado 6",
+   "password": "muestra-bj7-2026",
+   "country": "AR",
+   "years": 1
+  }
+ },
+ {
+  "tool": "sign_document",
+  "args": {
+   "doc": 1,
+   "id": "C:\\Users\\Pc\\AppData\\Local\\Temp\\claude\\e757836320917248\\0ba93919-944b-43cc-a29b-3699e6c8bf19\\scratchpad\\pdfcraft-bj7\\irupe.p12",
+   "password": "muestra-bj7-2026",
+   "field": "firma",
+   "out": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\PdfCraft\\BJ-7 rellenado.pdf",
+   "reason": "Solicitud de permiso de portación (BJ-7)",
+   "location": "Sector 12",
+   "graphic": {
+    "text": "Irupé Santoro"
+   },
+   "appearance": {
+    "name": true,
+    "date": false,
+    "labels": true,
+    "reason": true
+   },
+   "labels": {
+    "signed_by": "Firmado digitalmente por",
+    "reason": "Motivo: ",
+    "location": "Lugar: ",
+    "date": "Fecha: "
+   }
+  }
+ },
+ {
+  "tool": "sign_list",
+  "args": {
+   "doc": 1
+  }
+ }
+]

@@ -1,0 +1,16 @@
+{
+  "id": "unk_6ab0960ae325c11d",
+  "revision": 1,
+  "question": "¿Las licencias de Impact, Bahnschrift y Georgia permiten incrustarlas en un PDF que se distribuya?",
+  "severity": "low",
+  "domain": "La Hoja del Once",
+  "status": "open",
+  "probes": [
+    "Leer el campo fsType de cada fuente instalada",
+    "Revisar la licencia de las fuentes de Windows"
+  ],
+  "evidence_for": [
+    "ev_dcd139eb457e80311f9f056c108fc923f7b4dff2950160e0360b0df243ea8131"
+  ],
+  "evidence_against": []
+}

@@ -1,0 +1,98 @@
+{
+  "id": "ev_6a1fbe9d6f8384be53322432f3164afab9c21c3653ae72294f9916cf7e1c9781",
+  "subject": {
+    "kind": "text",
+    "sha256": "aa824d1f37d9e1c72b2c8af28327cd4ffadaeb0108c607f2de96f5453eea3906",
+    "name": "document.xml"
+  },
+  "operation": "native_bytes_find",
+  "params": {
+    "encoding": "both",
+    "limit": 100,
+    "offset": 0,
+    "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\CraftAnything\\trabajo\\docx\\word\\document.xml",
+    "pattern": null,
+    "text": "commentRangeStart"
+  },
+  "result": {
+    "file_size": 77599,
+    "limit": 100,
+    "match_cap_reached": false,
+    "matches": [
+      {
+        "bytes": "636f6d6d656e7452616e67655374617274",
+        "file_offset": 38306,
+        "file_offset_hex": "0x95a2",
+        "length": 17,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "636f6d6d656e7452616e67655374617274",
+        "file_offset": 41831,
+        "file_offset_hex": "0xa367",
+        "length": 17,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "636f6d6d656e7452616e67655374617274",
+        "file_offset": 50448,
+        "file_offset_hex": "0xc510",
+        "length": 17,
+        "matched": "utf8"
+      }
+    ],
+    "native_container": null,
+    "offset": 0,
+    "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\CraftAnything\\trabajo\\docx\\word\\document.xml",
+    "searched_for": [
+      {
+        "kind": "utf8",
+        "length": 17
+      },
+      {
+        "kind": "utf16le",
+        "length": 34
+      }
+    ],
+    "total_matches": 3
+  },
+  "summary": "3 match(es) for utf8 + utf16le in document.xml; showing 3 from #0.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "file_bytes_only",
+      "message": "The file's bytes are searched as stored: compressed, encrypted or packed regions and data built at run time are not seen, so no match is not proof of absence."
+    },
+    {
+      "code": "no_addresses",
+      "message": "This file is not a readable ELF, PE or Mach-O program, so matches carry file offsets only."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 3,
+    "total": 3
+  },
+  "locations": [
+    {
+      "kind": "file_offset",
+      "value": "0x95a2"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0xa367"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0xc510"
+    }
+  ],
+  "links": []
+}

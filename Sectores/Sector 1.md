@@ -31,4 +31,4 @@ Funcionario del Perímetro (solo con permiso del máster; ficha sin escribir).
 - «Funcionario vedalken hallado en el Sector 11 sin documentos. Fue devuelto al 1 esa misma noche.», *Hoja del Once*.
 
 ---
-Fuente: *Enciclopedia de La Nueva Ciudad* (`Mini-Campaña/1/Documentos/`).
+Fuente: *Enciclopedia de La Nueva Ciudad* (`Mini-Campaña/Documentos/`).

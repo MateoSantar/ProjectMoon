@@ -1,0 +1,1113 @@
+{
+  "completed": 547,
+  "results": [
+    {
+      "index": 1
+    },
+    {
+      "advancedType": {
+        "subscriptPosition": 33.3,
+        "subscriptSize": 58.3,
+        "superscriptPosition": 33.3,
+        "superscriptSize": 58.3
+      },
+      "baselineGrid": {
+        "color": [
+          140,
+          205,
+          230
+        ],
+        "increment": 11,
+        "relativeTo": "topOfPage",
+        "start": 54,
+        "viewThreshold": 0.75
+      },
+      "bleedColor": [
+        255,
+        72,
+        103
+      ],
+      "columnColor": [
+        166,
+        40,
+        255
+      ],
+      "glyphFallback": false,
+      "grid": {
+        "color": [
+          200,
+          200,
+          200
+        ],
+        "horizontal": 72.0,
+        "inBack": true,
+        "subdivisions": 8,
+        "vertical": 72.0
+      },
+      "horizontalUnits": "millimeters",
+      "kerningIncrement": 20.0,
+      "keyboardIncrement": 1.0,
+      "marginColor": [
+        255,
+        56,
+        255
+      ],
+      "overprintBlack": true,
+      "pasteboard": [
+        72.0,
+        72.0
+      ],
+      "rulerOrigin": "spread",
+      "slugColor": [
+        100,
+        188,
+        221
+      ],
+      "verticalUnits": "millimeters"
+    },
+    {
+      "name": "Hueso"
+    },
+    {
+      "name": "Carmesí"
+    },
+    {
+      "name": "Oro oxidado"
+    },
+    {
+      "name": "Negro tinta"
+    },
+    {
+      "name": "Capitular"
+    },
+    {
+      "name": "Negrita"
+    },
+    {
+      "name": "Rojo"
+    },
+    {
+      "name": "Firma"
+    },
+    {
+      "name": "Clasificado entrada"
+    },
+    {
+      "name": "Número de página"
+    },
+    {
+      "name": "Oro"
+    },
+    {
+      "name": "Cuerpo"
+    },
+    {
+      "name": "Cuerpo inicial"
+    },
+    {
+      "name": "Cuerpo sin sangría"
+    },
+    {
+      "name": "Cuerpo suelto"
+    },
+    {
+      "name": "Cabecera"
+    },
+    {
+      "name": "Titular"
+    },
+    {
+      "name": "Titular 2"
+    },
+    {
+      "name": "Titular 3"
+    },
+    {
+      "name": "Volanta"
+    },
+    {
+      "name": "Bajada"
+    },
+    {
+      "name": "Intertítulo"
+    },
+    {
+      "name": "Epígrafe"
+    },
+    {
+      "name": "Epígrafe claro"
+    },
+    {
+      "name": "Cita"
+    },
+    {
+      "name": "Cita firma"
+    },
+    {
+      "name": "Folio"
+    },
+    {
+      "name": "Folio derecha"
+    },
+    {
+      "name": "Folio centro"
+    },
+    {
+      "name": "Sección"
+    },
+    {
+      "name": "Sumario título"
+    },
+    {
+      "name": "Sumario"
+    },
+    {
+      "name": "Recuadro título"
+    },
+    {
+      "name": "Recuadro texto"
+    },
+    {
+      "name": "Tabla cabeza"
+    },
+    {
+      "name": "Tabla celda"
+    },
+    {
+      "name": "Tabla nota"
+    },
+    {
+      "name": "Clasificado"
+    },
+    {
+      "name": "Clasificado rubro"
+    },
+    {
+      "name": "Dato número"
+    },
+    {
+      "name": "Dato texto"
+    },
+    {
+      "name": "Aviso rótulo"
+    },
+    {
+      "name": "Aviso hora chica"
+    },
+    {
+      "name": "Aviso hora"
+    },
+    {
+      "name": "Aviso lema"
+    },
+    {
+      "name": "Aviso texto"
+    },
+    {
+      "name": "Aviso marca"
+    },
+    {
+      "name": "Aviso pie"
+    },
+    {
+      "name": "Aviso cierre"
+    },
+    {
+      "name": "Aviso estrella"
+    },
+    {
+      "name": "Celda cabeza"
+    },
+    {
+      "name": "Celda"
+    },
+    {
+      "name": "Tabla Hoja"
+    },
+    {
+      "id": 13
+    },
+    {
+      "changed": 1
+    },
+    {
+      "changed": 1
+    },
+    {
+      "id": 14,
+      "story": 15
+    },
+    null,
+    null,
+    {
+      "id": 16,
+      "story": 17
+    },
+    null,
+    null,
+    null,
+    null,
+    {
+      "id": 18
+    },
+    {
+      "changed": 1
+    },
+    {
+      "id": 19
+    },
+    {
+      "changed": 1
+    },
+    {
+      "id": 20
+    },
+    {
+      "changed": 1
+    },
+    {
+      "id": 21,
+      "story": 22
+    },
+    null,
+    null,
+    null,
+    null,
+    {
+      "applied": 2
+    },
+    {
+      "id": 23
+    },
+    {
+      "changed": 1
+    },
+    {
+      "changed": 1
+    },
+    {
+      "id": 24,
+      "story": 25
+    },
+    null,
+    null,
+    {
+      "id": 26,
+      "story": 27
+    },
+    null,
+    null,
+    {
+      "id": 28
+    },
+    {
+      "changed": 1
+    },
+    {
+      "changed": 1
+    },
+    {
+      "id": 29,
+      "story": 30
+    },
+    {
+      "changed": 1
+    },
+    null,
+    null,
+    {
+      "id": 31
+    },
+    {
+      "changed": 1
+    },
+    {
+      "id": 32,
+      "story": 33
+    },
+    null,
+    null,
+    {
+      "id": 34,
+      "story": 35
+    },
+    null,
+    null,
+    null,
+    null,
+    {
+      "id": 36
+    },
+    {
+      "changed": 1
+    },
+    {
+      "id": 37,
+      "story": 38
+    },
+    null,
+    null,
+    {
+      "id": 39,
+      "story": 40
+    },
+    null,
+    null,
+    {
+      "id": 41
+    },
+    {
+      "changed": 1
+    },
+    {
+      "asset": 42,
+      "id": 41
+    },
+    null,
+    {
+      "id": 43,
+      "story": 44
+    },
+    null,
+    null,
+    null,
+    null,
+    {
+      "id": 45,
+      "story": 46
+    },
+    null,
+    null,
+    {
+      "id": 47,
+      "story": 48
+    },
+    {
+      "changed": 1
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+      "id": 49,
+      "story": 50
+    },
+    null,
+    null,
+    null,
+    null,
+    {
+      "id": 51,
+      "story": 52
+    },
+    {
+      "changed": 1
+    },
+    {
+      "changed": 1
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+      "id": 53
+    },
+    {
+      "changed": 1
+    },
+    {
+      "id": 54
+    },
+    {
+      "changed": 1
+    },
+    {
+      "asset": 55,
+      "id": 54
+    },
+    null,
+    {
+      "id": 56,
+      "story": 57
+    },
+    {
+      "changed": 1
+    },
+    {
+      "changed": 1
+    },
+    null,
+    null,
+    {
+      "id": 58,
+      "story": 59
+    },
+    null,
+    null,
+    null,
+    null,
+    {
+      "id": 60,
+      "story": 61
+    },
+    {
+      "changed": 1
+    },
+    null,
+    null,
+    null,
+    null,
+    {
+      "id": 62
+    },
+    {
+      "changed": 1
+    },
+    {
+      "id": 63,
+      "story": 64
+    },
+    null,
+    null,
+    {
+      "id": 65
+    },
+    {
+      "changed": 1
+    },
+    {
+      "changed": 1
+    },
+    {
+      "id": 66,
+      "story": 67
+    },
+    {
+      "changed": 1
+    },
+    null,
+    null,
+    {
+      "id": 68
+    },
+    {
+      "changed": 1
+    },
+    {
+      "id": 69,
+      "story": 70
+    },
+    null,
+    null,
+    null,
+    null,
+    {
+      "id": 71,
+      "story": 72
+    },
+    {
+      "changed": 1
+    },
+    {
+      "from": 47,
+      "overset": false,
+      "pagesAdded": 0,
+      "story": 48,
+      "to": 71
+    },
+    {
+      "id": 73,
+      "story": 74
+    },
+    {
+      "changed": 1
+    },
+    null,
+    null,
+    null,
+    null,
+    {
+      "changed": 1
+    },
+    {
+      "id": 75
+    },
+    {
+      "changed": 1
+    },
+    {
+      "id": 76
+    },
+    {
+      "changed": 1
+    },
+    {
+      "id": 77
+    },
+    {
+      "changed": 1
+    },
+    {
+      "changed": 1
+    },
+    {
+      "id": 78,
+      "story": 79
+    },
+    {
+      "changed": 1
+    },
+    null,
+    null,
+    {
+      "id": 80
+    },
+    {
+      "changed": 1
+    },
+    {
+      "id": 81,
+      "story": 82
+    },
+    null,
+    null,
+    null,
+    null,
+    {
+      "id": 83,
+      "story": 84
+    },
+    null,
+    null,
+    {
+      "id": 85,
+      "story": 86
+    },
+    {
+      "changed": 1
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+      "id": 87
+    },
+    {
+      "changed": 1
+    },
+    {
+      "asset": 88,
+      "id": 87
+    },
+    null,
+    {
+      "changed": 1
+    },
+    {
+      "id": 89,
+      "story": 90
+    },
+    {
+      "changed": 1
+    },
+    {
+      "changed": 1
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+      "id": 91
+    },
+    {
+      "changed": 1
+    },
+    {
+      "id": 92
+    },
+    {
+      "changed": 1
+    },
+    {
+      "id": 93,
+      "story": 94
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+      "story": 94,
+      "table": 95
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+      "id": 96,
+      "story": 97
+    },
+    {
+      "changed": 1
+    },
+    {
+      "changed": 1
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+      "id": 98
+    },
+    {
+      "changed": 1
+    },
+    {
+      "changed": 1
+    },
+    {
+      "id": 99,
+      "story": 100
+    },
+    {
+      "changed": 1
+    },
+    null,
+    null,
+    {
+      "id": 101
+    },
+    {
+      "changed": 1
+    },
+    {
+      "id": 102
+    },
+    {
+      "changed": 1
+    },
+    {
+      "asset": 103,
+      "id": 102
+    },
+    null,
+    {
+      "id": 104,
+      "story": 105
+    },
+    null,
+    null,
+    null,
+    null,
+    {
+      "id": 106,
+      "story": 107
+    },
+    null,
+    null,
+    null,
+    null,
+    {
+      "id": 108,
+      "story": 109
+    },
+    {
+      "changed": 1
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+      "id": 110
+    },
+    {
+      "changed": 1
+    },
+    {
+      "asset": 111,
+      "id": 110
+    },
+    null,
+    {
+      "id": 112,
+      "story": 113
+    },
+    null,
+    null,
+    null,
+    null,
+    {
+      "id": 114,
+      "story": 115
+    },
+    {
+      "changed": 1
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+      "id": 116,
+      "story": 117
+    },
+    {
+      "changed": 1
+    },
+    {
+      "changed": 1
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+      "story": 117,
+      "table": 118
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+      "id": 119
+    },
+    {
+      "changed": 1
+    },
+    {
+      "id": 120
+    },
+    {
+      "changed": 1
+    },
+    {
+      "changed": 1
+    },
+    {
+      "id": 121,
+      "story": 122
+    },
+    {
+      "changed": 1
+    },
+    null,
+    null,
+    {
+      "id": 123,
+      "story": 124
+    },
+    {
+      "changed": 1
+    },
+    null,
+    null,
+    {
+      "id": 125,
+      "story": 126
+    },
+    {
+      "changed": 1
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+      "id": 127
+    },
+    {
+      "changed": 1
+    },
+    {
+      "changed": 1
+    },
+    {
+      "id": 128
+    },
+    {
+      "changed": 1
+    },
+    {
+      "changed": 1
+    },
+    {
+      "id": 129
+    },
+    {
+      "changed": 1
+    },
+    {
+      "changed": 1
+    },
+    {
+      "id": 130
+    },
+    {
+      "changed": 1
+    },
+    {
+      "asset": 131,
+      "id": 130
+    },
+    null,
+    {
+      "changed": 1
+    },
+    {
+      "id": 132,
+      "story": 133
+    },
+    null,
+    null,
+    {
+      "id": 134,
+      "story": 135
+    },
+    null,
+    null,
+    {
+      "id": 136,
+      "story": 137
+    },
+    null,
+    null,
+    {
+      "id": 138,
+      "story": 139
+    },
+    null,
+    null,
+    {
+      "id": 140
+    },
+    {
+      "changed": 1
+    },
+    {
+      "id": 141,
+      "story": 142
+    },
+    null,
+    null,
+    {
+      "id": 143
+    },
+    {
+      "changed": 1
+    },
+    {
+      "changed": 1
+    },
+    {
+      "id": 144,
+      "story": 145
+    },
+    {
+      "changed": 1
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+      "id": 146
+    },
+    {
+      "changed": 1
+    },
+    {
+      "id": 147,
+      "story": 148
+    },
+    null,
+    null,
+    {
+      "id": 149,
+      "story": 150
+    },
+    null,
+    null,
+    {
+      "id": 151,
+      "story": 152
+    },
+    null,
+    null,
+    null
+  ]
+}

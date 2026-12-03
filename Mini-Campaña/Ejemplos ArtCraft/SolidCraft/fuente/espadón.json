@@ -1,0 +1,1807 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "largo_hoja",
+    "expression": "1100 mm",
+    "comment": "Hoja completa, recazo incluido"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ancho_hoja",
+    "expression": "90 mm",
+    "comment": "Ancho de lomo a filo"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "espesor_hoja",
+    "expression": "8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "largo_punta",
+    "expression": "160 mm",
+    "comment": "Tramo del corte en diagonal de la punta"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "largo_recazo",
+    "expression": "200 mm",
+    "comment": "Tramo sin filo donde va el mecanismo"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bisel",
+    "expression": "24 mm",
+    "comment": "Ancho del bisel del filo"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ancho_canal",
+    "expression": "18 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "profundidad_canal",
+    "expression": "1.6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "dientes",
+    "expression": "3",
+    "unit": "",
+    "comment": "Dientes rompeguardias del lomo"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cargas",
+    "expression": "3",
+    "unit": "",
+    "comment": "Cartuchos del tambor (cargas del mecanismo)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "tambor_x",
+    "expression": "-10 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "tambor_z",
+    "expression": "115 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "radio_tambor",
+    "expression": "36 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ancho_tambor",
+    "expression": "84 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "radio_orbita",
+    "expression": "20 mm",
+    "comment": "Del eje del tambor al eje de cada cartucho"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "radio_cartucho",
+    "expression": "7 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "espesor_carcasa",
+    "expression": "44 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ancho_guarda",
+    "expression": "300 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "alto_guarda",
+    "expression": "45 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "espesor_guarda",
+    "expression": "30 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "largo_empunadura",
+    "expression": "400 mm",
+    "comment": "Empuñadura a dos manos"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "radio_empunadura",
+    "expression": "16 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "anillos",
+    "expression": "6",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "paso_anillo",
+    "expression": "largo_empunadura / (anillos + 1)",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "radio_pomo",
+    "expression": "30 mm",
+    "comment": "Radio a los vértices del hexágono"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "alto_pomo",
+    "expression": "45 mm"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Hoja"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      0,
+      0,
+      0
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0,
+      1
+     ]
+    },
+    "name": "Perfil de la hoja"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -45,
+      0
+     ],
+     [
+      45,
+      0
+     ],
+     [
+      45,
+      940
+     ],
+     [
+      -45,
+      1100
+     ]
+    ],
+    "closed": true,
+    "ids": [
+     "h_base",
+     "h_filo",
+     "h_punta",
+     "h_lomo"
+    ]
+   }
+  },
+  {
+   "command": "sketch.constraint.symmetry",
+   "params": {
+    "a": "h_base.start",
+    "b": "h_base.end",
+    "line": "y"
+   }
+  },
+  {
+   "command": "sketch.constraint.coincident",
+   "params": {
+    "a": "h_base.start",
+    "b": "x"
+   }
+  },
+  {
+   "command": "sketch.constraint.vertical",
+   "params": {
+    "line": "h_filo"
+   }
+  },
+  {
+   "command": "sketch.constraint.vertical",
+   "params": {
+    "line": "h_lomo"
+   }
+  },
+  {
+   "command": "sketch.dimension",
+   "params": {
+    "entities": [
+     "h_base"
+    ],
+    "type": "length",
+    "value": "ancho_hoja"
+   }
+  },
+  {
+   "command": "sketch.dimension",
+   "params": {
+    "entities": [
+     "h_lomo"
+    ],
+    "type": "length",
+    "value": "largo_hoja"
+   }
+  },
+  {
+   "command": "sketch.dimension",
+   "params": {
+    "entities": [
+     "h_filo"
+    ],
+    "type": "length",
+    "value": "largo_hoja - largo_punta"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "Perfil de la hoja",
+    "distance": "espesor_hoja",
+    "direction": "symmetric",
+    "operation": "new",
+    "body_name": "Hoja",
+    "name": "Extrusión de la hoja"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "edges": [
+     [
+      45,
+      4,
+      500
+     ]
+    ],
+    "distance": "bisel",
+    "distance2": "espesor_hoja / 2 - 0.3 mm",
+    "body": "Hoja",
+    "tangent_chain": false,
+    "name": "Bisel del filo (cara A)"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "edges": [
+     [
+      45,
+      -4,
+      500
+     ]
+    ],
+    "distance": "espesor_hoja / 2 - 0.3 mm",
+    "distance2": "bisel",
+    "body": "Hoja",
+    "tangent_chain": false,
+    "name": "Bisel del filo (cara B)"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "edges": [
+     [
+      -10,
+      4,
+      1037.8
+     ]
+    ],
+    "distance": "espesor_hoja / 2 - 0.3 mm",
+    "distance2": "bisel - 4 mm",
+    "body": "Hoja",
+    "tangent_chain": false,
+    "name": "Bisel de la punta (cara A)"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "edges": [
+     [
+      -10,
+      -4,
+      1037.8
+     ]
+    ],
+    "distance": "espesor_hoja / 2 - 0.3 mm",
+    "distance2": "bisel - 4 mm",
+    "body": "Hoja",
+    "tangent_chain": false,
+    "name": "Bisel de la punta (cara B)"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      0,
+      "espesor_hoja / 2",
+      0
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0,
+      1
+     ]
+    },
+    "name": "Boceto del canal"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "-ancho_hoja / 2 + 26 mm - ancho_canal / 2",
+     "largo_recazo + 30 mm"
+    ],
+    "p1": [
+     "-ancho_hoja / 2 + 26 mm + ancho_canal / 2",
+     "largo_hoja - largo_punta - 40 mm"
+    ],
+    "radius": "ancho_canal / 2 - 0.5 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "Boceto del canal",
+    "distance": "profundidad_canal",
+    "operation": "cut",
+    "targets": [
+     "Hoja"
+    ],
+    "name": "Canal"
+   }
+  },
+  {
+   "command": "solid.mirror",
+   "params": {
+    "features": [
+     "Canal"
+    ],
+    "plane": "XZ",
+    "name": "Simetría del canal"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      0,
+      0,
+      0
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0,
+      1
+     ]
+    },
+    "name": "Boceto del diente"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "-ancho_hoja / 2 - 1 mm",
+      "largo_hoja - largo_punta - 300 mm"
+     ],
+     [
+      "-ancho_hoja / 2 + 16 mm",
+      "largo_hoja - largo_punta - 289 mm"
+     ],
+     [
+      "-ancho_hoja / 2 - 1 mm",
+      "largo_hoja - largo_punta - 278 mm"
+     ]
+    ],
+    "closed": true,
+    "ids": [
+     "d1",
+     "d2",
+     "d3"
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "Boceto del diente",
+    "distance": "espesor_hoja + 10 mm",
+    "direction": "symmetric",
+    "operation": "cut",
+    "targets": [
+     "Hoja"
+    ],
+    "name": "Diente"
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "features": [
+     "Diente"
+    ],
+    "dir1": [
+     0,
+     0,
+     1
+    ],
+    "count1": "dientes",
+    "spacing1": "40 mm",
+    "name": "Patrón de dientes"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Mecanismo",
+    "parent": 0
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      0,
+      0,
+      0
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0,
+      1
+     ]
+    },
+    "name": "Perfil de la carcasa"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -68,
+      45
+     ],
+     [
+      -50,
+      25
+     ],
+     [
+      20,
+      25
+     ],
+     [
+      30,
+      40
+     ],
+     [
+      30,
+      "largo_recazo - 15 mm"
+     ],
+     [
+      15,
+      "largo_recazo + 5 mm"
+     ],
+     [
+      -68,
+      "largo_recazo + 5 mm"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "Perfil de la carcasa",
+    "distance": "espesor_carcasa",
+    "direction": "symmetric",
+    "operation": "new",
+    "body_name": "Carcasa",
+    "name": "Extrusión de la carcasa"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "edges": [
+     [
+      -59,
+      22,
+      35
+     ],
+     [
+      -15,
+      22,
+      25
+     ],
+     [
+      25,
+      22,
+      32.5
+     ],
+     [
+      30,
+      22,
+      112.5
+     ],
+     [
+      22.5,
+      22,
+      195
+     ],
+     [
+      -26.5,
+      22,
+      205
+     ],
+     [
+      -68,
+      22,
+      125
+     ],
+     [
+      -59,
+      -22,
+      35
+     ],
+     [
+      -15,
+      -22,
+      25
+     ],
+     [
+      25,
+      -22,
+      32.5
+     ],
+     [
+      30,
+      -22,
+      112.5
+     ],
+     [
+      22.5,
+      -22,
+      195
+     ],
+     [
+      -26.5,
+      -22,
+      205
+     ],
+     [
+      -68,
+      -22,
+      125
+     ]
+    ],
+    "distance": "3 mm",
+    "body": "Carcasa",
+    "name": "Chaflán de la carcasa"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "radius": "4 mm",
+    "height": "3 mm",
+    "base": [
+     -58,
+     "espesor_carcasa / 2",
+     40
+    ],
+    "axis": "Y",
+    "operation": "new",
+    "body_name": "Bulón 0",
+    "name": "Bulón"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Bulón 0"
+    ],
+    "color": "#3a3d42",
+    "name": "Metal oscuro",
+    "pbr": {
+     "metallic": 0.85,
+     "roughness": 0.55,
+     "dielectric_ior": 1.5
+    }
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "bodies": [
+     "Bulón 0"
+    ],
+    "dir1": [
+     1,
+     0,
+     0
+    ],
+    "count1": 2,
+    "spacing1": "70 mm",
+    "dir2": [
+     0,
+     0,
+     1
+    ],
+    "count2": 2,
+    "spacing2": "150 mm",
+    "body_name_template": "Bulón {i}",
+    "name": "Patrón de bulones"
+   }
+  },
+  {
+   "command": "solid.mirror",
+   "params": {
+    "bodies": [
+     "Bulón 0",
+     "Bulón 1",
+     "Bulón 2",
+     "Bulón 3"
+    ],
+    "plane": "XZ",
+    "name": "Simetría de bulones"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Bulón 0 (2)",
+    "name": "Bulón 4"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Bulón 1 (2)",
+    "name": "Bulón 5"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Bulón 2 (2)",
+    "name": "Bulón 6"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Bulón 3 (2)",
+    "name": "Bulón 7"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      "tambor_x",
+      0,
+      "tambor_z"
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      1,
+      0
+     ]
+    },
+    "name": "Perfil del tambor"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0,
+      "-ancho_tambor / 2"
+     ],
+     [
+      "radio_tambor - 4 mm",
+      "-ancho_tambor / 2"
+     ],
+     [
+      "radio_tambor",
+      "-ancho_tambor / 2 + 4 mm"
+     ],
+     [
+      "radio_tambor",
+      "ancho_tambor / 2 - 4 mm"
+     ],
+     [
+      "radio_tambor - 4 mm",
+      "ancho_tambor / 2"
+     ],
+     [
+      0,
+      "ancho_tambor / 2"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "Perfil del tambor",
+    "axis": "y",
+    "operation": "new",
+    "body_name": "Tambor",
+    "name": "Revolución del tambor"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "Carcasa",
+    "tools": [
+     "Tambor"
+    ],
+    "operation": "cut",
+    "keep_tools": true,
+    "offset": "0.8 mm",
+    "name": "Alojamiento del tambor"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "Hoja",
+    "tools": [
+     "Tambor"
+    ],
+    "operation": "cut",
+    "keep_tools": true,
+    "offset": "0.8 mm",
+    "name": "Ventana del recazo"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      "tambor_x",
+      "ancho_tambor / 2",
+      "tambor_z"
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0,
+      1
+     ]
+    },
+    "name": "Boceto de la recámara"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "radio_orbita",
+     0
+    ],
+    "radius": "radio_cartucho + 0.5 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "Boceto de la recámara",
+    "distance": "ancho_tambor",
+    "operation": "cut",
+    "targets": [
+     "Tambor"
+    ],
+    "name": "Recámara"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Recámara"
+    ],
+    "axis": {
+     "origin": [
+      "tambor_x",
+      0,
+      "tambor_z"
+     ],
+     "dir": [
+      0,
+      1,
+      0
+     ]
+    },
+    "count": "cargas",
+    "name": "Patrón de recámaras"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "radius": "6 mm",
+    "height": "ancho_tambor + 8 mm",
+    "base": [
+     "tambor_x",
+     "-ancho_tambor / 2 - 4 mm",
+     "tambor_z"
+    ],
+    "axis": "Y",
+    "operation": "new",
+    "body_name": "Eje del tambor",
+    "name": "Eje del tambor"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      "tambor_x + radio_orbita",
+      0,
+      "tambor_z"
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      1,
+      0
+     ]
+    },
+    "name": "Perfil del cartucho"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0,
+      "-ancho_tambor / 2 + 1 mm"
+     ],
+     [
+      "radio_cartucho",
+      "-ancho_tambor / 2 + 1 mm"
+     ],
+     [
+      "radio_cartucho",
+      "ancho_tambor / 2 - 1 mm"
+     ],
+     [
+      "radio_cartucho + 2 mm",
+      "ancho_tambor / 2 - 1 mm"
+     ],
+     [
+      "radio_cartucho + 2 mm",
+      "ancho_tambor / 2 + 3 mm"
+     ],
+     [
+      0,
+      "ancho_tambor / 2 + 3 mm"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "Perfil del cartucho",
+    "axis": "y",
+    "operation": "new",
+    "body_name": "Cartucho 0",
+    "name": "Revolución del cartucho"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Cartucho 0"
+    ],
+    "color": "#9c7a35",
+    "name": "Latón de cartucho",
+    "pbr": {
+     "metallic": 1,
+     "roughness": 0.4,
+     "dielectric_ior": 1.5
+    }
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "bodies": [
+     "Cartucho 0"
+    ],
+    "axis": {
+     "origin": [
+      "tambor_x",
+      0,
+      "tambor_z"
+     ],
+     "dir": [
+      0,
+      1,
+      0
+     ]
+    },
+    "count": "cargas",
+    "body_name_template": "Cartucho {i}",
+    "name": "Patrón de cartuchos"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      0,
+      0,
+      0
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0,
+      1
+     ]
+    },
+    "name": "Perfil del pistón"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -56,
+      "largo_recazo + 5 mm"
+     ],
+     [
+      -47,
+      "largo_recazo + 5 mm"
+     ],
+     [
+      -47,
+      "largo_recazo + 65 mm"
+     ],
+     [
+      -51,
+      "largo_recazo + 69 mm"
+     ],
+     [
+      -51,
+      "largo_recazo + 145 mm"
+     ],
+     [
+      -47,
+      "largo_recazo + 145 mm"
+     ],
+     [
+      -47,
+      "largo_recazo + 160 mm"
+     ],
+     [
+      -56,
+      "largo_recazo + 160 mm"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -56,
+      "largo_recazo + -5 mm"
+     ],
+     [
+      -56,
+      "largo_recazo + 175 mm"
+     ]
+    ],
+    "construction": true,
+    "ids": [
+     "eje_piston"
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "Perfil del pistón",
+    "axis": "eje_piston",
+    "operation": "new",
+    "body_name": "Pistón",
+    "name": "Revolución del pistón"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Guarda",
+    "parent": 0
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      0,
+      0,
+      0
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0,
+      1
+     ]
+    },
+    "name": "Perfil de la guarda"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      120,
+      0
+     ],
+     [
+      150,
+      -12
+     ],
+     [
+      100,
+      -45
+     ],
+     [
+      0,
+      -45
+     ]
+    ],
+    "ids": [
+     "g1",
+     "g2",
+     "g3",
+     "g4"
+    ]
+   }
+  },
+  {
+   "command": "sketch.constraint.horizontal",
+   "params": {
+    "line": "g1"
+   }
+  },
+  {
+   "command": "sketch.constraint.horizontal",
+   "params": {
+    "line": "g4"
+   }
+  },
+  {
+   "command": "sketch.constraint.coincident",
+   "params": {
+    "a": "g4.end",
+    "b": "y"
+   }
+  },
+  {
+   "command": "sketch.dimension",
+   "params": {
+    "entities": [
+     "g1"
+    ],
+    "type": "length",
+    "value": "ancho_guarda / 2 - 30 mm"
+   }
+  },
+  {
+   "command": "sketch.dimension",
+   "params": {
+    "entities": [
+     "g1.end",
+     "g2.end"
+    ],
+    "type": "horizontal",
+    "value": "30 mm"
+   }
+  },
+  {
+   "command": "sketch.dimension",
+   "params": {
+    "entities": [
+     "g1.end",
+     "g2.end"
+    ],
+    "type": "vertical",
+    "value": "12 mm"
+   }
+  },
+  {
+   "command": "sketch.dimension",
+   "params": {
+    "entities": [
+     "g1.start",
+     "g4.end"
+    ],
+    "type": "vertical",
+    "value": "alto_guarda"
+   }
+  },
+  {
+   "command": "sketch.dimension",
+   "params": {
+    "entities": [
+     "g4"
+    ],
+    "type": "length",
+    "value": "ancho_guarda / 2 - 50 mm"
+   }
+  },
+  {
+   "command": "sketch.mirror",
+   "params": {
+    "entities": [
+     "g1",
+     "g2",
+     "g3",
+     "g4"
+    ],
+    "line": "y"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "Perfil de la guarda",
+    "distance": "espesor_guarda",
+    "direction": "symmetric",
+    "operation": "new",
+    "body_name": "Guarda",
+    "name": "Extrusión de la guarda"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "edges": [
+     [
+      60,
+      15,
+      0
+     ],
+     [
+      135,
+      15,
+      -6
+     ],
+     [
+      125,
+      15,
+      -28.5
+     ],
+     [
+      50,
+      15,
+      -45
+     ],
+     [
+      -135,
+      15,
+      -6
+     ],
+     [
+      -125,
+      15,
+      -28.5
+     ],
+     [
+      60,
+      -15,
+      0
+     ],
+     [
+      135,
+      -15,
+      -6
+     ],
+     [
+      125,
+      -15,
+      -28.5
+     ],
+     [
+      50,
+      -15,
+      -45
+     ],
+     [
+      -135,
+      -15,
+      -6
+     ],
+     [
+      -125,
+      -15,
+      -28.5
+     ]
+    ],
+    "distance": "4 mm",
+    "body": "Guarda",
+    "name": "Chaflán de la guarda"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Empuñadura",
+    "parent": 0
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      0,
+      0,
+      0
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0,
+      1
+     ]
+    },
+    "name": "Perfil de la empuñadura"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0,
+      "-alto_guarda"
+     ],
+     [
+      "radio_empunadura - 2 mm",
+      "-alto_guarda"
+     ],
+     [
+      "radio_empunadura",
+      "-alto_guarda - 2 mm"
+     ],
+     [
+      "radio_empunadura",
+      "-alto_guarda - largo_empunadura + 2 mm"
+     ],
+     [
+      "radio_empunadura - 2 mm",
+      "-alto_guarda - largo_empunadura"
+     ],
+     [
+      0,
+      "-alto_guarda - largo_empunadura"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "Perfil de la empuñadura",
+    "axis": "y",
+    "operation": "new",
+    "body_name": "Empuñadura",
+    "name": "Revolución de la empuñadura"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      0,
+      0,
+      0
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0,
+      1
+     ]
+    },
+    "name": "Perfil del anillo"
+   }
+  },
+  {
+   "command": "sketch.rectangle.two_point",
+   "params": {
+    "p0": [
+     "radio_empunadura - 0.5 mm",
+     "-alto_guarda - paso_anillo - 5 mm"
+    ],
+    "p1": [
+     "radio_empunadura + 3 mm",
+     "-alto_guarda - paso_anillo + 5 mm"
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "Perfil del anillo",
+    "axis": "y",
+    "operation": "new",
+    "body_name": "Anillo 0",
+    "name": "Revolución del anillo"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Anillo 0"
+    ],
+    "color": "#3a3d42",
+    "name": "Metal oscuro",
+    "pbr": {
+     "metallic": 0.85,
+     "roughness": 0.55,
+     "dielectric_ior": 1.5
+    }
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "bodies": [
+     "Anillo 0"
+    ],
+    "dir1": [
+     0,
+     0,
+     -1
+    ],
+    "count1": "anillos",
+    "spacing1": "paso_anillo",
+    "body_name_template": "Anillo {i}",
+    "name": "Patrón de anillos"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      0,
+      0,
+      "-alto_guarda - largo_empunadura"
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      1,
+      0
+     ]
+    },
+    "name": "Boceto del pomo"
+   }
+  },
+  {
+   "command": "sketch.polygon.inscribed",
+   "params": {
+    "center": [
+     0,
+     0
+    ],
+    "radius": 30,
+    "sides": 6,
+    "angle": 0
+   }
+  },
+  {
+   "command": "sketch.dimension",
+   "params": {
+    "entities": [
+     "c1"
+    ],
+    "type": "radius",
+    "value": "radio_pomo"
+   }
+  },
+  {
+   "command": "sketch.constraint.horizontal",
+   "params": {
+    "points": [
+     "p1",
+     "c1.center"
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "Boceto del pomo",
+    "distance": "alto_pomo",
+    "direction": "negative",
+    "operation": "new",
+    "body_name": "Pomo",
+    "name": "Extrusión del pomo"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "edges": [
+     [
+      22.5,
+      12.99,
+      -490
+     ],
+     [
+      0.0,
+      25.981,
+      -490
+     ],
+     [
+      -22.5,
+      12.99,
+      -490
+     ],
+     [
+      -22.5,
+      -12.99,
+      -490
+     ],
+     [
+      -0.0,
+      -25.981,
+      -490
+     ],
+     [
+      22.5,
+      -12.99,
+      -490
+     ]
+    ],
+    "distance": "5 mm",
+    "body": "Pomo",
+    "tangent_chain": false,
+    "name": "Chaflán del pomo"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     0,
+     0,
+     -490
+    ],
+    "diameter": "10 mm",
+    "depth": "12 mm",
+    "targets": [
+     "Pomo"
+    ],
+    "name": "Agujero del remache"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Hoja"
+    ],
+    "color": "#b9bec4",
+    "name": "Acero de la hoja",
+    "pbr": {
+     "metallic": 1,
+     "roughness": 0.28,
+     "dielectric_ior": 1.5
+    }
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Carcasa",
+     "Tambor",
+     "Eje del tambor",
+     "Pistón",
+     "Pomo"
+    ],
+    "color": "#3a3d42",
+    "name": "Metal oscuro",
+    "pbr": {
+     "metallic": 0.85,
+     "roughness": 0.55,
+     "dielectric_ior": 1.5
+    }
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Guarda"
+    ],
+    "color": "#4b4540",
+    "name": "Hierro de la guarda",
+    "pbr": {
+     "metallic": 0.8,
+     "roughness": 0.62,
+     "dielectric_ior": 1.5
+    }
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Empuñadura"
+    ],
+    "color": "#3b2418",
+    "name": "Cuero de la empuñadura",
+    "pbr": {
+     "metallic": 0,
+     "roughness": 0.85,
+     "dielectric_ior": 1.5
+    }
+   }
+  },
+  {
+   "command": "material.assign",
+   "params": {
+    "bodies": [
+     "Hoja",
+     "Carcasa",
+     "Tambor",
+     "Eje del tambor",
+     "Pistón",
+     "Guarda",
+     "Pomo"
+    ],
+    "material": "Steel"
+   }
+  },
+  {
+   "command": "joint.as_built",
+   "params": {
+    "type": "rigid",
+    "a": "Hoja",
+    "b": "Mecanismo",
+    "name": "Unión Mecanismo"
+   }
+  },
+  {
+   "command": "joint.as_built",
+   "params": {
+    "type": "rigid",
+    "a": "Hoja",
+    "b": "Guarda",
+    "name": "Unión Guarda"
+   }
+  },
+  {
+   "command": "joint.as_built",
+   "params": {
+    "type": "rigid",
+    "a": "Hoja",
+    "b": "Empuñadura",
+    "name": "Unión Empuñadura"
+   }
+  }
+ ]
+}

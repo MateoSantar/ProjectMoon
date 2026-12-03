@@ -62,4 +62,4 @@ Los **medianos** tienen fama de afortunados y son mayoría entre los crupieres. 
 6. Descubrir quién hace trampa en una mesa que no se puede perder.
 
 ---
-Fuente: *Enciclopedia de La Nueva Ciudad* (`Mini-Campaña/1/Documentos/`).
+Fuente: *Enciclopedia de La Nueva Ciudad* (`Mini-Campaña/Documentos/`).

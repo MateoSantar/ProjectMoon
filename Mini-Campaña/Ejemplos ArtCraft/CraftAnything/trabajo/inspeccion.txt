@@ -1,0 +1,168 @@
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+==================== BJ-7
+paginas 2 bytes 1885700
+metadata {"format": "PDF 1.7", "title": "Formulario BJ-7 — Solicitud de permiso de portación", "author": "Black Judge · Registro de Fixers", "subject": "Permiso anual de portación de armas de fuego (Séptima Norma). Copia del solicitante.", "keywords": "BJ-7, permiso de portación, Séptima Norma, Lineamientos de fuego, Registro de Fixers, La Nueva Ciudad", "creator": "", "producer": "", "creationDate": "", "modDate": "D:20261202113239-03'00'", "trapped": "", "encryption": null}
+xmp 0 
+is_form 23 encrypted False
+embfiles []
+catalog <</Type/Catalog/Pages 3 0 R/AcroForm 4 0 R/Outlines 5 0 R/PageMode/UseOutlines/PageLayout/SinglePage/ViewerPreferences<</DisplayDocTitle true>>/Lang(es-AR)/OpenAction[6 0 R/Fit]>>
+js xrefs [23, 24, 25, 26, 27]
+  JS 23 <</Type/Annot/Subtype/Widget/Rect[267 336 347 354]/P 6 0 R/F 4/MK<</BC[.6117647 .47843138 .20784314]/BG[.105882357 .09019608 .09411765]>>/BS<</W 1/S/S>>/FT/Tx/DA(/Helv 10 Tf 0.839 0.796 0.714 rg)/T(balas)/AP<</N 224 0 R>>/Ff 0/TU(Cantidad de balas que vas a registrar. El importe se calcula solo.)/Q 
+  JS 24 <</Type/Annot/Subtype/Widget/Rect[357 336 447 354]/P 6 0 R/F 4/MK<</BC[.6117647 .47843138 .20784314]/BG[.105882357 .09019608 .09411765]>>/BS<</W 1/S/S>>/FT/Tx/DA(/Helv 10 Tf 0.839 0.796 0.714 rg)/T(arancel_bala)/AP<</N 200 0 R>>/Ff 1/TU(Arancel fijo por bala: 5.000 ahn.)/Q 2/DV(5000)/AA<</F<</S/Java
+  JS 25 <</Type/Annot/Subtype/Widget/Rect[457 336 550 354]/P 6 0 R/F 4/MK<</BC[.6117647 .47843138 .20784314]/BG[.105882357 .09019608 .09411765]>>/BS<</W 1/S/S>>/FT/Tx/DA(/Helv 10 Tf 0.839 0.796 0.714 rg)/T(importe_balas)/AP<</N 225 0 R>>/Ff 1/TU<FEFF00430061006C00630075006C00610064006F003A002000630061006E00
+  JS 26 <</Type/Annot/Subtype/Widget/Rect[457 310 550 328]/P 6 0 R/F 4/MK<</BC[.6117647 .47843138 .20784314]/BG[.105882357 .09019608 .09411765]>>/BS<</W 1/S/S>>/FT/Tx/DA(/Helv 10 Tf 0.839 0.796 0.714 rg)/T(permiso_anual)/AP<</N 202 0 R>>/Ff 1/TU(Arancel fijo del permiso anual: 300.000 ahn.)/Q 2/DV(300000)/A
+  JS 27 <</Type/Annot/Subtype/Widget/Rect[457 276 550 296]/P 6 0 R/F 4/MK<</BC[.6117647 .47843138 .20784314]/BG[.105882357 .09019608 .09411765]>>/BS<</W 1/S/S>>/FT/Tx/DA(/Helv 12 Tf 0.839 0.796 0.714 rg)/T(total)/AP<</N 226 0 R>>/Ff 1/TU<FEFF00430061006C00630075006C00610064006F003A00200069006D0070006F007200
+redact annots 0
+  SIG (30, '<</Type/Annot/Subtype/Widget/Rect[345 170 555 226]/P 6 0 R/F 4/MK<</BC[.8156863 .14901962 .17254903]>>/BS<</W 1/S/D/D[3]>>/FT/Sig/T(firma)/AP<</N 246 0 R>>/Ff 0/TU<FEFF004600690072006D00E100200061006300E100200063006F006E0020007400750020006900640065006E0074006900660069006300610063006900F3006E00200064')
+  SIG (245, '<</Type/Sig/Filter/Adobe.PPKLite/SubFilter/ETSI.CAdES.detached/ByteRange[0 1848614 1866824 18876]/Contents<3082065706092A864886F70D010702A082064830820644020101310D300B0609608648016503040201300B06092A864886F70D010701A08203903082038C30820274A003020102020900BAFF97E85A7F40C5300D06092A864886F70D01010B050')
+  field p1 Text 'tramite' 'BJ7-12-000318' flags 1 script_calc False script_fmt False script_ks False
+  field p1 Text 'nombre' 'Irupé Santoro' flags 2 script_calc False script_fmt False script_ks False
+  field p1 Text 'licencia' 'LF-12-004417' flags 2 script_calc False script_fmt False script_ks False
+  field p1 ComboBox 'grado' 'Grado 6' flags 131074 script_calc False script_fmt False script_ks False
+  field p1 Text 'oficina' 'Oficina Cardo Negro' flags 0 script_calc False script_fmt False script_ks False
+  field p1 ComboBox 'sector' 'Sector 12' flags 131074 script_calc False script_fmt False script_ks False
+  field p1 ComboBox 'tipo_arma' 'Arma corta (de puño)' flags 131074 script_calc False script_fmt False script_ks False
+  field p1 Text 'calibre' '9 mm' flags 0 script_calc False script_fmt False script_ks False
+  field p1 Text 'serie' 'TQ-7-22081' flags 0 script_calc False script_fmt False script_ks False
+  field p1 RadioButton 'tramite_tipo' 'Alta' flags 49152 script_calc False script_fmt False script_ks False
+  field p1 RadioButton 'tramite_tipo' 'Off' flags 49152 script_calc False script_fmt False script_ks False
+  field p1 RadioButton 'tramite_tipo' 'Off' flags 49152 script_calc False script_fmt False script_ks False
+  field p1 Text 'taller' 'Taller Quebracho e Hijos' flags 0 script_calc False script_fmt False script_ks False
+  field p1 CheckBox 'decl_grado' 'Yes' flags 2 script_calc False script_fmt False script_ks False
+  field p1 CheckBox 'decl_lineamientos' 'Yes' flags 2 script_calc False script_fmt False script_ks False
+  field p1 CheckBox 'decl_silenciador' 'Yes' flags 2 script_calc False script_fmt False script_ks False
+  field p1 CheckBox 'decl_municion' 'Yes' flags 2 script_calc False script_fmt False script_ks False
+  field p1 Text 'balas' '12' flags 0 script_calc False script_fmt True script_ks True
+  field p1 Text 'arancel_bala' '5000' flags 1 script_calc False script_fmt True script_ks True
+  field p1 Text 'importe_balas' '60000' flags 1 script_calc True script_fmt True script_ks True
+     calc: /** BVCALC balas * arancel_bala EVCALC **/ event.value = AFMakeNumber(this.getField("balas").value) * AFMakeNumber(this.getField("arancel_bala").value);
+  field p1 Text 'permiso_anual' '300000' flags 1 script_calc False script_fmt True script_ks True
+  field p1 Text 'total' '360000' flags 1 script_calc True script_fmt True script_ks True
+     calc: AFSimple_Calculate("SUM", new Array("importe_balas", "permiso_anual"));
+  field p1 Text 'fecha' '14 / 03 / 7 d.F.' flags 2 script_calc False script_fmt False script_ks False
+  field p1 Text 'lugar' 'Sede Black Judge, Sector 12' flags 0 script_calc False script_fmt False script_ks False
+  field p1 Signature 'firma' '' flags 0 script_calc False script_fmt False script_ks False
+  font ('Courier', 'n/a', 'Type1', 0) embedded: bad xref
+  font ('Courier-Bold', 'n/a', 'Type1', 0) embedded: bad xref
+  font ('Helvetica', 'n/a', 'Type1', 0) embedded: bad xref
+  font ('Helvetica-Bold', 'n/a', 'Type1', 0) embedded: bad xref
+  font ('Helvetica-Oblique', 'n/a', 'Type1', 0) embedded: bad xref
+  font ('Times-Bold', 'n/a', 'Type1', 0) embedded: bad xref
+  img xref 61 w 1024 h 1024 bpc 8 cs DeviceRGB filter FlateDecode bytes 1745022
+  imgs total bytes 1745022
+  text p1 (1927 chars): FORMULARIO BJ-7 | Presentar por duplicado. Esta hoja queda | en poder del solicitante. | NOMBRE Y APELLIDO | GRADO | OFICINA | SECTOR DE ASIENTO | TIPO DE ARMA | CALIBRE DECLARADO | Alta | TALLER AUTORIZADO DE ORIGEN | Poseo licencia de fixer vigente, de grado 6 o superior, asentada en el Registro de Fixers. | CONCEPTO | CANTIDAD | ARANCEL (AHN) | IMPORTE (AHN) | 1 | 300.000 | TOTAL A ABONAR | LUGAR | FIRMA DEL SOLICITANTE | Otorgado | Denegado | Observado | AGENTE INTERVINIENTE | VIGENCIA HASTA | ASIENTO EN EL REGISTRO | S E L L O | B L A C K J U D G E  ·  R E G I S T R O D E F I X E R S | Solicitud de permiso de portación de armas de fuego | Séptima Norma de La Cabeza  ·  Año 7 d.F. | N.º DE TRÁMITE | 1 · DATOS DEL SOLICITANTE | N.º DE LICENCIA DE FIXER | 2 · ARMA Y TRÁMITE | N.º DE SERIE | CARÁCTER DEL TRÁMITE | Renovación anual | Reposición | 3 · DECLARACIÓN JURADA | Conozco y acepto los Lineamientos de fuego y las condiciones de la página 2. | El arma no lleva silenciador ni modificación alguna que contravenga la Séptima Norma. | Compraré la munición solo en talleres autorizados; cada bala queda asentada a mi nombre. | Ver los Lineamientos de fuego (página 2)  » | 4 · ARANCELES | Munición registrada (por bala) | Permiso anual de portación | Total = cantidad de balas × 5.000 ahn + permiso anual de 300.000 ahn. Los importes no se | reintegran si el permiso es denegado. | 5 · FECHA Y FIRMA | FECHA (DÍA / MES / AÑO D.F.) | Lo declarado tiene carácter de declaración jurada. Falsear un dato es causa de baja de la | licencia y de asiento en el Registro. | USO EXCLUSIVO DE BLACK JUD
+  annots [('Text', 'Verificado: 12 balas × 5.000 ahn = 60.000 ahn; más el permis'), ('Underline', 'Cotejar el grado con el Registro antes de sellar.')]
+  text p2 (2384 chars): FORMULARIO BJ-7 | I | II | Nada atraviesa acero ni muros. | III | Todo disparo se oye. | No se autorizan silenciadores, supresores ni cargas reducidas. Quien dispara acepta que el sector entero lo sepa. | IV | No se investiga lo que los viole. | 7.1 | 7.2 | Solo se otorga a fixers de grado 6 o superior, a personal de seguridad corporativa o a quien acredite un contrato habilitante. | 7.3 | Cada bala cuesta 5.000 ahn con el impuesto incluido, se compra en un taller autorizado y queda asentada a nombre del | titular. | 7.4 | 7.5 | 8.1 | 8.2 | 8.3 | El inciso 8.2 es de acceso reservado y no se entrega en la copia del solicitante. | A N T E S D E F I R M A R | La licencia de fixer no alcanza para portar un arma de fuego. | B L A C K J U D G E  ·  R E G I S T R O D E F I X E R S | Condiciones del permiso de portación | «  Volver al formulario (página 1) | 6 · LINEAMIENTOS DE FUEGO | A mayor calibre, cañón más corto. | Ningún arma autorizada combina potencia y alcance. El taller ajusta el largo del cañón al calibre declarado y lo graba | junto al número de serie. | La munición autorizada no perfora blindaje ni mampostería. Una pared o una chapa de acero son cobertura suficiente | frente a cualquier arma con permiso. | Queda prohibido diseñar, ensayar o encargar tecnología que contravenga estos Lineamientos, aunque no llegue a | fabricarse. | 7 · CONDICIONES DE PORTACIÓN | El permiso es personal e intransferible, vale un año y cuesta 300.000 ahn. La licencia de fixer, por sí sola, no habilita a | portar. | El titular no fabrica, modifica ni recarga armas 
+  annots []
+==================== Hoja del Once
+paginas 4 bytes 4220740
+metadata {"format": "PDF 1.7", "title": "La Hoja del Once", "author": "", "subject": "", "keywords": "", "creator": "DesignCraft", "producer": "DesignCraft", "creationDate": "D:20261202154547Z", "modDate": "D:20261202154547Z", "trapped": "", "encryption": null}
+xmp 1064 <?xpacket begin="﻿" id="W5M0MpCehiHzreSzNTczkc9d"?><x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="xmp-writer"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><rdf:Description rdf:about="" xmlns:dc="http://purl.org/dc/elements/1.1/"  xmlns:xmp="http://ns.adobe.com/xap/1.0/"  xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/"  xmlns:xmpTPg="http://ns.adobe.com/xap/1.0/t/pg/"  xmlns:pdf="http://ns.adobe.com/pdf/1.3/" ><dc:title><rdf:Alt><rdf:li xml:lang="x-default">La Hoja del Once</rdf:li></rdf:Alt></dc:title><xmp:CreatorTool>DesignCraft</xmp:CreatorTool><pdf:Producer>DesignCraft</pdf:
+is_form False encrypted False
+embfiles []
+catalog <</Type/Catalog/Pages 1 0 R/Metadata 75 0 R>>
+js xrefs []
+redact annots 0
+  font ('BGHENG+SourceSans3-Semibold', 'ttf', 'Type0', 6) embedded: [7 0 R]
+  font ('BKUXNP+SourceSerif4-Regular', 'ttf', 'Type0', 24) embedded: [25 0 R]
+  font ('DOHMYY+SourceSans3-Bold', 'ttf', 'Type0', 12) embedded: [13 0 R]
+  font ('IJAUBE+SourceSerif4-Semibold', 'ttf', 'Type0', 21) embedded: [22 0 R]
+  font ('JGHVMF+SourceSans3-Regular', 'ttf', 'Type0', 18) embedded: [19 0 R]
+  font ('KBVJFE+Impact', 'ttf', 'Type0', 30) embedded: [31 0 R]
+  font ('PNUABK+Bahnschrift', 'ttf', 'Type0', 15) embedded: [16 0 R]
+  font ('QGJTVT+Georgia-Bold', 'ttf', 'Type0', 9) embedded: [10 0 R]
+  font ('WIIUZC+SourceSerif4-It', 'ttf', 'Type0', 27) embedded: [28 0 R]
+  img xref 68 w 1664 h 640 bpc 8 cs DeviceRGB filter FlateDecode bytes 1171346
+  img xref 69 w 1216 h 832 bpc 8 cs DeviceRGB filter DCTDecode bytes 204398
+  img xref 70 w 579 h 746 bpc 8 cs DeviceRGB filter FlateDecode bytes 136530
+  img xref 71 w 1216 h 832 bpc 8 cs DeviceRGB filter DCTDecode bytes 244739
+  img xref 72 w 642 h 700 bpc 8 cs DeviceRGB filter FlateDecode bytes 245345
+  img xref 73 w 640 h 1536 bpc 8 cs DeviceRGB filter FlateDecode bytes 1388335
+  imgs total bytes 3390693
+  text p1 (2653 chars): El pasquín del Sector 11 · Sale cuando puede | Nadie nos banca · Nadie nos calla | La Hoja del Once | Edición de la madrugada · Año 7 d.F. · N.º 311 | Precio: 80 ahn · Fiado: 100 · Leída de ojito: gratis | Contrato fallido en la calle Tuerca | Entraron con contrato y | salieron sin un zapato | Reconstrucción. El momento en que se terminó el diálogo, según el dibujante de la casa. A esa hora La Hoja no tenía | fotógrafo; a esa hora nadie tiene nada. | Tres fixers de grado | 8 fueron a recuperar | cuatro cajas de | repuestos y volvieron | con una queja, dos | versiones y media, y un | pie descalzo. El cliente | reclama el adelanto. | La oficina, que alguien | explique de quién eran | las cajas. | E | l martes, un rato antes de | que el Once trabe la puerta, | tres fixers de grado 8 de la | oficina Farol Tuerto entraron a | un depósito de la calle Tuer- | ca con un contrato firmado, se- | llado y con adelanto. A las dos | y cuarto salieron por la venta- | na del fondo: sin contrato, sin | adelanto y, en el caso del más | alto, sin el zapato izquierdo. | El encargo parecía de los fá- | ciles. Un comerciante de re- | puestos —que pidió que no lo | nombremos y por eso lo va- | mos a llamar «el de la esqui- | na de Remache»— quería re- | cuperar cuatro cajas que, se- | gún él, le habían llevado «por | error». Pagaba 60.000 ahn, la | mitad por adelantado, y pro- | metía que adentro no había | nadie. | Adentro había once perso- | nas, una mesa de truco y un | cartel que decía «Propiedad de | los primos Garfio». | Dos versiones y media | A partir de ahí los relatos se se- | paran. La o
+  annots []
+  text p2 (4497 chars): La Hoja del Once | Sector 11 · Año 7 d.F. · N.º 311 · Página 2 | Puerta cerrada, a salvo  ·  2  ·  Se imprime de día y se reparte antes de las 2:33 | Contratos | Entraron con contrato y salieron sin un zapato · viene de tapa | tres, salieron tres. Lo demás es | literatura. Eso sí: corrían lin- | do». | Lo que nadie discute es el re- | loj. Eran las dos y veinte y en | la calle Tuerca ya no quedaba | ni el gato. Los tres llegaron a | la pensión de la vuelta a las | 2:31, golpearon como se gol- | pea a esa hora, y el sereno les | abrió, les cobró la noche com- | pleta y trabó. | ¿De quién eran las cajas? | Ahí está el nudo. El comercian- | te jura que eran suyas y mues- | tra una factura escrita a mano, | con fecha de la semana que | viene. Los Garfio muestran las | cajas, que es un argumento | más pesado. En los papeles | nadie figura como dueño de | nada, cosa que en el Once no | sorprende a nadie. | Black Knives, que acá es lo | más parecido a una ventani- | lla, no hizo comentarios. Nun- | ca los hace. Un allegado se li- | mitó a observar que «cuatro | cajas no son un problema; un | problema son cinco». | La oficina Farol Tuerto, | mientras tanto, hizo lo que se | hace en estos casos: devolvió | el adelanto «menos gastos de | calzado» y presentó una queja | por contrato mal informado. Si | prospera, el cliente no va a po- | der contratar fixers en el sec- | tor por tres meses. Si no pros- | pera, tampoco: ya le avisaron | que no lo atienden más. | El zapato | Sigue en el depósito, arriba de | la mesa de truco, con un car- | telito: «Se devuelve contra dis- | culpa». El du
+  annots []
+  text p3 (4226 chars): La Hoja del Once | Sector 11 · Año 7 d.F. · N.º 311 · Página 3 | Puerta cerrada, a salvo  ·  3  ·  Se imprime de día y se reparte antes de las 2:33 | La calle | Enfrente. El Sector 8 de noche, visto desde donde se lo mira con ganas. Allá la | suerte se juega; acá, a lo sumo, se fía. | Se dice, se comenta | Radio Pasillo | Mesa caliente. Dicen que una | casa de Azarex anda buscan- | do crupieres del Once «por la | mano rápida». Los que fueron | a preguntar volvieron con tra- | bajo y sin reloj. | El pasaje. Que el boleto al Sec- | tor 8 vuelve a subir. Que no | sube. Que sube solamente para | los que preguntan. | Persiana nueva. El bar de Re- | mache y Tuerca estrenó per- | siana de tres trabas. El dueño | jura que es por el frío. | Se ofrece. Un fixer de grado | 9 anda promocionando «expe- | riencia en recupero de calza- | do». No dio más detalles. | Cambio de mano. La esquina | de los relojes ya no es de quien | era. El nuevo saluda igual, co- | bra igual y tampoco da recibo. | Desmentida. Esta Hoja no pu- | blicó que el almacenero de la | calle Buje estira la harina con | yeso. Publicó que «rinde mu- | cho». | Tarifa. En la pensión de la | vuelta ahora cobran aparte el | golpe en la puerta pasadas las | dos. Precio único: lo que tenga | encima. | Horóscopo del fixer | Las trabas hablan | El Cerrojo. Semana para que- | darse adentro. Un cliente le va | a decir «es un trabajito». Cobre | por adelantado. | La Ficha. La suerte está de su | lado hasta el jueves. El viernes | cambia de vereda sin avisar. | El Farol. Alguien lo mira de le- | jos. Puede ser un admirador o | un cobr
+  annots []
+  text p4 (464 chars): E s p a c i o d e p u b l i c i d a d | A LAS | 2:33 | NO SE DISCUTE CON | LA PUERTA. | Tres pasadores de hierro, marco reforzado y | mirilla ciega. Colocamos de día y garantizamos | de noche. | Más de mil puertas del Once cierran con | nosotros. Ninguna volvió a quejarse. | COLOCADA DESDE | 18.000 | AHN · EN EL DÍA | CERROJOS TRANCA HNOS. | Casa fundada el día 763  ·  Pasaje del Remache 114, Sector 11  ·  Aceptamos ahn, fichas y trueque razonable | P u e r t a c e r r a d a , a s a l v o | 
+  annots []
+==================== docx
+   [Content_Types].xml 2949
+   _rels/.rels 736
+   word/document.xml 77599
+   word/_rels/document.xml.rels 2386
+   word/header1.xml 4174
+   word/header2.xml 2899
+   word/footer1.xml 3269
+   word/footer2.xml 2408
+   word/header3.xml 4274
+   word/footer3.xml 3357
+   word/footnotes.xml 3718
+   word/comments.xml 3702
+   word/commentsExtended.xml 457
+   word/commentsIds.xml 550
+   word/commentsExtensible.xml 648
+   word/styles.xml 31145
+   word/numbering.xml 6547
+   word/settings.xml 2527
+   word/theme/theme1.xml 2143
+   word/media/image1.png 323294
+   word/fontTable.xml 851
+   docProps/core.xml 919
+   docProps/app.xml 354
+   docProps/custom.xml 476
+--- docProps/core.xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:dcmitype="http://purl.org/dc/dcmitype/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><dc:title>Contrato tipo de prestación de servicios de fixer — Modelo CF-12</dc:title><dc:subject>Modelo CF-12, revisión 4</dc:subject><dc:creator>Light House — Oficina de fixers, Sector 12</dc:creator><cp:keywords>contrato; fixer; modelo; CF-12</cp:keywords><cp:lastModifiedBy>WordCraft User</cp:lastModifiedBy><cp:category>Modelos de contrato</cp:category><cp:revision>2</cp:revision><dcterms:created xsi:type="dcterms:W3CDTF">2026-12-02T14:33:41Z</dcterms:created><dcterms:modified xsi:type="dcterms:W3CDTF">2026-12-02T15:43:43Z</dcterms:modified></cp:coreProperties>
+--- docProps/app.xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties" xmlns:vt="http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes"><Application>WordCraft</Application><Words>1738</Words><Paragraphs>199</Paragraphs><DocSecurity>0</DocSecurity></Properties>
+--- docProps/custom.xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/custom-properties" xmlns:vt="http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes"><property fmtid="{D5CDD505-2E9C-101B-9397-08002B2CF9AE}" pid="2" name="Modelo"><vt:lpwstr>CF-12</vt:lpwstr></property><property fmtid="{D5CDD505-2E9C-101B-9397-08002B2CF9AE}" pid="3" name="Revisión"><vt:lpwstr>4</vt:lpwstr></property></Properties>
+--- word/comments.xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:comments xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:c="http://schemas.openxmlformats.org/drawingml/2006/chart" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:dgm="http://schemas.openxmlformats.org/drawingml/2006/diagram" xmlns:dsp="http://schemas.microsoft.com/office/drawing/2008/diagram" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:cx="http://schemas.microsoft.com/office/drawing/2014/chartex" xmlns:cx1="http://schemas.microsoft.com/office/drawing/2015/9/8/chartex" xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex" xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex" xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex" xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex" xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex" xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex" xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex" mc:Ignorable="w14 w15 wp14"><w:comment w:id="0" w:author="Asesoría legal de Light House" w:date="2026-12-02T14:33:41Z" w:initials="AldLH"><w:p w14:paraId="10000001" w14:textId="77777777"><w:pPr><w:rPr><w:lang w:val="es-AR"/></w:rPr></w:pPr><w:r><w:rPr><w:lang w:val="es-AR"/></w:rPr><w:t xml:space="preserve">En la revisión anterior figuraba 3 % y el Registro lo observó. Con 2 % pasa.</w:t></w:r></w:p></w:comment><w:comment w:id="1" w:author="Asesoría legal de Light House" w:date="2026-12-02T14:33:41Z" w:initials="AldLH"><w:p w14:paraId="10000002" w14:textId="77777777"><w:pPr><w:rPr><w:lang w:val="es-AR"/></w:rPr></w:pPr><w:r><w:rPr><w:lang w:val="es-AR"/></w:rPr><w:t xml:space="preserve">Arriba quitamos «incluido lo que le da vergüenza»: los clientes lo leen y dejan de contar.</w:t></w:r></w:p></w:comment><w:comment w:id="2" w:author="Asesoría legal de Light House" w:date="2026-12-02T14:33:41
+--- word/settings.xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:settings xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:c="http://schemas.openxmlformats.org/drawingml/2006/chart" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:dgm="http://schemas.openxmlformats.org/drawingml/2006/diagram" xmlns:dsp="http://schemas.microsoft.com/office/drawing/2008/diagram" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:cx="http://schemas.microsoft.com/office/drawing/2014/chartex" xmlns:cx1="http://schemas.microsoft.com/office/drawing/2015/9/8/chartex" xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex" xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex" xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex" xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex" xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex" xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex" xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex" mc:Ignorable="w14 w15 wp14"><w:zoom w:percent="100"/><w:defaultTabStop w:val="720"/><w:characterSpacingControl w:val="doNotCompress"/><w:footnotePr><w:numFmt w:val="decimal"/><w:footnote w:id="-1"/><w:footnote w:id="0"/></w:footnotePr><w:endnotePr><w:numFmt w:val="lowerRoman"/></w:endnotePr><w:compat><w:compatSetting w:name="compatibilityMode" w:uri="http://schemas.microsoft.com/office/word" w:val="15"/></w:compat></w:settings>
+ins 2 ['<w:ins w:id="2" w:author="Asesoría legal de Light House" w:date="2026-12-02T14:33:41Z">', '<w:ins w:id="4" w:author="Asesoría legal de Light House" w:date="2026-12-02T14:33:41Z">']
+del 2 ['<w:del w:id="1" w:author="Asesoría legal de Light House" w:date="2026-12-02T14:33:41Z">', '<w:del w:id="3" w:author="Asesoría legal de Light House" w:date="2026-12-02T14:33:41Z">']
+delText [', incluido lo que le da vergüenza', 'diez (10)']
+insText ['cinco (5)', ' El Cliente recibe el informe aunque no lo haya pedido.']
+rsid count 0
+authors ['Asesoría legal de Light House', 'Dirección de Light House']
+hidden(vanish) 0
+==================== svg
+bytes 94728
+head <?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1191" height="842" viewBox="0 0 1191 842">
+  <defs>
+    <radialGradient id="radial-gradient-1" cx="505" cy="440" r="645" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1d1719"/>
+      <stop offset="0.55" stop-color="#110e0f"/>
+      <stop offset="1" stop-color="#0a0809"/>
+    </radialGradient>
+    <filter id="filter-1" filterUnits="userSpaceOnUse" x="114.581" y="104.927" width="645.515" height="609.401" data-vc-blend="screen" color-interpolation-filters="sRGB"><feComponentTransfer in="SourceAlpha"><feFuncA type="linear" slope="255"/></feCompone
+  <metadata 0
+  <!-- 0
+  inkscape 0
+  sodipodi 0
+  data:image 0
+  <image 0
+  font-family 132
+  @font-face 0
+  <script 0
+  xlink:href 0
+  display:none 0
+  visibility 0
+  opacity="0" 0
+  <desc 0
+  <title 1
+  C:\ 0
+  Users 0
+fonts ['&apos']
+comments []
+elements ['circle', 'defs', 'feComponentTransfer', 'feComposite', 'feFlood', 'feFuncA', 'feGaussianBlur', 'feMerge', 'feMergeNode', 'feMorphology', 'feOffset', 'filter', 'g', 'line', 'linearGradient', 'path', 'polygon', 'polyline', 'radialGradient', 'rect', 'stop', 'svg', 'text', 'title', 'tspan']
+text ['<tspan x="0" y="0">SECTOR</tspan>', '<tspan x="0" y="0">01</tspan>', '<tspan x="0" y="0">The Hand</tspan>', '<tspan x="0" y="0">SECTOR</tspan>', '<tspan x="0" y="0">02</tspan>', '<tspan x="0" y="0">Black Judge</tspan>', '<tspan x="0" y="0">SECTOR</tspan>', '<tspan x="0" y="0">03</tspan>', '<tspan x="0" y="0">The Mind</tspan>', '<tspan x="0" y="0">SECTOR</tspan>', '<tspan x="0" y="0">04</tspan>', '<tspan x="0" y="0">Lobotomy Corp</tspan>', '<tspan x="0" y="0">SECTOR</tspan>', '<tspan x="0" y="0">05</tspan>', '<tspan x="0" y="0">The Body</tspan>', '<tspan x="0" y="0">SECTOR</tspan>', '<tspan x="0" y="0">06</tspan>', '<tspan x="0" y="0">Third Eye</tspan>', '<tspan x="0" y="0">SECTOR</tspan>', '<tspan x="0" y="0">07</tspan>', '<tspan x="0" y="0">The Soul</tspan>', '<tspan x="0" y="0">SECTOR</tspan>', '<tspan x="0" y="0">08</tspan>', '<tspan x="0" y="0">Azarex</tspan>', '<tspan x="0" y="0">SECTOR</tspan>', '<tspan x="0" y="0">09</tspan>', '<tspan x="0" y="0">Transhumanism</tspan>', '<tspan x="0" y="0">&amp; Upgrade</tspan>', '<tspan x="0" y="0">SECTOR</tspan>', '<tspan x="0" y="0">10</tspan>', '<tspan x="0" y="0">Nails &amp; Hammer</tspan>', '<tspan x="0" y="0">SECTOR</tspan>', '<tspan x="0" y="0">11</tspan>', '<tspan x="0" y="0">Black Knives</tspan>', '<tspan x="0" y="0">SECTOR</tspan>', '<tspan x="0" y="0">12</tspan>', '<tspan x="0" y="0">Green</tspan>', '<tspan x="0" y="0">A</tspan>', '<tspan x="0" y="0">B</tspan>', '<tspan x="0" y="0">C</tspan>', '<tspan x="0" y="0">D</tspan>', '<tspan x="0" y="0">E</tspan>', '<tspan x="0" y="0">F</tspan>', '<tspan x="0" y="0">A</tspan>', '<tspan x="0" y="0">B</tspan>', '<tspan x="0" y="0">C</tspan>', '<tspan x="0" y="0">D</tspan>', '<tspan x="0" y="0">E</tspan>', '<tspan x="0" y="0">F</tspan>', '<tspan x="0" y="0">1</tspan>', '<tspan x="0" y="0">2</tspan>', '<tspan x="0" y="0">3</tspan>', '<tspan x="0" y="0">4</tspan>', '<tspan x="0" y="0">1</tspan>', '<tspan x="0" y="0">2</tspan>', '<tspan x="0" y="0">3</tspan>', '<tspan x="0" y="0">4</tspan>', '<tspan x="0" y="0">LA CABEZA  //  REGISTRO CARTOGRÁFICO  //  LÁMINA NC-01</tspan>', '<tspan x="0" y="0">LA NUEVA CIUDAD</tspan>', '<tspan x="0" y="0">Mapa esquemático de sectores  ·  Año 7 d.F.</tspan>', '<tspan x="0" y="0">L A S   A F U E R A S</tspan>', '<tspan x="0" y="0">sin supervisión de La Cabeza</tspan>', '<tspan x="0" y="0">L A S   A F U E R A S</tspan>', '<tspan x="0" y="0">sin supervisión de La Cabeza</tspan>', '<tspan x="0" y="0">salto 7 → 8</tspan>', '<tspan x="0" y="0">Doce sectores, doce corporaciones.</tspan>', '<tspan x="0" y="0">N</tspan>', '<tspan x="0" y="0">E</tspan>', '<tspan x="0" y="0">O</tspan>', '<tspan x="0" y="0">S</tspan>', '<tspan x="0" y="0">EXPEDIENTE</tspan>', '<tspan x="0" y="0">NC-CART-0007</tspan>', '<tspan x="0" y="0">EMITE</tspan>', '<tspan x="0" y="0">La Cabeza</tspan>', '<tspan x="0" y="0">CLASE</tspan>', '<tspan x="0" y="0">Circulación general</tspan>', '<tspan x="0" y="0">LEYENDA</tspan>', '<tspan x="0" y="0">REF. 01–06</tspan>', '<tspan x="0" y="0">La Cabeza</tspan>', '<tspan x="0" y="0">Sectores 1, 2 y 3 · autoridad máxima</tspan>']

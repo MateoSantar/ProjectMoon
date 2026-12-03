@@ -1,0 +1,113 @@
+{
+"Ruido blanco 32": [
+1
+],
+"Escala x32": [
+2
+],
+"Suavizado": [
+3,
+6,
+9,
+12,
+16,
+19,
+22
+],
+"Ruido blanco 64": [
+4
+],
+"Escala x64": [
+5
+],
+"Ruido blanco 128": [
+7
+],
+"Escala x128": [
+8
+],
+"Ruido blanco 256": [
+10
+],
+"Escala x256": [
+11
+],
+"fBm fino": [
+13
+],
+"Ruido blanco 4": [
+14
+],
+"Escala x4": [
+15
+],
+"Ruido blanco 8": [
+17
+],
+"Escala x8": [
+18
+],
+"Ruido blanco 16": [
+20
+],
+"Escala x16": [
+21
+],
+"fBm grande": [
+23
+],
+"Poros del grano": [
+24
+],
+"Poros del grano (a tamaño)": [
+25
+],
+"Grano": [
+26
+],
+"Vendaje y costura": [
+27
+],
+"Altura": [
+28
+],
+"Normal": [
+29
+],
+"Oclusión": [
+31
+],
+"Curvatura": [
+33
+],
+"Máscaras (desgaste, mugre, hilo)": [
+34
+],
+"Color base": [
+35
+],
+"Rugosidad": [
+36
+],
+"Metálico (0)": [
+37
+],
+"basecolor": [
+38
+],
+"normal": [
+39
+],
+"roughness": [
+40
+],
+"metallic": [
+41
+],
+"height": [
+42
+],
+"ambientocclusion": [
+43
+]
+}

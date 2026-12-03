@@ -63,4 +63,4 @@ Gimnasios clandestinos, peleas de foso, apuestas y cobradores. El sindicato **[[
 6. Entrenar a un heredero de la corp que nunca peleó.
 
 ---
-Fuente: *Enciclopedia de La Nueva Ciudad* (`Mini-Campaña/1/Documentos/`).
+Fuente: *Enciclopedia de La Nueva Ciudad* (`Mini-Campaña/Documentos/`).

@@ -62,4 +62,4 @@ Todas las razas son bienvenidas mientras paguen. **Tabaxi y kenku** son tan comu
 6. Encontrar a una persona secuestrada en las Torres Apiladas.
 
 ---
-Fuente: *Enciclopedia de La Nueva Ciudad* (`Mini-Campaña/1/Documentos/`).
+Fuente: *Enciclopedia de La Nueva Ciudad* (`Mini-Campaña/Documentos/`).

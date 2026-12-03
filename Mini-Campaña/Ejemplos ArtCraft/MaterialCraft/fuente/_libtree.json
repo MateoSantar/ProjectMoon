@@ -1,0 +1,2909 @@
+﻿{
+  "categories": [
+    {
+      "name": "Graph items",
+      "subcategories": []
+    },
+    {
+      "name": "Atomic nodes",
+      "subcategories": []
+    },
+    {
+      "name": "FxMap nodes",
+      "subcategories": []
+    },
+    {
+      "name": "Function nodes",
+      "subcategories": [
+        "Constant",
+        "Vector",
+        "Variables",
+        "Samplers",
+        "Cast",
+        "Operator",
+        "Logical",
+        "Comparison",
+        "Function",
+        "Control"
+      ]
+    },
+    {
+      "name": "Texture generators",
+      "subcategories": [
+        "Noises",
+        "Patterns"
+      ]
+    },
+    {
+      "name": "Filters",
+      "subcategories": [
+        "Adjustments",
+        "Blending",
+        "Blurs",
+        "Channels",
+        "Effects",
+        "Normal map",
+        "Tiling",
+        "Transforms"
+      ]
+    },
+    {
+      "name": "Material filters",
+      "subcategories": [
+        "1-click",
+        "Effects",
+        "Transforms",
+        "Blending",
+        "PBR utilities",
+        "Scan processing"
+      ]
+    },
+    {
+      "name": "Mesh-based generators",
+      "subcategories": [
+        "Mask generators",
+        "Weathering",
+        "Utilities"
+      ]
+    },
+    {
+      "name": "Spline & Path tools",
+      "subcategories": [
+        "Spline tools",
+        "Path tools"
+      ]
+    },
+    {
+      "name": "MCF functions",
+      "subcategories": [
+        "Primitives",
+        "Operators",
+        "Transforms"
+      ]
+    },
+    {
+      "name": "Functions",
+      "subcategories": [
+        "Color",
+        "Comparison",
+        "Constant",
+        "Conversion",
+        "Maths",
+        "Parity",
+        "Random",
+        "Transformation",
+        "Various",
+        "Easings"
+      ]
+    },
+    {
+      "name": "3D view",
+      "subcategories": [
+        "HDRI environments",
+        "HDRI tools"
+      ]
+    },
+    {
+      "name": "PBR materials",
+      "subcategories": [
+        "Bricks",
+        "Concrete",
+        "Fabric",
+        "Ground",
+        "Metal",
+        "Paper",
+        "Pavement",
+        "Tiles",
+        "Wood",
+        "Stone"
+      ]
+    },
+    {
+      "name": "Values",
+      "subcategories": [
+        "Constant"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "canvas": "any",
+      "category": "Graph items",
+      "description": "",
+      "id": "item:comment",
+      "label": "Comment",
+      "type": "comment"
+    },
+    {
+      "canvas": "any",
+      "category": "Graph items",
+      "description": "",
+      "id": "item:frame",
+      "label": "Frame",
+      "type": "frame"
+    },
+    {
+      "canvas": "any",
+      "category": "Graph items",
+      "description": "",
+      "id": "item:pin",
+      "label": "Pin",
+      "type": "pin"
+    },
+    {
+      "canvas": "any",
+      "category": "Graph items",
+      "def": "dot",
+      "description": "A reroute point for wires.",
+      "id": "node:dot",
+      "label": "Dot node",
+      "type": "node"
+    },
+    {
+      "canvas": "material",
+      "category": "Atomic nodes",
+      "def": "bitmap",
+      "description": "A bitmap resource of the package, resampled to the node size.",
+      "id": "node:bitmap",
+      "label": "Bitmap",
+      "type": "node"
+    },
+    {
+      "canvas": "material",
+      "category": "Atomic nodes",
+      "def": "blend",
+      "description": "Blends a foreground over a background with a blending mode, weighted by opacity and an optional mask.",
+      "id": "node:blend",
+      "label": "Blend",
+      "type": "node"
+    },
+    {
+      "canvas": "material",
+      "category": "Atomic nodes",
+      "def": "blur",
+      "description": "Gaussian blur.",
+      "id": "node:blur",
+      "label": "Blur",
+      "type": "node"
+    },
+    {
+      "canvas": "material",
+      "category": "Atomic nodes",
+      "def": "channels_shuffle",
+      "description": "Builds a color image from any channels of two inputs.",
+      "id": "node:channels_shuffle",
+      "label": "Channels shuffle",
+      "type": "node"
+    },
+    {
+      "canvas": "material",
+      "category": "Atomic nodes",
+      "def": "curve",
+      "description": "Remaps values through a tone curve.",
+      "id": "node:curve",
+      "label": "Curve",
+      "type": "node"
+    },
+    {
+      "canvas": "material",
+      "category": "Atomic nodes",
+      "def": "directional_blur",
+      "description": "Blurs along one direction.",
+      "id": "node:directional_blur",
+      "label": "Directional blur",
+      "type": "node"
+    },
+    {
+      "canvas": "material",
+      "category": "Atomic nodes",
+      "def": "directional_warp",
+      "description": "Offsets the input along a direction, by an intensity map.",
+      "id": "node:directional_warp",
+      "label": "Directional warp",
+      "type": "node"
+    },
+    {
+      "canvas": "material",
+      "category": "Atomic nodes",
+      "def": "distance",
+      "description": "Grows white areas of a mask into a distance gradient; with a source, spreads its colors outward.",
+      "id": "node:distance",
+      "label": "Distance",
+      "type": "node"
+    },
+    {
+      "canvas": "material",
+      "category": "Atomic nodes",
+      "def": "emboss",
+      "description": "Lights the input with the relief of a height map.",
+      "id": "node:emboss",
+      "label": "Emboss",
+      "type": "node"
+    },
+    {
+      "canvas": "material",
+      "category": "Atomic nodes",
+      "def": "fx_map",
+      "description": "Places patterns using Quadrant, Switch and Iterate nodes.",
+      "id": "node:fx_map",
+      "label": "FX-Map",
+      "type": "node"
+    },
+    {
+      "canvas": "material",
+      "category": "Atomic nodes",
+      "def": "gradient_dynamic",
+      "description": "Maps a grayscale input through the colors of a row of a gradient image.",
+      "id": "node:gradient_dynamic",
+      "label": "Gradient (Dynamic)",
+      "type": "node"
+    },
+    {
+      "canvas": "material",
+      "category": "Atomic nodes",
+      "def": "gradient_map",
+      "description": "Maps grayscale values to colors along a gradient.",
+      "id": "node:gradient_map",
+      "label": "Gradient map",
+      "type": "node"
+    },
+    {
+      "canvas": "material",
+      "category": "Atomic nodes",
+      "def": "grayscale_conversion",
+      "description": "Weighted sum of the RGBA channels.",
+      "id": "node:grayscale_conversion",
+      "label": "Grayscale conversion",
+      "type": "node"
+    },
+    {
+      "canvas": "material",
+      "category": "Atomic nodes",
+      "def": "hsl",
+      "description": "Hue, saturation and lightness adjustments (0.5 = unchanged).",
+      "id": "node:hsl",
+      "label": "HSL",
+      "type": "node"
+    },
+    {
+      "canvas": "material",
+      "category": "Atomic nodes",
+      "def": "levels",
+      "description": "Remaps the input range, midtones and output range.",
+      "id": "node:levels",
+      "label": "Levels",
+      "type": "node"
+    },
+    {
+      "canvas": "material",
+      "category": "Atomic nodes",
+      "def": "normal",
+      "description": "Converts a height map to a tangent-space normal map.",
+      "id": "node:normal",
+      "label": "Normal",
+      "type": "node"
+    },
+    {
+      "canvas": "material",
+      "category": "Atomic nodes",
+      "def": "pixel_processor",
+      "description": "Computes every pixel with a function graph ($pos, $size; sample the inputs).",
+      "id": "node:pixel_processor",
+      "label": "Pixel processor",
+      "type": "node"
+    },
+    {
+      "canvas": "material",
+      "category": "Atomic nodes",
+      "def": "svg",
+      "description": "Renders an SVG resource from the package.",
+      "id": "node:svg",
+      "label": "SVG",
+      "type": "node"
+    },
+    {
+      "canvas": "material",
+      "category": "Atomic nodes",
+      "def": "sharpen",
+      "description": "Unsharp mask.",
+      "id": "node:sharpen",
+      "label": "Sharpen",
+      "type": "node"
+    },
+    {
+      "canvas": "material",
+      "category": "Atomic nodes",
+      "def": "text",
+      "description": "Draws text with a built-in single-stroke font (A–Z, a–z, 0–9, punctuation). \\n starts a new line.",
+      "id": "node:text",
+      "label": "Text",
+      "type": "node"
+    },
+    {
+      "canvas": "material",
+      "category": "Atomic nodes",
+      "def": "transformation",
+      "description": "Transforms the input with an offset and a 2 by 2 matrix.",
+      "id": "node:transformation",
+      "label": "Transformation 2D",
+      "type": "node"
+    },
+    {
+      "canvas": "material",
+      "category": "Atomic nodes",
+      "def": "uniform",
+      "description": "A single color or gray value.",
+      "id": "node:uniform",
+      "label": "Uniform color",
+      "type": "node"
+    },
+    {
+      "canvas": "material",
+      "category": "Atomic nodes",
+      "def": "value_processor",
+      "description": "Computes a typed value with a function graph.",
+      "id": "node:value_processor",
+      "label": "Value processor",
+      "type": "node"
+    },
+    {
+      "canvas": "material",
+      "category": "Atomic nodes",
+      "def": "warp",
+      "description": "Distorts the input along the slopes of a gradient map.",
+      "id": "node:warp",
+      "label": "Warp",
+      "type": "node"
+    },
+    {
+      "canvas": "material",
+      "category": "Atomic nodes",
+      "def": "input_color",
+      "description": "A color image input of the graph.",
+      "id": "node:input_color",
+      "label": "Input color",
+      "type": "node"
+    },
+    {
+      "canvas": "material",
+      "category": "Atomic nodes",
+      "def": "input_grayscale",
+      "description": "A grayscale image input of the graph.",
+      "id": "node:input_grayscale",
+      "label": "Input grayscale",
+      "type": "node"
+    },
+    {
+      "canvas": "material",
+      "category": "Atomic nodes",
+      "def": "input_value",
+      "description": "A typed value input of the graph.",
+      "id": "node:input_value",
+      "label": "Input value",
+      "type": "node"
+    },
+    {
+      "canvas": "material",
+      "category": "Atomic nodes",
+      "def": "output",
+      "description": "An output of the graph: a material channel (usage) or any image.",
+      "id": "node:output",
+      "label": "Output",
+      "type": "node"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Constant",
+      "description": "",
+      "id": "function:const_float1",
+      "label": "Float",
+      "operation": "const_float1",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Constant",
+      "description": "",
+      "id": "function:const_float2",
+      "label": "Float2",
+      "operation": "const_float2",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Constant",
+      "description": "",
+      "id": "function:const_float3",
+      "label": "Float3",
+      "operation": "const_float3",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Constant",
+      "description": "",
+      "id": "function:const_float4",
+      "label": "Float4",
+      "operation": "const_float4",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Constant",
+      "description": "",
+      "id": "function:const_int1",
+      "label": "Integer",
+      "operation": "const_int1",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Constant",
+      "description": "",
+      "id": "function:const_int2",
+      "label": "Integer2",
+      "operation": "const_int2",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Constant",
+      "description": "",
+      "id": "function:const_int3",
+      "label": "Integer3",
+      "operation": "const_int3",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Constant",
+      "description": "",
+      "id": "function:const_int4",
+      "label": "Integer4",
+      "operation": "const_int4",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Constant",
+      "description": "",
+      "id": "function:const_bool",
+      "label": "Boolean",
+      "operation": "const_bool",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Constant",
+      "description": "",
+      "id": "function:const_string",
+      "label": "String",
+      "operation": "const_string",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Vector",
+      "description": "",
+      "id": "function:vector2",
+      "label": "Vector Float2",
+      "operation": "vector2",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Vector",
+      "description": "",
+      "id": "function:vector3",
+      "label": "Vector Float3",
+      "operation": "vector3",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Vector",
+      "description": "",
+      "id": "function:vector4",
+      "label": "Vector Float4",
+      "operation": "vector4",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Vector",
+      "description": "",
+      "id": "function:swizzle1",
+      "label": "Swizzle Float1",
+      "operation": "swizzle1",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Vector",
+      "description": "",
+      "id": "function:swizzle2",
+      "label": "Swizzle Float2",
+      "operation": "swizzle2",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Vector",
+      "description": "",
+      "id": "function:swizzle3",
+      "label": "Swizzle Float3",
+      "operation": "swizzle3",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Vector",
+      "description": "",
+      "id": "function:swizzle4",
+      "label": "Swizzle Float4",
+      "operation": "swizzle4",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Vector",
+      "description": "",
+      "id": "function:ivector2",
+      "label": "Vector Integer2",
+      "operation": "ivector2",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Vector",
+      "description": "",
+      "id": "function:ivector3",
+      "label": "Vector Integer3",
+      "operation": "ivector3",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Vector",
+      "description": "",
+      "id": "function:ivector4",
+      "label": "Vector Integer4",
+      "operation": "ivector4",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Vector",
+      "description": "",
+      "id": "function:iswizzle1",
+      "label": "Swizzle Integer1",
+      "operation": "iswizzle1",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Vector",
+      "description": "",
+      "id": "function:iswizzle2",
+      "label": "Swizzle Integer2",
+      "operation": "iswizzle2",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Vector",
+      "description": "",
+      "id": "function:iswizzle3",
+      "label": "Swizzle Integer3",
+      "operation": "iswizzle3",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Vector",
+      "description": "",
+      "id": "function:iswizzle4",
+      "label": "Swizzle Integer4",
+      "operation": "iswizzle4",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Variables",
+      "description": "",
+      "id": "function:set",
+      "label": "Set",
+      "operation": "set",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Variables",
+      "description": "",
+      "id": "function:get_float1",
+      "label": "Get Float",
+      "operation": "get_float1",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Variables",
+      "description": "",
+      "id": "function:get_float2",
+      "label": "Get Float2",
+      "operation": "get_float2",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Variables",
+      "description": "",
+      "id": "function:get_float3",
+      "label": "Get Float3",
+      "operation": "get_float3",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Variables",
+      "description": "",
+      "id": "function:get_float4",
+      "label": "Get Float4",
+      "operation": "get_float4",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Variables",
+      "description": "",
+      "id": "function:get_integer1",
+      "label": "Get Integer",
+      "operation": "get_integer1",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Variables",
+      "description": "",
+      "id": "function:get_integer2",
+      "label": "Get Integer2",
+      "operation": "get_integer2",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Variables",
+      "description": "",
+      "id": "function:get_integer3",
+      "label": "Get Integer3",
+      "operation": "get_integer3",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Variables",
+      "description": "",
+      "id": "function:get_integer4",
+      "label": "Get Integer4",
+      "operation": "get_integer4",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Variables",
+      "description": "",
+      "id": "function:get_bool",
+      "label": "Get Boolean",
+      "operation": "get_bool",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Variables",
+      "description": "",
+      "id": "function:get_string",
+      "label": "Get String",
+      "operation": "get_string",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Variables",
+      "description": "",
+      "id": "function:isdefined",
+      "label": "Is defined",
+      "operation": "isdefined",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Samplers",
+      "description": "",
+      "id": "function:samplelum",
+      "label": "Sample gray",
+      "operation": "samplelum",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Samplers",
+      "description": "",
+      "id": "function:samplecol",
+      "label": "Sample color",
+      "operation": "samplecol",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Cast",
+      "description": "",
+      "id": "function:tofloat",
+      "label": "To Float",
+      "operation": "tofloat",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Cast",
+      "description": "",
+      "id": "function:tofloat2",
+      "label": "To Float2",
+      "operation": "tofloat2",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Cast",
+      "description": "",
+      "id": "function:tofloat3",
+      "label": "To Float3",
+      "operation": "tofloat3",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Cast",
+      "description": "",
+      "id": "function:tofloat4",
+      "label": "To Float4",
+      "operation": "tofloat4",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Cast",
+      "description": "",
+      "id": "function:toint1",
+      "label": "To Integer",
+      "operation": "toint1",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Cast",
+      "description": "",
+      "id": "function:toint2",
+      "label": "To Integer2",
+      "operation": "toint2",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Cast",
+      "description": "",
+      "id": "function:toint3",
+      "label": "To Integer3",
+      "operation": "toint3",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Cast",
+      "description": "",
+      "id": "function:toint4",
+      "label": "To Integer4",
+      "operation": "toint4",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Operator",
+      "description": "",
+      "id": "function:add",
+      "label": "Add",
+      "operation": "add",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Operator",
+      "description": "",
+      "id": "function:sub",
+      "label": "Subtraction",
+      "operation": "sub",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Operator",
+      "description": "",
+      "id": "function:mul",
+      "label": "Multiplication",
+      "operation": "mul",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Operator",
+      "description": "",
+      "id": "function:mulscalar",
+      "label": "Scalar multiplication",
+      "operation": "mulscalar",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Operator",
+      "description": "",
+      "id": "function:div",
+      "label": "Division",
+      "operation": "div",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Operator",
+      "description": "",
+      "id": "function:neg",
+      "label": "Negation",
+      "operation": "neg",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Operator",
+      "description": "",
+      "id": "function:mod",
+      "label": "Modulo",
+      "operation": "mod",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Operator",
+      "description": "",
+      "id": "function:dot",
+      "label": "Dot product",
+      "operation": "dot",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Logical",
+      "description": "",
+      "id": "function:and",
+      "label": "And",
+      "operation": "and",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Logical",
+      "description": "",
+      "id": "function:or",
+      "label": "Or",
+      "operation": "or",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Logical",
+      "description": "",
+      "id": "function:not",
+      "label": "Not",
+      "operation": "not",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Comparison",
+      "description": "",
+      "id": "function:eq",
+      "label": "Equal",
+      "operation": "eq",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Comparison",
+      "description": "",
+      "id": "function:noteq",
+      "label": "Not equal",
+      "operation": "noteq",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Comparison",
+      "description": "",
+      "id": "function:gt",
+      "label": "Greater",
+      "operation": "gt",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Comparison",
+      "description": "",
+      "id": "function:gteq",
+      "label": "Greater or equal",
+      "operation": "gteq",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Comparison",
+      "description": "",
+      "id": "function:lr",
+      "label": "Lower",
+      "operation": "lr",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Comparison",
+      "description": "",
+      "id": "function:lreq",
+      "label": "Lower or equal",
+      "operation": "lreq",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Function",
+      "description": "",
+      "id": "function:abs",
+      "label": "Absolute",
+      "operation": "abs",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Function",
+      "description": "",
+      "id": "function:floor",
+      "label": "Floor",
+      "operation": "floor",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Function",
+      "description": "",
+      "id": "function:ceil",
+      "label": "Ceil",
+      "operation": "ceil",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Function",
+      "description": "",
+      "id": "function:cos",
+      "label": "Cosine",
+      "operation": "cos",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Function",
+      "description": "",
+      "id": "function:sin",
+      "label": "Sine",
+      "operation": "sin",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Function",
+      "description": "",
+      "id": "function:tan",
+      "label": "Tangent",
+      "operation": "tan",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Function",
+      "description": "",
+      "id": "function:atan2",
+      "label": "Arc tangent 2",
+      "operation": "atan2",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Function",
+      "description": "",
+      "id": "function:cartesian",
+      "label": "Cartesian",
+      "operation": "cartesian",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Function",
+      "description": "",
+      "id": "function:sqrt",
+      "label": "Square root",
+      "operation": "sqrt",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Function",
+      "description": "",
+      "id": "function:log",
+      "label": "Logarithm",
+      "operation": "log",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Function",
+      "description": "",
+      "id": "function:exp",
+      "label": "Exponential",
+      "operation": "exp",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Function",
+      "description": "",
+      "id": "function:log2",
+      "label": "Logarithm base 2",
+      "operation": "log2",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Function",
+      "description": "",
+      "id": "function:pow2",
+      "label": "2Pow",
+      "operation": "pow2",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Function",
+      "description": "",
+      "id": "function:pow",
+      "label": "Pow",
+      "operation": "pow",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Function",
+      "description": "",
+      "id": "function:lerp",
+      "label": "Linear interpolation",
+      "operation": "lerp",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Function",
+      "description": "",
+      "id": "function:min",
+      "label": "Minimum",
+      "operation": "min",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Function",
+      "description": "",
+      "id": "function:max",
+      "label": "Maximum",
+      "operation": "max",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Function",
+      "description": "",
+      "id": "function:rand",
+      "label": "Random",
+      "operation": "rand",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Control",
+      "description": "",
+      "id": "function:sequence",
+      "label": "Sequence",
+      "operation": "sequence",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Control",
+      "description": "",
+      "id": "function:ifelse",
+      "label": "If...Else",
+      "operation": "ifelse",
+      "type": "operation"
+    },
+    {
+      "canvas": "function",
+      "category": "Function nodes/Control",
+      "description": "",
+      "id": "function:while",
+      "label": "While loop",
+      "operation": "while",
+      "type": "operation"
+    },
+    {
+      "canvas": "pattern",
+      "category": "FxMap nodes",
+      "description": "",
+      "id": "pattern:paramset",
+      "kind": "paramset",
+      "label": "Quadrant",
+      "type": "pattern"
+    },
+    {
+      "canvas": "pattern",
+      "category": "FxMap nodes",
+      "description": "",
+      "id": "pattern:markov2",
+      "kind": "markov2",
+      "label": "Switch",
+      "type": "pattern"
+    },
+    {
+      "canvas": "pattern",
+      "category": "FxMap nodes",
+      "description": "",
+      "id": "pattern:addnode",
+      "kind": "addnode",
+      "label": "Iterate",
+      "type": "pattern"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the Ln function graph. Result type: Float. Inputs: a.",
+      "graph": "Functions/Math/Ln",
+      "id": "sbs://functions.sbs#Functions/Math/Ln",
+      "label": "Ln",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Constant",
+      "description": "Evaluates the Pi function graph. Result type: Float. Inputs: none.",
+      "graph": "Functions/Math/Pi",
+      "id": "sbs://functions.sbs#Functions/Math/Pi",
+      "label": "Pi",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Constant",
+      "description": "Evaluates the 2Pi function graph. Result type: Float. Inputs: none.",
+      "graph": "Functions/Math/2Pi",
+      "id": "sbs://functions.sbs#Functions/Math/2Pi",
+      "label": "2 Pi",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the Pow function graph. Result type: Float. Inputs: x, n.",
+      "graph": "Functions/Math/Pow",
+      "id": "sbs://functions.sbs#Functions/Math/Pow",
+      "label": "Pow (Deprecated)",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the Roughness function graph. Result type: Float. Inputs: Roughness, CurrentLevel, TotalLevel, GlobalOpacity.",
+      "graph": "Functions/Math/Roughness",
+      "id": "sbs://functions.sbs#Functions/Math/Roughness",
+      "label": "Roughness",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Comparison",
+      "description": "Evaluates the Equality_Float2 function graph. Result type: Boolean. Inputs: A, B.",
+      "graph": "Functions/Math/Equality_Float2",
+      "id": "sbs://functions.sbs#Functions/Math/Equality_Float2",
+      "label": "Equality Float2",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Comparison",
+      "description": "Evaluates the Equality_Float3 function graph. Result type: Boolean. Inputs: A, B.",
+      "graph": "Functions/Math/Equality_Float3",
+      "id": "sbs://functions.sbs#Functions/Math/Equality_Float3",
+      "label": "Equality Float3",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Comparison",
+      "description": "Evaluates the Equality_Boolean function graph. Result type: Boolean. Inputs: A, B.",
+      "graph": "Functions/Math/Equality_Boolean",
+      "id": "sbs://functions.sbs#Functions/Math/Equality_Boolean",
+      "label": "Equality boolean",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Comparison",
+      "description": "Evaluates the Equality_Float4 function graph. Result type: Boolean. Inputs: A, B.",
+      "graph": "Functions/Math/Equality_Float4",
+      "id": "sbs://functions.sbs#Functions/Math/Equality_Float4",
+      "label": "Equality Float4",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Comparison",
+      "description": "Evaluates the NotEqual_Float2 function graph. Result type: Boolean. Inputs: A, B.",
+      "graph": "Functions/Math/NotEqual_Float2",
+      "id": "sbs://functions.sbs#Functions/Math/NotEqual_Float2",
+      "label": "Not equal Float2",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Comparison",
+      "description": "Evaluates the NotEqual_Float3 function graph. Result type: Boolean. Inputs: A, B.",
+      "graph": "Functions/Math/NotEqual_Float3",
+      "id": "sbs://functions.sbs#Functions/Math/NotEqual_Float3",
+      "label": "Not equal Float3",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Comparison",
+      "description": "Evaluates the NotEqual_Float4 function graph. Result type: Boolean. Inputs: A, B.",
+      "graph": "Functions/Math/NotEqual_Float4",
+      "id": "sbs://functions.sbs#Functions/Math/NotEqual_Float4",
+      "label": "Not equal Float4",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Comparison",
+      "description": "Evaluates the NotEqual_Boolean function graph. Result type: Boolean. Inputs: A, B.",
+      "graph": "Functions/Math/NotEqual_Boolean",
+      "id": "sbs://functions.sbs#Functions/Math/NotEqual_Boolean",
+      "label": "Not equal boolean",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the Curve_Function function graph. Result type: Float. Inputs: curve, input.",
+      "graph": "Functions/Math/Curve_Function",
+      "id": "sbs://functions.sbs#Functions/Math/Curve_Function",
+      "label": "Curve",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the merge_float4 function graph. Result type: Float4. Inputs: x, y, z, w.",
+      "graph": "Functions/Math/merge_float4",
+      "id": "sbs://functions.sbs#Functions/Math/merge_float4",
+      "label": "Merge Float4",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the merge_float3 function graph. Result type: Float3. Inputs: x, y, z.",
+      "graph": "Functions/Math/merge_float3",
+      "id": "sbs://functions.sbs#Functions/Math/merge_float3",
+      "label": "Merge Float3",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the distance_vec3 function graph. Result type: Float. Inputs: a, b.",
+      "graph": "Functions/Math/distance_vec3",
+      "id": "sbs://functions.sbs#Functions/Math/distance_vec3",
+      "label": "Distance Float3",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the distance_vec2 function graph. Result type: Float. Inputs: a, b.",
+      "graph": "Functions/Math/distance_vec2",
+      "id": "sbs://functions.sbs#Functions/Math/distance_vec2",
+      "label": "Distance Float2",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the length_vec2 function graph. Result type: Float. Inputs: v.",
+      "graph": "Functions/Math/length_vec2",
+      "id": "sbs://functions.sbs#Functions/Math/length_vec2",
+      "label": "Length Float2",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the length_vec3 function graph. Result type: Float. Inputs: v.",
+      "graph": "Functions/Math/length_vec3",
+      "id": "sbs://functions.sbs#Functions/Math/length_vec3",
+      "label": "Length Float3",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the sign function graph. Result type: Float. Inputs: x.",
+      "graph": "Functions/Math/sign",
+      "id": "sbs://functions.sbs#Functions/Math/sign",
+      "label": "Sign",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the reflect function graph. Result type: Float3. Inputs: i, n.",
+      "graph": "Functions/Math/reflect",
+      "id": "sbs://functions.sbs#Functions/Math/reflect",
+      "label": "Reflect",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the oneminus function graph. Result type: Float. Inputs: x.",
+      "graph": "Functions/Math/oneminus",
+      "id": "sbs://functions.sbs#Functions/Math/oneminus",
+      "label": "One minus",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the fmod function graph. Result type: Float. Inputs: a, b.",
+      "graph": "Functions/Math/fmod",
+      "id": "sbs://functions.sbs#Functions/Math/fmod",
+      "label": "Fmod",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the frac function graph. Result type: Float. Inputs: input.",
+      "graph": "Functions/Math/frac",
+      "id": "sbs://functions.sbs#Functions/Math/frac",
+      "label": "Frac",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the cross_product function graph. Result type: Float3. Inputs: a, b.",
+      "graph": "Functions/Math/cross_product",
+      "id": "sbs://functions.sbs#Functions/Math/cross_product",
+      "label": "Cross product",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the cross_product_vec2 function graph. Result type: Float. Inputs: a, b.",
+      "graph": "Functions/Math/cross_product_vec2",
+      "id": "sbs://functions.sbs#Functions/Math/cross_product_vec2",
+      "label": "Cross product Vec2",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the step function graph. Result type: Float. Inputs: a, x.",
+      "graph": "Functions/Math/step",
+      "id": "sbs://functions.sbs#Functions/Math/step",
+      "label": "Step",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the divide_float4 function graph. Result type: Float4. Inputs: input, scalar.",
+      "graph": "Functions/Math/divide_float4",
+      "id": "sbs://functions.sbs#Functions/Math/divide_float4",
+      "label": "Scalar division Float4",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the divide_float3 function graph. Result type: Float3. Inputs: input, scalar.",
+      "graph": "Functions/Math/divide_float3",
+      "id": "sbs://functions.sbs#Functions/Math/divide_float3",
+      "label": "Scalar division Float3",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the divide_float2 function graph. Result type: Float2. Inputs: input, scalar.",
+      "graph": "Functions/Math/divide_float2",
+      "id": "sbs://functions.sbs#Functions/Math/divide_float2",
+      "label": "Scalar division Float2",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the clamp function graph. Result type: Float. Inputs: input, min, max.",
+      "graph": "Functions/Math/clamp",
+      "id": "sbs://functions.sbs#Functions/Math/clamp",
+      "label": "Clamp",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the normalize_vec2 function graph. Result type: Float2. Inputs: input.",
+      "graph": "Functions/Math/normalize_vec2",
+      "id": "sbs://functions.sbs#Functions/Math/normalize_vec2",
+      "label": "Normalize Vec2",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the normalize_vec3 function graph. Result type: Float3. Inputs: input.",
+      "graph": "Functions/Math/normalize_vec3",
+      "id": "sbs://functions.sbs#Functions/Math/normalize_vec3",
+      "label": "Normalize Vec3",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the normalize_vec4 function graph. Result type: Float4. Inputs: input.",
+      "graph": "Functions/Math/normalize_vec4",
+      "id": "sbs://functions.sbs#Functions/Math/normalize_vec4",
+      "label": "Normalize Vec4",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the smoothstep function graph. Result type: Float. Inputs: a, b, x.",
+      "graph": "Functions/Math/smoothstep",
+      "id": "sbs://functions.sbs#Functions/Math/smoothstep",
+      "label": "Smoothstep",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the saturate_float2 function graph. Result type: Float2. Inputs: input.",
+      "graph": "Functions/Math/saturate_float2",
+      "id": "sbs://functions.sbs#Functions/Math/saturate_float2",
+      "label": "Saturate Float2",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the average_float1 function graph. Result type: Float. Inputs: a, b.",
+      "graph": "Functions/Math/average_float1",
+      "id": "sbs://functions.sbs#Functions/Math/average_float1",
+      "label": "Average Float1",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the average_float2 function graph. Result type: Float2. Inputs: a, b.",
+      "graph": "Functions/Math/average_float2",
+      "id": "sbs://functions.sbs#Functions/Math/average_float2",
+      "label": "Average Float2",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the average_float3 function graph. Result type: Float3. Inputs: a, b.",
+      "graph": "Functions/Math/average_float3",
+      "id": "sbs://functions.sbs#Functions/Math/average_float3",
+      "label": "Average Float3",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the average_float4 function graph. Result type: Float4. Inputs: a, b.",
+      "graph": "Functions/Math/average_float4",
+      "id": "sbs://functions.sbs#Functions/Math/average_float4",
+      "label": "Average Float4",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the orthogonal_vec2 function graph. Result type: Float2. Inputs: input.",
+      "graph": "Functions/Math/orthogonal_vec2",
+      "id": "sbs://functions.sbs#Functions/Math/orthogonal_vec2",
+      "label": "Orthogonal Vec2",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the saturate function graph. Result type: Float. Inputs: input.",
+      "graph": "Functions/Math/saturate",
+      "id": "sbs://functions.sbs#Functions/Math/saturate",
+      "label": "Saturate",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the truncate_float1_decimals function graph. Result type: Float. Inputs: input, decimals.",
+      "graph": "Functions/Math/truncate_float1_decimals",
+      "id": "sbs://functions.sbs#Functions/Math/truncate_float1_decimals",
+      "label": "Truncate Float1",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the round_float1 function graph. Result type: Float. Inputs: input.",
+      "graph": "Functions/Math/round_float1",
+      "id": "sbs://functions.sbs#Functions/Math/round_float1",
+      "label": "Round Float1",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Conversion",
+      "description": "Evaluates the deg_to_rad function graph. Result type: Float. Inputs: deg.",
+      "graph": "Functions/Math/Trigo/deg_to_rad",
+      "id": "sbs://functions.sbs#Functions/Math/Trigo/deg_to_rad",
+      "label": "Degrees to radians",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the asin function graph. Result type: Float. Inputs: x.",
+      "graph": "Functions/Math/Trigo/asin",
+      "id": "sbs://functions.sbs#Functions/Math/Trigo/asin",
+      "label": "asin",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Maths",
+      "description": "Evaluates the acos function graph. Result type: Float. Inputs: x.",
+      "graph": "Functions/Math/Trigo/acos",
+      "id": "sbs://functions.sbs#Functions/Math/Trigo/acos",
+      "label": "acos",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Parity",
+      "description": "Evaluates the EvenCount function graph. Result type: Float. Inputs: Input.",
+      "graph": "Functions/Math/Parity/EvenCount",
+      "id": "sbs://functions.sbs#Functions/Math/Parity/EvenCount",
+      "label": "Even count",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Parity",
+      "description": "Evaluates the OddCount function graph. Result type: Float. Inputs: Input.",
+      "graph": "Functions/Math/Parity/OddCount",
+      "id": "sbs://functions.sbs#Functions/Math/Parity/OddCount",
+      "label": "Odd count",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Parity",
+      "description": "Evaluates the ParityTest function graph. Result type: Boolean. Inputs: Input.",
+      "graph": "Functions/Math/Parity/ParityTest",
+      "id": "sbs://functions.sbs#Functions/Math/Parity/ParityTest",
+      "label": "Parity test",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Random",
+      "description": "Evaluates the Uniform_[A,B[ function graph. Result type: Float. Inputs: A, B.",
+      "graph": "Functions/Random/Uniform_[A,B[",
+      "id": "sbs://functions.sbs#Functions/Random/Uniform_[A,B[",
+      "label": "Random uniform [a, b[",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Random",
+      "description": "Evaluates the Discrete_[A,B] function graph. Result type: Float. Inputs: A, B, Probability.",
+      "graph": "Functions/Random/Discrete_[A,B]",
+      "id": "sbs://functions.sbs#Functions/Random/Discrete_[A,B]",
+      "label": "Random discrete [a, b]",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Random",
+      "description": "Evaluates the Uniform_[-1,1[ function graph. Result type: Float. Inputs: none.",
+      "graph": "Functions/Random/Uniform_[-1,1[",
+      "id": "sbs://functions.sbs#Functions/Random/Uniform_[-1,1[",
+      "label": "Random uniform [-1, 1[",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Random",
+      "description": "Evaluates the Uniform_F2_[A,B[ function graph. Result type: Float2. Inputs: A2, B2.",
+      "graph": "Functions/Random/Uniform_F2_[A,B[",
+      "id": "sbs://functions.sbs#Functions/Random/Uniform_F2_[A,B[",
+      "label": "Random uniform Float2 [a,b[",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Random",
+      "description": "Evaluates the Uniform_F3_[A,B[ function graph. Result type: Float3. Inputs: A, B.",
+      "graph": "Functions/Random/Uniform_F3_[A,B[",
+      "id": "sbs://functions.sbs#Functions/Random/Uniform_F3_[A,B[",
+      "label": "Random uniform Float3 [a,b[",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Random",
+      "description": "Evaluates the Uniform_F4_[A,B[ function graph. Result type: Float4. Inputs: A, B.",
+      "graph": "Functions/Random/Uniform_F4_[A,B[",
+      "id": "sbs://functions.sbs#Functions/Random/Uniform_F4_[A,B[",
+      "label": "Random uniform Float4 [a, b[",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Conversion",
+      "description": "Evaluates the Degrees_to_Turn function graph. Result type: Float. Inputs: input.",
+      "graph": "Functions/Random/Degrees_to_Turn",
+      "id": "sbs://functions.sbs#Functions/Random/Degrees_to_Turn",
+      "label": "Degrees to turns",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Random",
+      "description": "Evaluates the GlobalRandom function graph. Result type: Float. Inputs: Input, Seed.",
+      "graph": "Functions/Random/GlobalRandom",
+      "id": "sbs://functions.sbs#Functions/Random/GlobalRandom",
+      "label": "Global random",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Random",
+      "description": "Evaluates the normal_distribution function graph. Result type: Float2. Inputs: radius, uniform_random.",
+      "graph": "Functions/Random/normal_distribution",
+      "id": "sbs://functions.sbs#Functions/Random/normal_distribution",
+      "label": "Normal distribution",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Transformation",
+      "description": "Evaluates the Directional_Offset function graph. Result type: Float2. Inputs: Direction, Distance.",
+      "graph": "Functions/Transforms/Directional_Offset",
+      "id": "sbs://functions.sbs#Functions/Transforms/Directional_Offset",
+      "label": "Directional offset",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Transformation",
+      "description": "Evaluates the MatrixMultiply function graph. Result type: Float4. Inputs: MatrixA, MatrixB.",
+      "graph": "Functions/Transforms/MatrixMultiply",
+      "id": "sbs://functions.sbs#Functions/Transforms/MatrixMultiply",
+      "label": "Matrix multiply",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Transformation",
+      "description": "Evaluates the RotationMatrix function graph. Result type: Float4. Inputs: RotationW.",
+      "graph": "Functions/Transforms/RotationMatrix",
+      "id": "sbs://functions.sbs#Functions/Transforms/RotationMatrix",
+      "label": "Rotation matrix",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Transformation",
+      "description": "Evaluates the ScaleMatrix function graph. Result type: Float4. Inputs: ScaleUV.",
+      "graph": "Functions/Transforms/ScaleMatrix",
+      "id": "sbs://functions.sbs#Functions/Transforms/ScaleMatrix",
+      "label": "Scale matrix",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Transformation",
+      "description": "Evaluates the TileMatrix function graph. Result type: Float4. Inputs: tiles_xy.",
+      "graph": "Functions/Transforms/TileMatrix",
+      "id": "sbs://functions.sbs#Functions/Transforms/TileMatrix",
+      "label": "Tile matrix",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Transformation",
+      "description": "Evaluates the rotate_vec2 function graph. Result type: Float2. Inputs: vec2, angle, pivot.",
+      "graph": "Functions/Transforms/rotate_vec2",
+      "id": "sbs://functions.sbs#Functions/Transforms/rotate_vec2",
+      "label": "Rotate Vec2",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Transformation",
+      "description": "Evaluates the rotate_vec2_rad function graph. Result type: Float2. Inputs: vec2, angle.",
+      "graph": "Functions/Transforms/rotate_vec2_rad",
+      "id": "sbs://functions.sbs#Functions/Transforms/rotate_vec2_rad",
+      "label": "Rotate Vec2 (Radian)",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Transformation",
+      "description": "Evaluates the matrix_invert function graph. Result type: Float4. Inputs: matrix22.",
+      "graph": "Functions/Transforms/matrix_invert",
+      "id": "sbs://functions.sbs#Functions/Transforms/matrix_invert",
+      "label": "Matrix invert",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Transformation",
+      "description": "Evaluates the polar_to_carthesian function graph. Result type: Float3. Inputs: input.",
+      "graph": "Functions/Transforms/polar_to_carthesian",
+      "id": "sbs://functions.sbs#Functions/Transforms/polar_to_carthesian",
+      "label": "Polar to cartesian",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Transformation",
+      "description": "Evaluates the carthesian_to_polar function graph. Result type: Float2. Inputs: input.",
+      "graph": "Functions/Transforms/carthesian_to_polar",
+      "id": "sbs://functions.sbs#Functions/Transforms/carthesian_to_polar",
+      "label": "Cartesian to polar",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the Wave function graph. Result type: Float. Inputs: Amplitude, Frequency, greaterThanZero.",
+      "graph": "Functions/Cycles/Wave",
+      "id": "sbs://functions.sbs#Functions/Cycles/Wave",
+      "label": "Wave",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Conversion",
+      "description": "Evaluates the [-1_1]_to_[0_1] function graph. Result type: Float. Inputs: Input.",
+      "graph": "Functions/Ranges/[-1_1]_to_[0_1]",
+      "id": "sbs://functions.sbs#Functions/Ranges/[-1_1]_to_[0_1]",
+      "label": "[-1, 1] to [0,1]",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Conversion",
+      "description": "Evaluates the [0_1]_to_[-1_1] function graph. Result type: Float. Inputs: Input.",
+      "graph": "Functions/Ranges/[0_1]_to_[-1_1]",
+      "id": "sbs://functions.sbs#Functions/Ranges/[0_1]_to_[-1_1]",
+      "label": "[0, 1] to [-1, 1]",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Conversion",
+      "description": "Evaluates the [0_1]_to_[1_0] function graph. Result type: Float. Inputs: Input.",
+      "graph": "Functions/Ranges/[0_1]_to_[1_0]",
+      "id": "sbs://functions.sbs#Functions/Ranges/[0_1]_to_[1_0]",
+      "label": "[0, 1] to [1, 0]",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Conversion",
+      "description": "Evaluates the negateFloat function graph. Result type: Float. Inputs: Input.",
+      "graph": "Functions/Ranges/negateFloat",
+      "id": "sbs://functions.sbs#Functions/Ranges/negateFloat",
+      "label": "Negate Float1 (Deprecated)",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Conversion",
+      "description": "Evaluates the Height_Balance_Fn function graph. Result type: Float4. Inputs: Depth_Balance.",
+      "graph": "Functions/Ranges/Height_Balance_Fn",
+      "id": "sbs://functions.sbs#Functions/Ranges/Height_Balance_Fn",
+      "label": "Height balance",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Conversion",
+      "description": "Evaluates the [0,1]_to_[0,1,0] function graph. Result type: Float. Inputs: input.",
+      "graph": "Functions/Ranges/[0,1]_to_[0,1,0]",
+      "id": "sbs://functions.sbs#Functions/Ranges/[0,1]_to_[0,1,0]",
+      "label": "[0,1] to [0,1,0]",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Conversion",
+      "description": "Evaluates the [a,b]_to_[0,1] function graph. Result type: Float. Inputs: X, A, B.",
+      "graph": "Functions/Ranges/[a,b]_to_[0,1]",
+      "id": "sbs://functions.sbs#Functions/Ranges/[a,b]_to_[0,1]",
+      "label": "[a,b] to [0,1]",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Conversion",
+      "description": "Evaluates the triangle_wave function graph. Result type: Float. Inputs: input.",
+      "graph": "Functions/Ranges/triangle_wave",
+      "id": "sbs://functions.sbs#Functions/Ranges/triangle_wave",
+      "label": "Triangle wave",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Conversion",
+      "description": "Evaluates the sawtooth_wave function graph. Result type: Float. Inputs: x.",
+      "graph": "Functions/Ranges/sawtooth_wave",
+      "id": "sbs://functions.sbs#Functions/Ranges/sawtooth_wave",
+      "label": "Sawtooth wave",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Conversion",
+      "description": "Evaluates the booleanToFloat1 function graph. Result type: Float. Inputs: Boolean.",
+      "graph": "Functions/typeConverters/booleanToFloat1",
+      "id": "sbs://functions.sbs#Functions/typeConverters/booleanToFloat1",
+      "label": "Boolean to Float1",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Conversion",
+      "description": "Evaluates the turnsToDegrees function graph. Result type: Float. Inputs: turns.",
+      "graph": "Functions/typeConverters/turnsToDegrees",
+      "id": "sbs://functions.sbs#Functions/typeConverters/turnsToDegrees",
+      "label": "Turns to degrees",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the directionToNormal function graph. Result type: Float4. Inputs: Direction, slopeAngle, yUp.",
+      "graph": "Functions/colorValues/directionToNormal",
+      "id": "sbs://functions.sbs#Functions/colorValues/directionToNormal",
+      "label": "Direction to normal",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the RGBtoHSL function graph. Result type: Float3. Inputs: RGB.",
+      "graph": "Functions/colorValues/RGBtoHSL",
+      "id": "sbs://functions.sbs#Functions/colorValues/RGBtoHSL",
+      "label": "RGB to HSL",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the HSLtoRGB function graph. Result type: Float3. Inputs: HSL.",
+      "graph": "Functions/colorValues/HSLtoRGB",
+      "id": "sbs://functions.sbs#Functions/colorValues/HSLtoRGB",
+      "label": "HSL to RGB",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the Random_Color function graph. Result type: Float3. Inputs: RGB, RGB_Randomness.",
+      "graph": "Functions/colorValues/Random_Color",
+      "id": "sbs://functions.sbs#Functions/colorValues/Random_Color",
+      "label": "Random color",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the Random_Luminosity function graph. Result type: Float3. Inputs: RGB, Luminosity_Randomness.",
+      "graph": "Functions/colorValues/Random_Luminosity",
+      "id": "sbs://functions.sbs#Functions/colorValues/Random_Luminosity",
+      "label": "Random luminosity",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the RGBtoHSV function graph. Result type: Float3. Inputs: rgb.",
+      "graph": "Functions/colorValues/RGBtoHSV",
+      "id": "sbs://functions.sbs#Functions/colorValues/RGBtoHSV",
+      "label": "RGB to HSV",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the RGBtoHSI function graph. Result type: Float3. Inputs: rgb.",
+      "graph": "Functions/colorValues/RGBtoHSI",
+      "id": "sbs://functions.sbs#Functions/colorValues/RGBtoHSI",
+      "label": "RGB to HSI",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the RGBtoHCL function graph. Result type: Float3. Inputs: rgb.",
+      "graph": "Functions/colorValues/RGBtoHCL",
+      "id": "sbs://functions.sbs#Functions/colorValues/RGBtoHCL",
+      "label": "RGB to HCL",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the RGB_lightness_average function graph. Result type: Float. Inputs: rgb.",
+      "graph": "Functions/colorValues/RGB_lightness_average",
+      "id": "sbs://functions.sbs#Functions/colorValues/RGB_lightness_average",
+      "label": "RGB lightness average",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the RGB_lightness_hexcone function graph. Result type: Float. Inputs: rgb.",
+      "graph": "Functions/colorValues/RGB_lightness_hexcone",
+      "id": "sbs://functions.sbs#Functions/colorValues/RGB_lightness_hexcone",
+      "label": "RGB lightness hexcone",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the RGB_lightness_bihexcone function graph. Result type: Float. Inputs: rgb.",
+      "graph": "Functions/colorValues/RGB_lightness_bihexcone",
+      "id": "sbs://functions.sbs#Functions/colorValues/RGB_lightness_bihexcone",
+      "label": "RGB lightness bi-hexcone",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the RGB_lightness_luma_rec601 function graph. Result type: Float. Inputs: rgb.",
+      "graph": "Functions/colorValues/RGB_lightness_luma_rec601",
+      "id": "sbs://functions.sbs#Functions/colorValues/RGB_lightness_luma_rec601",
+      "label": "RGB lightness luma Rec. 601",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the RGB_lightness_luma_rec709 function graph. Result type: Float. Inputs: rgb.",
+      "graph": "Functions/colorValues/RGB_lightness_luma_rec709",
+      "id": "sbs://functions.sbs#Functions/colorValues/RGB_lightness_luma_rec709",
+      "label": "RGB lightness luma Rec. 709",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the RGB_chroma_hexagonal function graph. Result type: Float. Inputs: rgb.",
+      "graph": "Functions/colorValues/RGB_chroma_hexagonal",
+      "id": "sbs://functions.sbs#Functions/colorValues/RGB_chroma_hexagonal",
+      "label": "RGB chroma hexagonal",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the RGB_chroma_2_polar function graph. Result type: Float. Inputs: rgb.",
+      "graph": "Functions/colorValues/RGB_chroma_2_polar",
+      "id": "sbs://functions.sbs#Functions/colorValues/RGB_chroma_2_polar",
+      "label": "RGB chroma 2 polar",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the RGB_hue_hexagonal function graph. Result type: Float. Inputs: rgb.",
+      "graph": "Functions/colorValues/RGB_hue_hexagonal",
+      "id": "sbs://functions.sbs#Functions/colorValues/RGB_hue_hexagonal",
+      "label": "RGB hue hexagonal",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the RGB_hue_2_polar function graph. Result type: Float. Inputs: rgb.",
+      "graph": "Functions/colorValues/RGB_hue_2_polar",
+      "id": "sbs://functions.sbs#Functions/colorValues/RGB_hue_2_polar",
+      "label": "RGB hue 2 polar",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the RGB_saturation_HSV function graph. Result type: Float. Inputs: rgb.",
+      "graph": "Functions/colorValues/RGB_saturation_HSV",
+      "id": "sbs://functions.sbs#Functions/colorValues/RGB_saturation_HSV",
+      "label": "RGB saturation HSV",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the RGB_saturation_HSL function graph. Result type: Float. Inputs: rgb.",
+      "graph": "Functions/colorValues/RGB_saturation_HSL",
+      "id": "sbs://functions.sbs#Functions/colorValues/RGB_saturation_HSL",
+      "label": "RGB saturation HSL",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the RGB_saturation_HSI function graph. Result type: Float. Inputs: rgb.",
+      "graph": "Functions/colorValues/RGB_saturation_HSI",
+      "id": "sbs://functions.sbs#Functions/colorValues/RGB_saturation_HSI",
+      "label": "RGB saturation HSI",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the HSItoRGB function graph. Result type: Float3. Inputs: hsi.",
+      "graph": "Functions/colorValues/HSItoRGB",
+      "id": "sbs://functions.sbs#Functions/colorValues/HSItoRGB",
+      "label": "HSI to RGB",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the HSVtoRGB function graph. Result type: Float3. Inputs: hsv.",
+      "graph": "Functions/colorValues/HSVtoRGB",
+      "id": "sbs://functions.sbs#Functions/colorValues/HSVtoRGB",
+      "label": "HSV to RGB",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the HCLtoRGB function graph. Result type: Float3. Inputs: hcl.",
+      "graph": "Functions/colorValues/HCLtoRGB",
+      "id": "sbs://functions.sbs#Functions/colorValues/HCLtoRGB",
+      "label": "HCL to RGB",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the linear_to_sRGB_luminance function graph. Result type: Float. Inputs: input.",
+      "graph": "Functions/colorValues/linear_to_sRGB_luminance",
+      "id": "sbs://functions.sbs#Functions/colorValues/linear_to_sRGB_luminance",
+      "label": "Linear to sRGB (Luminance)",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the linear_to_sRGB_rgb function graph. Result type: Float3. Inputs: input.",
+      "graph": "Functions/colorValues/linear_to_sRGB_rgb",
+      "id": "sbs://functions.sbs#Functions/colorValues/linear_to_sRGB_rgb",
+      "label": "Linear to sRGB",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the sRGB_to_linear_rgb function graph. Result type: Float3. Inputs: input.",
+      "graph": "Functions/colorValues/sRGB_to_linear_rgb",
+      "id": "sbs://functions.sbs#Functions/colorValues/sRGB_to_linear_rgb",
+      "label": "sRGB to linear",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the sRGB_to_linear_luminance function graph. Result type: Float. Inputs: input.",
+      "graph": "Functions/colorValues/sRGB_to_linear_luminance",
+      "id": "sbs://functions.sbs#Functions/colorValues/sRGB_to_linear_luminance",
+      "label": "sRGB to linear (Luminance)",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the temperature_to_rgb function graph. Result type: Float3. Inputs: temperature.",
+      "graph": "Functions/colorValues/temperature_to_rgb",
+      "id": "sbs://functions.sbs#Functions/colorValues/temperature_to_rgb",
+      "label": "Temperature to RGB",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the temperature_to_rgb_fit function graph. Result type: Float. Inputs: input, a, b, c, d.",
+      "graph": "Functions/colorValues/temperature_to_rgb_fit",
+      "id": "sbs://functions.sbs#Functions/colorValues/temperature_to_rgb_fit",
+      "label": "Temperature to RGB fit",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the acescg_to_linear_srgb function graph. Result type: Float3. Inputs: input.",
+      "graph": "Functions/colorValues/acescg_to_linear_srgb",
+      "id": "sbs://functions.sbs#Functions/colorValues/acescg_to_linear_srgb",
+      "label": "ACEScg to linear sRGB",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the linear_srgb_to_acescg function graph. Result type: Float3. Inputs: input.",
+      "graph": "Functions/colorValues/linear_srgb_to_acescg",
+      "id": "sbs://functions.sbs#Functions/colorValues/linear_srgb_to_acescg",
+      "label": "Linear sRGB to ACEScg",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the hsl_offset function graph. Result type: Float3. Inputs: rgb, hue, saturation, lightness.",
+      "graph": "Functions/colorValues/hsl_offset",
+      "id": "sbs://functions.sbs#Functions/colorValues/hsl_offset",
+      "label": "HSL offset",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the disorder function graph. Result type: Float2. Inputs: disorder_radius, disorder_angle.",
+      "graph": "Functions/Various/disorder",
+      "id": "sbs://functions.sbs#Functions/Various/disorder",
+      "label": "Disorder",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the disorder_v2 function graph. Result type: Float2. Inputs: disorder_radius, disorder_angle.",
+      "graph": "Functions/Various/disorder_v2",
+      "id": "sbs://functions.sbs#Functions/Various/disorder_v2",
+      "label": "disorder_v2",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the disorder_anim function graph. Result type: Float2. Inputs: disorder_angle, speed.",
+      "graph": "Functions/Various/disorder_anim",
+      "id": "sbs://functions.sbs#Functions/Various/disorder_anim",
+      "label": "disorder_anim",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the non_square_output_size function graph. Result type: Integer2. Inputs: scale, output_size, non_square.",
+      "graph": "Functions/Various/non_square_output_size",
+      "id": "sbs://functions.sbs#Functions/Various/non_square_output_size",
+      "label": "Non-square output size",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the non_square_output_size_v2 function graph. Result type: Integer2. Inputs: scale, output_size, non_square, tile_offset.",
+      "graph": "Functions/Various/non_square_output_size_v2",
+      "id": "sbs://functions.sbs#Functions/Various/non_square_output_size_v2",
+      "label": "Non-square output size",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the non_square_expansion_uv_scale function graph. Result type: Float2. Inputs: position, non_square_expansion.",
+      "graph": "Functions/Various/non_square_expansion_uv_scale",
+      "id": "sbs://functions.sbs#Functions/Various/non_square_expansion_uv_scale",
+      "label": "Non-square expansion UV scale",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the compute_total_number function graph. Result type: Integer. Inputs: tile_multiplier.",
+      "graph": "Functions/Various/compute_total_number",
+      "id": "sbs://functions.sbs#Functions/Various/compute_total_number",
+      "label": "compute_total_number",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the switch_float1_2_inputs function graph. Result type: Float. Inputs: input_selection, value_1, value_2.",
+      "graph": "Functions/switch/Float1/switch_float1_2_inputs",
+      "id": "sbs://functions.sbs#Functions/switch/Float1/switch_float1_2_inputs",
+      "label": "Switch Float1 2 inputs",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the switch_float1_4_inputs function graph. Result type: Float. Inputs: input_selection, value_1, value_2, value_3, value_4.",
+      "graph": "Functions/switch/Float1/switch_float1_4_inputs",
+      "id": "sbs://functions.sbs#Functions/switch/Float1/switch_float1_4_inputs",
+      "label": "Switch Float1 4 inputs",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the switch_float1_8_inputs function graph. Result type: Float. Inputs: input_selection, value_1, value_2, value_3, value_4, value_5, value_6, value_7, value_8.",
+      "graph": "Functions/switch/Float1/switch_float1_8_inputs",
+      "id": "sbs://functions.sbs#Functions/switch/Float1/switch_float1_8_inputs",
+      "label": "Switch Float1 8 inputs",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the switch_float2_2_inputs function graph. Result type: Float2. Inputs: input_selection, value_1, value_2.",
+      "graph": "Functions/switch/Float2/switch_float2_2_inputs",
+      "id": "sbs://functions.sbs#Functions/switch/Float2/switch_float2_2_inputs",
+      "label": "Switch Float2 2 inputs",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the switch_float2_4_inputs function graph. Result type: Float2. Inputs: input_selection, value_1, value_2, value_3, value_4.",
+      "graph": "Functions/switch/Float2/switch_float2_4_inputs",
+      "id": "sbs://functions.sbs#Functions/switch/Float2/switch_float2_4_inputs",
+      "label": "Switch Float2 4 inputs",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the switch_float2_8_inputs function graph. Result type: Float2. Inputs: input_selection, value_1, value_2, value_3, value_4, value_5, value_6, value_7, value_8.",
+      "graph": "Functions/switch/Float2/switch_float2_8_inputs",
+      "id": "sbs://functions.sbs#Functions/switch/Float2/switch_float2_8_inputs",
+      "label": "Switch Float2 8 inputs",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the switch_float3_2_inputs function graph. Result type: Float3. Inputs: input_selection, value_1, value_2.",
+      "graph": "Functions/switch/Float3/switch_float3_2_inputs",
+      "id": "sbs://functions.sbs#Functions/switch/Float3/switch_float3_2_inputs",
+      "label": "Switch Float3 2 inputs",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the switch_float3_4_inputs function graph. Result type: Float3. Inputs: input_selection, value_1, value_2, value_3, value_4.",
+      "graph": "Functions/switch/Float3/switch_float3_4_inputs",
+      "id": "sbs://functions.sbs#Functions/switch/Float3/switch_float3_4_inputs",
+      "label": "Switch Float3 4 inputs",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the switch_float3_8_inputs function graph. Result type: Float3. Inputs: input_selection, value_1, value_2, value_3, value_4, value_5, value_6, value_7, value_8.",
+      "graph": "Functions/switch/Float3/switch_float3_8_inputs",
+      "id": "sbs://functions.sbs#Functions/switch/Float3/switch_float3_8_inputs",
+      "label": "Switch Float3 8 inputs",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the switch_float4_2_inputs function graph. Result type: Float4. Inputs: input_selection, value_1, value_2.",
+      "graph": "Functions/switch/Float4/switch_float4_2_inputs",
+      "id": "sbs://functions.sbs#Functions/switch/Float4/switch_float4_2_inputs",
+      "label": "Switch Float4 2 inputs",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the switch_float4_4_inputs function graph. Result type: Float4. Inputs: input_selection, value_1, value_2, value_3, value_4.",
+      "graph": "Functions/switch/Float4/switch_float4_4_inputs",
+      "id": "sbs://functions.sbs#Functions/switch/Float4/switch_float4_4_inputs",
+      "label": "Switch Float4 4 inputs",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the switch_float4_8_inputs function graph. Result type: Float4. Inputs: input_selection, value_1, value_2, value_3, value_4, value_5, value_6, value_7, value_8.",
+      "graph": "Functions/switch/Float4/switch_float4_8_inputs",
+      "id": "sbs://functions.sbs#Functions/switch/Float4/switch_float4_8_inputs",
+      "label": "Switch Float4 8 inputs",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the switch_integer1_2_inputs function graph. Result type: Integer. Inputs: input_selection, value_1, value_2.",
+      "graph": "Functions/switch/Integer1/switch_integer1_2_inputs",
+      "id": "sbs://functions.sbs#Functions/switch/Integer1/switch_integer1_2_inputs",
+      "label": "Switch Integer1 2 inputs",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the switch_integer1_4_inputs function graph. Result type: Integer. Inputs: input_selection, value_1, value_2, value_3, value_4.",
+      "graph": "Functions/switch/Integer1/switch_integer1_4_inputs",
+      "id": "sbs://functions.sbs#Functions/switch/Integer1/switch_integer1_4_inputs",
+      "label": "Switch Integer1 4 inputs",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the switch_integer1_8_inputs function graph. Result type: Integer. Inputs: input_selection, value_1, value_2, value_3, value_4, value_5, value_6, value_7, value_8.",
+      "graph": "Functions/switch/Integer1/switch_integer1_8_inputs",
+      "id": "sbs://functions.sbs#Functions/switch/Integer1/switch_integer1_8_inputs",
+      "label": "Switch Integer1 8 inputs",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the switch_integer2_2_inputs function graph. Result type: Integer2. Inputs: input_selection, value_1, value_2.",
+      "graph": "Functions/switch/Integer2/switch_integer2_2_inputs",
+      "id": "sbs://functions.sbs#Functions/switch/Integer2/switch_integer2_2_inputs",
+      "label": "Switch Integer2 2 inputs",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the switch_integer2_4_inputs function graph. Result type: Integer2. Inputs: input_selection, value_1, value_2, value_3, value_4.",
+      "graph": "Functions/switch/Integer2/switch_integer2_4_inputs",
+      "id": "sbs://functions.sbs#Functions/switch/Integer2/switch_integer2_4_inputs",
+      "label": "Switch Integer2 4 inputs",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the switch_integer2_8_inputs function graph. Result type: Integer2. Inputs: input_selection, value_1, value_2, value_3, value_4, value_5, value_6, value_7, value_8.",
+      "graph": "Functions/switch/Integer2/switch_integer2_8_inputs",
+      "id": "sbs://functions.sbs#Functions/switch/Integer2/switch_integer2_8_inputs",
+      "label": "Switch Integer2 8 inputs",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the switch_integer3_2_inputs function graph. Result type: Integer3. Inputs: input_selection, value_1, value_2.",
+      "graph": "Functions/switch/Integer3/switch_integer3_2_inputs",
+      "id": "sbs://functions.sbs#Functions/switch/Integer3/switch_integer3_2_inputs",
+      "label": "Switch Integer3 2 inputs",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the switch_integer3_4_inputs function graph. Result type: Integer3. Inputs: input_selection, value_1, value_2, value_3, value_4.",
+      "graph": "Functions/switch/Integer3/switch_integer3_4_inputs",
+      "id": "sbs://functions.sbs#Functions/switch/Integer3/switch_integer3_4_inputs",
+      "label": "Switch Integer3 2 inputs",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the switch_integer3_8_inputs function graph. Result type: Integer3. Inputs: input_selection, value_1, value_2, value_3, value_4, value_5, value_6, value_7, value_8.",
+      "graph": "Functions/switch/Integer3/switch_integer3_8_inputs",
+      "id": "sbs://functions.sbs#Functions/switch/Integer3/switch_integer3_8_inputs",
+      "label": "Switch Integer3 2 inputs",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the switch_integer4_2_inputs function graph. Result type: Integer4. Inputs: input_selection, value_1, value_2.",
+      "graph": "Functions/switch/Integer4/switch_integer4_2_inputs",
+      "id": "sbs://functions.sbs#Functions/switch/Integer4/switch_integer4_2_inputs",
+      "label": "Switch Integer4 2 inputs",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the switch_integer4_4_inputs function graph. Result type: Integer4. Inputs: input_selection, value_1, value_2, value_3, value_4.",
+      "graph": "Functions/switch/Integer4/switch_integer4_4_inputs",
+      "id": "sbs://functions.sbs#Functions/switch/Integer4/switch_integer4_4_inputs",
+      "label": "Switch Integer4 4 inputs",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Various",
+      "description": "Evaluates the switch_integer4_8_inputs function graph. Result type: Integer4. Inputs: input_selection, value_1, value_2, value_3, value_4, value_5, value_6, value_7, value_8.",
+      "graph": "Functions/switch/Integer4/switch_integer4_8_inputs",
+      "id": "sbs://functions.sbs#Functions/switch/Integer4/switch_integer4_8_inputs",
+      "label": "Switch Integer4 8 inputs",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Easings",
+      "description": "Evaluates the ease_in_sine function graph. Result type: Float. Inputs: input.",
+      "graph": "Functions/easings/sine/ease_in_sine",
+      "id": "sbs://functions.sbs#Functions/easings/sine/ease_in_sine",
+      "label": "Ease in sine",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Easings",
+      "description": "Evaluates the ease_out_sine function graph. Result type: Float. Inputs: input.",
+      "graph": "Functions/easings/sine/ease_out_sine",
+      "id": "sbs://functions.sbs#Functions/easings/sine/ease_out_sine",
+      "label": "Ease out sine",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Easings",
+      "description": "Evaluates the ease_in_out_sine function graph. Result type: Float. Inputs: input.",
+      "graph": "Functions/easings/sine/ease_in_out_sine",
+      "id": "sbs://functions.sbs#Functions/easings/sine/ease_in_out_sine",
+      "label": "Ease in out sine",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Easings",
+      "description": "Evaluates the ease_in_quad function graph. Result type: Float. Inputs: input.",
+      "graph": "Functions/easings/quad/ease_in_quad",
+      "id": "sbs://functions.sbs#Functions/easings/quad/ease_in_quad",
+      "label": "Ease in quad",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Easings",
+      "description": "Evaluates the ease_out_quad function graph. Result type: Float. Inputs: input.",
+      "graph": "Functions/easings/quad/ease_out_quad",
+      "id": "sbs://functions.sbs#Functions/easings/quad/ease_out_quad",
+      "label": "Ease out quad",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Easings",
+      "description": "Evaluates the ease_in_out_quad function graph. Result type: Float. Inputs: input.",
+      "graph": "Functions/easings/quad/ease_in_out_quad",
+      "id": "sbs://functions.sbs#Functions/easings/quad/ease_in_out_quad",
+      "label": "Ease in out quad",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Easings",
+      "description": "Evaluates the ease_in_cubic function graph. Result type: Float. Inputs: input.",
+      "graph": "Functions/easings/cubic/ease_in_cubic",
+      "id": "sbs://functions.sbs#Functions/easings/cubic/ease_in_cubic",
+      "label": "Ease in cubic",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Easings",
+      "description": "Evaluates the ease_out_cubic function graph. Result type: Float. Inputs: input.",
+      "graph": "Functions/easings/cubic/ease_out_cubic",
+      "id": "sbs://functions.sbs#Functions/easings/cubic/ease_out_cubic",
+      "label": "Ease out cubic",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Easings",
+      "description": "Evaluates the ease_in_out_cubic function graph. Result type: Float. Inputs: input.",
+      "graph": "Functions/easings/cubic/ease_in_out_cubic",
+      "id": "sbs://functions.sbs#Functions/easings/cubic/ease_in_out_cubic",
+      "label": "Ease in out cubic",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Easings",
+      "description": "Evaluates the ease_in_quart function graph. Result type: Float. Inputs: input.",
+      "graph": "Functions/easings/quart/ease_in_quart",
+      "id": "sbs://functions.sbs#Functions/easings/quart/ease_in_quart",
+      "label": "Ease in quart",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Easings",
+      "description": "Evaluates the ease_out_quart function graph. Result type: Float. Inputs: input.",
+      "graph": "Functions/easings/quart/ease_out_quart",
+      "id": "sbs://functions.sbs#Functions/easings/quart/ease_out_quart",
+      "label": "Ease out quart",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Easings",
+      "description": "Evaluates the ease_in_out_quart function graph. Result type: Float. Inputs: input.",
+      "graph": "Functions/easings/quart/ease_in_out_quart",
+      "id": "sbs://functions.sbs#Functions/easings/quart/ease_in_out_quart",
+      "label": "Ease in out quart",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Easings",
+      "description": "Evaluates the ease_in_quint function graph. Result type: Float. Inputs: input.",
+      "graph": "Functions/easings/quint/ease_in_quint",
+      "id": "sbs://functions.sbs#Functions/easings/quint/ease_in_quint",
+      "label": "Ease in quint",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Easings",
+      "description": "Evaluates the ease_out_quint function graph. Result type: Float. Inputs: input.",
+      "graph": "Functions/easings/quint/ease_out_quint",
+      "id": "sbs://functions.sbs#Functions/easings/quint/ease_out_quint",
+      "label": "Ease out quint",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Easings",
+      "description": "Evaluates the ease_in_out_quint function graph. Result type: Float. Inputs: input.",
+      "graph": "Functions/easings/quint/ease_in_out_quint",
+      "id": "sbs://functions.sbs#Functions/easings/quint/ease_in_out_quint",
+      "label": "Ease in out quint",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Easings",
+      "description": "Evaluates the ease_in_expo function graph. Result type: Float. Inputs: input.",
+      "graph": "Functions/easings/expo/ease_in_expo",
+      "id": "sbs://functions.sbs#Functions/easings/expo/ease_in_expo",
+      "label": "Ease in expo",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Easings",
+      "description": "Evaluates the ease_out_expo function graph. Result type: Float. Inputs: input.",
+      "graph": "Functions/easings/expo/ease_out_expo",
+      "id": "sbs://functions.sbs#Functions/easings/expo/ease_out_expo",
+      "label": "Ease out expo",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Easings",
+      "description": "Evaluates the ease_in_out_expo function graph. Result type: Float. Inputs: input.",
+      "graph": "Functions/easings/expo/ease_in_out_expo",
+      "id": "sbs://functions.sbs#Functions/easings/expo/ease_in_out_expo",
+      "label": "Ease in out expo",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Easings",
+      "description": "Evaluates the ease_in_circ function graph. Result type: Float. Inputs: input.",
+      "graph": "Functions/easings/circ/ease_in_circ",
+      "id": "sbs://functions.sbs#Functions/easings/circ/ease_in_circ",
+      "label": "Ease in circ",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Easings",
+      "description": "Evaluates the ease_out_circ function graph. Result type: Float. Inputs: input.",
+      "graph": "Functions/easings/circ/ease_out_circ",
+      "id": "sbs://functions.sbs#Functions/easings/circ/ease_out_circ",
+      "label": "Ease out circ",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Easings",
+      "description": "Evaluates the ease_in_out_circ function graph. Result type: Float. Inputs: input.",
+      "graph": "Functions/easings/circ/ease_in_out_circ",
+      "id": "sbs://functions.sbs#Functions/easings/circ/ease_in_out_circ",
+      "label": "Ease in out circ",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the tonemap_Hejl function graph. Result type: Float3. Inputs: input.",
+      "graph": "Functions/Tonemappers/tonemap_Hejl",
+      "id": "sbs://functions.sbs#Functions/Tonemappers/tonemap_Hejl",
+      "label": "Hejl tonemapper",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the tonemap_ACES function graph. Result type: Float3. Inputs: input.",
+      "graph": "Functions/Tonemappers/tonemap_ACES",
+      "id": "sbs://functions.sbs#Functions/Tonemappers/tonemap_ACES",
+      "label": "ACES tonemapper",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the tonemap_AgX function graph. Result type: Float3. Inputs: input, slope, power, offset, saturation.",
+      "graph": "Functions/Tonemappers/tonemap_AgX",
+      "id": "sbs://functions.sbs#Functions/Tonemappers/tonemap_AgX",
+      "label": "AgX tonemapper",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the tonemap_AgX_look function graph. Result type: Float3. Inputs: input, offset, slope, power, saturation.",
+      "graph": "Functions/Tonemappers/tonemap_AgX_look",
+      "id": "sbs://functions.sbs#Functions/Tonemappers/tonemap_AgX_look",
+      "label": "tonemap_AgX_look",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    },
+    {
+      "canvas": "function",
+      "category": "Functions/Color",
+      "description": "Evaluates the tonemap_AgX_approx function graph. Result type: Float3. Inputs: input.",
+      "graph": "Functions/Tonemappers/tonemap_AgX_approx",
+      "id": "sbs://functions.sbs#Functions/Tonemappers/tonemap_AgX_approx",
+      "label": "tonemap_AgX_approx",
+      "package": "sbs://functions.sbs",
+      "type": "functionInstance"
+    }
+  ],
+  "layouts": []
+}

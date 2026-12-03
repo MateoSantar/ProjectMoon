@@ -50,4 +50,4 @@ Relacionado = [[Choque]], [[Técnicas]], [[Ataque en Conjunto]], [[Escena Simult
 - Nadie se quiebra dos veces en la misma ronda.
 - La Tensión vuelve a 0 al terminar el combate o en un descanso corto.
 
-Ficha completa: `Mini-Campaña/1/Documentos/Mecánicas de La Nueva Ciudad.pdf` (Ficha 04).
+Ficha completa: `Mini-Campaña/Documentos/Mecánicas de La Nueva Ciudad.pdf` (Ficha 04).

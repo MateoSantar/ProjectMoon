@@ -1,0 +1,137 @@
+{
+"Ruido blanco 4": [
+1
+],
+"Escala x4": [
+2
+],
+"Suavizado": [
+3,
+6,
+9,
+12,
+16,
+19,
+22,
+25
+],
+"Ruido blanco 8": [
+4
+],
+"Escala x8": [
+5
+],
+"Ruido blanco 16": [
+7
+],
+"Escala x16": [
+8
+],
+"Ruido blanco 32": [
+10,
+14
+],
+"Escala x32": [
+11,
+15
+],
+"fBm grande": [
+13
+],
+"Ruido blanco 64": [
+17
+],
+"Escala x64": [
+18
+],
+"Ruido blanco 128": [
+20
+],
+"Escala x128": [
+21
+],
+"Ruido blanco 256": [
+23
+],
+"Escala x256": [
+24
+],
+"fBm fino": [
+26
+],
+"Semillas de rayón A": [
+27
+],
+"Semillas de rayón A (a tamaño)": [
+28
+],
+"Semillas de rayón B": [
+29
+],
+"Semillas de rayón B (a tamaño)": [
+30
+],
+"Rayones A": [
+31
+],
+"Rayones B": [
+32
+],
+"Rayones C": [
+33
+],
+"Ruido fino": [
+34
+],
+"Ruido fino (a tamaño)": [
+35
+],
+"Cepillado": [
+36
+],
+"Rayones": [
+37
+],
+"Curvatura": [
+39
+],
+"Máscaras (desgaste, óxido, rayón)": [
+40
+],
+"Altura": [
+41
+],
+"Normal": [
+42
+],
+"Oclusión": [
+44
+],
+"Color base": [
+45
+],
+"Rugosidad": [
+46
+],
+"Metálico": [
+47
+],
+"basecolor": [
+48
+],
+"normal": [
+49
+],
+"roughness": [
+50
+],
+"metallic": [
+51
+],
+"height": [
+52
+],
+"ambientocclusion": [
+53
+]
+}

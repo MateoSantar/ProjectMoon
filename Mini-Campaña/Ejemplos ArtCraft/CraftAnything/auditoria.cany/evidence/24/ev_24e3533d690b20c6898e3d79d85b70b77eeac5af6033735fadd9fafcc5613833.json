@@ -1,0 +1,242 @@
+{
+  "id": "ev_24e3533d690b20c6898e3d79d85b70b77eeac5af6033735fadd9fafcc5613833",
+  "subject": {
+    "kind": "zip",
+    "sha256": "79081b41b3b70d0b602b8b3e7a91c4d5406edfd4041e0b31a980636791887e36",
+    "name": "Contrato CF-12.docx"
+  },
+  "operation": "core_archive_show",
+  "params": {
+    "if_tampered": true,
+    "limit": 500,
+    "max_depth": 3,
+    "max_entries": 200000,
+    "max_total_bytes": 4294967296,
+    "offset": 0,
+    "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\WordCraft\\Contrato CF-12.docx"
+  },
+  "result": {
+    "by_kind": {
+      "png": 1,
+      "text": 2,
+      "xml": 21
+    },
+    "containers": [
+      {
+        "declared": 24,
+        "entries": 24,
+        "kind": "zip",
+        "path": "",
+        "truncated": false,
+        "zip64": false
+      }
+    ],
+    "content_id": "inv_d2f5520ebb009a410bf6f125c383bbea3828c8253557a8123cd1c5f7acfffe77",
+    "contradictions": [],
+    "entries": [
+      {
+        "depth": 0,
+        "kind": "xml",
+        "path": "[Content_Types].xml",
+        "sha256": "e4e680874c0606001a5a3173ebecfd673ef989fc1281e465908762adfd7ebae1",
+        "size": 2949
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "_rels/.rels",
+        "sha256": "671574767d9f72b7dd75cae89b5bd8ebe79d0ffe407a0d91b2fc49275b75d7c1",
+        "size": 736
+      },
+      {
+        "depth": 0,
+        "kind": "xml",
+        "path": "word/document.xml",
+        "sha256": "aa824d1f37d9e1c72b2c8af28327cd4ffadaeb0108c607f2de96f5453eea3906",
+        "size": 77599
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "word/_rels/document.xml.rels",
+        "sha256": "46716653e89edbb0e992854fac3d94d8fa368367942bf42ef7ea239391a82fc9",
+        "size": 2386
+      },
+      {
+        "depth": 0,
+        "kind": "xml",
+        "path": "word/header1.xml",
+        "sha256": "8b39a08b0919c3ec3639acc119b2482c0bb732b7078125bda2aca1e1be3606a4",
+        "size": 4174
+      },
+      {
+        "depth": 0,
+        "kind": "xml",
+        "path": "word/header2.xml",
+        "sha256": "1fc88f9fcb24a7032f618fe20668ea028b43b2684d369b490558f9ff23533a79",
+        "size": 2899
+      },
+      {
+        "depth": 0,
+        "kind": "xml",
+        "path": "word/footer1.xml",
+        "sha256": "ea44168d64e9f59408ccd074f82ee57e19cac161075109bba08d5992885d3b46",
+        "size": 3269
+      },
+      {
+        "depth": 0,
+        "kind": "xml",
+        "path": "word/footer2.xml",
+        "sha256": "0ded1d893ed4288817c88978594cbe006488f82c2fd80d19f5dcfaefcbbaed9a",
+        "size": 2408
+      },
+      {
+        "depth": 0,
+        "kind": "xml",
+        "path": "word/header3.xml",
+        "sha256": "fb11abcb2cd9ddad436144bef13e5bfef43cc1db56ba8f92b19db8919830669a",
+        "size": 4274
+      },
+      {
+        "depth": 0,
+        "kind": "xml",
+        "path": "word/footer3.xml",
+        "sha256": "f8380eca6f7be94f4f635aee54e2d3b55e0d7e12b4686ce4ba2f0a6771fad219",
+        "size": 3357
+      },
+      {
+        "depth": 0,
+        "kind": "xml",
+        "path": "word/footnotes.xml",
+        "sha256": "c1703823e4f603546f638ae78d05386f5bfd69a9e593af750d4cb2917a4ee6b8",
+        "size": 3718
+      },
+      {
+        "depth": 0,
+        "kind": "xml",
+        "path": "word/comments.xml",
+        "sha256": "5c9c2cdd19dc59fb3f35f258c3d976839eece74a352c5a020e7737c102c124e4",
+        "size": 3702
+      },
+      {
+        "depth": 0,
+        "kind": "xml",
+        "path": "word/commentsExtended.xml",
+        "sha256": "a1396a76a0a9748179c01167491c14f1974320f494b5651d25b6c1107e20482e",
+        "size": 457
+      },
+      {
+        "depth": 0,
+        "kind": "xml",
+        "path": "word/commentsIds.xml",
+        "sha256": "b39e31db10ec6df437a47c557c2fee62c966bcca8625d30c7cfab86d9ecf4728",
+        "size": 550
+      },
+      {
+        "depth": 0,
+        "kind": "xml",
+        "path": "word/commentsExtensible.xml",
+        "sha256": "c813f9f0d3e3021033184cdbdb8d17f30e13adedb105464b1dd6c0d4c88b2a1b",
+        "size": 648
+      },
+      {
+        "depth": 0,
+        "kind": "xml",
+        "path": "word/styles.xml",
+        "sha256": "785caacc2e154c97cb07e8f811aa9c1f0a206af6ffa4b11497c6ece64db5623a",
+        "size": 31145
+      },
+      {
+        "depth": 0,
+        "kind": "xml",
+        "path": "word/numbering.xml",
+        "sha256": "c8813aa795fb67b4e2ab10064028ea668b9b3d06a028f76421c8a127ad4adf70",
+        "size": 6547
+      },
+      {
+        "depth": 0,
+        "kind": "xml",
+        "path": "word/settings.xml",
+        "sha256": "b5db50e0a5d367f2fdf2cde8f0ed9b91aba5818011fff6741e5d298e8cffd785",
+        "size": 2527
+      },
+      {
+        "depth": 0,
+        "kind": "xml",
+        "path": "word/theme/theme1.xml",
+        "sha256": "be1482b010e9777a83342e16f4f4510fe01185ca75c4973bded5bac83f1842d9",
+        "size": 2143
+      },
+      {
+        "depth": 0,
+        "kind": "png",
+        "path": "word/media/image1.png",
+        "sha256": "a3683e4a40aaaf6ed3e6b0ae80c540d42908f20db2f5162096142b0efa259934",
+        "size": 323294
+      },
+      {
+        "depth": 0,
+        "kind": "xml",
+        "path": "word/fontTable.xml",
+        "sha256": "aed9f4256c7277bbd32d812e94a3e1a0f8fb7706a3fb48e33401d77f25f58b07",
+        "size": 851
+      },
+      {
+        "depth": 0,
+        "kind": "xml",
+        "path": "docProps/core.xml",
+        "sha256": "29cec6e153f13837560d160538761bca183b3aa3987560d51e9f7fd5fd53063c",
+        "size": 919
+      },
+      {
+        "depth": 0,
+        "kind": "xml",
+        "path": "docProps/app.xml",
+        "sha256": "4b1807f1e6c99f3a05998c05dc3c9380f8e73a5c2bfbbcec15674edc3ad66d55",
+        "size": 354
+      },
+      {
+        "depth": 0,
+        "kind": "xml",
+        "path": "docProps/custom.xml",
+        "sha256": "a35f584b116cd66675ce9d4384e3e1b0ff1d76ea41c14629b93edc603d2a1757",
+        "size": 476
+      }
+    ],
+    "entries_total": 24,
+    "files": 24,
+    "hashed_bytes": 481382,
+    "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\WordCraft\\Contrato CF-12.docx",
+    "root": "Contrato CF-12.docx",
+    "root_kind": "zip",
+    "truncated": false,
+    "unopened_nested": 0
+  },
+  "summary": "Contrato CF-12.docx (zip) holds 24 files in 24 entries; 0 nested container(s).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "no_disk_images",
+      "message": "Disk images (DMG), installers (PKG/MSI) and compressed tarballs are listed as single files, not opened."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 24,
+    "total": 24
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\WordCraft\\Contrato CF-12.docx"
+    }
+  ],
+  "links": []
+}

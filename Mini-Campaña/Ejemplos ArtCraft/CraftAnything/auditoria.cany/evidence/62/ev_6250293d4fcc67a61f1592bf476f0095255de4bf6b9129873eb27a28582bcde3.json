@@ -1,0 +1,54 @@
+{
+  "id": "ev_6250293d4fcc67a61f1592bf476f0095255de4bf6b9129873eb27a28582bcde3",
+  "subject": {
+    "kind": "text",
+    "sha256": "000df75a35ceb8bdd80ecd9fef44c816ba557d33ea42df2e04b8c39004797370",
+    "name": "inspeccion2.txt"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 80,
+    "offset": 0,
+    "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\CraftAnything\\trabajo\\inspeccion2.txt"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 9037,
+    "lines": 80,
+    "more": true,
+    "offset": 0,
+    "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\CraftAnything\\trabajo\\inspeccion2.txt",
+    "replaced_sequences": 0,
+    "text": "EOF count 2 startxref 2\nP2 FULL:\n FORMULARIO BJ-7\nI\nII\nNada atraviesa acero ni muros.\nIII\nTodo disparo se oye.\nNo se autorizan silenciadores, supresores ni cargas reducidas. Quien dispara acepta que el sector entero lo sepa.\nIV\nNo se investiga lo que los viole.\n7.1\n7.2\nSolo se otorga a fixers de grado 6 o superior, a personal de seguridad corporativa o a quien acredite un contrato habilitante.\n7.3\nCada bala cuesta 5.000 ahn con el impuesto incluido, se compra en un taller autorizado y queda asentada a nombre del\ntitular.\n7.4\n7.5\n8.1\n8.2\n8.3\nEl inciso 8.2 es de acceso reservado y no se entrega en la copia del solicitante.\nA N T E S D E F I R M A R\nLa licencia de fixer no alcanza para portar un arma de fuego.\nB L A C K J U D G E  ·  R E G I S T R O D E F I X E R S\nCondiciones del permiso de portación\n«  Volver al formulario (página 1)\n6 · LINEAMIENTOS DE FUEGO\nA mayor calibre, cañón más corto.\nNingún arma autorizada combina potencia y alcance. El taller ajusta el largo del cañón al calibre declarado y lo graba\njunto al número de serie.\nLa munición autorizada no perfora blindaje ni mampostería. Una pared o una chapa de acero son cobertura suficiente\nfrente a cualquier arma con permiso.\nQueda prohibido diseñar, ensayar o encargar tecnología que contravenga estos Lineamientos, aunque no llegue a\nfabricarse.\n7 · CONDICIONES DE PORTACIÓN\nEl permiso es personal e intransferible, vale un año y cuesta 300.000 ahn. La licencia de fixer, por sí sola, no habilita a\nportar.\nEl titular no fabrica, modifica ni recarga armas de fuego ni munición. Eso es tarea exclusiva de los talleres con licencia de\nLa Cabeza.\nFabricar fuera de los Lineamientos no se sanciona con multa: el taller y sus dueños desaparecen del Registro.\n8 · EXCEPCIONES\nLas excepciones a este régimen se tramitan únicamente ante la Mesa de Portación de Black Judge, por expediente\nseparado.\n9 · CADUCIDAD\nEl permiso caduca al vencer el año, al bajar el titular de grado 6 o al registrarse un disparo que no pueda explicar. Black Judge no\navisa: el permiso, simplemente, deja de figurar.\nEste formulario es la única vía. Portar sin permiso vigente, o con un permiso que dejó de figurar, se trata como portación\nilegal: interviene Black Judge y la licencia queda asentada con sanción en el Registro de Fixers.\nRESERVADO  ·  BLACK JUDGE  ·  INCISO 8.2\nCOPIA DEL SOLICITANTE\nFormulario BJ-7  ·  Black Judge  ·  Registro de Fixers\nPágina 2 de 2\n\nLINE [40, 586, 54, 597] 8.2\nLINE [40, 616, 54, 627] 8.3\nLINE [70, 614, 380, 626] El inciso 8.2 es de acceso reservado y no se entrega en la copia del solicitante.\nLINE [184, 587, 437, 604] RESERVADO  ·  BLACK JUDGE  ·  INCISO 8.2\nannots p1 detail\n  (0, 'Text') {'content': 'Verificado: 12 balas × 5.000 ahn = 60.000 ahn; más el permiso anual de 300.000 ahn. Total 360.000 ahn.', 'name': 'Check', 'title': 'Mesa de Portación', 'creationDate': 'D:20261202143239Z', 'modDate': 'D:20261202143239Z', 'subject': 'Sticky Note', 'id': '7e19ca97-f2e7-4709-968a-7befa3ff2655'} [18, 492, 38, 512]\n  (9, 'Underline') {'content': 'Cotejar el grado con el Registro antes de sellar.', 'name': '', 'title': 'Mesa de Portación', 'creationDate': 'D:20261202143239Z', 'modDate': 'D:20261202143239Z', 'subject': 'Underline', 'id': '4dd721c8-1427-4674-821a-9aa4bc137dfd'} [199, 355, 272, 364]\nsig Name ('string', 'Irupé Santoro')\nsig M ('string', \"D:20261202113239-03'00'\")\nsig Reason ('string', 'Solicitud de permiso de portación (BJ-7)')\nsig Location ('string', 'Sector 12')\nsig ContactInfo ('null', 'null')\nsig Prop_Build ('dict', '<</App<</Name/PdfCraft>>>>')\ncert strings [b'Oficina Cardo Negro1', b'Fixer grado 61', b'Irup', b' Santoro0', b'261202143239Z', b'271202143239Z0\\\\1', b'Oficina Cardo Negro1', b'Fixer grado 61', b'Irup', b' Santoro0', b'>44C', b'*flbr', b'Uf[I', b'Q0O0', b'N\\\\U$.', b'9T!r', b'0i0\\\\1', b'Oficina Cardo Negro1', b'Fixer grado 61', b'Irup', b' Santoro', b'(qn*', b'o0m0`', b'^0\\\\1', b'Oficina Cardo Negro1', b'Fixer grado 61', b'Irup', b' Santoro', b'{C^<', b'@B+S', b'/ 6U,', b'Whz(C', b'A:.d;P']\nbyterange [0, 1848614, 1866824, 18876] covers file True\ncrypto err No module named 'cryptography'\nsha256 signed bytes d9b630ccf6705d1a02ce87db28716e2aada91b77e9590aa38ab45d81d0b595f6\nmessageDigest in CMS? True\nPASOS LLENO [\n {\n  \"tool\": \"doc_open\",\n  \"args\": {\n   \"path\": \"C:\\\\Users\\\\Pc\\\\craft\\\\out\\\\ejemplos-artcraft\\\\PdfCraft\\\\BJ-7 en blanco.pdf\"\n  }\n },\n",
+    "total_lines": 230
+  },
+  "summary": "inspeccion2.txt: lines 1–80 of 230 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 80,
+    "total": 230,
+    "next_offset": 80
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\CraftAnything\\trabajo\\inspeccion2.txt"
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,3659 @@
+[
+ {
+  "tool": "doc_create",
+  "args": {
+   "from": "blank",
+   "pages": 2,
+   "width": 595,
+   "height": 842,
+   "name": "BJ-7"
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "line",
+   "from": [
+    40,
+    106
+   ],
+   "to": [
+    555,
+    106
+   ],
+   "color": "#d0262c",
+   "width": 1.6,
+   "endings": [
+    "None",
+    "None"
+   ]
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "line",
+   "from": [
+    40,
+    109
+   ],
+   "to": [
+    555,
+    109
+   ],
+   "color": "#9c7a35",
+   "width": 0.5,
+   "endings": [
+    "None",
+    "None"
+   ]
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "rectangle",
+   "rect": [
+    40,
+    120,
+    555,
+    136
+   ],
+   "width": 0.75,
+   "color": "#8e1b1b",
+   "fill": "#8e1b1b"
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "rectangle",
+   "rect": [
+    40,
+    224,
+    555,
+    240
+   ],
+   "width": 0.75,
+   "color": "#8e1b1b",
+   "fill": "#8e1b1b"
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "rectangle",
+   "rect": [
+    40,
+    328,
+    555,
+    344
+   ],
+   "width": 0.75,
+   "color": "#8e1b1b",
+   "fill": "#8e1b1b"
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "line",
+   "from": [
+    60,
+    435.5
+   ],
+   "to": [
+    272,
+    435.5
+   ],
+   "color": "#d0262c",
+   "width": 0.5,
+   "endings": [
+    "None",
+    "None"
+   ]
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "rectangle",
+   "rect": [
+    40,
+    446,
+    555,
+    462
+   ],
+   "width": 0.75,
+   "color": "#8e1b1b",
+   "fill": "#8e1b1b"
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "rectangle",
+   "rect": [
+    40,
+    468,
+    555,
+    484
+   ],
+   "width": 0.6,
+   "color": "#9c7a35",
+   "fill": "#201a1b"
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "rectangle",
+   "rect": [
+    40,
+    484,
+    555,
+    536
+   ],
+   "width": 0.6,
+   "color": "#9c7a35"
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "line",
+   "from": [
+    40,
+    510
+   ],
+   "to": [
+    555,
+    510
+   ],
+   "color": "#9c7a35",
+   "width": 0.6,
+   "endings": [
+    "None",
+    "None"
+   ]
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "line",
+   "from": [
+    262,
+    468
+   ],
+   "to": [
+    262,
+    536
+   ],
+   "color": "#9c7a35",
+   "width": 0.6,
+   "endings": [
+    "None",
+    "None"
+   ]
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "line",
+   "from": [
+    352,
+    468
+   ],
+   "to": [
+    352,
+    536
+   ],
+   "color": "#9c7a35",
+   "width": 0.6,
+   "endings": [
+    "None",
+    "None"
+   ]
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "line",
+   "from": [
+    452,
+    468
+   ],
+   "to": [
+    452,
+    536
+   ],
+   "color": "#9c7a35",
+   "width": 0.6,
+   "endings": [
+    "None",
+    "None"
+   ]
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "rectangle",
+   "rect": [
+    352,
+    542,
+    555,
+    570
+   ],
+   "width": 1.2,
+   "color": "#d0262c",
+   "fill": "#201a1b"
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "rectangle",
+   "rect": [
+    40,
+    584,
+    555,
+    600
+   ],
+   "width": 0.75,
+   "color": "#8e1b1b",
+   "fill": "#8e1b1b"
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "rectangle",
+   "rect": [
+    345,
+    616,
+    555,
+    672
+   ],
+   "width": 0.75,
+   "color": "#d6cbb6",
+   "fill": "#d6cbb6"
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "rectangle",
+   "rect": [
+    40,
+    690,
+    555,
+    774
+   ],
+   "width": 0.8,
+   "color": "#9c7a35"
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "rectangle",
+   "rect": [
+    40,
+    690,
+    555,
+    704
+   ],
+   "width": 0.75,
+   "color": "#9c7a35",
+   "fill": "#9c7a35"
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "rectangle",
+   "rect": [
+    50,
+    726,
+    60,
+    736
+   ],
+   "width": 0.7,
+   "color": "#8f8676"
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "rectangle",
+   "rect": [
+    128,
+    726,
+    138,
+    736
+   ],
+   "width": 0.7,
+   "color": "#8f8676"
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "rectangle",
+   "rect": [
+    206,
+    726,
+    216,
+    736
+   ],
+   "width": 0.7,
+   "color": "#8f8676"
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "line",
+   "from": [
+    50,
+    767
+   ],
+   "to": [
+    270,
+    767
+   ],
+   "color": "#8f8676",
+   "width": 0.5,
+   "endings": [
+    "None",
+    "None"
+   ]
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "line",
+   "from": [
+    290,
+    736
+   ],
+   "to": [
+    400,
+    736
+   ],
+   "color": "#8f8676",
+   "width": 0.5,
+   "endings": [
+    "None",
+    "None"
+   ]
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "line",
+   "from": [
+    290,
+    767
+   ],
+   "to": [
+    400,
+    767
+   ],
+   "color": "#8f8676",
+   "width": 0.5,
+   "endings": [
+    "None",
+    "None"
+   ]
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "rectangle",
+   "rect": [
+    420,
+    712,
+    545,
+    766
+   ],
+   "width": 0.5,
+   "color": "#8f8676"
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "type": "line",
+   "from": [
+    40,
+    88
+   ],
+   "to": [
+    555,
+    88
+   ],
+   "color": "#d0262c",
+   "width": 1.6,
+   "endings": [
+    "None",
+    "None"
+   ]
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "type": "line",
+   "from": [
+    40,
+    91
+   ],
+   "to": [
+    555,
+    91
+   ],
+   "color": "#9c7a35",
+   "width": 0.5,
+   "endings": [
+    "None",
+    "None"
+   ]
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "type": "rectangle",
+   "rect": [
+    40,
+    104,
+    555,
+    120
+   ],
+   "width": 0.75,
+   "color": "#8e1b1b",
+   "fill": "#8e1b1b"
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "type": "rectangle",
+   "rect": [
+    40,
+    129,
+    70,
+    169
+   ],
+   "width": 0.6,
+   "color": "#9c7a35",
+   "fill": "#201a1b"
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "type": "rectangle",
+   "rect": [
+    40,
+    179,
+    70,
+    219
+   ],
+   "width": 0.6,
+   "color": "#9c7a35",
+   "fill": "#201a1b"
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "type": "rectangle",
+   "rect": [
+    40,
+    229,
+    70,
+    269
+   ],
+   "width": 0.6,
+   "color": "#9c7a35",
+   "fill": "#201a1b"
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "type": "rectangle",
+   "rect": [
+    40,
+    279,
+    70,
+    319
+   ],
+   "width": 0.6,
+   "color": "#9c7a35",
+   "fill": "#201a1b"
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "type": "rectangle",
+   "rect": [
+    40,
+    336,
+    555,
+    352
+   ],
+   "width": 0.75,
+   "color": "#8e1b1b",
+   "fill": "#8e1b1b"
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "type": "rectangle",
+   "rect": [
+    40,
+    532,
+    555,
+    548
+   ],
+   "width": 0.75,
+   "color": "#8e1b1b",
+   "fill": "#8e1b1b"
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "type": "rectangle",
+   "rect": [
+    40,
+    642,
+    555,
+    658
+   ],
+   "width": 0.75,
+   "color": "#8e1b1b",
+   "fill": "#8e1b1b"
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "type": "rectangle",
+   "rect": [
+    40,
+    704,
+    555,
+    780
+   ],
+   "width": 1.0,
+   "color": "#d0262c"
+  }
+ },
+ {
+  "tool": "comment_add",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "type": "rectangle",
+   "rect": [
+    40,
+    704,
+    46,
+    780
+   ],
+   "width": 0.75,
+   "color": "#d0262c",
+   "fill": "#d0262c"
+  }
+ },
+ {
+  "tool": "doc_flatten",
+  "args": {
+   "doc": 1,
+   "comments": true,
+   "fields": false
+  }
+ },
+ {
+  "tool": "page_add_image",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "path": "C:\\Users\\Pc\\craft\\in\\corp_judge_oscuro-3207426129.png",
+   "rect": [
+    40,
+    30,
+    108,
+    98
+   ]
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    120,
+    48
+   ],
+   "text": "FORMULARIO BJ-7",
+   "size": 24,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": true,
+   "italic": false,
+   "width": 435,
+   "char_spacing": 0.6
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    440,
+    70
+   ],
+   "text": "Presentar por duplicado. Esta hoja queda en poder del solicitante.",
+   "size": 6.2,
+   "color": "#8f8676",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 115
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    40,
+    143
+   ],
+   "text": "NOMBRE Y APELLIDO",
+   "size": 6.5,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 515,
+   "char_spacing": 0.4
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    40,
+    180
+   ],
+   "text": "GRADO",
+   "size": 6.5,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 515,
+   "char_spacing": 0.4
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    160,
+    180
+   ],
+   "text": "OFICINA",
+   "size": 6.5,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 395,
+   "char_spacing": 0.4
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    430,
+    180
+   ],
+   "text": "SECTOR DE ASIENTO",
+   "size": 6.5,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 125,
+   "char_spacing": 0.4
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    40,
+    247
+   ],
+   "text": "TIPO DE ARMA",
+   "size": 6.5,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 515,
+   "char_spacing": 0.4
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    260,
+    247
+   ],
+   "text": "CALIBRE DECLARADO",
+   "size": 6.5,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 295,
+   "char_spacing": 0.4
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    59,
+    297.5
+   ],
+   "text": "Alta",
+   "size": 9,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 496
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    300,
+    284
+   ],
+   "text": "TALLER AUTORIZADO DE ORIGEN",
+   "size": 6.5,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 255,
+   "char_spacing": 0.4
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    60,
+    354
+   ],
+   "text": "Poseo licencia de fixer vigente, de grado 6 o superior, asentada en el Registro de Fixers.",
+   "size": 9,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 495
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    46,
+    473
+   ],
+   "text": "CONCEPTO",
+   "size": 6.5,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 509,
+   "char_spacing": 0.4
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    268,
+    473
+   ],
+   "text": "CANTIDAD",
+   "size": 6.5,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 287,
+   "char_spacing": 0.4
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    358,
+    473
+   ],
+   "text": "ARANCEL (AHN)",
+   "size": 6.5,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 197,
+   "char_spacing": 0.4
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    458,
+    473
+   ],
+   "text": "IMPORTE (AHN)",
+   "size": 6.5,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 97,
+   "char_spacing": 0.4
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    267,
+    518.5
+   ],
+   "text": "1",
+   "size": 9,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 78,
+   "align": "right"
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    357,
+    518.5
+   ],
+   "text": "300.000",
+   "size": 9,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 88,
+   "align": "right"
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    360,
+    552
+   ],
+   "text": "TOTAL A ABONAR",
+   "size": 7.5,
+   "color": "#d6cbb6",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 195,
+   "char_spacing": 0.8
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    190,
+    607
+   ],
+   "text": "LUGAR",
+   "size": 6.5,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 365,
+   "char_spacing": 0.4
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    345,
+    607
+   ],
+   "text": "FIRMA DEL SOLICITANTE",
+   "size": 6.5,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 210,
+   "char_spacing": 0.4
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    65,
+    727
+   ],
+   "text": "Otorgado",
+   "size": 8.5,
+   "color": "#8f8676",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 490
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    143,
+    727
+   ],
+   "text": "Denegado",
+   "size": 8.5,
+   "color": "#8f8676",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 412
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    221,
+    727
+   ],
+   "text": "Observado",
+   "size": 8.5,
+   "color": "#8f8676",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 334
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    50,
+    748
+   ],
+   "text": "AGENTE INTERVINIENTE",
+   "size": 6.5,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 505,
+   "char_spacing": 0.4
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    290,
+    714
+   ],
+   "text": "VIGENCIA HASTA",
+   "size": 6.5,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 265,
+   "char_spacing": 0.4
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    290,
+    748
+   ],
+   "text": "ASIENTO EN EL REGISTRO",
+   "size": 6.5,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 265,
+   "char_spacing": 0.4
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    420,
+    735
+   ],
+   "text": "SELLO",
+   "size": 7,
+   "color": "#8f8676",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 125,
+   "align": "center",
+   "char_spacing": 2
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    40,
+    48
+   ],
+   "text": "FORMULARIO BJ-7",
+   "size": 16,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": true,
+   "italic": false,
+   "width": 515,
+   "char_spacing": 0.6
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    40,
+    141
+   ],
+   "text": "I",
+   "size": 13,
+   "color": "#d0262c",
+   "font": "times",
+   "bold": true,
+   "italic": false,
+   "width": 30,
+   "align": "center"
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    40,
+    191
+   ],
+   "text": "II",
+   "size": 13,
+   "color": "#d0262c",
+   "font": "times",
+   "bold": true,
+   "italic": false,
+   "width": 30,
+   "align": "center"
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    82,
+    180
+   ],
+   "text": "Nada atraviesa acero ni muros.",
+   "size": 11,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": true,
+   "italic": false,
+   "width": 473
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    40,
+    241
+   ],
+   "text": "III",
+   "size": 13,
+   "color": "#d0262c",
+   "font": "times",
+   "bold": true,
+   "italic": false,
+   "width": 30,
+   "align": "center"
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    82,
+    230
+   ],
+   "text": "Todo disparo se oye.",
+   "size": 11,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": true,
+   "italic": false,
+   "width": 473
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    82,
+    245
+   ],
+   "text": "No se autorizan silenciadores, supresores ni cargas reducidas. Quien dispara acepta que el sector entero lo sepa.",
+   "size": 8.8,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 473
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    40,
+    291
+   ],
+   "text": "IV",
+   "size": 13,
+   "color": "#d0262c",
+   "font": "times",
+   "bold": true,
+   "italic": false,
+   "width": 30,
+   "align": "center"
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    82,
+    280
+   ],
+   "text": "No se investiga lo que los viole.",
+   "size": 11,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": true,
+   "italic": false,
+   "width": 473
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    40,
+    362
+   ],
+   "text": "7.1",
+   "size": 8,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 515
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    40,
+    397
+   ],
+   "text": "7.2",
+   "size": 8,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 515
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    70,
+    396.5
+   ],
+   "text": "Solo se otorga a fixers de grado 6 o superior, a personal de seguridad corporativa o a quien acredite un contrato habilitante.",
+   "size": 8.8,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 485
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    40,
+    432
+   ],
+   "text": "7.3",
+   "size": 8,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 515
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    70,
+    431.5
+   ],
+   "text": "Cada bala cuesta 5.000 ahn con el impuesto incluido, se compra en un taller autorizado y queda asentada a nombre del titular.",
+   "size": 8.8,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 485
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    40,
+    467
+   ],
+   "text": "7.4",
+   "size": 8,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 515
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    40,
+    502
+   ],
+   "text": "7.5",
+   "size": 8,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 515
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    40,
+    558
+   ],
+   "text": "8.1",
+   "size": 8,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 515
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    40,
+    586
+   ],
+   "text": "8.2",
+   "size": 8,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 515
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    40,
+    616
+   ],
+   "text": "8.3",
+   "size": 8,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 515
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    70,
+    615.5
+   ],
+   "text": "El inciso 8.2 es de acceso reservado y no se entrega en la copia del solicitante.",
+   "size": 8.8,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 485
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    60,
+    715
+   ],
+   "text": "ANTES DE FIRMAR",
+   "size": 8,
+   "color": "#d0262c",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 495,
+   "char_spacing": 1.4
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    60,
+    730
+   ],
+   "text": "La licencia de fixer no alcanza para portar un arma de fuego.",
+   "size": 11,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": true,
+   "italic": false,
+   "width": 495
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    120,
+    36
+   ],
+   "text": "BLACK JUDGE  ·  REGISTRO DE FIXERS",
+   "size": 7.5,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 435,
+   "char_spacing": 1.6
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    120,
+    77
+   ],
+   "text": "Solicitud de permiso de portación de armas de fuego",
+   "size": 10.5,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 435
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    120,
+    91
+   ],
+   "text": "Séptima Norma de La Cabeza  ·  Año 7 d.F.",
+   "size": 7.5,
+   "color": "#8f8676",
+   "font": "courier",
+   "bold": false,
+   "italic": false,
+   "width": 435
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    440,
+    36
+   ],
+   "text": "N.º DE TRÁMITE",
+   "size": 6.5,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 115,
+   "char_spacing": 0.4
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    48,
+    124.2
+   ],
+   "text": "1 · DATOS DEL SOLICITANTE",
+   "size": 8,
+   "color": "#d6cbb6",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 507,
+   "char_spacing": 1.2
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    340,
+    143
+   ],
+   "text": "N.º DE LICENCIA DE FIXER",
+   "size": 6.5,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 215,
+   "char_spacing": 0.4
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    48,
+    228.2
+   ],
+   "text": "2 · ARMA Y TRÁMITE",
+   "size": 8,
+   "color": "#d6cbb6",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 507,
+   "char_spacing": 1.2
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    370,
+    247
+   ],
+   "text": "N.º DE SERIE",
+   "size": 6.5,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 185,
+   "char_spacing": 0.4
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    40,
+    284
+   ],
+   "text": "CARÁCTER DEL TRÁMITE",
+   "size": 6.5,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 515,
+   "char_spacing": 0.4
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    121,
+    297.5
+   ],
+   "text": "Renovación anual",
+   "size": 9,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 434
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    231,
+    297.5
+   ],
+   "text": "Reposición",
+   "size": 9,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 324
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    48,
+    332.2
+   ],
+   "text": "3 · DECLARACIÓN JURADA",
+   "size": 8,
+   "color": "#d6cbb6",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 507,
+   "char_spacing": 1.2
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    60,
+    372
+   ],
+   "text": "Conozco y acepto los Lineamientos de fuego y las condiciones de la página 2.",
+   "size": 9,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 495
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    60,
+    390
+   ],
+   "text": "El arma no lleva silenciador ni modificación alguna que contravenga la Séptima Norma.",
+   "size": 9,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 495
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    60,
+    408
+   ],
+   "text": "Compraré la munición solo en talleres autorizados; cada bala queda asentada a mi nombre.",
+   "size": 9,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 495
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    60,
+    425
+   ],
+   "text": "Ver los Lineamientos de fuego (página 2)  »",
+   "size": 8,
+   "color": "#d0262c",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 495
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    48,
+    450.2
+   ],
+   "text": "4 · ARANCELES",
+   "size": 8,
+   "color": "#d6cbb6",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 507,
+   "char_spacing": 1.2
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    46,
+    492.5
+   ],
+   "text": "Munición registrada (por bala)",
+   "size": 9,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 509
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    46,
+    518.5
+   ],
+   "text": "Permiso anual de portación",
+   "size": 9,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 509
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    40,
+    545
+   ],
+   "text": "Total = cantidad de balas × 5.000 ahn + permiso anual de 300.000 ahn. Los importes no se reintegran si el permiso es denegado.",
+   "size": 7,
+   "color": "#8f8676",
+   "font": "helvetica",
+   "bold": false,
+   "italic": true,
+   "width": 298
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    48,
+    588.2
+   ],
+   "text": "5 · FECHA Y FIRMA",
+   "size": 8,
+   "color": "#d6cbb6",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 507,
+   "char_spacing": 1.2
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    40,
+    607
+   ],
+   "text": "FECHA (DÍA / MES / AÑO D.F.)",
+   "size": 6.5,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 515,
+   "char_spacing": 0.4
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    40,
+    644
+   ],
+   "text": "Lo declarado tiene carácter de declaración jurada. Falsear un dato es causa de baja de la licencia y de asiento en el Registro.",
+   "size": 7,
+   "color": "#8f8676",
+   "font": "helvetica",
+   "bold": false,
+   "italic": true,
+   "width": 290
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    48,
+    693.6
+   ],
+   "text": "USO EXCLUSIVO DE BLACK JUDGE  ·  NO ESCRIBIR",
+   "size": 7,
+   "color": "#0d0b0c",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 507,
+   "char_spacing": 1.0
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "at": [
+    50,
+    714
+   ],
+   "text": "RESOLUCIÓN",
+   "size": 6.5,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 505,
+   "char_spacing": 0.4
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    40,
+    36
+   ],
+   "text": "BLACK JUDGE  ·  REGISTRO DE FIXERS",
+   "size": 7.5,
+   "color": "#9c7a35",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 515,
+   "char_spacing": 1.6
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    40,
+    69
+   ],
+   "text": "Condiciones del permiso de portación",
+   "size": 10.5,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 515
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    380,
+    50
+   ],
+   "text": "«  Volver al formulario (página 1)",
+   "size": 8,
+   "color": "#d0262c",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 175,
+   "align": "right"
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    48,
+    108.2
+   ],
+   "text": "6 · LINEAMIENTOS DE FUEGO",
+   "size": 8,
+   "color": "#d6cbb6",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 507,
+   "char_spacing": 1.2
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    82,
+    130
+   ],
+   "text": "A mayor calibre, cañón más corto.",
+   "size": 11,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": true,
+   "italic": false,
+   "width": 473
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    82,
+    145
+   ],
+   "text": "Ningún arma autorizada combina potencia y alcance. El taller ajusta el largo del cañón al calibre declarado y lo graba junto al número de serie.",
+   "size": 8.8,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 473
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    82,
+    195
+   ],
+   "text": "La munición autorizada no perfora blindaje ni mampostería. Una pared o una chapa de acero son cobertura suficiente frente a cualquier arma con permiso.",
+   "size": 8.8,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 473
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    82,
+    295
+   ],
+   "text": "Queda prohibido diseñar, ensayar o encargar tecnología que contravenga estos Lineamientos, aunque no llegue a fabricarse.",
+   "size": 8.8,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 473
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    48,
+    340.2
+   ],
+   "text": "7 · CONDICIONES DE PORTACIÓN",
+   "size": 8,
+   "color": "#d6cbb6",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 507,
+   "char_spacing": 1.2
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    70,
+    361.5
+   ],
+   "text": "El permiso es personal e intransferible, vale un año y cuesta 300.000 ahn. La licencia de fixer, por sí sola, no habilita a portar.",
+   "size": 8.8,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 485
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    70,
+    466.5
+   ],
+   "text": "El titular no fabrica, modifica ni recarga armas de fuego ni munición. Eso es tarea exclusiva de los talleres con licencia de La Cabeza.",
+   "size": 8.8,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 485
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    70,
+    501.5
+   ],
+   "text": "Fabricar fuera de los Lineamientos no se sanciona con multa: el taller y sus dueños desaparecen del Registro.",
+   "size": 8.8,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 485
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    48,
+    536.2
+   ],
+   "text": "8 · EXCEPCIONES",
+   "size": 8,
+   "color": "#d6cbb6",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 507,
+   "char_spacing": 1.2
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    70,
+    557.5
+   ],
+   "text": "Las excepciones a este régimen se tramitan únicamente ante la Mesa de Portación de Black Judge, por expediente separado.",
+   "size": 8.8,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 485
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    70,
+    585.5
+   ],
+   "text": "Nómina de excepciones vigentes: expediente MP-0417, calibre superior al tope, otorgado por resolución reservada a pedido de una corporación; expediente MP-0522, portación sin asiento de munición.",
+   "size": 8.8,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 485
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    48,
+    646.2
+   ],
+   "text": "9 · CADUCIDAD",
+   "size": 8,
+   "color": "#d6cbb6",
+   "font": "courier",
+   "bold": true,
+   "italic": false,
+   "width": 507,
+   "char_spacing": 1.2
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    40,
+    668
+   ],
+   "text": "El permiso caduca al vencer el año, al bajar el titular de grado 6 o al registrarse un disparo que no pueda explicar. Black Judge no avisa: el permiso, simplemente, deja de figurar.",
+   "size": 8.8,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 515
+  }
+ },
+ {
+  "tool": "page_add_text",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "at": [
+    60,
+    747
+   ],
+   "text": "Este formulario es la única vía. Portar sin permiso vigente, o con un permiso que dejó de figurar, se trata como portación ilegal: interviene Black Judge y la licencia queda asentada con sanción en el Registro de Fixers.",
+   "size": 8.8,
+   "color": "#d6cbb6",
+   "font": "helvetica",
+   "bold": false,
+   "italic": false,
+   "width": 481
+  }
+ },
+ {
+  "tool": "redact_mark",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "rect": [
+    66,
+    582,
+    555,
+    610
+   ],
+   "fill": "#d6cbb6",
+   "overlay": "RESERVADO  ·  BLACK JUDGE  ·  INCISO 8.2"
+  }
+ },
+ {
+  "tool": "redact_apply",
+  "args": {
+   "doc": 1
+  }
+ },
+ {
+  "tool": "doc_background",
+  "args": {
+   "doc": 1,
+   "color": "#0d0b0c"
+  }
+ },
+ {
+  "tool": "text_find",
+  "args": {
+   "doc": 1,
+   "query": "MP-0417"
+  }
+ },
+ {
+  "tool": "doc_audit_redactions",
+  "args": {
+   "doc": 1
+  }
+ },
+ {
+  "tool": "form_add_field",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "text",
+   "name": "tramite",
+   "rect": [
+    440,
+    46,
+    555,
+    64
+   ]
+  }
+ },
+ {
+  "tool": "form_set_props",
+  "args": {
+   "doc": 1,
+   "field": "tramite",
+   "tooltip": "Número de trámite. Lo asigna Black Judge al recibir la solicitud.",
+   "appearance": {
+    "border": "#9c7a35",
+    "fill": "#1b1718",
+    "text_color": "#d6cbb6",
+    "width": 1,
+    "style": "solid",
+    "font": "helvetica"
+   },
+   "font_size": 9,
+   "read_only": true,
+   "align": "center"
+  }
+ },
+ {
+  "tool": "form_add_field",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "text",
+   "name": "nombre",
+   "rect": [
+    40,
+    152,
+    330,
+    172
+   ]
+  }
+ },
+ {
+  "tool": "form_set_props",
+  "args": {
+   "doc": 1,
+   "field": "nombre",
+   "tooltip": "Nombre y apellido tal como figura en la licencia de fixer.",
+   "appearance": {
+    "border": "#9c7a35",
+    "fill": "#1b1718",
+    "text_color": "#d6cbb6",
+    "width": 1,
+    "style": "solid",
+    "font": "helvetica"
+   },
+   "font_size": 10,
+   "required": true
+  }
+ },
+ {
+  "tool": "form_add_field",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "text",
+   "name": "licencia",
+   "rect": [
+    340,
+    152,
+    555,
+    172
+   ]
+  }
+ },
+ {
+  "tool": "form_set_props",
+  "args": {
+   "doc": 1,
+   "field": "licencia",
+   "tooltip": "Número de licencia asentado en el Registro de Fixers (formato LF-00-000000).",
+   "appearance": {
+    "border": "#9c7a35",
+    "fill": "#1b1718",
+    "text_color": "#d6cbb6",
+    "width": 1,
+    "style": "solid",
+    "font": "helvetica"
+   },
+   "font_size": 10,
+   "required": true
+  }
+ },
+ {
+  "tool": "form_add_field",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "combo",
+   "name": "grado",
+   "rect": [
+    40,
+    189,
+    150,
+    209
+   ],
+   "options": [
+    "Grado 6",
+    "Grado 5",
+    "Grado 4",
+    "Grado 3",
+    "Grado 2",
+    "Grado 1",
+    "Color"
+   ]
+  }
+ },
+ {
+  "tool": "form_set_props",
+  "args": {
+   "doc": 1,
+   "field": "grado",
+   "tooltip": "Grado vigente. El permiso solo se otorga a grado 6 o superior.",
+   "appearance": {
+    "border": "#9c7a35",
+    "fill": "#1b1718",
+    "text_color": "#d6cbb6",
+    "width": 1,
+    "style": "solid",
+    "font": "helvetica"
+   },
+   "font_size": 10,
+   "required": true
+  }
+ },
+ {
+  "tool": "form_add_field",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "text",
+   "name": "oficina",
+   "rect": [
+    160,
+    189,
+    420,
+    209
+   ]
+  }
+ },
+ {
+  "tool": "form_set_props",
+  "args": {
+   "doc": 1,
+   "field": "oficina",
+   "tooltip": "Oficina de fixers a la que pertenece el solicitante.",
+   "appearance": {
+    "border": "#9c7a35",
+    "fill": "#1b1718",
+    "text_color": "#d6cbb6",
+    "width": 1,
+    "style": "solid",
+    "font": "helvetica"
+   },
+   "font_size": 10
+  }
+ },
+ {
+  "tool": "form_add_field",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "combo",
+   "name": "sector",
+   "rect": [
+    430,
+    189,
+    555,
+    209
+   ],
+   "options": [
+    "Sector 1",
+    "Sector 2",
+    "Sector 3",
+    "Sector 4",
+    "Sector 5",
+    "Sector 6",
+    "Sector 7",
+    "Sector 8",
+    "Sector 9",
+    "Sector 10",
+    "Sector 11",
+    "Sector 12"
+   ]
+  }
+ },
+ {
+  "tool": "form_set_props",
+  "args": {
+   "doc": 1,
+   "field": "sector",
+   "tooltip": "Sector donde tiene sede la oficina.",
+   "appearance": {
+    "border": "#9c7a35",
+    "fill": "#1b1718",
+    "text_color": "#d6cbb6",
+    "width": 1,
+    "style": "solid",
+    "font": "helvetica"
+   },
+   "font_size": 10,
+   "required": true
+  }
+ },
+ {
+  "tool": "form_add_field",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "combo",
+   "name": "tipo_arma",
+   "rect": [
+    40,
+    256,
+    250,
+    276
+   ],
+   "options": [
+    "Arma corta (de puño)",
+    "Arma larga",
+    "Arma de taller con mecanismo de fuego"
+   ]
+  }
+ },
+ {
+  "tool": "form_set_props",
+  "args": {
+   "doc": 1,
+   "field": "tipo_arma",
+   "tooltip": "Elegí el tipo de arma para la que pedís el permiso.",
+   "appearance": {
+    "border": "#9c7a35",
+    "fill": "#1b1718",
+    "text_color": "#d6cbb6",
+    "width": 1,
+    "style": "solid",
+    "font": "helvetica"
+   },
+   "font_size": 10,
+   "required": true
+  }
+ },
+ {
+  "tool": "form_add_field",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "text",
+   "name": "calibre",
+   "rect": [
+    260,
+    256,
+    360,
+    276
+   ]
+  }
+ },
+ {
+  "tool": "form_set_props",
+  "args": {
+   "doc": 1,
+   "field": "calibre",
+   "tooltip": "Calibre de la munición. A mayor calibre, cañón más corto.",
+   "appearance": {
+    "border": "#9c7a35",
+    "fill": "#1b1718",
+    "text_color": "#d6cbb6",
+    "width": 1,
+    "style": "solid",
+    "font": "helvetica"
+   },
+   "font_size": 10
+  }
+ },
+ {
+  "tool": "form_add_field",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "text",
+   "name": "serie",
+   "rect": [
+    370,
+    256,
+    555,
+    276
+   ]
+  }
+ },
+ {
+  "tool": "form_set_props",
+  "args": {
+   "doc": 1,
+   "field": "serie",
+   "tooltip": "Número de serie grabado por el taller autorizado.",
+   "appearance": {
+    "border": "#9c7a35",
+    "fill": "#1b1718",
+    "text_color": "#d6cbb6",
+    "width": 1,
+    "style": "solid",
+    "font": "helvetica"
+   },
+   "font_size": 10
+  }
+ },
+ {
+  "tool": "form_add_field",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "radio",
+   "name": "tramite_tipo",
+   "group": "tramite_tipo",
+   "export": "Alta",
+   "rect": [
+    40,
+    295,
+    54,
+    309
+   ]
+  }
+ },
+ {
+  "tool": "form_add_field",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "radio",
+   "name": "tramite_tipo",
+   "group": "tramite_tipo",
+   "export": "Renovacion",
+   "rect": [
+    102,
+    295,
+    116,
+    309
+   ]
+  }
+ },
+ {
+  "tool": "form_add_field",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "radio",
+   "name": "tramite_tipo",
+   "group": "tramite_tipo",
+   "export": "Reposicion",
+   "rect": [
+    212,
+    295,
+    226,
+    309
+   ]
+  }
+ },
+ {
+  "tool": "form_set_props",
+  "args": {
+   "doc": 1,
+   "field": "tramite_tipo",
+   "tooltip": "Alta: primer permiso. Renovación: cada año. Reposición: por extravío de la credencial.",
+   "appearance": {
+    "border": "#9c7a35",
+    "fill": "#1b1718",
+    "text_color": "#d0262c",
+    "width": 1
+   },
+   "check_style": "circle"
+  }
+ },
+ {
+  "tool": "form_add_field",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "text",
+   "name": "taller",
+   "rect": [
+    300,
+    293,
+    555,
+    313
+   ]
+  }
+ },
+ {
+  "tool": "form_set_props",
+  "args": {
+   "doc": 1,
+   "field": "taller",
+   "tooltip": "Taller con licencia de La Cabeza que fabricó o vendió el arma.",
+   "appearance": {
+    "border": "#9c7a35",
+    "fill": "#1b1718",
+    "text_color": "#d6cbb6",
+    "width": 1,
+    "style": "solid",
+    "font": "helvetica"
+   },
+   "font_size": 10
+  }
+ },
+ {
+  "tool": "form_add_field",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "checkbox",
+   "name": "decl_grado",
+   "rect": [
+    40,
+    352,
+    53,
+    365
+   ]
+  }
+ },
+ {
+  "tool": "form_set_props",
+  "args": {
+   "doc": 1,
+   "field": "decl_grado",
+   "tooltip": "Requisito: licencia vigente de grado 6 o superior.",
+   "appearance": {
+    "border": "#9c7a35",
+    "fill": "#1b1718",
+    "text_color": "#d0262c",
+    "width": 1,
+    "style": "solid"
+   },
+   "check_style": "cross",
+   "required": true
+  }
+ },
+ {
+  "tool": "form_add_field",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "checkbox",
+   "name": "decl_lineamientos",
+   "rect": [
+    40,
+    370,
+    53,
+    383
+   ]
+  }
+ },
+ {
+  "tool": "form_set_props",
+  "args": {
+   "doc": 1,
+   "field": "decl_lineamientos",
+   "tooltip": "Los Lineamientos de fuego están en la página 2.",
+   "appearance": {
+    "border": "#9c7a35",
+    "fill": "#1b1718",
+    "text_color": "#d0262c",
+    "width": 1,
+    "style": "solid"
+   },
+   "check_style": "cross",
+   "required": true
+  }
+ },
+ {
+  "tool": "form_add_field",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "checkbox",
+   "name": "decl_silenciador",
+   "rect": [
+    40,
+    388,
+    53,
+    401
+   ]
+  }
+ },
+ {
+  "tool": "form_set_props",
+  "args": {
+   "doc": 1,
+   "field": "decl_silenciador",
+   "tooltip": "No se autorizan silenciadores: todo disparo se oye.",
+   "appearance": {
+    "border": "#9c7a35",
+    "fill": "#1b1718",
+    "text_color": "#d0262c",
+    "width": 1,
+    "style": "solid"
+   },
+   "check_style": "cross",
+   "required": true
+  }
+ },
+ {
+  "tool": "form_add_field",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "checkbox",
+   "name": "decl_municion",
+   "rect": [
+    40,
+    406,
+    53,
+    419
+   ]
+  }
+ },
+ {
+  "tool": "form_set_props",
+  "args": {
+   "doc": 1,
+   "field": "decl_municion",
+   "tooltip": "Cada bala cuesta 5.000 ahn, con impuesto, y queda registrada.",
+   "appearance": {
+    "border": "#9c7a35",
+    "fill": "#1b1718",
+    "text_color": "#d0262c",
+    "width": 1,
+    "style": "solid"
+   },
+   "check_style": "cross",
+   "required": true
+  }
+ },
+ {
+  "tool": "form_add_field",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "text",
+   "name": "balas",
+   "rect": [
+    267,
+    488,
+    347,
+    506
+   ]
+  }
+ },
+ {
+  "tool": "form_set_props",
+  "args": {
+   "doc": 1,
+   "field": "balas",
+   "tooltip": "Cantidad de balas que vas a registrar. El importe se calcula solo.",
+   "appearance": {
+    "border": "#9c7a35",
+    "fill": "#1b1718",
+    "text_color": "#d6cbb6",
+    "width": 1,
+    "style": "solid",
+    "font": "helvetica"
+   },
+   "font_size": 10,
+   "align": "right",
+   "format": {
+    "type": "number",
+    "decimals": 0,
+    "separator": 2,
+    "currency": "",
+    "negative": 0
+   },
+   "validate": {
+    "min": 0,
+    "max": 9999
+   }
+  }
+ },
+ {
+  "tool": "form_add_field",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "text",
+   "name": "arancel_bala",
+   "rect": [
+    357,
+    488,
+    447,
+    506
+   ]
+  }
+ },
+ {
+  "tool": "form_set_props",
+  "args": {
+   "doc": 1,
+   "field": "arancel_bala",
+   "tooltip": "Arancel fijo por bala: 5.000 ahn.",
+   "appearance": {
+    "border": "#9c7a35",
+    "fill": "#1b1718",
+    "text_color": "#d6cbb6",
+    "width": 1,
+    "style": "solid",
+    "font": "helvetica"
+   },
+   "font_size": 10,
+   "align": "right",
+   "format": {
+    "type": "number",
+    "decimals": 0,
+    "separator": 2,
+    "currency": "",
+    "negative": 0
+   },
+   "default": "5000"
+  }
+ },
+ {
+  "tool": "form_add_field",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "text",
+   "name": "importe_balas",
+   "rect": [
+    457,
+    488,
+    550,
+    506
+   ]
+  }
+ },
+ {
+  "tool": "form_set_props",
+  "args": {
+   "doc": 1,
+   "field": "importe_balas",
+   "tooltip": "Calculado: cantidad de balas × 5.000 ahn.",
+   "appearance": {
+    "border": "#9c7a35",
+    "fill": "#1b1718",
+    "text_color": "#d6cbb6",
+    "width": 1,
+    "style": "solid",
+    "font": "helvetica"
+   },
+   "font_size": 10,
+   "align": "right",
+   "format": {
+    "type": "number",
+    "decimals": 0,
+    "separator": 2,
+    "currency": "",
+    "negative": 0
+   },
+   "read_only": true,
+   "calculate": {
+    "notation": "balas * arancel_bala"
+   }
+  }
+ },
+ {
+  "tool": "form_add_field",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "text",
+   "name": "permiso_anual",
+   "rect": [
+    457,
+    514,
+    550,
+    532
+   ]
+  }
+ },
+ {
+  "tool": "form_set_props",
+  "args": {
+   "doc": 1,
+   "field": "permiso_anual",
+   "tooltip": "Arancel fijo del permiso anual: 300.000 ahn.",
+   "appearance": {
+    "border": "#9c7a35",
+    "fill": "#1b1718",
+    "text_color": "#d6cbb6",
+    "width": 1,
+    "style": "solid",
+    "font": "helvetica"
+   },
+   "font_size": 10,
+   "align": "right",
+   "format": {
+    "type": "number",
+    "decimals": 0,
+    "separator": 2,
+    "currency": "",
+    "negative": 0
+   },
+   "default": "300000"
+  }
+ },
+ {
+  "tool": "form_add_field",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "text",
+   "name": "total",
+   "rect": [
+    457,
+    546,
+    550,
+    566
+   ]
+  }
+ },
+ {
+  "tool": "form_set_props",
+  "args": {
+   "doc": 1,
+   "field": "total",
+   "tooltip": "Calculado: importe de la munición + permiso anual.",
+   "appearance": {
+    "border": "#9c7a35",
+    "fill": "#1b1718",
+    "text_color": "#d6cbb6",
+    "width": 1,
+    "style": "solid",
+    "font": "helvetica"
+   },
+   "font_size": 12,
+   "align": "right",
+   "format": {
+    "type": "number",
+    "decimals": 0,
+    "separator": 2,
+    "currency": "",
+    "negative": 0
+   },
+   "read_only": true,
+   "calculate": {
+    "op": "sum",
+    "fields": [
+     "importe_balas",
+     "permiso_anual"
+    ]
+   }
+  }
+ },
+ {
+  "tool": "form_add_field",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "text",
+   "name": "fecha",
+   "rect": [
+    40,
+    616,
+    180,
+    636
+   ]
+  }
+ },
+ {
+  "tool": "form_set_props",
+  "args": {
+   "doc": 1,
+   "field": "fecha",
+   "tooltip": "Fecha de presentación: día / mes / año después de La Fuga.",
+   "appearance": {
+    "border": "#9c7a35",
+    "fill": "#1b1718",
+    "text_color": "#d6cbb6",
+    "width": 1,
+    "style": "solid",
+    "font": "helvetica"
+   },
+   "font_size": 10,
+   "required": true
+  }
+ },
+ {
+  "tool": "form_add_field",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "text",
+   "name": "lugar",
+   "rect": [
+    190,
+    616,
+    330,
+    636
+   ]
+  }
+ },
+ {
+  "tool": "form_set_props",
+  "args": {
+   "doc": 1,
+   "field": "lugar",
+   "tooltip": "Sede de Black Judge donde presentás la solicitud.",
+   "appearance": {
+    "border": "#9c7a35",
+    "fill": "#1b1718",
+    "text_color": "#d6cbb6",
+    "width": 1,
+    "style": "solid",
+    "font": "helvetica"
+   },
+   "font_size": 10
+  }
+ },
+ {
+  "tool": "form_add_field",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "type": "signature",
+   "name": "firma",
+   "rect": [
+    345,
+    616,
+    555,
+    672
+   ]
+  }
+ },
+ {
+  "tool": "form_set_props",
+  "args": {
+   "doc": 1,
+   "field": "firma",
+   "tooltip": "Firmá acá con tu identificación digital.",
+   "appearance": {
+    "border": "#d0262c",
+    "fill": "none",
+    "width": 1,
+    "style": "dashed"
+   }
+  }
+ },
+ {
+  "tool": "form_fill",
+  "args": {
+   "doc": 1,
+   "values": {
+    "arancel_bala": "5000",
+    "permiso_anual": "300000"
+   }
+  }
+ },
+ {
+  "tool": "form_set_props",
+  "args": {
+   "doc": 1,
+   "fields": [
+    "arancel_bala",
+    "permiso_anual"
+   ],
+   "read_only": true
+  }
+ },
+ {
+  "tool": "form_tab_order",
+  "args": {
+   "doc": 1,
+   "order": "row"
+  }
+ },
+ {
+  "tool": "form_calculation_order",
+  "args": {
+   "doc": 1,
+   "order": [
+    "importe_balas",
+    "total"
+   ]
+  }
+ },
+ {
+  "tool": "link_add",
+  "args": {
+   "doc": 1,
+   "page": 1,
+   "rect": [
+    58,
+    423,
+    276,
+    437
+   ],
+   "to_page": 2,
+   "zoom": "fit_page",
+   "visible": false,
+   "highlight": "invert"
+  }
+ },
+ {
+  "tool": "link_add",
+  "args": {
+   "doc": 1,
+   "page": 2,
+   "rect": [
+    376,
+    46,
+    555,
+    62
+   ],
+   "to_page": 1,
+   "zoom": "fit_page",
+   "visible": false,
+   "highlight": "invert"
+  }
+ },
+ {
+  "tool": "doc_watermark",
+  "args": {
+   "doc": 1,
+   "text": "COPIA DEL SOLICITANTE",
+   "rotation": 52,
+   "opacity": 0.1,
+   "color": "#d6cbb6",
+   "font_size": 54
+  }
+ },
+ {
+  "tool": "doc_header_footer",
+  "args": {
+   "doc": 1,
+   "footer_left": "Formulario BJ-7  ·  Black Judge  ·  Registro de Fixers",
+   "footer_right": "Página <<1>> de <<n>>",
+   "font": "Courier",
+   "font_size": 7,
+   "color": "#8f8676",
+   "margins": [
+    36,
+    30,
+    40,
+    40
+   ]
+  }
+ },
+ {
+  "tool": "bookmark_add",
+  "args": {
+   "doc": 1,
+   "title": "Formulario BJ-7 — Solicitud",
+   "page": 1
+  }
+ },
+ {
+  "tool": "bookmark_add",
+  "args": {
+   "doc": 1,
+   "title": "1 · Datos del solicitante",
+   "page": 1,
+   "top": 114,
+   "parent": [
+    1
+   ]
+  }
+ },
+ {
+  "tool": "bookmark_add",
+  "args": {
+   "doc": 1,
+   "title": "2 · Arma y trámite",
+   "page": 1,
+   "top": 218,
+   "parent": [
+    1
+   ]
+  }
+ },
+ {
+  "tool": "bookmark_add",
+  "args": {
+   "doc": 1,
+   "title": "3 · Declaración jurada",
+   "page": 1,
+   "top": 322,
+   "parent": [
+    1
+   ]
+  }
+ },
+ {
+  "tool": "bookmark_add",
+  "args": {
+   "doc": 1,
+   "title": "4 · Aranceles",
+   "page": 1,
+   "top": 440,
+   "parent": [
+    1
+   ]
+  }
+ },
+ {
+  "tool": "bookmark_add",
+  "args": {
+   "doc": 1,
+   "title": "5 · Fecha y firma",
+   "page": 1,
+   "top": 578,
+   "parent": [
+    1
+   ]
+  }
+ },
+ {
+  "tool": "bookmark_add",
+  "args": {
+   "doc": 1,
+   "title": "Condiciones del permiso",
+   "page": 2
+  }
+ },
+ {
+  "tool": "bookmark_add",
+  "args": {
+   "doc": 1,
+   "title": "6 · Lineamientos de fuego",
+   "page": 2,
+   "top": 98,
+   "parent": [
+    2
+   ]
+  }
+ },
+ {
+  "tool": "bookmark_add",
+  "args": {
+   "doc": 1,
+   "title": "7 · Condiciones de portación",
+   "page": 2,
+   "top": 330,
+   "parent": [
+    2
+   ]
+  }
+ },
+ {
+  "tool": "bookmark_add",
+  "args": {
+   "doc": 1,
+   "title": "8 · Excepciones (reservado)",
+   "page": 2,
+   "top": 526,
+   "parent": [
+    2
+   ]
+  }
+ },
+ {
+  "tool": "bookmark_set_style",
+  "args": {
+   "doc": 1,
+   "path": [
+    1
+   ],
+   "bold": true
+  }
+ },
+ {
+  "tool": "bookmark_set_style",
+  "args": {
+   "doc": 1,
+   "path": [
+    2
+   ],
+   "bold": true
+  }
+ },
+ {
+  "tool": "bookmark_set_style",
+  "args": {
+   "doc": 1,
+   "path": [
+    2,
+    3
+   ],
+   "color": [
+    0.82,
+    0.15,
+    0.17
+   ],
+   "italic": true
+  }
+ },
+ {
+  "tool": "bookmark_list",
+  "args": {
+   "doc": 1
+  }
+ },
+ {
+  "tool": "link_list",
+  "args": {
+   "doc": 1
+  }
+ },
+ {
+  "tool": "doc_set_info",
+  "args": {
+   "doc": 1,
+   "key": "Title",
+   "value": "Formulario BJ-7 — Solicitud de permiso de portación"
+  }
+ },
+ {
+  "tool": "doc_set_info",
+  "args": {
+   "doc": 1,
+   "key": "Author",
+   "value": "Black Judge · Registro de Fixers"
+  }
+ },
+ {
+  "tool": "doc_set_info",
+  "args": {
+   "doc": 1,
+   "key": "Subject",
+   "value": "Permiso anual de portación de armas de fuego (Séptima Norma). Copia del solicitante."
+  }
+ },
+ {
+  "tool": "doc_set_info",
+  "args": {
+   "doc": 1,
+   "key": "Keywords",
+   "value": "BJ-7, permiso de portación, Séptima Norma, Lineamientos de fuego, Registro de Fixers, La Nueva Ciudad"
+  }
+ },
+ {
+  "tool": "doc_set_info",
+  "args": {
+   "doc": 1,
+   "key": "Formulario",
+   "value": "BJ-7"
+  }
+ },
+ {
+  "tool": "doc_set_info",
+  "args": {
+   "doc": 1,
+   "key": "Vigencia",
+   "value": "Año 7 d.F."
+  }
+ },
+ {
+  "tool": "doc_initial_view",
+  "args": {
+   "doc": 1,
+   "navigation": "bookmarks",
+   "magnification": "fit_page",
+   "display_title": true,
+   "language": "es-AR",
+   "layout": "single"
+  }
+ },
+ {
+  "tool": "form_fields",
+  "args": {
+   "doc": 1
+  }
+ },
+ {
+  "tool": "doc_save",
+  "args": {
+   "doc": 1,
+   "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\PdfCraft\\BJ-7 en blanco.pdf"
+  }
+ },
+ {
+  "tool": "doc_info",
+  "args": {
+   "doc": 1
+  }
+ }
+]

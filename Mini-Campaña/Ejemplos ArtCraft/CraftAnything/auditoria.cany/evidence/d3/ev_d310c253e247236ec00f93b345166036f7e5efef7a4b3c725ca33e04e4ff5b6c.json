@@ -1,0 +1,76 @@
+{
+  "id": "ev_d310c253e247236ec00f93b345166036f7e5efef7a4b3c725ca33e04e4ff5b6c",
+  "subject": {
+    "kind": "unknown",
+    "sha256": "ced0fc4a078325534d3b038e4eb8c84f89436c0a87aba3360b57f9888b9ce817",
+    "name": "BJ-7 rellenado.pdf"
+  },
+  "operation": "native_bytes_find",
+  "params": {
+    "encoding": "both",
+    "limit": 100,
+    "offset": 0,
+    "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\PdfCraft\\BJ-7 rellenado.pdf",
+    "pattern": null,
+    "text": "/AcroForm"
+  },
+  "result": {
+    "file_size": 1885700,
+    "limit": 100,
+    "match_cap_reached": false,
+    "matches": [
+      {
+        "bytes": "2f4163726f466f726d",
+        "file_offset": 1825590,
+        "file_offset_hex": "0x1bdb36",
+        "length": 9,
+        "matched": "utf8"
+      }
+    ],
+    "native_container": null,
+    "offset": 0,
+    "path": "C:\\Users\\Pc\\craft\\out\\ejemplos-artcraft\\PdfCraft\\BJ-7 rellenado.pdf",
+    "searched_for": [
+      {
+        "kind": "utf8",
+        "length": 9
+      },
+      {
+        "kind": "utf16le",
+        "length": 18
+      }
+    ],
+    "total_matches": 1
+  },
+  "summary": "1 match(es) for utf8 + utf16le in BJ-7 rellenado.pdf; showing 1 from #0.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "file_bytes_only",
+      "message": "The file's bytes are searched as stored: compressed, encrypted or packed regions and data built at run time are not seen, so no match is not proof of absence."
+    },
+    {
+      "code": "no_addresses",
+      "message": "This file is not a readable ELF, PE or Mach-O program, so matches carry file offsets only."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "file_offset",
+      "value": "0x1bdb36"
+    }
+  ],
+  "links": []
+}
