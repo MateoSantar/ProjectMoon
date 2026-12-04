@@ -27,3 +27,12 @@ Preguntas del máster sobre Ivo, para preparar su Distorsión.
 - **Ivo se va a distorsionar.**
 - *Sugerencia:* para La Voz, el deseo sincero es «ser libre / ser feliz con Shoko», y el golpe personal es lo último que pasó en el techo: «fue repugnante» y su «Te amo» sin respuesta. Lo que la saca de sí misma es la voz de Shoko; lo que la vuelve violenta, que alguien se lleve a Shoko.
 - **Decidido:** La Voz que le habla a Ivo es Carmen, y le habla **con la voz de Shoko**. Sigue siendo Carmen: cálida, insistente, nunca ordena ni miente, siempre pregunta. Lo único que cambia es cómo suena.
+
+## Shoko y el Clan Shiroi Tori
+*Sugerencias del máster (2026-12-04). Fichas: `Mini-Campaña/Personajes/Enemigos/Clan Shiroi Tori/`.*
+
+- **Por qué Hollow Cathode está bajo el clan:** le presta sus rutas de los apagones del Sector 4. Algunas cajas que Shoko llevaba de chica no eran solo baterías: tenían Aoi Shizukesa (el polvo azul) entre las celdas. Shoko nunca lo supo.
+- **[[Retlaw Shiro]] (Visión Blanca):** sus Guerreros Blancos cobran el tributo en los Callejones del 4; Shoko los vio de chica, cuando Voltty se atrasaba. En la libreta de Retlaw hay una línea a nombre de Shoko que nunca se cerró: se fue sin pagar la salida. Puede mandar a cobrarla a Light House, con intereses.
+- **[[Aoi Tori]] (Visión Azul):** el sigilo que Voltty le enseñó a Shoko es el de la Visión Azul. Aoi y sus vigías lo reconocen: «Te movés como los nuestros. ¿Quién te enseñó?». **Queda abierto** quién es Voltty y si fue de la Visión Azul.
+- **[[Nornerius Tenebrae]] (Visión Roja):** no la conoce, pero le llama la atención el apellido: «Akaito. *Akai ito*: el hilo rojo.» Puede ofrecerle un duelo uno a uno con una promesa (si gana, le dice algo de Hollow Cathode). Lo cumple.
+- Nada de esto toca a Ivo ni La Segunda Noche: el clan no sabe qué pasó esa noche.

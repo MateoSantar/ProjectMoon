@@ -54,3 +54,17 @@ Lore: [[Bonnie]]. Jeremy Fitz, pasante de 21 años en el Workshop de William Aif
 | ¿Qué hace si lo atrapan o se llevan a alguien que quiere? | Darlo todo: que si su cuerpo sigue andando, sea por una buena razón. También es su mayor carga: siente que tiene que compensar lo malo que les pasa a los demás («take a gamble that love exists and do a loving act»). |
 
 - *Sugerencia:* deseo sincero = cuidar niños, que crezcan bien (lo opuesto a lo que hacía William con sus atracciones). Golpe personal = quedó estancado a los 21; el cuerpo que «sigue andando» no se lo eligió. Lo más fuerte es la voz de la mamá **que no reconoce del todo**: Carmen pregunta con una voz casi familiar («¿Te acordás de mí?», «¿No te cansaste de compensar?»). La de William es la otra opción, más de confrontación.
+
+### Whistle / Howl (nombre por decidir) (3/12/2026)
+Lore que surge de las respuestas: tiene plumas y puede imitar voces. Era un trotamundos que iba de pueblo en pueblo buscando los bosques donde creció, hasta que lo atraparon y lo subieron al tren. En el sector juntó chatarra y después despachó memos, muchos escritos con sus propias plumas.
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Le gusta su vida? | Nunca le desagradó del todo, pero tampoco era la mejor. El primer año en el sector se encariñaba con cada chatarra que juntaba y se ganaba reprimendas por querer quedársela. Después pasó a despachar memos. Desde el segundo año trabaja desganado, hace lo justo y anhela escapar. |
+| ¿Mayor deseo? | Volver a los bosques donde creció, aunque no sabe si todavía existen. Los buscaba de pueblo en pueblo hasta que lo atraparon. |
+| ¿Qué voz lo atraparía? | La de su madre, a la que no ve desde que dejó los bosques hace 20 años. Se fue para explorar los espacios urbanos que invadían el mundo, y hoy siente que fue un grave error. |
+| ¿Qué hace si lo atrapan o se llevan a alguien que quiere? | Si lo quieren atrapar a él, se esconde, se camufla o usa otras voces. Si se llevan a alguien que quiere, ataca las zonas blandas del atacante: los ojos, la lengua y la cabeza en general. |
+
+- *Sugerencia:* el deseo sincero es volver al bosque, volver a casa. El golpe personal es haberse ido por su cuenta hace 20 años y que justo lo que fue a buscar, la ciudad, terminara atrapándolo. La duda de si el bosque todavía existe es por donde entra La Voz.
+- *Sugerencia:* La Voz le habla con la voz de su madre, y le pregunta cosas como «¿No querés volver a casa?», «¿Y si el bosque todavía está?» o «¿Te acordás de cómo sonaba?». Como él imita voces, puede pasar que la reconozca porque él mismo la imitó durante años para no olvidarla.
+- *Sugerencia:* que ataque la lengua y los ojos encaja con alguien que vive de la voz y del camuflaje: le saca al rival lo mismo que lo protege a él.
