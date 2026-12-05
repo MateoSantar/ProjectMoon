@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Línea de tiempo del máster · La Nueva Ciudad</title>
+<style>
+:root{
+  --negro:#0b0909; --panel:#141010; --linea:#2a2120;
+  --hueso:#d6cbb6; --hueso2:#9d9384; --oro:#9c7a35; --oro2:#c9a24f;
+  --rojo:#d0262c; --rojo2:#8e1b1b; --verde:#7f9a6a; --azul:#6f8fa8;
+  --serif: "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --mono: "Cascadia Mono",Consolas,"Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{background:var(--negro)}
+body{margin:0;color:var(--hueso);font:17px/1.55 var(--serif);
+  background:
+    radial-gradient(1200px 500px at 50% -200px, #2a0d0d 0%, transparent 70%),
+    repeating-linear-gradient(0deg, rgba(255,255,255,.012) 0 1px, transparent 1px 3px),
+    var(--negro);
+  min-height:100vh}
+
+header{max-width:900px;margin:0 auto;padding:56px 24px 28px;border-bottom:1px solid var(--linea)}
+.sello{display:flex;justify-content:space-between;gap:16px;font:600 11px var(--mono);letter-spacing:.14em;color:var(--rojo);text-transform:uppercase;flex-wrap:wrap}
+.sello span:last-child{color:var(--hueso2)}
+h1{font-weight:400;font-size:clamp(34px,6vw,54px);line-height:1.05;margin:18px 0 10px;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--oro2)}
+.bajada{color:var(--hueso2);max-width:66ch;margin:0}
+.ley{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font:600 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--hueso2)}
+.ley i{display:inline-block;width:10px;height:10px;margin-right:6px;vertical-align:-1px}
+
+nav{position:sticky;top:0;z-index:5;background:rgba(11,9,9,.93);backdrop-filter:blur(6px);border-bottom:1px solid var(--linea)}
+nav .in{max-width:900px;margin:0 auto;padding:12px 24px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+nav .lbl{font:600 11px var(--mono);letter-spacing:.12em;color:var(--hueso2);margin-right:6px;text-transform:uppercase}
+.chip{font:600 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--hueso);
+  background:transparent;border:1px solid var(--linea);padding:7px 11px;cursor:pointer;border-radius:2px}
+.chip:hover{border-color:var(--oro)}
+.chip[aria-pressed="true"]{border-color:var(--oro2);color:var(--negro);background:var(--oro2)}
+.chip:focus-visible,.tog:focus-visible{outline:2px solid var(--rojo);outline-offset:2px}
+.tog{margin-left:auto;font:600 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--rojo);background:transparent;border:1px solid var(--rojo2);padding:7px 11px;cursor:pointer;border-radius:2px}
+.tog[aria-pressed="false"]{color:var(--hueso2);border-color:var(--linea)}
+
+main{max-width:900px;margin:0 auto;padding:24px 24px 80px}
+.eje{position:relative;padding-left:120px}
+.eje::before{content:"";position:absolute;left:92px;top:8px;bottom:8px;width:1px;
+  background:linear-gradient(var(--rojo2),var(--oro) 40%,var(--linea) 80%,var(--rojo))}
+
+.anio{position:relative;margin:44px 0 14px}
+.anio h2{margin:0;font:400 30px/1 var(--serif)}
+.anio .num{position:absolute;left:-120px;top:2px;width:80px;text-align:right;font:600 12px var(--mono);letter-spacing:.12em;color:var(--oro2)}
+.anio .num b{display:block;font:400 34px/1 var(--serif);letter-spacing:0;color:var(--hueso)}
+.anio::after{content:"";position:absolute;left:-33px;top:10px;width:11px;height:11px;border:2px solid var(--oro2);background:var(--negro);transform:rotate(45deg)}
+.anio p{margin:6px 0 0;color:var(--hueso2);font-size:15px}
+
+.ev{position:relative;background:var(--panel);border:1px solid var(--linea);border-left:3px solid var(--oro);padding:16px 18px 14px;margin:12px 0}
+.ev::before{content:"";position:absolute;left:-32px;top:22px;width:7px;height:7px;border-radius:50%;background:var(--oro)}
+.ev.inc{border-left-color:var(--rojo2)} .ev.inc::before{background:var(--rojo)}
+.ev.lh{border-left-color:var(--hueso)} .ev.lh::before{background:var(--hueso)}
+.ev.pj{border-left-color:var(--azul)} .ev.pj::before{background:var(--azul)}
+.ev.sds{border-left-color:var(--verde)} .ev.sds::before{background:var(--verde)}
+.ev .meta{display:flex;flex-wrap:wrap;gap:6px 14px;font:600 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--hueso2)}
+.ev .meta .tipo{color:var(--oro2)} .ev.inc .meta .tipo{color:var(--rojo)} .ev.lh .meta .tipo{color:var(--hueso)}
+.ev.pj .meta .tipo{color:var(--azul)} .ev.sds .meta .tipo{color:var(--verde)}
+.ev h3{margin:6px 0 6px;font:400 23px/1.2 var(--serif)}
+.ev p{margin:0 0 8px} .ev p:last-child{margin-bottom:0}
+.ev ul{margin:4px 0 8px;padding-left:20px} .ev li{margin:3px 0}
+.oficial{font-size:15px;color:var(--hueso2)}
+.oficial b{font:600 11px var(--mono);letter-spacing:.1em;color:var(--rojo);text-transform:uppercase;margin-right:6px}
+.cita{border-left:1px solid var(--oro);margin:10px 0 0;padding:2px 0 2px 12px;font-style:italic}
+.hora{font:600 12px var(--mono);color:var(--oro2);margin-right:6px}
+
+.verdad{margin:12px 0 2px;padding:10px 12px;border:1px dashed var(--rojo2);background:rgba(142,27,27,.10);font-size:15.5px}
+.verdad > b:first-child{display:block;font:600 10px var(--mono);letter-spacing:.14em;color:var(--rojo);text-transform:uppercase;margin-bottom:4px}
+.verdad p{margin:0 0 6px} .verdad p:last-child{margin:0}
+.sug{font:600 9.5px var(--mono);letter-spacing:.1em;color:var(--oro2);border:1px solid var(--oro);padding:1px 5px;text-transform:uppercase;vertical-align:2px;white-space:nowrap}
+.web{font:600 9.5px var(--mono);letter-spacing:.1em;color:var(--azul);border:1px solid var(--azul);padding:1px 5px;text-transform:uppercase;vertical-align:2px;white-space:nowrap}
+.sin-master .verdad{display:none}
+
+.escala{display:flex;gap:3px;margin:10px 0 4px;align-items:center}
+.escala i{display:block;width:26px;height:6px;background:#2b2222}
+.escala i.on{background:var(--rojo)}
+.escala i.max{background:repeating-linear-gradient(45deg,var(--rojo) 0 3px,#2b0b0b 3px 6px)}
+.escala span{font:600 10px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--rojo);margin-left:8px}
+
+.fuga{border-left-color:var(--rojo);background:repeating-linear-gradient(0deg,rgba(208,38,44,.05) 0 2px,transparent 2px 7px),var(--panel)}
+.hoy{border:1px solid var(--oro2);border-left:3px solid var(--oro2);background:#18130c}
+.hoy::before{width:13px;height:13px;left:-35px;top:19px;background:var(--oro2);box-shadow:0 0 0 5px rgba(201,162,79,.18)}
+
+table.menores{width:100%;border-collapse:collapse;font-size:15px;margin-top:6px}
+.menores td{padding:5px 0;border-top:1px solid var(--linea)}
+.menores td.r{font:600 11px var(--mono);color:var(--hueso2);width:52px}
+.menores td.n{text-align:right;font:600 10px var(--mono);letter-spacing:.1em;color:var(--rojo);text-transform:uppercase;white-space:nowrap}
+
+.oculto{display:none!important}
+footer{max-width:900px;margin:0 auto;padding:22px 24px 48px;border-top:1px solid var(--linea);font:600 11px var(--mono);letter-spacing:.1em;color:var(--hueso2);text-transform:uppercase;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media (max-width:640px){
+  body{font-size:16px}
+  .eje{padding-left:28px}
+  .eje::before{left:6px}
+  .anio .num{position:static;width:auto;text-align:left;margin-bottom:4px}
+  .anio .num b{display:inline;font-size:13px;font-family:var(--mono);color:var(--oro2)}
+  .anio::after{left:1px;top:6px}
+  .ev::before{left:-25px}
+  .hoy::before{left:-28px}
+  .tog{margin-left:0}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="sello"><span>Solo máster · Mini-campaña Light House</span><span>Año 7 d.F.</span></div>
+  <h1>Línea de tiempo de <em>La Nueva Ciudad</em></h1>
+  <p class="bajada">Todo, año por año: la versión oficial y lo que pasó de verdad. Desde La Fuga hasta el contrato de Orlando, con los hilos de Light House, de los personajes y de Sangre de Silicio.</p>
+  <div class="ley">
+    <span><i style="background:var(--oro)"></i>La Ciudad</span>
+    <span><i style="background:var(--rojo)"></i>Incidentes</span>
+    <span><i style="background:var(--hueso)"></i>Light House</span>
+    <span><i style="background:var(--azul)"></i>Personajes</span>
+    <span><i style="background:var(--verde)"></i>Sangre de Silicio</span>
+    <span><span class="sug">Sugerencia</span> sin decidir</span>
+    <span><span class="web">Web</span> inventado en las webs, sin confirmar</span>
+  </div>
+</header>
+
+<nav aria-label="Filtros">
+  <div class="in">
+    <span class="lbl">Mostrar</span>
+    <button class="chip" data-f="todo" aria-pressed="true">Todo</button>
+    <button class="chip" data-f="ciudad" aria-pressed="false">La Ciudad</button>
+    <button class="chip" data-f="inc" aria-pressed="false">Incidentes</button>
+    <button class="chip" data-f="lh" aria-pressed="false">Light House</button>
+    <button class="chip" data-f="pj" aria-pressed="false">Personajes</button>
+    <button class="chip" data-f="sds" aria-pressed="false">Sangre de Silicio</button>
+    <button class="tog" id="tog" aria-pressed="true">La verdad: visible</button>
+  </div>
+</nav>
+
+<main>
+<div class="eje">
+
+  <!-- ANTES -->
+  <section class="anio" data-g="ciudad">
+    <div class="num">Antes<b>—</b></div>
+    <h2>La Ciudad</h2>
+    <p>La metrópolis de La Nación Fracturada. Distritos en lugar de sectores.</p>
+  </section>
+
+  <article class="ev" data-g="ciudad">
+    <div class="meta"><span class="tipo">La Ciudad</span><span>Lo que hoy es el Sector 1</span></div>
+    <h3>Entropy Corp</h3>
+    <p>Una corporación aparece de la nada y crece más rápido que cualquier otra. Produce una energía que nadie más sabe producir e ilumina La Ciudad entera.</p>
+    <div class="verdad"><b>Lo que pasó de verdad</b>
+      <p>La energía de E Corp salía de las <strong>Anormalidades</strong> que contenía. Su I.A., <strong>Angela</strong>, administraba la instalación.</p>
+    </div>
+  </article>
+
+  <!-- AÑO 0 -->
+  <section class="anio" data-g="ciudad">
+    <div class="num">Año<b>0</b></div>
+    <h2>La Fuga</h2>
+    <p>Hace siete años.</p>
+  </section>
+
+  <article class="ev fuga" data-g="ciudad">
+    <div class="meta"><span class="tipo" style="color:var(--rojo)">Catástrofe</span><span>Epicentro: sede de E Corp</span></div>
+    <h3>Se apagan las luces</h3>
+    <p>E Corp colapsa. Sobre su sede se forman supercélulas que no terminan nunca, visibles desde lo que hoy son los Sectores 2, 3 y 4. Empiezan <strong>los 762 días</strong>: dos años sin luz en toda La Ciudad.</p>
+    <p class="oficial"><b>Versión oficial</b>«Jugaron con fuerzas que no entendían.» Víctimas: dato retirado por La Cabeza.</p>
+    <div class="verdad"><b>Lo que pasó de verdad</b>
+      <p>La causante de La Fuga es <strong>Angela</strong>. Hoy es la I.A. de Lobotomy Corp en el Sector 4, y bajo su Nido está la <strong>Librería de Ruina</strong>. Que sea una I.A. es tabú: la Sexta Norma prohíbe crear mentes artificiales.</p>
+      <p>Por eso el anuncio de La Cabeza lo narra ella: «Lo llamamos La Fuga. Yo lo recuerdo bien».</p>
+    </div>
+  </article>
+
+  <article class="ev" data-g="ciudad">
+    <div class="meta"><span class="tipo">La Ciudad</span><span>Años 0 a 2</span></div>
+    <h3>Los 762 días</h3>
+    <p>Las corporaciones que sobreviven saquean las ruinas, los laboratorios y las oficinas, y empiezan a reconstruir. De esos años salen La Cabeza (The Hand, Black Judge y The Mind), las siete Normas y el mapa nuevo: doce sectores en espiral alrededor del epicentro, del tamaño de un continente. Afuera, Las Afueras, donde La Cabeza no mira y donde no hay Distorsiones.</p>
+    <p>Cuando vuelve la luz, la vende Lobotomy Corp desde el Sector 4.</p>
+    <div class="verdad"><b>Para tener en cuenta</b>
+      <p>The Hand se asienta sobre las ruinas de E Corp, donde está la principal Singularidad. Las ruinas siguen cercadas y son propiedad de La Cabeza: de ahí sale el E.G.O hallado.</p>
+    </div>
+  </article>
+
+  <article class="ev pj" data-g="pj">
+    <div class="meta"><span class="tipo">Shoko</span><span>Callejones del Sector 4 · huérfana de La Fuga</span></div>
+    <h3>Una tabaxi en los callejones</h3>
+    <p>Shoko Akaito sobrevive a La Fuga de chica y no recuerda nada de antes ni de durante. La encuentra en los callejones del 4 una «familia» que trafica baterías, <strong>Hollow Cathode</strong>, y se queda con ella. Su cuota: hacer de intermediaria entre traficantes y clientes durante los apagones (cada 2 días, de hasta 5). «Voltty», su cuidador, que nunca le dice su nombre real, le enseña a pelear, a leer, a escribir y, sobre todo, el sigilo.</p>
+    <div class="verdad"><b>Lo que no sabe <span class="sug">Sugerencia</span></b>
+      <p>Hollow Cathode está bajo el <strong>Clan Shiroi Tori</strong> y le presta sus rutas de los apagones. Algunas cajas que llevaba no tenían solo baterías: entre las celdas iba <strong>Aoi Shizukesa</strong>, el polvo azul. El sigilo de Voltty es el de la <strong>Visión Azul</strong> (Aoi Tori lo reconoce). Quién es Voltty queda abierto. En la libreta de Retlaw Shiro (Visión Blanca) hay una deuda a nombre de Shoko que nunca se cerró: se fue sin pagar la salida. Nornerius (Visión Roja) se fija en el apellido: <em>akai ito</em>, el hilo rojo.</p>
+    </div>
+  </article>
+
+  <article class="ev" data-g="ciudad">
+    <div class="meta"><span class="tipo">Sector 12</span><span>Green</span></div>
+    <h3>Primera sesión del directorio de Green <span class="web">Web</span></h3>
+    <p>Goblins y hobgoblins se declaran corporación. Primera votación: nadie baja al <strong>tercer giro de las Cuevas de Brote</strong>. Se crea el cargo de «Gerencia del Tercer Giro», que nunca se reparte. Hoy van por la sesión 2.551.</p>
+  </article>
+
+  <!-- AÑO 1 -->
+  <section class="anio" data-g="ciudad inc">
+    <div class="num">Año<b>1</b></div>
+    <h2>La Nueva Ciudad</h2>
+    <p>Todavía a oscuras. Los primeros incidentes registrados.</p>
+  </section>
+
+  <article class="ev inc" data-g="inc">
+    <div class="meta"><span class="tipo">Incidentes menores</span></div>
+    <table class="menores">
+      <tr><td class="r">0118</td><td>El Alumno Eterno · S6</td><td class="n">Mito Urbano</td></tr>
+      <tr><td class="r">0156</td><td>La Columna que Marcha · S9</td><td class="n">Leyenda Urbana</td></tr>
+    </table>
+    <div class="verdad"><b>Para todos los incidentes</b>
+      <p>Cada «entidad de origen no determinado» del Registro es una <strong>Distorsión</strong>: alguien al borde a quien La Voz (Carmen) le preguntó y le dio la razón. Patrón oculto: <strong>siempre falta alguien</strong>. La persona que se distorsionó no figura entre los muertos ni entre los detenidos, y muchas veces la vieron «hablando sola». La explicación oficial siempre es falsa.</p>
+    </div>
+  </article>
+
+  <!-- AÑO 2 -->
+  <section class="anio" data-g="ciudad inc pj">
+    <div class="num">Año<b>2</b></div>
+    <h2>Vuelve la luz</h2>
+    <p>Terminan los 762 días.</p>
+  </section>
+
+  <article class="ev inc" data-g="inc">
+    <div class="meta"><span class="tipo">Incidente INC-0212</span><span>Sector 12 · cuevas bajo la Ruta 40</span></div>
+    <h3>La Madre de las Cuevas</h3>
+    <div class="escala"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><span>Mito Urbano</span></div>
+    <p>Durante un mes desaparecen chicos goblins de los campamentos de la Ruta 40. Los encuentran en una cueva, dormidos y abrigados, abrazados por algo enorme hecho de mantas, ropa vieja y piedra. No hiere a ningún chico. Mata a todo adulto que intenta llevárselos.</p>
+    <p class="oficial"><b>Saldo</b>31 niños con vida · 8 fixers muertos</p>
+    <p class="oficial"><b>Oficial</b>Criatura de Las Afueras llegada por los túneles. Green selló las cuevas.</p>
+    <div class="verdad"><b>Lo que pasó de verdad</b><p>Distorsión. No puede venir de Las Afueras: allá no hay.</p></div>
+  </article>
+
+  <article class="ev pj" data-g="pj">
+    <div class="meta"><span class="tipo">Shoko · Ivo</span><span>Callejones del Sector 4</span></div>
+    <h3>Shoko encuentra a Ivo</h3>
+    <p><span class="hora">00:13</span>Shoko encuentra a Ivo escondida entre cajas mojadas en un callejón, golpeada, y se la lleva antes de que salgan los Sweepers. Ivo es semielfo, hija de una familia con un cargo alto en la administración del Nido, y se había escapado.</p>
+    <p>El sindicato de Shoko, <strong>Hollow Cathode</strong>, la acepta con la misma cuota: transportar baterías. Voltty las entrena a las dos.</p>
+  </article>
+
+  <article class="ev inc" data-g="inc">
+    <div class="meta"><span class="tipo">Incidentes menores</span></div>
+    <table class="menores"><tr><td class="r">0233</td><td>El Relicario · S7</td><td class="n">Mito Urbano</td></tr></table>
+  </article>
+
+  <!-- AÑO 3 -->
+  <section class="anio" data-g="inc">
+    <div class="num">Año<b>3</b></div>
+    <h2>El Coliseo</h2>
+  </section>
+
+  <article class="ev inc" data-g="inc">
+    <div class="meta"><span class="tipo">Incidente INC-0347</span><span>Sector 5 · Coliseo de la Avenida Roja</span></div>
+    <h3>El Último en Pie</h3>
+    <div class="escala"><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><span>Leyenda Urbana</span></div>
+    <p>Dos días después de la final del torneo, algo empieza a pelear contra todo lo que entra al Coliseo, con las armaduras de sus rivales soldadas encima. No cae hasta que The Body derrumba el ala norte sobre él.</p>
+    <p class="oficial"><b>Saldo</b>26 muertos, 9 de ellos fixers</p>
+    <p class="oficial"><b>Oficial</b>Combatiente con estimulantes militares ilegales del Sector 9.</p>
+  </article>
+
+  <article class="ev inc" data-g="inc">
+    <div class="meta"><span class="tipo">Incidentes menores</span></div>
+    <table class="menores">
+      <tr><td class="r">0301</td><td>La Deudora · S11</td><td class="n">Mito Urbano</td></tr>
+      <tr><td class="r">0362</td><td>Los Turnos de Noche · S4</td><td class="n">Leyenda Urbana</td></tr>
+    </table>
+  </article>
+
+  <!-- AÑO 4 -->
+  <section class="anio" data-g="ciudad inc pj">
+    <div class="num">Año<b>4</b></div>
+    <h2>La Segunda Noche</h2>
+    <p>El primer Impuritas Civitatis. Y la noche en que desaparece Ivo.</p>
+  </section>
+
+  <article class="ev pj" data-g="pj">
+    <div class="meta"><span class="tipo">Shoko · Ivo</span><span>Distrito 4-17</span></div>
+    <h3>«Te amo, Shoko»</h3>
+    <p>En un techo, bajo un cielo extrañamente estrellado, Ivo le toma la mano a Shoko. Shoko la suelta y le dice «fue repugnante». Ivo baja corriendo.</p>
+    <p><span class="hora">21:39</span>Shoko la alcanza. Ivo se da vuelta, sonríe y le dice «Te amo, Shoko».</p>
+    <p><span class="hora">21:40</span>Se apaga el Distrito 4-17.</p>
+    <p><span class="hora">06:52</span>Shoko se despierta en un hospital, sin recuerdos, con <strong>Kai</strong> al lado. De Ivo no queda rastro. Sus padres nunca denuncian la desaparición; Voltty todavía guarda su mochila.</p>
+    <div class="verdad"><b>Lo que pasó de verdad</b>
+      <p><strong>Azarex</strong> se llevó a Ivo para <strong>La Reina del Odio</strong> (registro 0-01-04), que cada tanto necesita un cuerpo nuevo que le parezca «lindo». Hoy lleva el de Ivo: orejas de semielfo, pelo rubio ceniza, el hilo rojo en el meñique. Shoko no lo sabe.</p>
+      <p>Plan: Ivo se va a distorsionar. La Voz le habla <strong>con la voz de Shoko</strong>. Deseo: ser libre y feliz con Shoko. Golpe: el «fue repugnante». La despierta que alguien se lleve a Shoko. Encuentro para nivel 7.</p>
+    </div>
+  </article>
+
+  <article class="ev inc fuga" data-g="inc ciudad">
+    <div class="meta"><span class="tipo">Incidente IC-001</span><span>Sector 4 · Distrito 4-17 · 21:40</span></div>
+    <h3>La Segunda Noche</h3>
+    <div class="escala"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="max"></i><span>Impuritas Civitatis</span></div>
+    <p>Apagón total del distrito durante 9 h 12 min. Aparece una ventana encendida flotando donde no hay edificio. Quien la mira camina hacia ella.</p>
+    <p>Black Judge y Nails &amp; Hammer firman el <strong>Acuerdo del 4-17</strong>; los purificadores entran vendados. Lobotomy Corp actúa de testigo.</p>
+    <p class="oficial"><b>Secuelas</b>Los Sentados del Pabellón 17 (1.130 internados en el año 4, 812 hoy) · la Noche del Cordón, cada aniversario · los Vendados de Nails &amp; Hammer · la Torre 9 fuera de servicio</p>
+    <div class="verdad"><b>Lo que pasó de verdad</b>
+      <p>La Distorsión fue <strong>la señora del 14</strong>: dejó una lámpara en la ventana durante los 762 días, esperando a su hijo, que no volvió. Ella es la que falta.</p>
+    </div>
+  </article>
+
+  <article class="ev" data-g="ciudad">
+    <div class="meta"><span class="tipo">Sector 4</span><span>Ordenanza 4-17</span></div>
+    <h3>Prohibido dejar luz en las ventanas</h3>
+    <p>Entre las 21:00 y las 07:00, en todo el Sector 4. Las familias dejan la luz igual.</p>
+  </article>
+
+  <article class="ev inc" data-g="inc">
+    <div class="meta"><span class="tipo">Incidentes menores</span></div>
+    <table class="menores"><tr><td class="r">0455</td><td>El Espantapájaros de Ruta · S12</td><td class="n">Mito Urbano</td></tr></table>
+  </article>
+
+  <!-- AÑO 5 -->
+  <section class="anio" data-g="inc">
+    <div class="num">Año<b>5</b></div>
+    <h2>La mesa y los clavos</h2>
+  </section>
+
+  <article class="ev inc" data-g="inc">
+    <div class="meta"><span class="tipo">Incidente INC-0583</span><span>Sector 8 · Strip, Casino Duodécimo</span></div>
+    <h3>La Última Mano</h3>
+    <div class="escala"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><span>Mito Urbano</span></div>
+    <p>Una mesa de blackjack sigue repartiendo después del cierre. Quienes se sientan pierden algo que no apostaron: la voz, un año de recuerdos, el nombre de un hijo. Un crupier sin rostro, con demasiadas manos.</p>
+    <p class="oficial"><b>Saldo</b>17 afectados · 3 muertos</p>
+    <p class="oficial"><b>Oficial</b>Falla en la extracción de suerte. Azarex fue sancionada.</p>
+  </article>
+
+  <article class="ev inc" data-g="inc">
+    <div class="meta"><span class="tipo">Incidente INC-0590</span><span>Sector 10 · la Fundición</span></div>
+    <h3>El Penitente</h3>
+    <div class="escala"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><span>Plaga Urbana</span></div>
+    <p>Una figura cubierta de clavos «purifica» la Fundición casa por casa durante una semana, sin distinguir humanos de no humanos, y termina atacando un depósito de Nails &amp; Hammer.</p>
+    <p class="oficial"><b>Saldo</b>210 muertos · un depósito destruido</p>
+    <p class="oficial"><b>Oficial</b>«Un no humano infiltrado mostró su verdadera forma.» La Cabeza no comentó.</p>
+  </article>
+
+  <article class="ev inc" data-g="inc">
+    <div class="meta"><span class="tipo">Incidentes menores</span></div>
+    <table class="menores"><tr><td class="r">0517</td><td>El Archivo de Ceniza · S6</td><td class="n">Leyenda Urbana</td></tr></table>
+  </article>
+
+  <!-- AÑO 6 -->
+  <section class="anio" data-g="inc lh pj">
+    <div class="num">Año<b>6</b></div>
+    <h2>Bremen</h2>
+    <p>El año en que Light House perdió casi todo.</p>
+  </section>
+
+  <article class="ev inc" data-g="inc lh">
+    <div class="meta"><span class="tipo">Incidente INC-0611</span><span>Sector 12 · parador «Bremen», Ruta 9</span></div>
+    <h3>El Músico de Bremen</h3>
+    <div class="escala"><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><span>Leyenda Urbana</span></div>
+    <p>Tres noches de una música que se oye a kilómetros. Quien la escucha camina hacia el parador, baila hasta caer o ataca al compás. Cuatro voces; figuras apiladas que tocan instrumentos hechos de sí mismas. Controlaba la mente de todo ser consciente que la oyera.</p>
+    <p class="oficial"><b>Saldo</b>41 muertos · cientos de afectados</p>
+    <p class="oficial"><b>Oficial</b>Constructo musical de un taller ilegal del Sector 9; alucinógeno de las ruinas.</p>
+    <p>Lobotomy Corp da de baja el suministro del parador: «No reconectar». <span class="web">Web</span></p>
+  </article>
+
+  <article class="ev lh" data-g="lh pj">
+    <div class="meta"><span class="tipo">Light House · Kai</span><span>Parador «Bremen»</span></div>
+    <h3>Kai vuelve sola, caminando</h3>
+    <p><strong>Kai</strong> es la fixer principal que enfrenta al Músico. Light House queda reducida a su sede del Sector 12, y por eso Kai, grado 6, termina de representante. En la foto de la oficina, las caras de los que no volvieron están cortadas con tijera.</p>
+    <div class="verdad"><b>Lo que perdió</b>
+      <p><strong>Iara</strong> <span class="sug">Sugerencia</span>, su compañera de dupla desde el grado 9 y la que iba a ser la representante. Iara le dio sus tapones a Kai, por eso la música la alcanzó a ella primero. Kai la sacó a cuestas mientras la ignición de Vigía le quemaba las manos, y la cargó hasta que dejó de pesar. Iara le dijo algo y Kai no lo oyó: tenía los tapones puestos. <strong>Qué le dijo queda abierto.</strong></p>
+      <p><strong>La Voz</strong> le preguntó si no prefería quedarse a escuchar con Iara. Kai dijo que no. De ahí nace su E.G.O Florecido, <strong>«Vigilia»</strong>, a medias: <em>Volver caminando</em>. Florece del todo si niega a La Voz por 5 o más.</p>
+      <p><strong>Shin «Faro»</strong>, sin Mang: no aceptó lo de Bremen. Se le abre si algún día lo acepta (ancla: el peso de Iara en la espalda).</p>
+      <p>Por eso dice «gracias» cuando nadie lo espera, y se mete en el medio cada vez que alguien de la oficina va a caer.</p>
+      <p>Abierto: ¿Kaz se perdió en Bremen? Kaz pagó la deuda de Veil y no quiere hablar del tema.</p>
+    </div>
+  </article>
+
+  <article class="ev inc" data-g="inc">
+    <div class="meta"><span class="tipo">Incidentes menores</span></div>
+    <table class="menores"><tr><td class="r">0640</td><td>El Recluta 0 · S9</td><td class="n">Plaga Urbana</td></tr></table>
+  </article>
+
+  <!-- AÑO 7 -->
+  <section class="anio" data-g="ciudad inc lh pj sds">
+    <div class="num">Año<b>7</b></div>
+    <h2>Hoy</h2>
+    <p>«Un continente. Doce sectores. Un solo orden.»</p>
+  </section>
+
+  <article class="ev inc" data-g="inc">
+    <div class="meta"><span class="tipo">Incidentes menores</span></div>
+    <table class="menores"><tr><td class="r">0702</td><td>La Ganadora · S8</td><td class="n">Mito Urbano</td></tr></table>
+  </article>
+
+  <article class="ev pj" data-g="pj">
+    <div class="meta"><span class="tipo">Bonnie</span><span>Sin fecha · Workshop de William Aifon</span></div>
+    <h3>Jeremy Fitz se convierte en B.O.N.N.I.E.</h3>
+    <p>A los 21, Jeremy entra de pasante al Workshop de William Aifon, que fabrica constructos para trabajo y espectáculos infantiles. Descubre planos de constructos con compartimientos «que no llevarían pasteles de cumpleaños», y Aifon lo ataca con un traje de conejo dorado. Ante las autoridades, Aifon se ofrece a pasar su mente a un constructo para «salvarlo»: nace Bonnie, un forjado sin voluntad. Aifon huye y lo abandona; años encerrado a oscuras hasta que recupera la conciencia.</p>
+    <p>Se va con los planos de los demás trajes, encuentra fe en el Dominio del Aliento y hoy es fixer. Busca a «Él», el conejo dorado sonriente, aunque ya no recuerda ni su cara ni su nombre.</p>
+    <div class="verdad"><b>Semillas</b><p>En el puesto de Mosca (Sector 11), un brazo de constructo con el sello del conejo sonriente, «de un lote del 9». A los hermanos dormidos «les sacaron algo del pecho, como una puertita».</p></div>
+  </article>
+
+  <article class="ev pj" data-g="pj lh">
+    <div class="meta"><span class="tipo">Veil</span><span>Sin fecha · Sectores 6 y 8</span></div>
+    <h3>Del Nido de Third Eye a Light House</h3>
+    <p>Veil estudia hechicería en el Nido de Third Eye: quiere hacer magia musical para alegrar a la gente. Ark, uno de los más ricos del sector, compra su contrato, y Veil escapa en una noche sin luna. Años después llega al Sector 8, vive de tocar en la calle y se endeuda con <strong>Karésh</strong>, un pez gordo de Azarex. Una noche de lluvia se queda con un artefacto que estaba investigando Light House; <strong>Kaz</strong> paga su deuda a cambio. Semanas después lo hacen trabajar en la oficina, con la condición de que pueda seguir tocando, y con Kaz se vuelven «cercanos».</p>
+    <div class="verdad"><b>Abierto</b><p>Propuesta del jugador, sin aprobar: el director Otto le avisó antes de tiempo porque lo apreciaba. Ganchos: qué le pasó a Otto cuando Ark perdió el contrato, qué era el artefacto, si Kaz se perdió en Bremen. La «K.» del remito de Azarex puede ser Karésh.</p></div>
+  </article>
+
+  <article class="ev lh" data-g="lh">
+    <div class="meta"><span class="tipo">Light House</span><span>Registro de Fixers</span></div>
+    <h3>Una oficina Plaga Urbana</h3>
+    <p>La última sede alquila en el Sector 12 y toma fixers grado 9 (los jugadores, nivel 5). El Registro la clasifica <strong>Plaga Urbana</strong>: el grado de sus miembros queda en suspenso. Representante: Kai. Chofer: Alsto.</p>
+    <p>Le debe el alquiler a Green (Tía Nerra, Ruta Vieja). <span class="web">Web</span></p>
+  </article>
+
+  <article class="ev sds" data-g="sds">
+    <div class="meta"><span class="tipo">Sangre de Silicio</span><span>Del Sector 9 al 11</span></div>
+    <h3>Llegan al Once</h3>
+    <p>Artífices y constructos prototipo venidos del 9. Compran baterías por cajón y quieren el local de Orlando.</p>
+    <div class="verdad"><b>Los hilos <span class="web">Web</span></b>
+      <ul>
+        <li><strong>Transhumanism &amp; Upgrade:</strong> son la <strong>Serie P</strong> del Programa. Dínamo es la unidad A-01; H-3, la H-03. Se fueron con técnica y T&amp;U paga por recuperarlos. Placa opcional en la puerta de carga: «T&amp;U — Programa P — Mantenimiento».</li>
+        <li><strong>Azarex:</strong> las baterías son un crédito, el trato 8-T-1203. Cláusula tercera: la garantía es <strong>la tienda de Orlando con su contenido, «una vez desocupado»</strong>. Firma «K.» (¿Karésh, a quien Veil le debía?). A Orlando le llegó una «tasación de oficio» que no pidió. Los constructos no marcan racha en los medidores.</li>
+        <li><strong>Green:</strong> les vendió algo del tercer giro de las Cuevas de Brote; cobró en baterías; entrega en la fiesta de la cosecha.</li>
+        <li><strong>The Hand:</strong> inspeccionó el taller (día 181, acta AR-11-0162), lo archivó y lo deja seguir para presionar a T&amp;U. Nota: «Que siga».</li>
+        <li><strong>The Body:</strong> un despacho de las Forjas de Varn al 11 «no llegó». Tres constructos con papeles del 9 quisieron inscribirse en el Coliseo.</li>
+        <li><strong>Nails &amp; Hammer:</strong> el sindicato se queda con los no humanos que huyen del 10.</li>
+        <li><strong>Black Judge:</strong> requisitoria contra <strong>Tornillo</strong> (Séptima Norma, firmada por Nous): 1.800.000 ahn vivo. ¿Es el mismo Tornillo del chat?</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="ev sds" data-g="sds pj">
+    <div class="meta"><span class="tipo">Sector 11</span><span>Mercado de las antenas · Hoja 2203</span></div>
+    <h3>Los pasos al mismo compás</h3>
+    <p>En el mercado de las antenas la gente camina al mismo compás, «como si alguien les contara desde una radio» (Dínamo). Fusible bajó a mirar y no volvió. La Turca lo busca.</p>
+    <div class="verdad"><b>Semillas</b>
+      <p>Fusible es uno de los «hermanos dormidos» <span class="sug">Sugerencia</span>; la voz que pregunta «¿Ya es hora de cenar?» en la escena 7 es la suya. A los dormidos «les sacaron algo del pecho, como una puertita» (Tornillo): rima con los planos de compartimientos de <strong>Bonnie</strong>. En el puesto de Mosca, un brazo de constructo con el sello del conejo sonriente.</p>
+      <p><strong>Shoko:</strong> los cajones de baterías vienen atados con el nudo de Voltty. Hollow Cathode sigue moviendo carga, ahora hasta el Once. Entre las placas, polvo azul (Hoja del Once 2204: polvo azul en el Sector 3).</p>
+    </div>
+  </article>
+
+  <article class="ev lh hoy" data-g="lh sds ciudad">
+    <div class="meta"><span class="tipo">Ahora · Sesión 1</span><span>Contrato · Sector 11</span></div>
+    <h3>El contrato de Orlando</h3>
+    <p>Un tercero contrata a Light House a nombre de Orlando: Sangre de Silicio le atacó la tienda y <strong>secuestró a su hija</strong>. Ir, averiguar y, en última instancia, enfrentarlos. Black Knives controla el sector: discreción.</p>
+    <p>Alsto los lleva al WARP Train. Bajan en el Once un jueves a las 11:15; la Hoja del Once 2204 ya habla de «una oficina de fixers de afuera». Ruda les cobra cada respuesta como un favor.</p>
+    <p class="cita">«Después de todo lo que ocurrió con El Incidente del Músico de Bremen, somos la última oficina que les queda. Mucha suerte.»</p>
+  </article>
+
+  <article class="ev" data-g="ciudad pj lh">
+    <div class="meta"><span class="tipo">Más adelante</span><span>Sin fecha</span></div>
+    <h3>Lo que espera</h3>
+    <ul>
+      <li>Sesión 2: la puerta de carga, la cláusula tercera y lo que pidió Tornillo a cambio de hablar.</li>
+      <li>La Reina del Odio / Ivo, para nivel 7. Ivo se distorsiona con la voz de Shoko.</li>
+      <li>Kai y La Voz: que su E.G.O Florezca del todo o que acepte lo de Bremen y abra su Mang.</li>
+      <li>Valencina, de las Familias del 8, y su aprendiz Elio.</li>
+      <li>Los Sinners de S Corp, como PNJ de nivel 8 a 10.</li>
+    </ul>
+  </article>
+
+</div>
+</main>
+
+<footer><span>Solo máster · no entregar</span><span>Mini-campaña Light House · Año 7 d.F.</span></footer>
+
+<script>
+const chips=[...document.querySelectorAll('.chip')];
+const items=[...document.querySelectorAll('[data-g]')];
+chips.forEach(c=>c.addEventListener('click',()=>{
+  const f=c.dataset.f;
+  chips.forEach(x=>x.setAttribute('aria-pressed',String(x===c)));
+  items.forEach(el=>el.classList.toggle('oculto', f!=='todo' && !el.dataset.g.split(' ').includes(f)));
+}));
+const tog=document.getElementById('tog');
+tog.addEventListener('click',()=>{
+  const on=tog.getAttribute('aria-pressed')!=='true';
+  tog.setAttribute('aria-pressed',String(on));
+  tog.textContent='La verdad: '+(on?'visible':'oculta');
+  document.body.classList.toggle('sin-master',!on);
+});
+</script>
+</body>
+</html>
