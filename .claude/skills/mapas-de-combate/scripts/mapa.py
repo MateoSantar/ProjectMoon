@@ -207,6 +207,22 @@ class Mapa:
         if e.get("luz", 1.6):
             self.circulo(e["x"], e["y"], e.get("luz", 1.6), "luz")
 
+    def antena(self, e):
+        """Mástil de antena o torre de celosía visto desde arriba: triángulo de patas dentro de un círculo."""
+        self.usar("antena")
+        x, y, r = e["x"], e["y"], e.get("r", .3)
+        pp = [(x + math.cos(math.radians(-90 + 120 * k)) * r, y + math.sin(math.radians(-90 + 120 * k)) * r) for k in range(3)]
+        self.circulo(x, y, r, "fino")
+        self.add(f'<polygon points="{self.pts(pp)}" class="obj"/>')
+
+    def tambor(self, e):
+        """Tambor o barril visto desde arriba: dos aros y la tapa. Cobertura media; si es de combustible, se puede prender."""
+        self.usar("tambor")
+        x, y, r = e["x"], e["y"], e.get("r", .3)
+        self.circulo(x, y, r)
+        self.circulo(x, y, r * .78, "fino")
+        self.circulo(x + r * .35, y - r * .2, r * .14, "fino")
+
     def circulo_el(self, e):
         self.circulo(e["x"], e["y"], e["r"], e.get("estilo", "obj"))
 
@@ -352,7 +368,7 @@ class Mapa:
         "muro": muro, "tabique": tabique, "ventana": ventana, "puerta": puerta, "objeto": objeto,
         "caja": caja, "contenedor": contenedor, "volquete": volquete, "barrera": barrera,
         "cobertura_total": cobertura_total, "columna": columna, "mesa": mesa, "escombro": escombro,
-        "farola": farola, "circulo": circulo_el, "fuente": fuente, "alcantarilla": alcantarilla,
+        "farola": farola, "antena": antena, "tambor": tambor, "circulo": circulo_el, "fuente": fuente, "alcantarilla": alcantarilla,
         "grieta": grieta, "pintura": pintura, "escalera": escalera, "agua": agua, "arbol": arbol,
         "vehiculo": vehiculo, "baranda": baranda, "calle": calle, "senda": senda, "zona": zona,
         "marca": marca, "entrada": entrada, "texto": texto_el, "poligono": poligono,
@@ -404,6 +420,8 @@ class Mapa:
         "mesa": ('<rect x="0" y="2" width="24" height="10" class="obj"/>', "Mesa"),
         "escombro": ('<polygon points="2,9 6,3 12,5 11,11 5,13" class="fino"/><polygon points="14,10 18,6 23,9 20,13" class="fino"/>', "Escombros"),
         "farola": ('<circle cx="10" cy="7" r="4" class="obj"/><circle cx="10" cy="7" r="11" class="luz"/>', "Luz"),
+        "antena": ('<circle cx="10" cy="7" r="7" class="fino"/><polygon points="10,0 16,10.5 4,10.5" class="obj"/>', "Mástil de antena"),
+        "tambor": ('<circle cx="10" cy="7" r="7" class="obj"/><circle cx="10" cy="7" r="5.4" class="fino"/>', "Tambor"),
         "grieta": ('<polyline points="0,10 8,4 16,9 26,3" class="grieta"/>', "Grieta"),
         "pintura": ('<line x1="0" y1="7" x2="30" y2="7" class="pintura"/>', "Línea pintada"),
         "escalera": ('<rect x="0" y="0" width="16" height="14" class="obj"/><line x1="0" y1="5" x2="16" y2="5" class="fino"/><line x1="0" y1="9" x2="16" y2="9" class="fino"/>', "Escalera (flecha: sube)"),

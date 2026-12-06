@@ -63,6 +63,8 @@ Coordenadas en la mesa: la columna `A` va de x=0 a x=1 y la fila `1` de y=0 a y=
 | `agua` | `x y w h` o `puntos` | Olas |
 | `arbol` | `x y r` | Copa festoneada |
 | `farola` | `x y`, `luz` (radio en casillas, 1.6; 0 = sin círculo) | Poste y radio de luz punteado |
+| `antena` | `x y`, `r` (0.3) | Mástil de antena o torre de celosía: estorba pero no da cobertura |
+| `tambor` | `x y`, `r` (0.3) | Tambor o barril: cobertura media; si es de combustible, se puede prender |
 | `fuente` | `x y r` | Fuente o sumidero circular |
 | `alcantarilla` | `x y r` | Tapa |
 | `grieta` | `puntos` | Línea de puntos fina |
