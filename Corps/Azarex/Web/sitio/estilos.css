@@ -248,6 +248,20 @@ a { color: inherit; }
 .valores td { padding: 7px 0; border-bottom: 1px solid rgba(239,232,214,.14); vertical-align: top; }
 .valores td:first-child { font: 800 17px/1.2 var(--cond); letter-spacing: .06em; text-transform: uppercase; width: 40%; }
 
+/* ---------- juegos del salón ---------- */
+.j-gen { margin-top: 20px; }
+.j-ir { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 8px; }
+.j-ir .btn { font-size: 15px; padding: 9px 12px; }
+.juego { margin-top: 34px; padding-top: 22px; border-top: 3px double var(--bronce); scroll-margin-top: 12px; }
+.j-nom { font: 900 44px/1 var(--cond); text-transform: uppercase; letter-spacing: .02em; margin: 0 0 8px; }
+.juego .tit { font-size: 19px; }
+.j-extra { margin-top: 22px; }
+.rodillos td:first-child { font: 400 26px/1 var(--mono); width: 22%; }
+.j-trebol { display: flex; gap: 10px; align-items: flex-start; margin: 20px 0 0; padding: 12px; border: 1px solid rgba(79,191,125,.45); color: var(--tiza); }
+.j-trebol .trebol { flex: none; margin-top: 2px; }
+.j-cost { margin: 14px 0 0; color: var(--tenue); font: italic 14px/1.5 var(--serif); }
+.j-cost b { display: block; font: 500 11px/1.3 var(--mono); font-style: normal; letter-spacing: .16em; text-transform: uppercase; color: var(--bronce); margin-bottom: 4px; }
+
 /* ---------- jefe de mesa (modal) ---------- */
 .jefe { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; padding: 16px; background: rgba(2,10,8,.82); backdrop-filter: blur(3px); }
 .jefe[hidden] { display: none; }

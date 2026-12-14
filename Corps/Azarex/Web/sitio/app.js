@@ -609,8 +609,47 @@
     </section>`;
   }
 
+  function vistaJuegos() {
+    const S = A.salon, G = A.juegos;
+    const tabla = (filas, cls) => `<table class="valores ${cls || ""}">${filas.map(([a, b]) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join("")}</table>`;
+    $("#contenido").innerHTML = `<section class="juegos">
+      <header class="libro-cab">
+        <p class="rot">Salón del Casino Central · reglas de la casa</p>
+        <h1>Los juegos del salón</h1>
+        <p class="bajada">${esc(S.bajada)}</p>
+      </header>
+      <ol class="reglas j-gen">${S.reglas.map((r, i) => `<li><span class="r-n">${String(i + 1).padStart(2, "0")}</span><p>${esc(r)}</p></li>`).join("")}</ol>
+      <nav class="j-ir" aria-label="Juegos">${G.map((j) => `<button type="button" class="btn sec" data-ir="j-${j.id}">${esc(j.nombre)}</button>`).join("")}</nav>
+      ${G.map((j) => `
+      <article class="juego" id="j-${j.id}">
+        <header>
+          <p class="rot">${esc(j.mesa)}</p>
+          <h2 class="j-nom">${esc(j.nombre)}</h2>
+          <p class="bajada">${esc(j.resumen)}</p>
+        </header>
+        <div class="reg-grilla">
+          <div>
+            <h3 class="tit">Cómo se juega</h3>
+            <ol class="reglas">${j.como.map((r, i) => `<li><span class="r-n">${String(i + 1).padStart(2, "0")}</span><p>${esc(r)}</p></li>`).join("")}</ol>
+          </div>
+          <aside class="reg-lado">
+            <h3 class="tit">Paga</h3>
+            ${tabla(j.paga)}
+            ${j.extra ? `<h3 class="tit j-extra">${esc(j.extra.titulo)}</h3>${tabla(j.extra.filas, j.id === "maquinas" ? "rodillos" : "")}` : ""}
+            <p class="j-trebol">${trebol(!j.trebol.startsWith("Pegar"))}<span>${esc(j.trebol)}</span></p>
+            <p class="j-cost"><b>Costumbre</b> ${esc(j.costumbre)}</p>
+          </aside>
+        </div>
+      </article>`).join("")}
+    </section>`;
+    $("#contenido").querySelectorAll("[data-ir]").forEach((b) => b.addEventListener("click", () => {
+      const d = document.getElementById(b.dataset.ir);
+      if (d) d.scrollIntoView({ behavior: YA ? "auto" : "smooth", block: "start" });
+    }));
+  }
+
   /* ---------- router ---------- */
-  const SECCIONES = [["", "Sala"], ["mesa", "Mesa"], ["libro", "Libro de tratos"], ["reglamento", "Reglamento"]];
+  const SECCIONES = [["", "Sala"], ["mesa", "Mesa"], ["libro", "Libro de tratos"], ["reglamento", "Reglamento"], ["juegos", "Juegos"]];
   function pintarSecciones(activa) {
     const lista = SECCIONES.concat(llaveTapada() ? [["tapada", "Tapada"]] : []);
     $("#secciones").innerHTML = lista.map(([id, n]) => `<a href="#/${id}" class="${id === activa ? "activa" : ""}${id === "tapada" ? " intrusa" : ""}"${id === activa ? ' aria-current="page"' : ""}>${n}</a>`).join("");
@@ -622,13 +661,14 @@
   function ruta() {
     const h = location.hash.replace(/^#\/?/, "").split("/")[0];
     document.body.classList.remove("en-tapada");
-    const v = ["mesa", "libro", "reglamento", "tapada"].includes(h) ? h : "";
+    const v = ["mesa", "libro", "reglamento", "juegos", "tapada"].includes(h) ? h : "";
     const cambio = v !== vistaActual;
     vistaActual = v;
     pintarSecciones(v);
     if (v === "mesa") vistaMesa();
     else if (v === "libro") vistaLibro();
     else if (v === "reglamento") vistaReglamento();
+    else if (v === "juegos") vistaJuegos();
     else if (v === "tapada") vistaTapada();
     else vistaSala();
     if (cambio && location.hash) { window.scrollTo({ top: 0 }); $("#contenido").focus({ preventScroll: true }); }

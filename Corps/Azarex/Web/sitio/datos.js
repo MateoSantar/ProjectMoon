@@ -12,6 +12,7 @@
   - extras:    cláusulas que agrega la casa cuando el cliente dobla y pierde.
   - libro:     tratos ya jugados hoy (el Libro de tratos público).
   - reglamento y costumbres: textos de la sección Reglamento.
+  - salon y juegos: la sección Juegos (reglas reales de cada juego del salón).
 */
 
 window.AZAREX = {
@@ -138,5 +139,177 @@ window.AZAREX = {
     "El 21 es un número sagrado: bodas, contratos y funerales se fijan ese día del mes.",
     "A los recién nacidos se les regala una ficha de casino, para que empiecen con algo.",
     "No hay relojes ni ventanas en ningún edificio del Strip.",
+  ],
+  // Juegos del salón (sección «Juegos»). Reglas reales: en la partida se juegan
+  // con naipes, dados y fichas de verdad. «paga» es [apuesta, pago];
+  // «extra» es una tabla aparte con título; «trebol» dice si se pueden pegar.
+  salon: {
+    bajada: "Fuera de las Mesas de Trato, el salón del Casino Central juega por fichas. Las mismas reglas valen en todo casino del Strip con banca autorizada.",
+    reglas: [
+      "Las fichas se cambian en la caja del salón. Una ficha de Azarex vale en todo el Strip y en ningún otro sector.",
+      "Mínimo del salón: 1.000 ahn por apuesta. Mesas altas: 50.000 ahn, con invitación.",
+      "Pegar un trébol se puede donde el juego lo permite, uno por mano o por tirada, y siempre a la vista de la mesa.",
+      "Lo que diga el crupier es la regla. Discutirle a un crupier es discutirle a la casa.",
+      "La casa no denuncia a quien hace trampa en sus mesas. Le cobra.",
+    ],
+  },
+
+  juegos: [
+    {
+      id: "blackjack",
+      nombre: "Blackjack",
+      mesa: "Salón y mesas altas · contra la casa · un mazo de 52",
+      resumen: "Gana quien se acerca más a 21 sin pasarse. Se juega contra la casa, no contra los otros clientes de la mesa.",
+      como: [
+        "Cada cliente apuesta antes de repartir.",
+        "El crupier da dos cartas a cada cliente, boca arriba, y dos a la casa: una a la vista y una tapada.",
+        "Valores: el as vale 1 u 11, del 2 al 10 lo que dicen, J, Q y K valen 10.",
+        "Por turno, cada cliente pide (una carta más, las que quiera) o se planta. Si pasa de 21 pierde en el acto, aunque la casa se pase después.",
+        "Doblar: con las dos primeras cartas, duplica la apuesta y recibe una sola carta más.",
+        "Separar: con dos cartas del mismo valor, las abre en dos manos y pone otra apuesta igual. Dos ases separados reciben una carta cada uno y nada más.",
+        "Seguro: si la carta a la vista de la casa es un as, se puede apostar la mitad de lo apostado a que la casa tiene blackjack.",
+        "Al final la casa da vuelta su tapada, pide hasta 16 y se planta en 17.",
+        "Blackjack es un as y una carta de 10 en las dos primeras. Le gana a cualquier 21 armado con más cartas.",
+      ],
+      paga: [["Mano ganada", "1 a 1"], ["Blackjack", "3 a 2"], ["Seguro", "2 a 1"], ["Empate", "Se devuelve la apuesta"]],
+      trebol: "Pegar un trébol: una vez por mano, el cliente cambia su última carta por la siguiente del mazo.",
+      costumbre: "En el 8 nadie dice «veintiuno» en voz alta en la mesa: se tocan dos veces las cartas con el dedo.",
+    },
+    {
+      id: "poker",
+      nombre: "Póker",
+      mesa: "Salón · entre clientes · de 2 a 9 por mesa",
+      resumen: "El único juego del Strip donde la casa no juega: reparte y cobra. Se gana el pozo con la mejor mano de cinco cartas, o haciendo que los demás se tiren.",
+      como: [
+        "Una ficha marca el botón. Los dos asientos a su izquierda ponen las ciegas: la chica (la mitad del mínimo) y la grande (el mínimo).",
+        "Cada cliente recibe dos cartas tapadas. Primera ronda de apuestas, empezando a la izquierda de la ciega grande.",
+        "En cada ronda, por turno: pasar (si nadie apostó), apostar, igualar, subir o tirarse. La ronda termina cuando todos los que siguen pusieron lo mismo.",
+        "El crupier pone tres cartas comunes a la vista. Ronda de apuestas.",
+        "Una cuarta carta común. Ronda. Una quinta. Última ronda.",
+        "Si queda más de uno, se muestran las cartas. Gana la mejor mano de cinco cartas, armada con las dos propias y las cinco comunes, en cualquier combinación.",
+        "Manos iguales: decide la carta más alta que no forma parte de la jugada. Si siguen iguales, se reparte el pozo.",
+        "El botón pasa a la izquierda después de cada mano.",
+      ],
+      paga: [["Pozo", "Para el ganador"], ["Diezmo de la casa", "5 % de cada pozo, hasta 10.000 ahn"]],
+      extra: {
+        titulo: "Las manos, de mayor a menor",
+        filas: [
+          ["Escalera real", "A, K, Q, J y 10 del mismo palo"],
+          ["Escalera de color", "Cinco seguidas del mismo palo"],
+          ["Póker", "Cuatro del mismo valor"],
+          ["Full", "Un trío y un par"],
+          ["Color", "Cinco del mismo palo"],
+          ["Escalera", "Cinco seguidas (el as va arriba o abajo)"],
+          ["Trío", "Tres del mismo valor"],
+          ["Doble par", "Dos pares"],
+          ["Par", "Dos del mismo valor"],
+          ["Carta alta", "Ninguna de las anteriores"],
+        ],
+      },
+      trebol: "Pegar un trébol: una vez por mano, antes de las tres cartas comunes, el cliente cambia una de sus cartas tapadas por la de arriba del mazo. La carta que suelta se muestra.",
+      costumbre: "Mostrar las cartas sin que nadie haya pagado por verlas es de mala educación. Mirarle las manos al de al lado, también.",
+    },
+    {
+      id: "ruleta",
+      nombre: "Ruleta",
+      mesa: "Salón · contra la casa · rueda de un cero",
+      resumen: "Una rueda con 37 casillas: del 1 al 36, rojos y negros, y el 0, verde. Se apuesta a dónde va a caer la bola.",
+      como: [
+        "Se apuesta sobre el paño hasta que el crupier dice «no va más». Después nadie toca una ficha.",
+        "El crupier gira la rueda y tira la bola en sentido contrario.",
+        "La bola cae en un número. Pagan las apuestas que lo cubren; las demás se las lleva la casa.",
+        "Cuando sale el 0, la casa se lleva todas las apuestas sencillas (color, par o impar, falta o pasa). En el 8 al cero le dicen «la casa».",
+        "Rojos: 1, 3, 5, 7, 9, 12, 14, 16, 18, 19, 21, 23, 25, 27, 30, 32, 34 y 36. Los demás son negros.",
+      ],
+      paga: [
+        ["Pleno · un número", "35 a 1"],
+        ["Caballo · dos vecinos", "17 a 1"],
+        ["Transversal · una fila de tres", "11 a 1"],
+        ["Cuadro · cuatro", "8 a 1"],
+        ["Seisena · dos filas", "5 a 1"],
+        ["Docena · 1–12, 13–24, 25–36", "2 a 1"],
+        ["Columna", "2 a 1"],
+        ["Rojo o negro", "1 a 1"],
+        ["Par o impar", "1 a 1"],
+        ["Falta (1–18) o pasa (19–36)", "1 a 1"],
+      ],
+      trebol: "En la ruleta no se pegan tréboles. La rueda no se mide.",
+      costumbre: "El día de un entierro, la familia apuesta un pleno a la edad del muerto. Si sale, la ronda la paga él.",
+    },
+    {
+      id: "dados",
+      nombre: "Dados del Muelle",
+      mesa: "Salón · contra la casa · dos dados de seis caras",
+      resumen: "Un cliente tira y la mesa apuesta con él o contra él. Viene de las cantinas del Muelle Sur y la casa lo subió al salón.",
+      como: [
+        "Tira uno solo, el tirador. Los dados pasan al de la izquierda cuando el tirador pierde.",
+        "Primera tirada, la salida: con 7 u 11 gana la Línea. Con 2, 3 o 12 («ancla») pierde la Línea. Cualquier otro número (4, 5, 6, 8, 9 o 10) pasa a ser el punto.",
+        "Con punto marcado se sigue tirando: si sale el punto otra vez, gana la Línea; si sale un 7, pierde la Línea y los dados pasan.",
+        "Los dados tienen que tocar la baranda del fondo. Si no la tocan, la tirada no vale y se repite.",
+      ],
+      paga: [
+        ["La Línea · con el tirador", "1 a 1"],
+        ["Contra la Línea", "1 a 1 · con 12 en la salida, empate"],
+        ["Campo · una tirada", "Gana con 3, 4, 9, 10 u 11 (1 a 1) y con 2 o 12 (2 a 1). Pierde con 5, 6, 7 u 8"],
+        ["Siete seco · una tirada", "4 a 1"],
+        ["Ancla · una tirada, 2, 3 o 12", "7 a 1"],
+      ],
+      trebol: "Pegar un trébol: una vez por tirada, el tirador vuelve a tirar uno de los dos dados. Solo el tirador.",
+      costumbre: "Soplar los dados ajenos se paga: una ficha al tirador.",
+    },
+    {
+      id: "baccarat",
+      nombre: "Punto y Banca",
+      mesa: "Mesas altas · contra la casa · un mazo de 52",
+      resumen: "Se apuesta a una de dos manos, el Punto o la Banca, o a que empatan. Después nadie decide nada: las cartas se dan solas, por reglamento.",
+      como: [
+        "Valores: el as vale 1, del 2 al 9 lo que dicen, el 10 y las figuras valen 0. Se suma y vale solo la última cifra (7 + 8 = 15, vale 5).",
+        "Se reparten dos cartas al Punto y dos a la Banca, a la vista.",
+        "Si alguna suma 8 o 9 (natural), no se reparte más.",
+        "El Punto pide una tercera carta con 0 a 5 y se planta con 6 o 7.",
+        "Si el Punto se plantó, la Banca pide con 0 a 5 y se planta con 6 o 7.",
+        "Si el Punto pidió, la Banca mira su suma y la tercera carta del Punto (ver la tabla).",
+        "Gana la mano más cerca de 9.",
+      ],
+      paga: [["Punto", "1 a 1"], ["Banca", "1 a 1, menos el diezmo (5 %)"], ["Empate", "8 a 1 · Punto y Banca se devuelven"]],
+      extra: {
+        titulo: "La Banca, si el Punto pidió",
+        filas: [
+          ["Banca 0, 1 o 2", "Pide siempre"],
+          ["Banca 3", "Pide, salvo que la tercera del Punto sea un 8"],
+          ["Banca 4", "Pide si la tercera del Punto fue del 2 al 7"],
+          ["Banca 5", "Pide si fue del 4 al 7"],
+          ["Banca 6", "Pide si fue un 6 o un 7"],
+          ["Banca 7", "Se planta"],
+        ],
+      },
+      trebol: "En Punto y Banca no se pegan tréboles: las cartas no son de nadie.",
+      costumbre: "Es el juego de las Familias. Se juega callado; el que comenta una mano ajena invita la ronda.",
+    },
+    {
+      id: "maquinas",
+      nombre: "Máquinas Luana",
+      mesa: "Salón · contra la casa · tres rodillos",
+      resumen: "Tres rodillos de seis símbolos con la cara de Luana en el frente. Una ficha por jugada.",
+      como: [
+        "Se pone la ficha y se baja la palanca. Los tres rodillos giran y se paran solos.",
+        "Cada rodillo tiene seis símbolos, uno por cara: cereza, campana, herradura, siete, corona y trébol (ver la tabla).",
+        "Se paga solo la mejor combinación de la jugada, en fichas por ficha jugada.",
+      ],
+      paga: [
+        ["Tres tréboles", "60 fichas"],
+        ["Tres coronas", "25 fichas"],
+        ["Tres sietes", "15 fichas"],
+        ["Tres iguales, otros", "8 fichas"],
+        ["Dos tréboles", "3 fichas"],
+        ["Cereza en el primer rodillo", "Devuelve la ficha"],
+      ],
+      extra: {
+        titulo: "Los rodillos",
+        filas: [["⚀", "Cereza"], ["⚁", "Campana"], ["⚂", "Herradura"], ["⚃", "Siete"], ["⚄", "Corona"], ["⚅", "Trébol"]],
+      },
+      trebol: "Pegar un trébol: una vez por jugada, se vuelve a girar un rodillo.",
+      costumbre: "Las máquinas cantan cuando pagan. Si una canta sola, sin nadie adelante, se le deja una ficha.",
+    },
   ],
 };

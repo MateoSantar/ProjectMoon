@@ -17,6 +17,7 @@ Lo que ven los jugadores está en `sitio/`. Esta nota y `secretos/` no se public
 | `#/mesa` Mesa | El juego: elegir trato → cortar la baraja → 5 manos → firmar |
 | `#/libro` Libro de tratos | Los tratos jugados hoy en el Casino Central y los del jugador (arriba, en rojo; se abren para leer las cláusulas) |
 | `#/reglamento` Reglamento | Las reglas de la mesa, el dibujo del corte y los valores de las cartas |
+| `#/juegos` Juegos | Reglas reales de los juegos del salón: blackjack, póker, ruleta, Dados del Muelle, Punto y Banca y Máquinas Luana, con lo que paga cada apuesta, si se puede pegar un trébol y una costumbre del 8. En la partida se juegan con cartas y dados de verdad (cómo meterlos y cómo hace trampa la casa: guion del Capítulo 2, sección 05) |
 | `#/tapada` Tapada | El secreto. Aparece en el menú solo en el teléfono que lo abrió |
 
 ## Cómo se juega (la interacción)
@@ -65,7 +66,7 @@ Genera `sitio/puerta/<huella>.json` (uno por clave) y `sitio/t/<llave>.js` (el r
 
 ## Editar el contenido público
 
-Todo el texto sale de `sitio/datos.js`: mesas abiertas, Pizarra del Strip, los cuatro modelos de trato (cada uno con 5 cláusulas en versión «cliente» y «casa»), cláusulas extra, Libro de tratos, reglamento y costumbres. Para un trato nuevo, copiá un bloque de `modelos` y cambiale el `id`.
+Todo el texto sale de `sitio/datos.js`: mesas abiertas, Pizarra del Strip, los cuatro modelos de trato (cada uno con 5 cláusulas en versión «cliente» y «casa»), cláusulas extra, Libro de tratos, reglamento y costumbres, y los juegos del salón (`salon` y `juegos`). Para un trato nuevo, copiá un bloque de `modelos` y cambiale el `id`.
 
 ## Para probar
 
