@@ -4,7 +4,7 @@
 
 El tablero del Despacho Central de Lobotomy Corp, en el Nido 4. Es la pantalla que muestra la carga de la red de toda la ciudad: el mapa de sectores, los apagones por mora, los eventos del turno y el Informe de las seis. Una copia corre en la Plaza del Informe y en las estaciones del WARP, así que cualquiera la puede abrir.
 
-Lo sirve el servidor de la campaña (`Mini-Campaña/Sesión 1/Servidor/`) en `http://lobotomy.localhost/`. La carpeta publicada es `sitio/`.
+Lo sirve el servidor de la campaña (`Mini-Campaña/Servidor/`) en `http://lobotomy.localhost/`. La carpeta publicada es `sitio/`.
 
 > [!warning] Solo para el máster
 > Esta nota y la carpeta `secretos/` no se publican. Tienen la clave de la Torre 9 y el registro de la emisión.

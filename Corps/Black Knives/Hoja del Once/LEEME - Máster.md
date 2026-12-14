@@ -2,7 +2,7 @@
 
 # Hoja del Once · guía del máster
 
-El diario de Black Knives para los teléfonos de la mesa. Lo sirve el servidor de la campaña (`Mini-Campaña/Sesión 1/Servidor/`). Tiene tres secretos:
+El diario de Black Knives para los teléfonos de la mesa. Lo sirve el servidor de la campaña (`Mini-Campaña/Servidor/`). Tiene tres secretos:
 - **La Trastienda:** mercado negro, detrás de un acertijo.
 - **El canal de Sangre de Silicio:** chat de solo lectura, en `/silicio/`, con códigos que soltás en la partida.
 - **La terminal de Entropy Corp:** un log enterrado, en `/e762/`.
@@ -17,7 +17,7 @@ El diario de Black Knives para los teléfonos de la mesa. Lo sirve el servidor d
 
 ## Prender y apagar
 
-Se maneja con el servidor de la campaña. Abrí una terminal en `Mini-Campaña/Sesión 1/Servidor/` y escribí:
+Se maneja con el servidor de la campaña. Abrí una terminal en `Mini-Campaña/Servidor/` y escribí:
 
 | Comando | Qué hace |
 |---|---|
@@ -25,7 +25,7 @@ Se maneja con el servidor de la campaña. Abrí una terminal en `Mini-Campaña/S
 | `servidor detener` | Apaga todo |
 | `servidor estado` | Muestra si está prendido y prueba cada dirección |
 
-El servidor está en **modo local**: solo se abre en esta PC, en `http://hojadelonce.localhost/`. Para la mesa, cambiá `"red"` a `"wifi"` en `Servidor/config.json`, corré `servidor reiniciar` y, la primera vez, `permitir-firewall.ps1` (clic derecho → *Ejecutar con PowerShell*; pide administrador). El detalle está en `Mini-Campaña/Sesión 1/Servidor/Curso - La web de la campaña.html`.
+El servidor está en **modo local**: solo se abre en esta PC, en `http://hojadelonce.localhost/`. Para la mesa, cambiá `"red"` a `"wifi"` en `Servidor/config.json`, corré `servidor reiniciar` y, la primera vez, `permitir-firewall.ps1` (clic derecho → *Ejecutar con PowerShell*; pide administrador). El detalle está en `Mini-Campaña/Servidor/Curso - La web de la campaña.html`.
 
 | Qué | Dirección | Por IP (QR en `Servidor/qr/`) |
 |---|---|---|
@@ -136,7 +136,7 @@ Hoja del Once/
 └─ propuestas/       las 5 propuestas de diseño
 ```
 
-El servidor está aparte, en `Mini-Campaña/Sesión 1/Servidor/`, y sirve todas las webs de la campaña. Necesita nginx 1.30.8 (en `C:/Users/elgey/nginx-1.30.8`) y Python con `zeroconf` y `qrcode`; los dos ya están instalados en esta PC.
+El servidor está aparte, en `Mini-Campaña/Servidor/`, y sirve todas las webs de la campaña. Necesita nginx 1.30.8 (en `C:/Users/elgey/nginx-1.30.8`) y Python con `zeroconf` y `qrcode`; los dos ya están instalados en esta PC.
 
 ## Referencias de fondo (sindicatos)
 

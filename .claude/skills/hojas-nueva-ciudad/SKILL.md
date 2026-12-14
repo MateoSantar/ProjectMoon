@@ -12,7 +12,7 @@ Todo en **español rioplatense**. Leé el `CLAUDE.md` del vault antes de escribi
 ## Flujo
 
 1. **Investigar el material.**
-   - Leé las notas del vault que correspondan (`Conceptos/`, `Personajes/Enemigos/`, `Sindicatos/`, `Corps/`, `Mini-Campaña/Sesión 1/Lore.md`).
+   - Leé las notas del vault que correspondan (`Conceptos/`, `Personajes/Enemigos/`, `Sindicatos/`, `Corps/`, `Mini-Campaña/Lore/Lore.md`).
    - Leé `references/mecanicas-casa.md` para que lo nuevo interactúe con Choque, Escena Simultánea, Commander y E.G.O.
    - Si el usuario nombra una inspiración de Project Moon (un sindicato de Library of Ruina, un personaje de Limbus Company), buscala en la web (libraryofruina.wiki.gg, limbuscompany.wiki.gg) y tomá la **idea**, no la copies: nombres, números y textos propios.
 2. **Preguntar solo lo que cambia el resultado.** Para qué nivel de grupo es, si es para jugadores o solo para el máster. Si no está claro y hay un default razonable (mini-campaña: 4 fixers de **nivel 5**, grado 9 en el Registro; umbrales del grupo en PX ajustados: medio 2.000, difícil 3.000, mortal 4.400), usalo y decilo.

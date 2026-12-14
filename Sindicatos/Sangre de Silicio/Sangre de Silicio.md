@@ -8,4 +8,4 @@ Sindicato pequeño y joven del [[Sector 11]], nacido de los programas de mejora 
 
 Hoja de enemigo: `Sangre de Silicio - hoja de enemigo.pdf` (copia de `Mini-Campaña/Documentos/`).
 
-Secretos de la mini-campaña (Serie P, identidades de los constructos, tratos con Azarex y Nails & Hammer): ver `Mini-Campaña/Sesión 1/Lore nuevo de las webs.md`. No pasar al material de jugadores.
+Secretos de la mini-campaña (Serie P, identidades de los constructos, tratos con Azarex y Nails & Hammer): ver `Mini-Campaña/Lore/Lore nuevo de las webs.md`. No pasar al material de jugadores.

@@ -6,6 +6,6 @@ Corps/*/Web/capturas/
 __pycache__/
 
 # Servidor: ajustes propios de cada PC (ruta de nginx, modo de red)
-Mini-Campaña/Sesión 1/Servidor/config.local.json
-Mini-Campaña/Sesión 1/Servidor/panel/panel.local.json
-Mini-Campaña/Sesión 1/Servidor/qr/
+Mini-Campaña/Servidor/config.local.json
+Mini-Campaña/Servidor/panel/panel.local.json
+Mini-Campaña/Servidor/qr/

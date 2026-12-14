@@ -35,15 +35,25 @@ CAMPANAS = {
         "destino": "Mini-Campaña",
         "sin_sesion": "Mini-Campaña/Anotaciones",
         "sesiones": {
-            "Anotaciones/Notas Sesion_2.md": 1,
-            "Anotaciones/Sesion 3.md": 2,
+            "Anotaciones/Notas Sesion_2.md": (1, "Notas.md"),
+            "Anotaciones/Sesion 3.md": (2, "Notas.md"),
             "Mapas/Sesión 1": 1,
         },
     },
 }
 # Rutas viejas del vault que Rolea2 todavía guarda → ruta actual.
-# (Antes las sesiones eran Mini-Campaña/1/, y la 1 tenía una subcarpeta «Sesión 1/».)
+# (Antes las sesiones eran Mini-Campaña/1/, y la 1 tenía una subcarpeta «Sesión 1/».
+# Después lo que no era de la sesión 1 salió a Mini-Campaña/: Servidor, Lore, Videos, Imagenes.)
+_S1 = r"^Mini-Campaña/(?:1/(?:Sesión 1/)?|Sesión 1/)"
 RENOMBRES = [
+    (re.compile(_S1 + r"Servidor/"), r"Mini-Campaña/Servidor/"),
+    (re.compile(_S1 + r"(Propuestas web por corporación\.html)$"), r"Mini-Campaña/Servidor/\1"),
+    (re.compile(_S1 + r"(Lore\.md|Lore nuevo de las webs\.md|Black Judge - Los Sinners\.md)$"), r"Mini-Campaña/Lore/\1"),
+    (re.compile(_S1 + r"(Guion - La Nueva Ciudad\.md)$"), r"Mini-Campaña/Videos/\1"),
+    (re.compile(_S1 + r"Videos/(La Nueva Ciudad\.mp4)$"), r"Mini-Campaña/Videos/\1"),
+    (re.compile(_S1 + r"Imagenes/(Light House - Icono\.png)$"), r"Mini-Campaña/Imagenes/\1"),
+    (re.compile(_S1 + r"Notas Sesion_2\.md$"), r"Mini-Campaña/Sesión 1/Notas.md"),
+    (re.compile(r"^Mini-Campaña/Sesión 2/Sesion 3\.md$"), r"Mini-Campaña/Sesión 2/Notas.md"),
     (re.compile(r"^Mini-Campaña/(\d+)/Sesión \1/"), r"Mini-Campaña/Sesión \1/"),
     (re.compile(r"^Mini-Campaña/(\d+)/"), r"Mini-Campaña/Sesión \1/"),
 ]
@@ -70,6 +80,9 @@ RUTAS_EN_TEXTO = [
     ("Mini-Campaña/1/", "Mini-Campaña/Sesión 1/"),
     ("Mini-Campaña\\1\\", "Mini-Campaña\\Sesión 1\\"),
     ("Mini-Campaña/<n>/", "Mini-Campaña/Sesión <n>/"),
+    ("Mini-Campaña/Sesión 1/Servidor", "Mini-Campaña/Servidor"),
+    ("Mini-Campaña\\Sesión 1\\Servidor", "Mini-Campaña\\Servidor"),
+    ("Mini-Campaña/Sesión 1/Lore", "Mini-Campaña/Lore/Lore"),
 ]
 
 
@@ -96,6 +109,8 @@ def destino(camp: str, ruta: str, cfg: dict) -> str:
     nombre = ruta.rsplit("/", 1)[-1]
     for clave, n in cfg.get("sesiones", {}).items():
         if ruta == clave or ruta.startswith(clave + "/"):
+            if isinstance(n, tuple):  # (sesión, nombre en el vault)
+                n, nombre = n
             return f"{cfg['destino']}/Sesión {n}/{nombre}"
     resto = ruta.split("/", 1)[1] if "/" in ruta else ruta
     return f"{cfg['sin_sesion']}/{resto}"

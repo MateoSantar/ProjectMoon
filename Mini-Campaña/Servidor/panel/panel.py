@@ -30,7 +30,7 @@ from urllib.parse import parse_qs, urlparse
 
 AQUI = Path(__file__).resolve().parent
 SERVIDOR = AQUI.parent
-VAULT = SERVIDOR.parent.parent.parent
+VAULT = SERVIDOR.parent.parent
 PS1 = SERVIDOR / "servidor.ps1"
 CONFIG = SERVIDOR / "config.json"
 CONFIG_LOCAL = SERVIDOR / "config.local.json"

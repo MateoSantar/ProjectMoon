@@ -4,7 +4,7 @@ param([ValidateSet('iniciar', 'detener', 'reiniciar', 'estado', 'sitios', 'json'
 $ErrorActionPreference = 'Stop'
 
 $aqui    = $PSScriptRoot
-$vault   = (Resolve-Path (Join-Path $aqui '..\..\..')).Path
+$vault   = (Resolve-Path (Join-Path $aqui '..\..')).Path
 $cfg     = Get-Content -Raw -Encoding UTF8 (Join-Path $aqui 'config.json') | ConvertFrom-Json
 # config.local.json (no se commitea): lo propio de cada PC, como la carpeta de nginx o el modo de red.
 $cfgLocal = Join-Path $aqui 'config.local.json'

@@ -524,7 +524,7 @@ body.es-noche, body.en-trastienda { <span class="v">--led</span>: <span class="k
 
     <section id="archivos">
       <h2><span class="n">18</span> Los archivos del servidor</h2>
-      <div class="codigo"><p class="titulo">Mini-Campaña/Sesión 1/Servidor/ · el servidor (uno para toda la campaña)</p><pre><span class="s">config.json</span>            <span class="c"># ← lista de sitios, puerto, red</span>
+      <div class="codigo"><p class="titulo">Mini-Campaña/Servidor/ · el servidor (uno para toda la campaña)</p><pre><span class="s">config.json</span>            <span class="c"># ← lista de sitios, puerto, red</span>
 servidor.ps1           <span class="c"># iniciar, detener, reiniciar, estado, sitios</span>
 servidor.cmd           <span class="c"># atajo: «servidor iniciar»</span>
 permitir-firewall.ps1  <span class="c"># una vez, como administrador</span>
@@ -539,7 +539,7 @@ Curso - La web de la campaña.html     <span class="c"># este apunte</span></pre
 
     <section id="config">
       <h2><span class="n">19</span> config.json, campo por campo</h2>
-      <div class="codigo"><p class="titulo">Mini-Campaña/Sesión 1/Servidor/config.json</p><pre>{
+      <div class="codigo"><p class="titulo">Mini-Campaña/Servidor/config.json</p><pre>{
   <span class="v">"red"</span>: <span class="s">"local"</span>,               <span class="c">→ "local": solo esta PC · "wifi": también los teléfonos</span>
   <span class="v">"nginx"</span>: <span class="s">"C:/Users/elgey/nginx-1.30.8"</span>,
   <span class="v">"python"</span>: <span class="s">"python"</span>,
@@ -568,7 +568,7 @@ Curso - La web de la campaña.html     <span class="c"># este apunte</span></pre
 
     <section id="scripts">
       <h2><span class="n">20</span> El comando <code>servidor</code></h2>
-      <p>Se usa desde una terminal abierta en <code>Mini-Campaña/Sesión 1/Servidor/</code>:</p>
+      <p>Se usa desde una terminal abierta en <code>Mini-Campaña/Servidor/</code>:</p>
       <div class="tabla"><table>
         <thead><tr><th>Escribís</th><th>Qué hace</th></tr></thead>
         <tbody>
@@ -592,7 +592,7 @@ Curso - La web de la campaña.html     <span class="c"># este apunte</span></pre
       </ol>
       <h3>permitir-firewall.ps1</h3>
       <p>Se corre una vez, y otra si sumás puertos. Pide permiso de administrador y abre los puertos en el firewall de Windows (próxima sección).</p>
-      <div class="idea"><b>Abrir la terminal en esa carpeta</b>En el Explorador, entrá a <code>Mini-Campaña\Sesión 1\Servidor</code>, escribí <code>cmd</code> en la barra de direcciones y apretá Enter. En PowerShell hay que escribir <code>.\servidor iniciar</code>.</div>
+      <div class="idea"><b>Abrir la terminal en esa carpeta</b>En el Explorador, entrá a <code>Mini-Campaña\Servidor</code>, escribí <code>cmd</code> en la barra de direcciones y apretá Enter. En PowerShell hay que escribir <code>.\servidor iniciar</code>.</div>
     </section>
 
     <section id="firewall">
