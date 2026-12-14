@@ -155,10 +155,10 @@ Se hacen con la skill `hojas-nueva-ciudad` (estilo "expediente de La Cabeza"); f
 
 ## Pipeline de producción
 
-**Voces (ElevenLabs, `eleven_v3`)**
-- Angela = **Carmen** `8gK5gnQBZnJWm1ta8R8X` (grave, calma, castellana; sin efecto robótico).
-- Kai = **Graciela** `Tc7dePDnjW90vlgpLnhZ`.
-- La cola gratuita a veces rechaza ("Free generations are busy"): no cobra; reintentar en otro turno, mejor con pedidos cortos de 1 toma. Para cambiar frases, generar solo esas y empalmarlas con ffmpeg en el mismo hueco de tiempo.
+**Voces (Qwen3-TTS local; ya no se usa ElevenLabs)**
+- Qwen3-TTS 1.7B Base en `E:\Qwen3-TTS` (`clonar.py <voz> "texto" --salida x.wav` o `--archivo frases.txt`); detalle en la skill `musica-soundcraft`. Voz por defecto: **Carmen**.
+- Angela = **Carmen** (clon de sus tomas viejas: grave, calma, castellana; sin efecto robótico) → `voces/carmen`. Kai = clon de su toma del Informe → `voces/kai`.
+- Para cambiar frases, generar solo esas y empalmarlas con ffmpeg en el mismo hueco de tiempo.
 - Tiempos por palabra: Whisper (`faster-whisper` small) → usar el texto del guion para subtítulos y Whisper solo para tiempos.
 
 **Imágenes (ComfyUI, skill `imagenes-comfyui-photocraft`)**
