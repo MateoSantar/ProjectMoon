@@ -35,12 +35,12 @@ Fuera de los sectores: **Las Afueras** (sin supervisión de La Cabeza) y **S Cor
 
 ## Mini-campaña (`Mini-Campaña/`)
 
-- Los jugadores son fixers grado 9 de la oficina **Light House** (clasificada "Plaga Urbana"). Representante: **Kai** (mujer, fixer grado 6). Base: Sector 12. Ver `Mini-Campaña/1/Lore.md`.
+- Los jugadores son fixers grado 9 de la oficina **Light House** (clasificada "Plaga Urbana"). Representante: **Kai** (mujer, fixer grado 6). Base: Sector 12. Ver `Mini-Campaña/Sesión 1/Lore.md`.
 - **El Músico de Bremen** (año 6 d.F., Sector 12, parador «Bremen» sobre la Ruta 9): entidad que controlaba la mente de los seres conscientes con su música. Light House se encargó de él y quedó reducida a su sede principal (la del 12). **Kai fue la fixer principal** que lo enfrentó y por eso hoy es la representante. En material de jugadores no se la nombra: aparece como rumor («volvió una sola, caminando»).
 - Contrato actual: Orlando (tienda en el Sector 11) es hostigado por el sindicato **Sangre de Silicio** (artífices y constructos prototipo venidos del Sector 9); le atacaron la tienda y secuestraron a su hija. Black Knives controla el Sector 11: discreción. Alsto los lleva al WARP Train.
 - **Continuidad separada de la partida principal**: los eventos de `Sesiones/` NO ocurrieron (p. ej. Kromer no murió).
 - **Material para jugadores sin lore oculto**: no nombrar COGITO, las clases de Anormalidades (ZAYIN…ALEPH), que E Corp usaba Anormalidades, WhiteNight, La Bruja Gris ni el objetivo secreto de The Hand. El Pianista solo en un glitch esporádico. Angela sí puede insinuarse ("A█GEL█", "Yo lo recuerdo bien").
-- **Todo entregable va en `Mini-Campaña/`**, nunca en carpetas nuevas en la raíz del vault. Los números (`Mini-Campaña/1/`, `2/`…) son **sesiones**: ahí va lo de cada sesión (`Videos/`, `Imagenes/`, `Audio/`, guiones `.md`, `Documentos/`). Lo que no es de una sesión puntual va directo en `Mini-Campaña/` (documentos generales: `Mini-Campaña/Documentos/`, p. ej. Manual, Enciclopedia, bestiarios, Precios y sueldos). Excepción: emblemas de corps → `Corps/<Corp>/`.
+- **Todo entregable va en `Mini-Campaña/`**, nunca en carpetas nuevas en la raíz del vault. Cada sesión tiene su carpeta `Mini-Campaña/Sesión <n>/` (`Sesión 1/`, `Sesión 2/`…): ahí va lo de cada sesión (`Videos/`, `Imagenes/`, `Audio/`, guiones `.md`, `Documentos/`). Lo que no es de una sesión puntual va directo en `Mini-Campaña/` (documentos generales: `Mini-Campaña/Documentos/`, p. ej. Manual, Enciclopedia, bestiarios, Precios y sueldos). Excepción: emblemas de corps → `Corps/<Corp>/`.
 - **Personajes con nombre** (PNJ de la mini-campaña: Valencina, Kai, Orlando, Alsto…): **ficha en PDF, nunca en `.md`**, en `Mini-Campaña/Personajes/<Aliados|Neutrales|Enemigos>/<Nombre>.pdf` (Aliados: Kai, Alsto · Neutrales: Orlando, Roland · Enemigos: Valencina, Ivo, La Reina del Odio, y `Enemigos/Sangre de Silicio/` para ese sindicato; imágenes sueltas en `<Categoría>/Imagenes/`), hecha con la skill `hojas-nueva-ciudad` (generador `C:\Users\Pc\craft\docs\personajes\`: datos en `personajes.py`, después `gen.py` y `build.py`). El retrato va adentro del PDF; el original queda en `C:\Users\Pc\craft\docs\personajes\retratos\Retrato - <Nombre>.png` (fuera del vault). Lo inventado marcado *sugerencia*; los secretos, en recuadro «solo máster». **Si tiene Shin y/o Mang**, va en una sección aparte de la ficha (clave `shin` en `personajes.py`: título, imagen, texto; `salto=False` para que no abra página) con una **imagen del personaje con el Shin encendido**: img2img del retrato con Z-Image (`craft/docs/personajes/herramientas/zi2i.py`, denoise 0,55–0,7) + aura con PIL (`herramientas/aura.py`: halo dorado-naranja alrededor de la silueta, llamas que suben, brasas, borde dorado; `--anillo` dibuja un anillo de Mang perpendicular al arma). Guardada como `retratos/<Nombre> - Shin.png` y `extras=['Shin']`. Hoy: Kai (Shin) y Valencina (Shin + 1 Mang). **E.G.O Florecido** de un PNJ: otra sección aparte (clave `ego`, admite `imagenes=[(img, pie), …]` y `ancho`), con imagen de cada etapa. Kai: «Vigilia» (a medias = su *Volver caminando*; florece del todo si niega a La Voz por 5+; lo que Iara le dijo en Bremen queda abierto).
 - **Personajes de los jugadores**: `Mini-Campaña/Personajes/Jugadores/<Jugador>/` (lore en `.md` tal cual lo escribió, con `#PJ #Mini-Campaña`, e `Imagenes/` adentro). Ej.: `Jugadores/Bonnie/Bonnie.md`. Los docx que trae el usuario se pasan a `.md` sin tocar el texto.
 - **Retratos de personajes**: estilo de ficha de personaje de RPG coreano oscuro (cercano al de la serie, sin copiar): cuerpo entero o medio cuerpo de pie, fondo gris liso, cara anime semirrealista, línea fina marrón oscura, sombreado pintado con pinceladas y algo de mugre en la ropa, colores apagados. Z-Image, 832×1216: «Full-body character standing art of <quién> for a dark urban fantasy game, in the style of a modern Korean mobile RPG character illustration: anime-influenced semi-realistic face, thin dark brown lineart, rough painterly brush shading with visible strokes and slight grunge texture on the clothes, muted desaturated colors, flat plain medium grey background, no scenery. <descripción>». Probar 2–3 semillas y elegir. Animagine con la etiqueta de la serie sale abstracto: no usar.
@@ -138,20 +138,20 @@ Se hacen con la skill `hojas-nueva-ciudad` (estilo "expediente de La Cabeza"); f
 - **Fichas de incidente**: tarjeta con borde según nivel (oro → carmesí), barra de escala de amenaza, «Saldo» y «Explicación oficial» en rótulos mono rojos, testimonio como recorte.
 
 **Entrega y Drive**
-- Ver el PDF con el usuario **antes** de subir. Los PDF finales van a `Mini-Campaña/Documentos/` en calidad completa; solo lo que es de una sesión puntual va en `Mini-Campaña/<n>/Documentos/` (hoy, los de E Corp en `1/Documentos/`).
+- Ver el PDF con el usuario **antes** de subir. Los PDF finales van a `Mini-Campaña/Documentos/` en calidad completa; solo lo que es de una sesión puntual va en `Mini-Campaña/Sesión <n>/Documentos/` (hoy, los de E Corp en `Sesión 1/Documentos/`).
 - Drive: carpeta **ROL** (`18jtTjxUvOqKyUmnbV7ZweSroFxqVG3zs`), **solo material de jugadores** (nunca copias del máster). El conector rechaza más de ~7 MB: achicar con `.claude/skills/hojas-nueva-ciudad/scripts/comprimir_drive.py entrada.pdf salida.pdf [--lado 1200 --calidad 62]` (aplana imágenes con transparencia; no usar `rewrite_images` de pymupdf, rompe patrones). Subir desde el scratchpad con referencia `sha256:<hash>:<ruta>`. El conector no reemplaza archivos: sube uno nuevo y el viejo queda duplicado.
 
 ## Webs, servidor y panel del máster
 
 - **Webs de las corps**: `Corps/<Corp>/Web/sitio/` (la de Black Knives es `Corps/Black Knives/Hoja del Once/`), cada una con su `LEEME - Máster.md`. Los secretos se sellan por huella SHA-256: fuentes en `secretos/` (no se publica) y `python secretos/sellar.py` regenera lo que ven los teléfonos. Nunca poner un código o contenido secreto en `sitio/`.
-- **Servidor** (`Mini-Campaña/1/Servidor/`): nginx 1.30.8 en `C:\Users\Pc\nginx-1.30.8`. `servidor iniciar | detener | reiniciar | estado | sitios | json`. Lo propio de cada PC (ruta de nginx, `"red": "local" | "wifi"`) va en `config.local.json` (no se commitea); `config.json` es compartido con otra PC. Dominios cortos (`http://azarex/`…) con `dominios.ps1`; el wifi necesita `permitir-firewall.ps1` una vez. Python con `qrcode` y `zeroconf`.
+- **Servidor** (`Mini-Campaña/Sesión 1/Servidor/`): nginx 1.30.8 en `C:\Users\Pc\nginx-1.30.8`. `servidor iniciar | detener | reiniciar | estado | sitios | json`. Lo propio de cada PC (ruta de nginx, `"red": "local" | "wifi"`) va en `config.local.json` (no se commitea); `config.json` es compartido con otra PC. Dominios cortos (`http://azarex/`…) con `dominios.ps1`; el wifi necesita `permitir-firewall.ps1` una vez. Python con `qrcode` y `zeroconf`.
 - **Panel del máster**: `panel.cmd` → `http://127.0.0.1:8762/`, solo esta PC (nunca en el wifi). Contraseña con hash en `panel/panel.local.json` (no se commitea; `python panel.py --borrar-clave` si se olvida). Pestañas: Sitios (estado, rutas secretas), Códigos (`panel/codigos.json`: cada secreto con código, variantes leídas en vivo de `secretos/`, pista, qué revela, enlaces para abrir/cerrar), Actividad (visitas por dispositivo, códigos acertados o fallidos) y Registro. **Si se agrega un secreto a una web, sumarlo a `codigos.json`.** Para probarlo sin tocar la contraseña: `python panel.py --puerto 8799 --datos <otro.json>`.
 - Al cerrar una sesión de trabajo: `servidor detener` y cerrar el panel.
 
 ## Mapas de combate
 
 - Skill `mapas-de-combate`: planos en líneas (negro sobre blanco, grilla de 5 pies cuadrada o hex, coordenadas, leyenda automática) a partir de un JSON → `scripts/mapa.py` saca SVG + PNG. Catálogo en `.claude/skills/mapas-de-combate/references/elementos.md`.
-- Los mapas van en `Mini-Campaña/1/Imagenes/mapas/` (JSON + SVG + PNG). Mirar siempre el PNG antes de entregar. Versión del máster con `marca` y `entrada`; la de jugadores sin eso ni lore oculto.
+- Los mapas van en `Mini-Campaña/Sesión 1/Imagenes/mapas/` (JSON + SVG + PNG). Mirar siempre el PNG antes de entregar. Versión del máster con `marca` y `entrada`; la de jugadores sin eso ni lore oculto.
 
 ## Pipeline de producción
 
@@ -173,7 +173,7 @@ Se hacen con la skill `hojas-nueva-ciudad` (estilo "expediente de La Cabeza"); f
 **Video (ArtCraft: EffectCraft + FilmCraft, sin Remotion)**
 - EffectCraft acepta scripts estilo After Effects (`file.runScript` con un `.jsx`): los generadores están en `C:\Users\Pc\craft\video\artcraft\` (proyecto `nueva-ciudad.ecproj`) y el script en el scratchpad (`gen-v2.mjs` → `v2.jsx`). Render: `renderQueue.add` + `renderQueue.render {wait:false}` (~25 min para 3:32).
 - FilmCraft para el montaje: voz como *dialogue*, música como *music* con `Duck Under Dialogue` + `generateDucking`, export con `loudnessLufs: -14`. Proyecto `nueva-ciudad.fcproj`.
-- Después: comprimir con ffmpeg (`-crf 25`) y copiar a `Mini-Campaña/1/Videos/`. Formato teléfono 1080×1920, 30 fps.
+- Después: comprimir con ffmpeg (`-crf 25`) y copiar a `Mini-Campaña/Sesión 1/Videos/`. Formato teléfono 1080×1920, 30 fps.
 - **Cuidado**: si Claude Code se reinicia, los MCP de EffectCraft/FilmCraft arrancan con un proyecto vacío. Abrir el `.ecproj`/`.fcproj` (o el autoguardado) ANTES de guardar; nunca guardar encima sin verificar `get_project`.
 
 **Música (SoundCraft, skills `musica-soundcraft` + `arreglo-y-mezcla-musical`)**
@@ -181,6 +181,10 @@ Se hacen con la skill `hojas-nueva-ciudad` (estilo "expediente de La Cabeza"); f
 - Banda 1–4 kHz despejada para la voz; máster ≈ -16 LUFS, pico real ≤ -1.5 dBTP.
 
 **Estética de terror (analog horror)**: en los momentos clave la música se corta en seco y queda "aire" de cinta (hiss + zumbido 50 Hz); la imagen pasa a blanco y negro con glitch breve; la voz de Angela sigue serena (micro-corte + copia grave casi subliminal); la música vuelve de golpe como si nada. Nada de jump scares ni texto "de terror"; lo institucional asusta más. Evitar placas tipo "FIN DEL COMUNICADO".
+
+## Rolea2
+
+- App de notas del máster. Todo vive en la base SQLite `%APPDATA%\ar.rolea2.app\carpeta.db` (adjuntos en `archivos/`). Para traer al vault lo nuevo: skill `rolea2-a-vault` (`scripts/exportar.py`, prueba sin escribir y después `--escribir`; nunca pisa notas existentes; las anotaciones de una sesión van a `Mini-Campaña/Sesión <n>/`).
 
 ## Rutas útiles
 

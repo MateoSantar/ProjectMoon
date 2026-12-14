@@ -10,7 +10,7 @@ El catálogo con el que [[The Soul]] vende Preservadores de Alma a los otros sec
 
 ## Dónde está
 
-- Dirección: `http://thesoul.localhost/` (la suma el coordinador al servidor de la campaña, `Mini-Campaña/1/Servidor/`).
+- Dirección: `http://thesoul.localhost/` (la suma el coordinador al servidor de la campaña, `Mini-Campaña/Sesión 1/Servidor/`).
 - `sitio/`: lo que ven los teléfonos. `index.html`, `estilos.css`, `app.js`, `catalogo.js` (contenido) y `fuentes/` (locales, OFL, sin internet).
 - `sitio/libro/` y `sitio/c/`: lo sellado. Los genera `secretos/sellar.py`; no los edites a mano.
 - `secretos/`: fuentes del secreto y la llave.

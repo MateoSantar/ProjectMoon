@@ -4,7 +4,7 @@
 
 Los sitios de las corps inventaron lore para tener contenido. Nada de esto es canon hasta que lo confirmes. Para cambiar algo, editá el archivo de datos del sitio (o el de `secretos/` y volvé a sellar), como explica el `LEEME - Máster.md` de cada uno.
 
-Sitios: con el servidor prendido (`Mini-Campaña/1/Servidor/servidor.cmd iniciar`), cada uno abre en `http://<nombre>.localhost/`.
+Sitios: con el servidor prendido (`Mini-Campaña/Sesión 1/Servidor/servidor.cmd iniciar`), cada uno abre en `http://<nombre>.localhost/`.
 
 ## Lo que cruza varias corps: Sangre de Silicio
 

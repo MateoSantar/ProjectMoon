@@ -10,7 +10,7 @@ El sitio oficial de [[Green]] para los teléfonos de la mesa. Quiere parecer el 
 
 ## Dónde está
 
-- Dirección: `http://green.localhost/` (la suma el coordinador al servidor de la campaña, `Mini-Campaña/1/Servidor/`).
+- Dirección: `http://green.localhost/` (la suma el coordinador al servidor de la campaña, `Mini-Campaña/Sesión 1/Servidor/`).
 - `sitio/`: lo que se publica. `index.html`, `estilos.css`, `app.js`, `datos.js`, `img/`, `fuentes/` (Bricolage Grotesque, Familjen Grotesk y Caveat Brush, todas OFL, sin internet).
 - `secretos/`: fuentes del secreto y `sellar.py`. **No se publica.**
 - `capturas/`: capturas de prueba a 390, 820 y 1280 px.

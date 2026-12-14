@@ -102,4 +102,4 @@ Los nombres reales de las notas de personajes tampoco se usan.
 
 ## En la web
 
-El sitio de Black Judge tiene la ruta **`/sinners/`**: El Juez, el organigrama, Los Abogados con su Norma, los rangos de abajo, los umbrales de pecados y las sentencias del día. Las propuestas de diseño están en `Corps/Black Judge/Web/Propuestas - Black Judge.html`; cada una muestra cómo se vería `/sinners/` en su estilo. Cuando elijas una, el sitio se suma al servidor de la campaña con `"rutas": { "sinners": … }` en `Mini-Campaña/1/Servidor/config.json`.
+El sitio de Black Judge tiene la ruta **`/sinners/`**: El Juez, el organigrama, Los Abogados con su Norma, los rangos de abajo, los umbrales de pecados y las sentencias del día. Las propuestas de diseño están en `Corps/Black Judge/Web/Propuestas - Black Judge.html`; cada una muestra cómo se vería `/sinners/` en su estilo. Cuando elijas una, el sitio se suma al servidor de la campaña con `"rutas": { "sinners": … }` en `Mini-Campaña/Sesión 1/Servidor/config.json`.

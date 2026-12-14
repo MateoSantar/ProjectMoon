@@ -18,7 +18,7 @@ Todo sale de un **JSON** y de `scripts/recorte.py`. Hay dos ejemplos en `assets/
 3. **Escribir el JSON** en `Mini-Campaña/<sesión>/Imagenes/recortes/<nombre>.json` (o `Mini-Campaña/Imagenes/recortes/` si no es de una sesión puntual).
 4. **Generar:**
    ```
-   python .claude/skills/recortes-de-diario/scripts/recorte.py "Mini-Campaña/1/Imagenes/recortes/<nombre>.json"
+   python .claude/skills/recortes-de-diario/scripts/recorte.py "Mini-Campaña/Sesión 1/Imagenes/recortes/<nombre>.json"
    ```
    Hace dos pasadas de DesignCraft más el acabado. Deja al lado del JSON:
    - `<nombre>.png`: el recorte con fondo transparente, para pegar en un tablero o un PDF.

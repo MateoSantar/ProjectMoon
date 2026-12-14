@@ -13,7 +13,7 @@ Los jugadores quieren lore. La regla de esta sesión: **el lore se gana**. Cada 
 
 ## Handouts
 
-Todos en `Mini-Campaña/1/Imagenes/recortes/`. Cada uno tiene un `.png` transparente (para el tablero o para imprimir) y un `- mesa.jpg` (para mandar al teléfono). El texto se cambia en el `.json` y se regenera con la skill de recortes.
+Todos en `Mini-Campaña/Sesión 1/Imagenes/recortes/`. Cada uno tiene un `.png` transparente (para el tablero o para imprimir) y un `- mesa.jpg` (para mandar al teléfono). El texto se cambia en el `.json` y se regenera con la skill de recortes.
 
 | Handout | Escena | Cómo lo consiguen | Qué esconde |
 |---|---|---|---|

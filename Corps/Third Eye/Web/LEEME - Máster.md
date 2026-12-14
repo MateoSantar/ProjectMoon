@@ -10,7 +10,7 @@ El sitio de [[Third Eye]] para los teléfonos de la mesa: el reglamento del cade
 
 ## Dirección
 
-El coordinador lo suma al servidor de la campaña (`Mini-Campaña/1/Servidor/`) como `http://thirdeye.localhost/`. Para probarlo suelto, desde `Corps/Third Eye/Web/`:
+El coordinador lo suma al servidor de la campaña (`Mini-Campaña/Sesión 1/Servidor/`) como `http://thirdeye.localhost/`. Para probarlo suelto, desde `Corps/Third Eye/Web/`:
 
 ```
 python -m http.server 8105 --bind 127.0.0.1 --directory sitio

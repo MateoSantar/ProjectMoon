@@ -12,7 +12,7 @@ Todo en **español rioplatense**. Leé el `CLAUDE.md` del vault antes de escribi
 ## Flujo
 
 1. **Investigar el material.**
-   - Leé las notas del vault que correspondan (`Conceptos/`, `Personajes/Enemigos/`, `Sindicatos/`, `Corps/`, `Mini-Campaña/1/Lore.md`).
+   - Leé las notas del vault que correspondan (`Conceptos/`, `Personajes/Enemigos/`, `Sindicatos/`, `Corps/`, `Mini-Campaña/Sesión 1/Lore.md`).
    - Leé `references/mecanicas-casa.md` para que lo nuevo interactúe con Choque, Escena Simultánea, Commander y E.G.O.
    - Si el usuario nombra una inspiración de Project Moon (un sindicato de Library of Ruina, un personaje de Limbus Company), buscala en la web (libraryofruina.wiki.gg, limbuscompany.wiki.gg) y tomá la **idea**, no la copies: nombres, números y textos propios.
 2. **Preguntar solo lo que cambia el resultado.** Para qué nivel de grupo es, si es para jugadores o solo para el máster. Si no está claro y hay un default razonable (mini-campaña: 4 fixers de **nivel 5**, grado 9 en el Registro; umbrales del grupo en PX ajustados: medio 2.000, difícil 3.000, mortal 4.400), usalo y decilo.
@@ -26,7 +26,7 @@ Todo en **español rioplatense**. Leé el `CLAUDE.md` del vault antes de escribi
    - Leé `previa/hoja.png` para ver la diagramación general.
    - Leé uno o dos `previa/pag_NN.png` para comprobar la legibilidad.
    - Buscá páginas medio vacías, bloques cortados, títulos que se parten feo y columnas desbalanceadas. Corregí y volvé a generar.
-6. **Entregar.** Agregá `--copiar "C:\Users\Pc\orca\ProjectMoon\Mini-Campaña\Documentos\<Título>.pdf"` (o `Mini-Campaña\<n>\Documentos\` si es de una sesión puntual) y abrilo con `cmd //c start "" "<ruta>"`. Los números de `Mini-Campaña/` son sesiones; las fichas de PNJ van aparte, en `Mini-Campaña/Personajes/Aliados|Neutrales|Enemigos/` (un sindicato con varios enemigos, en su subcarpeta: `Enemigos/Sangre de Silicio/`), y el lore de los jugadores en `Mini-Campaña/Personajes/Jugadores/<Jugador>/`.
+6. **Entregar.** Agregá `--copiar "C:\Users\Pc\orca\ProjectMoon\Mini-Campaña\Documentos\<Título>.pdf"` (o `Mini-Campaña\Sesión <n>\Documentos\` si es de una sesión puntual) y abrilo con `cmd //c start "" "<ruta>"`. Las carpetas `Mini-Campaña/Sesión <n>/` son las sesiones; las fichas de PNJ van aparte, en `Mini-Campaña/Personajes/Aliados|Neutrales|Enemigos/` (un sindicato con varios enemigos, en su subcarpeta: `Enemigos/Sangre de Silicio/`), y el lore de los jugadores en `Mini-Campaña/Personajes/Jugadores/<Jugador>/`.
    - Al usuario, contale qué contiene.
    - Marcá **qué inventaste**: nombres, lore, interpretaciones de reglas ambiguas. Así lo puede revisar.
 
@@ -96,7 +96,7 @@ Todo en **español rioplatense**. Leé el `CLAUDE.md` del vault antes de escribi
 
   Los eventos de `Sesiones/` no ocurrieron en la mini-campaña.
 - **No decidas tramas abiertas.** Ejemplo: qué le pasó a la hija de Orlando. Si un enemigo lo toca, dejalo como gancho para el máster.
-- **No edites notas existentes del vault** sin pedido. Los PDF generales van a `Mini-Campaña/Documentos/` y solo los de una sesión puntual a `Mini-Campaña/<n>/Documentos/` (las fichas de PNJ, a `Mini-Campaña/Personajes/Aliados|Neutrales|Enemigos/`); las fuentes de trabajo, a `C:\Users\Pc\craft\docs\`.
+- **No edites notas existentes del vault** sin pedido. Los PDF generales van a `Mini-Campaña/Documentos/` y solo los de una sesión puntual a `Mini-Campaña/Sesión <n>/Documentos/` (las fichas de PNJ, a `Mini-Campaña/Personajes/Aliados|Neutrales|Enemigos/`); las fuentes de trabajo, a `C:\Users\Pc\craft\docs\`.
 - El tono es institucional: lo inquietante sale de lo frío y lo burocrático, no de adjetivos de terror.
 
 ## Diagramación: lo que ya falló y cómo se arregla
