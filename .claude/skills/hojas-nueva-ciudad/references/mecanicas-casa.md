@@ -19,6 +19,10 @@ La fuente de verdad son las notas del vault: `Conceptos/Choque.md`, `Conceptos/E
 - Se tira un d20 por golpe, todos juntos, y quien ataca reparte los resultados entre los golpes. Sin Choque: cada golpe contra la CA. Con Choque: reparte el defensor, después el atacante; par contra par; golpe perdido = 1 Tensión; los sin rival impactan solos.
 - En los bloques usar los chips `<span class="m atq">ATQ</span>` (CSS en `C:\Users\Pc\craft\docs\mecanicas\cuerpo.html`).
 
+## Al borde (`Conceptos/Al borde.md`)
+- Solo PJ, a 0 PG: aguantar (salvaciones de muerte) o jugársela (1 por descanso largo; 2d12, Pulso contra Vacío, +1 al Vacío por Marca). Vacío por 1–5: pagar el precio (estable, 2 de agotamiento, una Marca) o morir; por 6+: muerte.
+- La Voz puede hablar si gana el Vacío: solo en material del máster.
+
 ## Escena Simultánea
 - Herramienta libre del máster. Puntos: 1 normal, 2 jefe, 3 final. Se gasta al final del turno de cualquier criatura.
 - Congelar, declaración secreta, revelar, resolver en paralelo, narrar. Acciones: atacar, moverse ½, proteger, acción simple.

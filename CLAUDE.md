@@ -108,6 +108,12 @@ Fuera de los sectores: **Las Afueras** (sin supervisión de La Cabeza) y **S Cor
 - Cómo se consigue **solo en la copia del máster**. **Shin** = los recuerdos y su fuerza en el cuerpo (vaciar la mente y llenarla con el recuerdo más pesado): maestro 4 semanas + SAB CD 15, o despertar en una escena límite aferrándose al recuerdo (misma tirada). **Negar a La Voz NO da Shin** (da el E.G.O Florecido). **Mang** no viene con el Shin: se consigue con **calma y aceptación** de esa emoción, en una escena (no en una tirada); después, anillos por nivel. Kai tiene Shin («Faro»: umbral 8, aliados a 10 pies +1 al Choque, Cubrir reduce 1d8) sin Mang (no aceptó lo de Bremen). Para jugadores: «El Registro no tiene información».
 - Puntos de Sobrecarga 1/2/3 → dificultad 10/15/20, 1d20 sin modificadores. En Sobrecarga el máster ordena una acción.
 
+**Al borde** (`Conceptos/Al borde.md`; Ficha 06 de Mecánicas y `cap_borde.py` del Manual: cambiar las tres juntas)
+- Solo PJ, al caer a 0 PG: **Aguantar** (salvaciones de muerte; al fallar la tercera, paga el precio solo si no tiene Marcas) o **Jugársela** (1 por descanso largo): 2d12, **Pulso** contra **Vacío** (+1 por Marca).
+- Gana Pulso: se levanta con el dado + CON. Empate: máximo de 2 Dados de Golpe e inspiración. Vacío por 1–5: paga el precio o muere. Vacío por 6+: muere.
+- **Pagar el precio**: estable, 2 niveles de agotamiento y una **Marca** (pierde brazo, pierna u ojo, o baja el máximo de PG en su nivel); se va con *restauración mayor* o en la historia. La prótesis cubre la pérdida, no la Marca.
+- **Solo máster**: si gana el Vacío, La Voz puede hablar antes. Darle la razón: se levanta sin Marca, +1 Eco. Negarla: salvación de siempre y después paga o muere; por 5+ en un momento clave, puede florecer.
+
 **Estados propios**
 - **Estática** (Sangre de Silicio): hasta 3 cargas, −1 por carga a ataque y Choque, pierde 1 por turno, acción para descargarse.
 - **Enganchado** (Sweepers): por un impacto que supera la CA por 5+ o por perder un Choque contra un Sweeper. Apresado, −2 al Choque contra Sweepers, objetivo de Extraer combustible.
