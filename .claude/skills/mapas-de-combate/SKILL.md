@@ -17,12 +17,12 @@ El mapa se escribe como un **JSON** de elementos en coordenadas de casillas, y `
    - **Un boceto del usuario**, aunque sea una foto de un papel: respetá su disposición al pie de la letra y solo prolijá.
 2. **Preguntar solo lo que cambia el mapa**: el tamaño si no se deduce, si es para el máster (con marcas y entradas) o para mostrar a los jugadores (sin marcas, sin secretos). Default razonable: 20–26 casillas por lado, grilla cuadrada con coordenadas, versión del máster.
 3. **Planear el encuentro antes de dibujar** (ver «Diseño» abajo): dónde arranca cada bando, qué cubre, por dónde se entra y se sale, qué se puede romper o usar.
-4. **Escribir el JSON** en `Mini-Campaña/Sesión 1/Imagenes/mapas/<nombre>.json`. Formato y tipos en `references/elementos.md`.
+4. **Escribir el JSON** fuera del vault, en el scratchpad (`<nombre>.json`). Formato y tipos en `references/elementos.md`.
 5. **Renderizar:**
    ```
-   python .claude/skills/mapas-de-combate/scripts/mapa.py "Mini-Campaña/Sesión 1/Imagenes/mapas/<nombre>.json"
+   python .claude/skills/mapas-de-combate/scripts/mapa.py "<scratchpad>/<nombre>.json"
    ```
-   Deja `<nombre>.svg` y `<nombre>.png` al lado del JSON. `--escala 2` para un PNG de doble resolución (imprimir). `--salida` y `--nombre` cambian dónde y cómo se guarda.
+   Deja `<nombre>.svg` y `<nombre>.png` al lado del JSON; cuando el PNG esté revisado, copiá solo el PNG a la carpeta de mapas de la sesión. `--escala 2` para un PNG de doble resolución (imprimir). `--salida` y `--nombre` cambian dónde y cómo se guarda.
 6. **Mirar el PNG siempre** con Read y corregir: objetos que se pisan, puertas tapadas por el muro, rótulos encimados, una marca encima de una etiqueta, cosas fuera del borde. Repetí hasta que esté limpio.
 7. **Entregar** con la lista de marcas numeradas explicadas (qué es cada «1, 2, 3») y las reglas de lo especial (qué es terreno difícil, qué cobertura da qué). Si el usuario quiere la versión para jugadores, generá una copia del JSON sin `marca`, sin `entrada` y sin lo secreto (`--nombre <x>-jugadores`).
 
@@ -50,6 +50,6 @@ Un buen mapa le da al grupo **decisiones**, no solo un fondo.
 ## Reglas
 
 - Todo en **español rioplatense**.
-- Los mapas van en `Mini-Campaña/Sesión 1/Imagenes/mapas/` (JSON + SVG + PNG). Nunca en la raíz del vault.
+- Los mapas van en `Mini-Campaña/Sesión <n>/Imagenes/mapas/` (solo los PNG). Nunca en la raíz del vault.
 - La versión para jugadores no lleva lore oculto (ver `CLAUDE.md`: nada de la Biblioteca, de Angela como IA, etc.).
 - Si hace falta un símbolo que no existe, agregalo a `scripts/mapa.py` (método nuevo + entrada en `TIPOS` y en `LEYENDA`) y documentalo en `references/elementos.md`, en lugar de improvisarlo con polígonos sueltos en cada mapa.

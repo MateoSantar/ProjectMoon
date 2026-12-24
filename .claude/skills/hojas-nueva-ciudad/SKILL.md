@@ -14,6 +14,7 @@ Todo en **español rioplatense**. Leé el `CLAUDE.md` del vault antes de escribi
 1. **Investigar el material.**
    - Leé las notas del vault que correspondan (`Conceptos/`, `Personajes/Enemigos/`, `Sindicatos/`, `Corps/`, `Mini-Campaña/Lore/Lore.md`).
    - Leé `references/mecanicas-casa.md` para que lo nuevo interactúe con Choque, Escena Simultánea, Commander y E.G.O.
+   - Para regenerar un documento que ya existe, mirá `references/documentos.md`.
    - Si el usuario nombra una inspiración de Project Moon (un sindicato de Library of Ruina, un personaje de Limbus Company), buscala en la web (libraryofruina.wiki.gg, limbuscompany.wiki.gg) y tomá la **idea**, no la copies: nombres, números y textos propios.
 2. **Preguntar solo lo que cambia el resultado.** Para qué nivel de grupo es, si es para jugadores o solo para el máster. Si no está claro y hay un default razonable (mini-campaña: 4 fixers de **nivel 5**, grado 9 en el Registro; umbrales del grupo en PX ajustados: medio 2.000, difícil 3.000, mortal 4.400), usalo y decilo.
 3. **Escribir el contenido.** Copiá `assets/plantilla.html` como `cuerpo.html` en una carpeta de trabajo nueva: `C:\Users\Pc\craft\docs\<nombre>\`. Reemplazá los textos y borrá los componentes que no uses. La plantilla lista todos los componentes en un comentario.
@@ -48,7 +49,7 @@ Todo en **español rioplatense**. Leé el `CLAUDE.md` del vault antes de escribi
 - **Página 1:** componente `.perfil`. Retrato a la izquierda (`figure.retrato` con `figcaption` corto: REF y una palabra), a la derecha `.alias`, `.nombre`, `.cargo`, `.datosp` (4–6 datos: sector, afiliación, grado, sesión…) y `.frases`. Debajo, en `section.cols`: Quién es (quiere, cómo habla, sabe), Aspecto, equipo o rasgos de color, Ganchos. Los secretos van en `.solo-master`. Lo inventado, con `<span class="lvl">SUGERENCIA</span>` en el título.
 - **Estadísticas:** combatientes, `.bloque.jefe` en su propia `section` (con `.seccion` si es largo). Civiles: un bloque de Plebeyo en `<section style="margin-top:.4cm">` (fuera de `.cols`, si no se monta sobre el texto).
 - **Jefes con ataques propios:** una página más de **Técnicas** (`h3` por técnica, `.vineta` con armas y golpes, lista de golpes, la técnica final en `.nota.roja`, cierre `.ejemplo` «Cómo pelea»). Si el personaje viene de una inspiración, investigá sus ataques reales y adaptalos a golpes, Choque, Tensión y estados por pilas. Ojo: los estados tienen máximo 5 pilas (Manual, cap. 6); si el jefe las supera, dale un rasgo que lo permita. **Los talleres de sus armas se cambian por los de la Cámara de Talleres de la partida** (lista `TALLERES` en `C:\Users\Pc\craft\docs\manual\cap_arsenal.py`), eligiendo el de la misma especialidad: lanza rápida → Sesgo, espadón rompeguardias → Hierros Cuña, arma barata convertible → Bisagra, martillo → Ancla, filo fino → Vela, garras → Zarpa, espadas gemelas de contraataque → Vidrio, fuego → Armería Mirilla o Vela. Nunca nombres oficiales de talleres. Los nombres de técnicas propias de un personaje sí pueden quedar.
-- **Retrato:** estilo de ficha de RPG coreano pintado, fondo gris liso, de pie (receta en el `CLAUDE.md`, sección Mini-campaña). Generá 2–3 semillas con Z-Image y elegí; mirá la cara de cerca.
+- **Retrato:** estilo de ficha de RPG coreano pintado, fondo gris liso, de pie (receta en `.claude/referencias/produccion.md`). Generá 2–3 semillas con Z-Image y elegí; mirá la cara de cerca.
 - La ficha es material del máster: pie `FICHA DE PERSONAJE · COPIA DEL MÁSTER`.
 
 ### Bestiario / enemigos
@@ -86,7 +87,7 @@ Todo en **español rioplatense**. Leé el `CLAUDE.md` del vault antes de escribi
 
 ## Reglas de contenido
 
-- **Mini-campaña sin lore oculto.** No nombres:
+- **Material de jugadores sin lore oculto.** En las copias del máster sí puede aparecer. En lo que ven los jugadores, no nombres:
   - COGITO;
   - las clases ZAYIN…ALEPH;
   - que E Corp usaba Anormalidades;

@@ -82,6 +82,6 @@ Recortá por tramos con PIL (la página mide ~18.000 px para 4 sesiones) y miral
 
 - Es copia del máster: puede nombrar Anormalidades, Carmen, E Corp. Pero cuando algo se **entrega** a jugadores (placas, registros), avisá en un `master()` qué se censura (clases ZAYIN…ALEPH, que E Corp las contenía, la Biblioteca, que Angela es IA).
 - Nunca nombrar las inspiraciones (Project Moon, Limbus, Library of Ruina…). Talleres, armas y E.G.O con nombres propios.
-- Mecánicas de la casa (Choque, Tensión/Quiebre, Puntos de Escena, Commander, La Voz/Eco, Shin/Mang, E.G.O Hallado y Florecido): usarlas como están en `CLAUDE.md`. Todo rasgo nuevo debería tocar Choque, Órdenes o Escena Simultánea.
+- Mecánicas de la casa (Choque, Tensión/Quiebre, Puntos de Escena, Commander, La Voz/Eco, Shin/Mang, E.G.O Hallado y Florecido): usarlas como están en `.claude/skills/hojas-nueva-ciudad/references/mecanicas-casa.md`. Todo rasgo nuevo debería tocar Choque, Órdenes o Escena Simultánea.
 - Cada PJ involucrado tiene al menos un momento propio (`pj()`), atado a su lore y a sus respuestas de La Voz.
 - Nivel: decí en qué nivel arranca el grupo y cuándo sube, según el jefe final.

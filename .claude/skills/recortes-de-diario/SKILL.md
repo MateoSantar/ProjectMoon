@@ -98,7 +98,7 @@ Marcado dentro de los textos: `[[Negrita|…]]`, `[[Rojo|…]]` (color del acent
 
 ## Fotos
 
-Para la foto se puede usar una imagen del vault o de `C:\Users\Pc\craft\in\`, o generar una con Z-Image (skill `imagenes-comfyui-photocraft`) con la proporción del hueco (por ejemplo 1216×640). Una foto de diario funciona mejor medio oscura y algo borrosa, como «tomada a la pasada». El acabado ya la imprime sobre papel: no hace falta envejecerla antes.
+Para la foto se puede usar una imagen del vault o de `C:\Users\Pc\craft\in\`, o generar una con Z-Image (`python C:\Users\Pc\ComfyUI-claude\zimage.py`, opciones en `.claude/referencias/produccion.md`) con la proporción del hueco (por ejemplo 1216×640). Una foto de diario funciona mejor medio oscura y algo borrosa, como «tomada a la pasada». El acabado ya la imprime sobre papel: no hace falta envejecerla antes.
 
 ## Cómo funciona por dentro
 
